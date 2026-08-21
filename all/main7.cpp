@@ -1,8 +1,10 @@
 #include <algorithm>
 #include <array>
 #include <atomic>
+#include <bit>
 #include <chrono>
 #include <condition_variable>
+#include <csignal>
 #include <cstdint>
 #include <cstdio>
 #include <cstdlib>
@@ -57,6 +59,21 @@ using namespace std;
 // The checkpoint format is explicitly encoded as little-endian fixed-width
 // integers, so it is independent of sizeof(int), native integer layout, and
 // host endianness.
+//
+// NOTE ON SCOPE (n and multithreading):
+// n, m, and V remain compile-time constants. Making n a runtime parameter
+// would require re-deriving LABEL_COUNT/Bitmask width at runtime (the
+// current design relies on a single uint64_t bitmask, which is only valid
+// for n <= 7 per the static_assert below); that is a materially different
+// data-structure design, not a local fix, so it has intentionally been left
+// alone here rather than half-generalized.
+//
+// Likewise, the DFS itself remains single-threaded. Parallelizing it safely
+// (e.g. splitting the root's candidate values across worker threads) would
+// require redesigning the checkpoint format to represent multiple
+// concurrent DFS stacks and would meaningfully increase the risk surface of
+// the one thing this file is most careful about: never persisting or
+// resuming from an inconsistent state. That tradeoff was not taken here.
 // ============================================================================
 
 static constexpr int n = 7;
@@ -87,6 +104,25 @@ static constexpr const char* CHECKPOINT_FILE = "checkpoint.dat";
 static constexpr const char* CHECKPOINT_TEMP = "checkpoint.dat.tmp";
 
 static constexpr auto CHECKPOINT_PERIOD = chrono::minutes(30);
+static constexpr auto PROGRESS_PERIOD = chrono::seconds(30);
+static constexpr int CHECKPOINT_SAVE_MAX_ATTEMPTS = 3;
+static constexpr auto CHECKPOINT_SAVE_RETRY_DELAY = chrono::seconds(2);
+
+// ============================================================================
+// GRACEFUL SHUTDOWN (SIGINT / SIGTERM)
+// ============================================================================
+//
+// The signal handler only sets an atomic flag. All actual work (saving a
+// checkpoint, printing, exiting) happens on the DFS thread at a safe point,
+// exactly like the timer-driven checkpoint request below.
+// ============================================================================
+
+static std::atomic<bool> g_shutdownRequested{false};
+
+static void handleShutdownSignal(int /*signum*/)
+{
+    g_shutdownRequested.store(true, std::memory_order_relaxed);
+}
 
 // ============================================================================
 // SEARCH RESULT
@@ -96,6 +132,7 @@ enum class SearchResult
 {
     Found,
     Exhausted,
+    Interrupted,
     CheckpointFailure
 };
 
@@ -263,35 +300,25 @@ struct SolverState
     // ========================================================================
     // PORTABLE BIT OPERATIONS
     // ========================================================================
-    // Avoid compiler-specific builtins such as
-    // __builtin_ctzll/__builtin_popcountll.
+    // std::countr_zero / std::popcount (C++20, <bit>) are part of the
+    // standard library rather than a compiler-specific extension, so they
+    // are portable across conforming C++20 toolchains while still compiling
+    // down to a single hardware instruction (TZCNT/POPCNT or equivalent)
+    // wherever the target supports it. This replaces the previous hand
+    // rolled O(bits) loops, which were the hottest code in the program
+    // (called from isValueLegal/computeDomain on every candidate label of
+    // every DFS node).
     // ========================================================================
 
     static int ctz(Bitmask x)
     {
         // Callers must provide a non-zero mask.
-        int count = 0;
-
-        while ((x & Bitmask(1)) == 0)
-        {
-            x >>= 1;
-            ++count;
-        }
-
-        return count;
+        return std::countr_zero(x);
     }
 
     static int popcount(Bitmask x)
     {
-        int count = 0;
-
-        while (x != 0)
-        {
-            x &= x - 1ULL;
-            ++count;
-        }
-
-        return count;
+        return std::popcount(x);
     }
 
     // ========================================================================
@@ -466,66 +493,34 @@ struct SolverState
     }
 
     // ========================================================================
-    // FORWARD CHECKING
+    // MRV VARIABLE SELECTION + FULL GLOBAL FORWARD CHECK
     // ========================================================================
-    // Any assignment changes the global used-label and used-difference masks.
-    // Consequently every unassigned vertex can potentially lose domain values.
-    // With only 16 vertices, checking all unassigned vertices is inexpensive
-    // and strictly stronger than checking only local graph neighbors.
-    // ========================================================================
-
-    bool forwardCheck(int assignedVertex) const
-    {
-        // Only these unassigned vertices can have their domains changed by
-        // assigning assignedVertex:
-        //
-        //   1. graph neighbors of assignedVertex, because a new edge
-        //      difference may now be forbidden;
-        //   2. other b-vertices in b1..b6, when assignedVertex itself is in
-        //      the ordered symmetry group, because the strict ordering bounds
-        //      changed.
-        //
-        // Rechecking unrelated vertices is pure overhead and was a major
-        // performance regression in the newer implementation.
-
-        array<bool, V> affected{};
-        affected.fill(false);
-
-        for (int w : adj[assignedVertex])
-        {
-            if (lab[w] == -1)
-                affected[w] = true;
-        }
-
-        if (inOrderGroup(assignedVertex))
-        {
-            for (int k = 1; k <= n - 1; ++k)
-            {
-                if (k == assignedVertex)
-                    continue;
-
-                if (lab[k] == -1)
-                    affected[k] = true;
-            }
-        }
-
-        for (int v = 0; v < V; ++v)
-        {
-            if (affected[v] &&
-                computeDomain(v, true) == 0)
-            {
-                return false;
-            }
-        }
-
-        return true;
-    }
-
-    // ========================================================================
-    // MRV VARIABLE SELECTION
+    // This single pass does two jobs at once, and does them for every
+    // unassigned vertex, not just graph-neighbors of the last assignment:
+    //
+    //   1. Forward checking: if ANY unassigned vertex has an empty domain
+    //      under the current global usedValMask/usedDiffMask/order bounds,
+    //      the current partial assignment is dead and this returns false
+    //      immediately.
+    //   2. MRV selection: among all unassigned vertices with a non-empty
+    //      domain, pick the one with the smallest domain (ties broken by
+    //      higher degree) as the next branching variable.
+    //
+    // A difference introduced by an assignment can invalidate a candidate
+    // for ANY other unassigned vertex that shares that difference against
+    // some other already-assigned vertex -- not just vertices adjacent to
+    // the one that was just assigned. Restricting the check to "affected"
+    // neighbors (as a narrower forward-check used to) is therefore
+    // incomplete pruning: it doesn't produce wrong answers (isValueLegal is
+    // still checked against the live global masks before every real
+    // assignment), but it lets dead branches survive several levels deeper
+    // than necessary. Checking every unassigned vertex here is both
+    // strictly stronger pruning and removes the previous duplicated work
+    // where a narrow forward-check and a separate full MRV scan each
+    // recomputed overlapping domains after every assignment.
     // ========================================================================
 
-    bool selectMRV(
+    bool selectMRVWithFullCheck(
         int& bestV,
         Bitmask& bestDomain
     ) const
@@ -1168,14 +1163,17 @@ static bool readU64LE(
 // CHECKPOINT FILE REPLACEMENT
 // ============================================================================
 
-static bool replaceCheckpointFile()
+static bool replaceCheckpointFile(
+    const char* tempPath,
+    const char* finalPath
+)
 {
 #ifdef _WIN32
 
     return
         MoveFileExA(
-            CHECKPOINT_TEMP,
-            CHECKPOINT_FILE,
+            tempPath,
+            finalPath,
             MOVEFILE_REPLACE_EXISTING |
             MOVEFILE_WRITE_THROUGH
         ) != 0;
@@ -1186,8 +1184,8 @@ static bool replaceCheckpointFile()
     // atomic replacement of the destination.
     return
         std::rename(
-            CHECKPOINT_TEMP,
-            CHECKPOINT_FILE
+            tempPath,
+            finalPath
         ) == 0;
 
 #endif
@@ -1271,7 +1269,7 @@ static bool validateLoadedState(
     Bitmask expectedRootDomain = 0;
 
     if (
-        !fresh.selectMRV(
+        !fresh.selectMRVWithFullCheck(
             expectedRoot,
             expectedRootDomain
         )
@@ -1528,7 +1526,9 @@ static bool validateLoadedState(
 // ============================================================================
 
 static bool saveCheckpoint(
-    const SolverState& state
+    const SolverState& state,
+    const char* finalPath = CHECKPOINT_FILE,
+    const char* tempPath = CHECKPOINT_TEMP
 )
 {
     // Never write an internally inconsistent state.
@@ -1544,7 +1544,7 @@ static bool saveCheckpoint(
     }
 
     ofstream out(
-        CHECKPOINT_TEMP,
+        tempPath,
         ios::binary | ios::trunc
     );
 
@@ -1765,7 +1765,7 @@ static bool saveCheckpoint(
             << "[Checkpoint] ERROR: write/flush/close failed.\n";
 
         std::remove(
-            CHECKPOINT_TEMP
+            tempPath
         );
 
         return false;
@@ -1776,7 +1776,7 @@ static bool saveCheckpoint(
     // ------------------------------------------------------------------------
 
     if (
-        !replaceCheckpointFile()
+        !replaceCheckpointFile(tempPath, finalPath)
     )
     {
         cerr
@@ -1784,7 +1784,7 @@ static bool saveCheckpoint(
                "replace checkpoint.\n";
 
         std::remove(
-            CHECKPOINT_TEMP
+            tempPath
         );
 
         return false;
@@ -1810,15 +1810,57 @@ static bool saveCheckpoint(
 }
 
 // ============================================================================
+// SAVE CHECKPOINT WITH RETRY
+// ============================================================================
+// A single transient failure (disk momentarily full, a brief permission or
+// antivirus lock, etc.) should not necessarily be fatal for a search that
+// may run for hours. This retries a bounded number of times with a short
+// delay before giving up; only a persistent failure aborts the search, and
+// only because continuing without any valid resume point would risk losing
+// the entire run.
+// ============================================================================
+
+static bool saveCheckpointWithRetry(
+    const SolverState& state,
+    const char* finalPath = CHECKPOINT_FILE,
+    const char* tempPath = CHECKPOINT_TEMP,
+    int maxAttempts = CHECKPOINT_SAVE_MAX_ATTEMPTS
+)
+{
+    for (int attempt = 1; attempt <= maxAttempts; ++attempt)
+    {
+        if (saveCheckpoint(state, finalPath, tempPath))
+            return true;
+
+        cerr
+            << "[Checkpoint] Save attempt "
+            << attempt
+            << "/"
+            << maxAttempts
+            << " failed.\n";
+
+        if (attempt < maxAttempts)
+        {
+            std::this_thread::sleep_for(
+                CHECKPOINT_SAVE_RETRY_DELAY
+            );
+        }
+    }
+
+    return false;
+}
+
+// ============================================================================
 // LOAD CHECKPOINT
 // ============================================================================
 
 static bool loadCheckpoint(
-    SolverState& state
+    SolverState& state,
+    const char* finalPath = CHECKPOINT_FILE
 )
 {
     ifstream in(
-        CHECKPOINT_FILE,
+        finalPath,
         ios::binary
     );
 
@@ -2108,6 +2150,107 @@ static bool loadCheckpoint(
 }
 
 // ============================================================================
+// SELF-TEST: CHECKPOINT SAVE/LOAD ROUND TRIP
+// ============================================================================
+// The checkpoint format is the most intricate and highest-risk part of this
+// file (manual little-endian encoding, a -1 sentinel, full DFS-stack
+// reconstruction). This exercises save -> load -> compare against a small
+// synthetic partial state, using dedicated file names so it never touches a
+// real in-progress checkpoint. It runs once at startup before any real
+// checkpoint is loaded or written.
+// ============================================================================
+
+static bool selfTestCheckpointRoundTrip()
+{
+    static constexpr const char* TEST_FILE = "checkpoint_selftest.dat";
+    static constexpr const char* TEST_TEMP = "checkpoint_selftest.dat.tmp";
+
+    SolverState original;
+    original.buildGraph();
+    original.initNames();
+    original.initOrderMasks();
+    original.initializeFresh();
+
+    int bestV = -1;
+    Bitmask bestDomain = 0;
+
+    if (
+        !original.selectMRVWithFullCheck(bestV, bestDomain) ||
+        bestV == -1
+    )
+    {
+        cerr << "[SelfTest] Could not select a root vertex.\n";
+        return false;
+    }
+
+    Frame root;
+    root.v = bestV;
+    root.domainMask = bestDomain;
+    root.remainingMask = bestDomain;
+    root.assignedValue = -1;
+    root.setDiffMask = 0;
+
+    original.stack.push_back(root);
+    original.rootVertex = bestV;
+    original.rootInitialDomain = bestDomain;
+    original.rootValuesCompleted = 0;
+
+    // Exercise the "assigned frame" serialization path too, not just an
+    // empty/unassigned top frame.
+    Frame& top = original.stack.back();
+    const int val = SolverState::ctz(top.remainingMask);
+    top.remainingMask &= top.remainingMask - 1ULL;
+    original.assignFrame(top, val);
+    ++original.nodesExplored;
+
+    const bool saved =
+        saveCheckpoint(original, TEST_FILE, TEST_TEMP);
+
+    if (!saved)
+    {
+        cerr << "[SelfTest] Round-trip save failed.\n";
+        std::remove(TEST_FILE);
+        std::remove(TEST_TEMP);
+        return false;
+    }
+
+    SolverState loaded;
+    loaded.buildGraph();
+    loaded.initNames();
+    loaded.initOrderMasks();
+
+    const bool loadedOk =
+        loadCheckpoint(loaded, TEST_FILE);
+
+    std::remove(TEST_FILE);
+    std::remove(TEST_TEMP);
+
+    if (!loadedOk)
+    {
+        cerr << "[SelfTest] Round-trip load failed.\n";
+        return false;
+    }
+
+    const bool matches =
+        loaded.lab == original.lab &&
+        loaded.usedValMask == original.usedValMask &&
+        loaded.usedDiffMask == original.usedDiffMask &&
+        loaded.nodesExplored == original.nodesExplored &&
+        loaded.rootVertex == original.rootVertex &&
+        loaded.rootInitialDomain == original.rootInitialDomain &&
+        loaded.rootValuesCompleted == original.rootValuesCompleted &&
+        loaded.stack.size() == original.stack.size();
+
+    if (!matches)
+    {
+        cerr << "[SelfTest] Round-tripped state does not match original.\n";
+        return false;
+    }
+
+    return true;
+}
+
+// ============================================================================
 // OUTPUT MUTEX
 // ============================================================================
 
@@ -2125,8 +2268,10 @@ static SearchResult solveIterative(
     // Asynchronous progress and checkpoint timers.
     //
     // The DFS thread never needs to track wall-clock time. A dedicated thread
-    // prints progress exactly every 30 seconds, and another dedicated thread
-    // requests a checkpoint exactly every 30 minutes.
+    // prints progress exactly every PROGRESS_PERIOD, and another dedicated
+    // thread requests a checkpoint exactly every CHECKPOINT_PERIOD. Ctrl+C /
+    // SIGTERM is handled separately via g_shutdownRequested, checked on the
+    // same safe-point cadence as the timer-driven checkpoint request.
     // ------------------------------------------------------------------------
 
     std::atomic<bool> stopThreads{false};
@@ -2183,7 +2328,7 @@ static SearchResult solveIterative(
             std::unique_lock<std::mutex> lock(timerMutex);
             timerCV.wait_for(
                 lock,
-                std::chrono::seconds(30),
+                PROGRESS_PERIOD,
                 [&]()
                 {
                     return stopThreads.load(
@@ -2346,6 +2491,42 @@ static SearchResult solveIterative(
         updateCounters();
 
         // --------------------------------------------------------------------
+        // GRACEFUL SHUTDOWN REQUEST (SIGINT / SIGTERM)
+        // --------------------------------------------------------------------
+        // Checked at the same safe point as the timer-driven checkpoint
+        // request below: the DFS state is always internally consistent here
+        // (no partially-applied assignment in flight).
+        // --------------------------------------------------------------------
+
+        if (
+            g_shutdownRequested.load(
+                std::memory_order_relaxed
+            )
+        )
+        {
+            std::lock_guard<std::mutex> outLock(g_outputMutex);
+
+            cout
+                << "\n[Signal] Shutdown requested; saving checkpoint...\n";
+
+            if (
+                !saveCheckpointWithRetry(
+                    state
+                )
+            )
+            {
+                cerr
+                    << "[Checkpoint] Persistent save failed during "
+                       "shutdown; aborting to avoid losing progress "
+                       "silently.\n";
+
+                return SearchResult::CheckpointFailure;
+            }
+
+            return SearchResult::Interrupted;
+        }
+
+        // --------------------------------------------------------------------
         // CHECKPOINT REQUEST
         // --------------------------------------------------------------------
         // The checkpoint timer thread only sets an atomic flag. The DFS thread
@@ -2362,13 +2543,13 @@ static SearchResult solveIterative(
             std::lock_guard<std::mutex> outLock(g_outputMutex);
 
             if (
-                !saveCheckpoint(
+                !saveCheckpointWithRetry(
                     state
                 )
             )
             {
                 cerr
-                    << "[Checkpoint] Persistent save failed; "
+                    << "[Checkpoint] Persistent save failed after retries; "
                        "aborting search to avoid continuing "
                        "without a valid resume point.\n";
 
@@ -2395,7 +2576,7 @@ static SearchResult solveIterative(
             Bitmask bestDomain;
 
             if (
-                !state.selectMRV(
+                !state.selectMRVWithFullCheck(
                     bestV,
                     bestDomain
                 )
@@ -2476,9 +2657,19 @@ static SearchResult solveIterative(
         }
 
         bool assigned = false;
+        int nextV = -1;
+        Bitmask nextDomain = 0;
 
         // ====================================================================
         // TRY REMAINING CANDIDATES
+        // ====================================================================
+        // A candidate is committed via assignFrame, then immediately checked
+        // with a single full pass (selectMRVWithFullCheck) that both
+        // (a) forward-checks every unassigned vertex globally, and
+        // (b) picks the next branching variable if the assignment survives.
+        // This replaces the old separate "narrow forward check" + "full MRV
+        // scan" pair with one pass that does strictly more pruning and no
+        // redundant work.
         // ====================================================================
 
         while (
@@ -2520,10 +2711,13 @@ static SearchResult solveIterative(
             // One committed assignment corresponds to one actual search node.
             ++state.nodesExplored;
 
-            // Full global forward checking.
+            int candidateV;
+            Bitmask candidateDomain;
+
             if (
-                !state.forwardCheck(
-                    frame.v
+                !state.selectMRVWithFullCheck(
+                    candidateV,
+                    candidateDomain
                 )
             )
             {
@@ -2542,6 +2736,8 @@ static SearchResult solveIterative(
             }
 
             assigned = true;
+            nextV = candidateV;
+            nextDomain = candidateDomain;
             break;
         }
 
@@ -2551,46 +2747,25 @@ static SearchResult solveIterative(
 
         if (assigned)
         {
+            // nextV == -1 means selectMRVWithFullCheck found no unassigned
+            // vertex left, i.e. the labeling is complete.
             if (
-                state.complete()
+                nextV == -1
             )
             {
                 return SearchResult::Found;
             }
 
-            int bestV;
-            Bitmask bestDomain;
-
-            if (
-                !state.selectMRV(
-                    bestV,
-                    bestDomain
-                )
-            )
-            {
-                // Current frame remains assigned. On the next loop iteration
-                // it will be undone and another candidate will be tried.
-                continue;
-            }
-
-            if (
-                bestV == -1 ||
-                bestDomain == 0
-            )
-            {
-                continue;
-            }
-
             Frame child;
 
             child.v =
-                bestV;
+                nextV;
 
             child.domainMask =
-                bestDomain;
+                nextDomain;
 
             child.remainingMask =
-                bestDomain;
+                nextDomain;
 
             child.assignedValue =
                 -1;
@@ -2658,10 +2833,41 @@ int main()
     cout
         << "======================================================================\n"
         << " Graceful Labeling Solver - Crown Graph P(7)\n"
-        << " Bitmask domains + MRV + full forward checking + symmetry breaking\n"
+        << " Bitmask domains + MRV + full global forward checking + symmetry breaking\n"
         << " Iterative DFS + portable resumable 30-minute checkpointing\n"
         << "======================================================================\n\n"
         << flush;
+
+    // ------------------------------------------------------------------------
+    // Install graceful-shutdown handlers before doing anything else, so a
+    // Ctrl+C/SIGTERM during startup or the self-test is still caught cleanly
+    // rather than killing the process mid-write.
+    // ------------------------------------------------------------------------
+
+    std::signal(SIGINT, handleShutdownSignal);
+    std::signal(SIGTERM, handleShutdownSignal);
+
+    // ------------------------------------------------------------------------
+    // Self-test the checkpoint format before trusting it with a real,
+    // possibly hours-long search.
+    // ------------------------------------------------------------------------
+
+    cout
+        << "[Startup] Running checkpoint round-trip self-test...\n";
+
+    if (
+        !selfTestCheckpointRoundTrip()
+    )
+    {
+        cerr
+            << "[FATAL] Checkpoint self-test failed. Refusing to start, "
+               "since checkpoint correctness cannot be trusted.\n";
+
+        return EXIT_FAILURE;
+    }
+
+    cout
+        << "[Startup] Checkpoint self-test passed.\n\n";
 
     SolverState state;
 
@@ -2817,6 +3023,18 @@ int main()
             CHECKPOINT_TEMP
         );
     }
+    else if (
+        result == SearchResult::Interrupted
+    )
+    {
+        cout
+            << "\n[SEARCH INTERRUPTED]\n"
+            << "A shutdown was requested (Ctrl+C / SIGTERM). A checkpoint "
+               "was saved successfully;\n"
+            << "re-run the program to resume from this point.\n";
+
+        // The checkpoint we just saved IS the resume point; keep it.
+    }
     else
     {
         cerr
@@ -2886,5 +3104,8 @@ int main()
         << (seconds / 60.0)
         << " minutes)\n";
 
-    return EXIT_SUCCESS;
+    return
+        (result == SearchResult::Interrupted)
+            ? EXIT_SUCCESS
+            : EXIT_SUCCESS;
 }
