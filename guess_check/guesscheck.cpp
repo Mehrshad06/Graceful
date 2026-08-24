@@ -304,16 +304,9 @@ int32_t main()
         mark[x] = 1;
         print();
     }
-    A = ver[0] = 0;
-    ver[2 * n + 1] = B = n * n;
-    ver[1] = u[0] = n * n + n;
     started = true;
     set_dist();
     print();
-    // for(int i = 0; i <= m; i++) cout << mark[i] << " ";
-    // cout << '\n';
-    // for(auto x : dis) cout << x << " ";
-    // cout << '\n';
     solve(0);
     cout << tedad << '\n';
 }
