@@ -11,21 +11,25 @@ const int mxn = 1e5 + 3, INF = 1e15, MOD = 1e9 + 7;
 int n;
 set<int> as, nums, tmm;
 vector<pii> v;
+int tedad;
 
 void print(int node)
 {
-    cout << " | tmm:";
-    for(auto q : tmm) cout << q << " ";
-    cout << " | v:";
-    for(auto q : v) cout << "{"  << q.F << ',' << q.S << "}";
+    cout << "--------------------------------------------------\n";
+    // cout << " | tmm:";
+    // for(auto q : tmm) cout << q << " ";
+    // cout << " | v:";
+    // for(auto q : v) cout << "{"  << q.F << ',' << q.S << "}";
     vector<pii> tmmp = v;
     sort(tmmp.begin(), tmmp.end());
-    cout << " | nodes:";
+    // cout << "nodes:";
     for(auto q : tmmp) cout << q.S << " ";
-    cout << " | nums:";
-    for(auto q : nums) cout << q << " ";
+    // cout << " | nums:";
+    // for(auto q : nums) cout << q << " ";
     cout << '\n';
-    cout << " node: " << node << '\n';
+    // cout << "node: ";
+    cout << node << '\n';
+    tedad++;
 }
 
 bool check(int node)
@@ -219,6 +223,11 @@ int32_t main()
 {
     // freopen("out.txt", "w", stdout);
     cin >> n;
-    // n = 3;
+    cout << "fixed nodes are:\n" << 0 << '\n';
+    for(int i = n * n + n; i > n * n; i--) cout << i << " ";
+    cout << "\nother nodes could be:\n------------------------------------------";
     f(n * n, INF);
+    cout << "overall we found "<< tedad << " way";
+    if(tedad > 1) cout << "s";
+    cout << " for labeling.\n";
 }
