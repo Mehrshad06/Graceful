@@ -16,9 +16,11 @@ bool used[mxm]; // used[i] = true; if we used label i
 vector<int> adj[mxv];// adj[i] = hamsayeha on the left side of i
 int A, B, u[mxn], v[mxn];//  ver[A] ver[B] ver[u[i]] ver[v[i]]
 int tedad = 0;// number of answers
+vector<int> mx; // maximum v
 
 void setup()
 {
+    // mx.pb(0);
     m = n * n + n;
     A = 0;
     B = 2 * n + 1;
@@ -81,6 +83,7 @@ void print()
 
 void set_node(int ind, int x)
 {
+    if(v[1] <= ind && ind <= v[n - 1]) mx.pb(x);
     ver[ind] = x;
     used[x] = true;
     nused.erase(x);
@@ -92,6 +95,7 @@ void set_node(int ind, int x)
 
 void unset_node(int ind, int x)
 {
+    if(v[1] <= ind && ind <= v[n - 1]) mx.pop_back();
     ver[ind] = -1;
     used[x] = false;
     nused.insert(x);
@@ -104,6 +108,7 @@ void unset_node(int ind, int x)
 bool check(int ind, int x)
 {
     if(used[x]) return false;
+    if(v[2] <= ind && ind <= v[n - 1] && x <= mx[mx.size() - 1]) return false;
     set<int> tmp;
     for(auto y : adj[ind])
     {
@@ -117,6 +122,7 @@ bool check(int ind, int x)
 
 void solve(int ind)
 {
+    // cout << ind << " ";
     // cout << "\n" << ind << ":";//////////////////////////////////////////////////////////////////////////////////////////////////
     if(ind == 1)
     {
