@@ -224,7 +224,7 @@ int32_t main()
     // freopen("out.txt", "w", stdout);
     cin >> n;
     cout << "fixed nodes are:\n" << 0 << '\n';
-    for(int i = n * n + n; i > n * n; i--) cout << i << " ";
+    for(int i = n * n; i < n * n + n; i++) cout << i << " ";
     cout << "\nother nodes could be:\n------------------------------------------";
     f(n * n, INF);
     cout << "overall we found "<< tedad << " way";
