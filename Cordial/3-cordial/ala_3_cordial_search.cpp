@@ -1,38 +1,64 @@
 #include <algorithm>
 #include <array>
+#include <atomic>
 #include <cstdint>
 #include <fstream>
 #include <functional>
+#include <iomanip>
 #include <iostream>
+#include <limits>
+#include <mutex>
 #include <numeric>
 #include <sstream>
+#include <stdexcept>
 #include <string>
+#include <thread>
+#include <unordered_map>
 #include <unordered_set>
 #include <vector>
 
 using namespace std;
 
-// ============================================================
-// Ala(m,G,k) 3-cordial-labeling search
+// ============================================================================
+// Ala(m,G,k): exhaustive search for Z_3-cordial labelings, CAP = 7
 //
-// Standard Z_3-cordial definition:
+// Definition used here:
 //   f : V -> {0,1,2}
-//   edge uv gets label (f(u)+f(v)) mod 3.
-//   Vertex and edge label-class sizes must differ by at most 1.
+//   f*(uv) = (f(u)+f(v)) mod 3
+//   the 3 vertex-color classes differ in size by at most 1
+//   the 3 edge-color classes differ in size by at most 1
 //
-// Parameter bounds:
-//   1 <= m,k,n,t <= 7
-// Paper restrictions:
+// Ala(m,G,k):
+//   |A| = m, |B| = |C| = n, |D| = k
+//   G is t-regular bipartite with sides B,C
+//   every A-vertex is adjacent to every B-vertex
+//   every D-vertex is adjacent to every C-vertex
+//
+// Restrictions from the paper:
+//   1 <= m,k,n,t <= CAP
 //   m <= k
 //   t < n
 //
-// G is a t-regular bipartite graph with parts B,C, |B|=|C|=n.
-// All such G are enumerated up to bipartite isomorphism.
+// IMPORTANT correctness choices:
+//   * Bipartite isomorphism preserves the two sides B and C. We do NOT identify
+//     a matrix with its transpose, because in Ala(m,G,k) the B-side and C-side
+//     have different external attachments when m != k.
+//   * A 3-cordial labeling is determined up to the global translation
+//       f(v) -> f(v)+c (mod 3),
+//     so we fix b1=0 without loss of generality.
+//   * Main search and final verification are deliberately different:
+//       - main search uses a precomputed completion table;
+//       - final status verification recomputes all A/D possibilities directly
+//         from scratch for every B/C assignment, without that table.
+//   * Every final output line is independently verified before being written.
 //
-// Output files:
+// Output:
 //   ala_3_cordial_with_labelings.txt
 //   ala_3_cordial_results.txt
-// ============================================================
+// ============================================================================
+
+static constexpr int CAP = 7;
+static constexpr uint16_t NO_WITNESS = 0xFFFFu;
 
 struct BipartiteGraph {
     int n = 0;
@@ -59,113 +85,221 @@ struct ThreeCordialResult {
 
 struct VerificationRecord {
     int m = 0, n = 0, k = 0, t = 0;
+    size_t gClass = 0;
     BipartiteGraph G;
     ThreeCordialResult result;
 };
+
+// --------------------------------------------------------------------------
+// Small combinatorial helpers
+// --------------------------------------------------------------------------
+
+bool balanced3(const array<int,3>& c) {
+    return (*max_element(c.begin(), c.end()) -
+            *min_element(c.begin(), c.end())) <= 1;
+}
+
+array<int,3> countColors(const vector<uint8_t>& labels) {
+    array<int,3> c{0,0,0};
+    for (uint8_t x : labels) {
+        if (x > 2) throw runtime_error("invalid Z_3 label");
+        ++c[x];
+    }
+    return c;
+}
+
+vector<array<int,3>> compositions3(int total) {
+    vector<array<int,3>> out;
+    for (int x = 0; x <= total; ++x) {
+        for (int y = 0; y <= total - x; ++y) {
+            out.push_back({x, y, total - x - y});
+        }
+    }
+    return out;
+}
+
+vector<array<int,3>> balancedTargetVectors(int total) {
+    vector<array<int,3>> out;
+    const int q = total / 3;
+    const int r = total % 3;
+
+    if (r == 0) {
+        out.push_back({q,q,q});
+    } else if (r == 1) {
+        for (int i = 0; i < 3; ++i) {
+            array<int,3> x{q,q,q};
+            ++x[i];
+            out.push_back(x);
+        }
+    } else {
+        for (int low = 0; low < 3; ++low) {
+            array<int,3> x{q,q,q};
+            for (int i = 0; i < 3; ++i) {
+                if (i != low) ++x[i];
+            }
+            out.push_back(x);
+        }
+    }
+    return out;
+}
+
+array<int,3> sub3(const array<int,3>& a, const array<int,3>& b) {
+    return {a[0]-b[0], a[1]-b[1], a[2]-b[2]};
+}
+
+void add3(array<int,3>& a, const array<int,3>& b) {
+    for (int i = 0; i < 3; ++i) a[i] += b[i];
+}
+
+bool nonnegative3(const array<int,3>& x) {
+    return x[0] >= 0 && x[1] >= 0 && x[2] >= 0;
+}
+
+// Number of edge colors on a complete bipartite graph between color-count
+// vectors left and right, where edge color = (left_color + right_color) mod 3.
+array<int,3> completeBipartiteEdgeColors(const array<int,3>& left,
+                                         const array<int,3>& right) {
+    array<int,3> e{0,0,0};
+    for (int i = 0; i < 3; ++i) {
+        for (int j = 0; j < 3; ++j) {
+            e[(i + j) % 3] += left[i] * right[j];
+        }
+    }
+    return e;
+}
+
+// --------------------------------------------------------------------------
+// Bipartite graph enumeration
+// --------------------------------------------------------------------------
 
 vector<vector<int>> allPermutations(int n) {
     vector<int> p(n);
     iota(p.begin(), p.end(), 0);
     vector<vector<int>> perms;
-    do perms.push_back(p);
-    while (next_permutation(p.begin(), p.end()));
+    do {
+        perms.push_back(p);
+    } while (next_permutation(p.begin(), p.end()));
     return perms;
 }
 
-string canonicalBipartite(const vector<uint32_t>& rows,
-                          int n,
-                          const vector<vector<int>>& perms) {
-    auto canonicalOrientation = [&](const vector<uint32_t>& M) -> uint64_t {
-        uint64_t best = UINT64_MAX;
+// Canonical code for a bipartite adjacency matrix under SIDE-PRESERVING
+// isomorphism only: arbitrary permutation of B and arbitrary permutation of C.
+//
+// For each column permutation, rows can be sorted because row permutations are
+// then already quotiented out. This is exact for side-preserving bipartite
+// isomorphism.
+uint64_t canonicalSidePreserving(const vector<uint32_t>& rows,
+                                 int n,
+                                 const vector<vector<int>>& columnPerms) {
+    uint64_t best = numeric_limits<uint64_t>::max();
 
-        for (const auto& cp : perms) {
-            vector<uint32_t> transformed(n);
-            for (int r = 0; r < n; ++r) {
-                uint32_t old = M[r];
-                uint32_t nw = 0;
-                for (int j = 0; j < n; ++j)
-                    if ((old >> cp[j]) & 1U) nw |= (1U << j);
-                transformed[r] = nw;
+    for (const auto& cp : columnPerms) {
+        vector<uint32_t> transformed(n, 0);
+
+        for (int r = 0; r < n; ++r) {
+            uint32_t nw = 0;
+            const uint32_t old = rows[r];
+            for (int newCol = 0; newCol < n; ++newCol) {
+                const int oldCol = cp[newCol];
+                if ((old >> oldCol) & 1U) {
+                    nw |= (1U << newCol);
+                }
             }
-
-            sort(transformed.begin(), transformed.end());
-            uint64_t code = 0;
-            for (int r = 0; r < n; ++r)
-                code = (code << n) | transformed[r];
-            best = min(best, code);
+            transformed[r] = nw;
         }
-        return best;
-    };
 
-    uint64_t a = canonicalOrientation(rows);
+        sort(transformed.begin(), transformed.end());
 
-    vector<uint32_t> transposed(n, 0);
-    for (int i = 0; i < n; ++i)
-        for (int j = 0; j < n; ++j)
-            if ((rows[j] >> i) & 1U)
-                transposed[i] |= (1U << j);
+        uint64_t code = 0;
+        for (uint32_t row : transformed) {
+            code = (code << n) | static_cast<uint64_t>(row);
+        }
+        best = min(best, code);
+    }
 
-    uint64_t b = canonicalOrientation(transposed);
-    uint64_t key = min(a, b);
-
-    string out(8, '\0');
-    for (int i = 0; i < 8; ++i)
-        out[i] = static_cast<char>((key >> (8 * i)) & 0xFFU);
-    return out;
+    return best;
 }
 
 vector<BipartiteGraph> enumerateRegularBipartiteGraphs(int n, int t) {
+    // Complement gives a bijection between t-regular and (n-t)-regular
+    // bipartite graphs and preserves side labels, so enumerate the smaller
+    // degree and complement afterward.
     if (t > n / 2) {
         const auto base = enumerateRegularBipartiteGraphs(n, n - t);
+        const uint32_t fullMask = (1U << n) - 1U;
+
         vector<BipartiteGraph> result;
         result.reserve(base.size());
-        const uint32_t fullMask = (1U << n) - 1U;
         for (const auto& G : base) {
             BipartiteGraph H;
             H.n = n;
             H.t = t;
             H.rows.resize(n);
-            for (int i = 0; i < n; ++i)
+            for (int i = 0; i < n; ++i) {
                 H.rows[i] = fullMask ^ G.rows[i];
-            result.push_back(H);
+            }
+            result.push_back(std::move(H));
         }
         return result;
     }
 
+    // All possible degree-t rows.
     vector<uint32_t> rowPatterns;
-    function<void(int,int,uint32_t)> choose = [&](int start, int left, uint32_t mask) {
-        if (left == 0) {
-            rowPatterns.push_back(mask);
-            return;
-        }
-        for (int j = start; j <= n - left; ++j)
-            choose(j + 1, left - 1, mask | (1U << j));
-    };
+    function<void(int,int,uint32_t)> choose =
+        [&](int start, int left, uint32_t mask) {
+            if (left == 0) {
+                rowPatterns.push_back(mask);
+                return;
+            }
+            for (int j = start; j <= n - left; ++j) {
+                choose(j + 1, left - 1, mask | (1U << j));
+            }
+        };
     choose(0, t, 0);
     sort(rowPatterns.begin(), rowPatterns.end());
 
-    const auto perms = allPermutations(n);
-    unordered_set<string> seen;
+    const auto columnPerms = allPermutations(n);
+    unordered_set<uint64_t> seen;
     vector<BipartiteGraph> result;
     vector<uint32_t> rows(n, 0);
-    array<int,7> colDeg{};
+    vector<int> colDeg(n, 0);
 
-    function<void(int,int)> gen = [&](int r, int firstPattern) {
+    auto feasible = [&](int rowsUsed) -> bool {
+        const int remainingRows = n - rowsUsed;
+        int deficit = 0;
+
+        for (int j = 0; j < n; ++j) {
+            if (colDeg[j] > t) return false;
+            if (colDeg[j] + remainingRows < t) return false;
+            deficit += t - colDeg[j];
+        }
+
+        return deficit == remainingRows * t;
+    };
+
+    function<void(int,int)> generate = [&](int r, int firstPattern) {
+        if (!feasible(r)) return;
+
         if (r == n) {
-            for (int j = 0; j < n; ++j)
+            for (int j = 0; j < n; ++j) {
                 if (colDeg[j] != t) return;
+            }
 
-            string key = canonicalBipartite(rows, n, perms);
-            if (seen.insert(key).second)
+            const uint64_t key = canonicalSidePreserving(rows, n, columnPerms);
+            if (seen.insert(key).second) {
                 result.push_back({n, t, rows});
+            }
             return;
         }
 
-        for (int p = firstPattern; p < static_cast<int>(rowPatterns.size()); ++p) {
-            uint32_t pat = rowPatterns[p];
+        for (int pi = firstPattern;
+             pi < static_cast<int>(rowPatterns.size());
+             ++pi) {
+            const uint32_t pat = rowPatterns[pi];
             bool ok = true;
+
             for (int j = 0; j < n; ++j) {
-                if ((pat >> j) & 1U && colDeg[j] >= t) {
+                if (((pat >> j) & 1U) && colDeg[j] >= t) {
                     ok = false;
                     break;
                 }
@@ -173,23 +307,30 @@ vector<BipartiteGraph> enumerateRegularBipartiteGraphs(int n, int t) {
             if (!ok) continue;
 
             rows[r] = pat;
-            for (int j = 0; j < n; ++j)
+            for (int j = 0; j < n; ++j) {
                 if ((pat >> j) & 1U) ++colDeg[j];
+            }
 
-            gen(r + 1, p);
+            // Nondecreasing row masks quotient permutations of B.
+            generate(r + 1, pi);
 
-            for (int j = 0; j < n; ++j)
+            for (int j = 0; j < n; ++j) {
                 if ((pat >> j) & 1U) --colDeg[j];
+            }
         }
     };
 
-    gen(0, 0);
+    generate(0, 0);
 
     sort(result.begin(), result.end(), [](const auto& a, const auto& b) {
         return a.rows < b.rows;
     });
     return result;
 }
+
+// --------------------------------------------------------------------------
+// Ala graph construction and direct checking
+// --------------------------------------------------------------------------
 
 AlaInstance buildAla(int m, const BipartiteGraph& G, int k) {
     AlaInstance A;
@@ -200,20 +341,42 @@ AlaInstance buildAla(int m, const BipartiteGraph& G, int k) {
     A.G = G;
     A.N = m + 2 * G.n + k;
 
-    for (int a = 0; a < m; ++a)
-        for (int i = 0; i < G.n; ++i)
-            A.edges.emplace_back(a, m + i);
+    A.edges.reserve(m * G.n + G.n * G.t + k * G.n);
 
-    for (int i = 0; i < G.n; ++i)
-        for (int j = 0; j < G.n; ++j)
-            if ((G.rows[i] >> j) & 1U)
-                A.edges.emplace_back(m + i, m + G.n + j);
+    // A-B
+    for (int a = 0; a < m; ++a) {
+        for (int b = 0; b < G.n; ++b) {
+            A.edges.emplace_back(a, m + b);
+        }
+    }
 
-    for (int j = 0; j < G.n; ++j)
-        for (int d = 0; d < k; ++d)
-            A.edges.emplace_back(m + G.n + j, m + 2 * G.n + d);
+    // B-C, according to G
+    for (int b = 0; b < G.n; ++b) {
+        uint32_t mask = G.rows[b];
+        while (mask) {
+            const int c = __builtin_ctz(mask);
+            mask &= mask - 1U;
+            A.edges.emplace_back(m + b, m + G.n + c);
+        }
+    }
+
+    // C-D
+    for (int c = 0; c < G.n; ++c) {
+        for (int d = 0; d < k; ++d) {
+            A.edges.emplace_back(m + G.n + c, m + 2 * G.n + d);
+        }
+    }
 
     return A;
+}
+
+array<int,3> edgeColorCounts(const AlaInstance& A,
+                             const vector<uint8_t>& labels) {
+    array<int,3> ec{0,0,0};
+    for (const auto& [u,v] : A.edges) {
+        ++ec[(labels[u] + labels[v]) % 3];
+    }
+    return ec;
 }
 
 string vertexName(int v, const AlaInstance& A) {
@@ -235,391 +398,719 @@ string matrixString(const BipartiteGraph& G) {
     return out.str();
 }
 
-array<int,3> countColors(const vector<uint8_t>& labels) {
-    array<int,3> c{0,0,0};
-    for (uint8_t x : labels) ++c[x];
-    return c;
+// --------------------------------------------------------------------------
+// Fast main solver: completion table over A/D color counts
+// --------------------------------------------------------------------------
+
+int encodeComposition(const array<int,3>& a, int base) {
+    return a[0] + base * (a[1] + base * a[2]);
 }
 
-bool balanced3(const array<int,3>& c) {
-    return (*max_element(c.begin(), c.end()) - *min_element(c.begin(), c.end())) <= 1;
-}
+class CompletionCache {
+public:
+    int n = 0, m = 0, k = 0, Ebc = 0;
+    vector<array<int,3>> compsN, compsA, compsD;
+    vector<array<int,3>> targetV, targetE;
+    unordered_map<int,int> compIndex;
 
-array<int,3> edgeColorCounts(const AlaInstance& A,
-                             const vector<uint8_t>& label) {
-    array<int,3> ec{0,0,0};
-    for (const auto& [u,v] : A.edges)
-        ++ec[(label[u] + label[v]) % 3];
-    return ec;
-}
+    // For each (B-counts, C-counts, BC-edge-counts), store one A/D witness.
+    vector<uint16_t> witness;
 
-// Number of edge labels produced by A-B from the color count vectors.
-array<int,3> completeBipartiteEdgeColors(const array<int,3>& left,
-                                          const array<int,3>& right) {
-    array<int,3> e{0,0,0};
-    for (int i = 0; i < 3; ++i)
-        for (int j = 0; j < 3; ++j)
-            e[(i + j) % 3] += left[i] * right[j];
-    return e;
-}
+    CompletionCache() = default;
 
-void add3(array<int,3>& a, const array<int,3>& b) {
-    for (int i = 0; i < 3; ++i) a[i] += b[i];
-}
+    CompletionCache(int n_, int m_, int k_, int Ebc_)
+        : n(n_), m(m_), k(k_), Ebc(Ebc_) {
 
-vector<array<int,3>> compositions3(int total) {
-    vector<array<int,3>> out;
-    for (int x = 0; x <= total; ++x)
-        for (int y = 0; y <= total - x; ++y)
-            out.push_back({x, y, total - x - y});
-    return out;
-}
+        compsN = compositions3(n);
+        compsA = compositions3(m);
+        compsD = compositions3(k);
 
-ThreeCordialResult find3CordialLabeling(const AlaInstance& A) {
-    const int n = A.n;
-    const uint32_t totalBC = [&]() {
-        uint32_t total = 1;
-        for (int i = 0; i < 2 * n; ++i) total *= 3U;
-        return total;
-    }();
-
-    const auto compsA = compositions3(A.m);
-    const auto compsD = compositions3(A.k);
-
-    // Base-3 enumeration of B and C labels.
-    for (uint32_t code = 0; code < totalBC; ++code) {
-        uint32_t x = code;
-        vector<uint8_t> b(n), c(n);
-        array<int,3> cb{0,0,0}, cc{0,0,0};
-
-        for (int i = 0; i < n; ++i) {
-            b[i] = static_cast<uint8_t>(x % 3U);
-            x /= 3U;
-            ++cb[b[i]];
-        }
-        for (int i = 0; i < n; ++i) {
-            c[i] = static_cast<uint8_t>(x % 3U);
-            x /= 3U;
-            ++cc[c[i]];
+        for (int i = 0; i < static_cast<int>(compsN.size()); ++i) {
+            compIndex.emplace(encodeComposition(compsN[i], n + 1), i);
         }
 
-        const array<int,3> vertexBC{cb[0] + cc[0], cb[1] + cc[1], cb[2] + cc[2]};
+        targetV = balancedTargetVectors(m + 2 * n + k);
+        targetE = balancedTargetVectors(n * (m + k) + Ebc);
 
-        // Compute B-C induced edge counts.
-        array<int,3> eBC{0,0,0};
-        for (int i = 0; i < n; ++i) {
-            uint32_t nbr = A.G.rows[i];
-            while (nbr) {
-                int j = __builtin_ctz(nbr);
-                nbr &= nbr - 1U;
-                ++eBC[(b[i] + c[j]) % 3];
-            }
-        }
+        const int edgeStates = (Ebc + 1) * (Ebc + 2) / 2;
+        const size_t stateCount =
+            compsN.size() * compsN.size() * static_cast<size_t>(edgeStates);
+        witness.assign(stateCount, NO_WITNESS);
 
-        for (const auto& ca : compsA) {
-            array<int,3> vertexABC = vertexBC;
-            add3(vertexABC, ca);
-            if (*max_element(vertexABC.begin(), vertexABC.end()) > A.N) continue;
+        for (size_t bi = 0; bi < compsN.size(); ++bi) {
+            const auto& cb = compsN[bi];
+            for (size_t ci = 0; ci < compsN.size(); ++ci) {
+                const auto& cc = compsN[ci];
+                const array<int,3> vcBC{
+                    cb[0] + cc[0],
+                    cb[1] + cc[1],
+                    cb[2] + cc[2]
+                };
 
-            for (const auto& cd : compsD) {
-                array<int,3> vc = vertexABC;
-                add3(vc, cd);
-                if (!balanced3(vc)) continue;
+                for (const auto& tv : targetV) {
+                    const array<int,3> needAD = sub3(tv, vcBC);
+                    if (!nonnegative3(needAD)) continue;
+                    if (needAD[0] + needAD[1] + needAD[2] != m + k) continue;
 
-                const array<int,3> eAB = completeBipartiteEdgeColors(ca, cb);
-                const array<int,3> eCD = completeBipartiteEdgeColors(cc, cd);
+                    for (int ai = 0; ai < static_cast<int>(compsA.size()); ++ai) {
+                        const auto& ca = compsA[ai];
+                        const array<int,3> cd{
+                            needAD[0] - ca[0],
+                            needAD[1] - ca[1],
+                            needAD[2] - ca[2]
+                        };
+                        if (!nonnegative3(cd)) continue;
+                        if (cd[0] + cd[1] + cd[2] != k) continue;
 
-                array<int,3> ec = eBC;
-                add3(ec, eAB);
-                add3(ec, eCD);
-
-                if (!balanced3(ec)) continue;
-
-                return {true, ca, cd, b, c, vc, ec};
-            }
-        }
-    }
-
-    return {};
-}
-
-vector<int> materializeLabels(const AlaInstance& A, const ThreeCordialResult& r) {
-    vector<int> label(A.N, 0);
-    int pos = 0;
-    for (int col = 0; col < 3; ++col)
-        for (int z = 0; z < r.countA[col]; ++z)
-            label[pos++] = col;
-
-    for (int i = 0; i < A.n; ++i) label[pos++] = r.labelB[i];
-    for (int i = 0; i < A.n; ++i) label[pos++] = r.labelC[i];
-
-    pos = A.m + 2 * A.n;
-    int dPos = 0;
-    for (int col = 0; col < 3; ++col)
-        for (int z = 0; z < r.countD[col]; ++z)
-            label[pos + dPos++] = col;
-
-    return label;
-}
-
-bool verifyConcrete(const AlaInstance& A, const ThreeCordialResult& r, string& why) {
-    if (!r.cordial) {
-        why = "concrete verification called for NOT CORDIAL result";
-        return false;
-    }
-    if (r.labelB.size() != static_cast<size_t>(A.n) ||
-        r.labelC.size() != static_cast<size_t>(A.n)) {
-        why = "B/C labeling vector has incorrect size";
-        return false;
-    }
-    if (accumulate(r.countA.begin(), r.countA.end(), 0) != A.m ||
-        accumulate(r.countD.begin(), r.countD.end(), 0) != A.k) {
-        why = "A/D color counts do not sum to group sizes";
-        return false;
-    }
-    for (int x : r.countA) if (x < 0) { why = "negative A count"; return false; }
-    for (int x : r.countD) if (x < 0) { why = "negative D count"; return false; }
-    for (uint8_t x : r.labelB) if (x > 2) { why = "invalid B label"; return false; }
-    for (uint8_t x : r.labelC) if (x > 2) { why = "invalid C label"; return false; }
-
-    vector<int> label = materializeLabels(A, r);
-    auto vc = countColors([&]() {
-        vector<uint8_t> tmp(label.begin(), label.end());
-        return tmp;
-    }());
-    auto ec = edgeColorCounts(A, vector<uint8_t>(label.begin(), label.end()));
-
-    if (!balanced3(vc)) { why = "vertex classes are not balanced"; return false; }
-    if (!balanced3(ec)) { why = "edge classes are not balanced"; return false; }
-    if (vc != r.vertexCounts || ec != r.edgeCounts) {
-        why = "stored counts do not match recomputed counts";
-        return false;
-    }
-    return true;
-}
-
-bool independentlyVerifyNotCordial(const AlaInstance& A) {
-    const int n = A.n;
-    uint32_t totalBC = 1;
-    for (int i = 0; i < 2 * n; ++i) totalBC *= 3U;
-    const auto compsA = compositions3(A.m);
-    const auto compsD = compositions3(A.k);
-
-    for (uint32_t code = 0; code < totalBC; ++code) {
-        uint32_t x = code;
-        vector<uint8_t> b(n), c(n);
-        array<int,3> cb{0,0,0}, cc{0,0,0};
-        for (int i = 0; i < n; ++i) {
-            b[i] = x % 3U; x /= 3U; ++cb[b[i]];
-        }
-        for (int i = 0; i < n; ++i) {
-            c[i] = x % 3U; x /= 3U; ++cc[c[i]];
-        }
-
-        array<int,3> eBC{0,0,0};
-        for (int i = 0; i < n; ++i) {
-            uint32_t nbr = A.G.rows[i];
-            while (nbr) {
-                int j = __builtin_ctz(nbr);
-                nbr &= nbr - 1U;
-                ++eBC[(b[i] + c[j]) % 3];
-            }
-        }
-
-        for (const auto& ca : compsA) {
-            array<int,3> vc = {cb[0] + cc[0] + ca[0],
-                               cb[1] + cc[1] + ca[1],
-                               cb[2] + cc[2] + ca[2]};
-            for (const auto& cd : compsD) {
-                array<int,3> vcc = vc;
-                add3(vcc, cd);
-                if (!balanced3(vcc)) continue;
-
-                array<int,3> ec = eBC;
-                add3(ec, completeBipartiteEdgeColors(ca, cb));
-                add3(ec, completeBipartiteEdgeColors(cc, cd));
-                if (balanced3(ec)) return false;
-            }
-        }
-    }
-    return true;
-}
-
-bool finalVerificationPass(const vector<VerificationRecord>& records) {
-    cerr << "Running final independent verification pass over "
-         << records.size() << " recorded answers...\n";
-
-    for (size_t idx = 0; idx < records.size(); ++idx) {
-        const auto& rec = records[idx];
-        AlaInstance A = buildAla(rec.m, rec.G, rec.k);
-
-        if (rec.result.cordial) {
-            string why;
-            if (!verifyConcrete(A, rec.result, why)) {
-                cerr << "FINAL VERIFICATION FAILED: instance " << (idx + 1)
-                     << " (m=" << rec.m << ", n=" << rec.n
-                     << ", k=" << rec.k << ", t=" << rec.t
-                     << ", G rows=";
-                for (size_t i = 0; i < rec.G.rows.size(); ++i) {
-                    cerr << rec.G.rows[i]
-                         << (i + 1 == rec.G.rows.size() ? "]" : ",");
-                    if (i == 0) cerr << "[";
-                }
-                cerr << "): " << (why.empty() ? "invalid cordial labeling" : why) << '\n';
-                return false;
-            }
-
-            // Independently verify that the recorded CORDIAL status is true
-            // by searching from scratch with the exact solver.
-            ThreeCordialResult independent = find3CordialLabeling(A);
-            if (!independent.cordial) {
-                cerr << "FINAL VERIFICATION FAILED: instance " << (idx + 1)
-                     << " was reported 3-CORDIAL, but an independent search found no cordial labeling.\n";
-                return false;
-            }
-        } else {
-            // Independently prove non-cordiality using the exhaustive reduced
-            // search over all B,C colorings and all A,D color-count vectors.
-            if (!independentlyVerifyNotCordial(A)) {
-                cerr << "FINAL VERIFICATION FAILED: instance " << (idx + 1)
-                     << " was reported NOT 3-CORDIAL, but a cordial labeling was found.\n";
-                return false;
-            }
-        }
-    }
-
-    cerr << "FINAL VERIFICATION PASSED: every recorded answer is correct.\n";
-    return true;
-}
-
-void writeLabeling(ostream& out, const AlaInstance& A, const ThreeCordialResult& r) {
-    vector<int> label = materializeLabels(A, r);
-    out << "  Vertex labels:\n";
-    for (int i = 0; i < A.N; ++i) {
-        out << "    " << vertexName(i, A) << '=' << label[i];
-        if (i + 1 < A.N) out << ", ";
-    }
-    out << "\n";
-}
-
-int main() {
-    constexpr int CAP = 7;
-    const string detailedFile = "ala_3_cordial_with_labelings.txt";
-    const string summaryFile = "ala_3_cordial_results.txt";
-
-    ofstream detailed(detailedFile), summary(summaryFile);
-    if (!detailed || !summary) {
-        cerr << "ERROR: could not open output files.\n";
-        return 1;
-    }
-
-    detailed << "Ala(m,G,k) 3-CORDIAL LABELING SEARCH\n";
-    detailed << "=======================================\n\n";
-    detailed << "Definition: f:V -> {0,1,2}; edge uv gets (f(u)+f(v)) mod 3.\n";
-    detailed << "Both vertex and edge color classes must differ by at most 1.\n";
-    detailed << "Parameter bounds: 1 <= m,k,n,t <= " << CAP << "\n";
-    detailed << "Restrictions: m <= k, t < n\n";
-    detailed << "G: all t-regular bipartite graphs up to bipartite isomorphism.\n\n";
-
-    summary << "Ala(m,G,k) 3-CORDIALITY SUMMARY\n";
-    summary << "===============================\n\n";
-    summary << "Definition: Z_3-cordial; edge label=(f(u)+f(v)) mod 3.\n";
-    summary << "Parameter bounds: 1 <= m,k,n,t <= " << CAP << "\n";
-    summary << "Restrictions: m <= k, t < n\n\n";
-
-    long long totalInstances = 0, cordialInstances = 0, nonCordialInstances = 0;
-    array<array<vector<BipartiteGraph>,8>,8> graphCache;
-    vector<VerificationRecord> records;
-
-    records.reserve(10000);
-
-    cerr << "Generating non-isomorphic regular bipartite graphs...\n";
-    for (int n = 1; n <= CAP; ++n) {
-        for (int t = 1; t < n; ++t) {
-            graphCache[n][t] = enumerateRegularBipartiteGraphs(n,t);
-            cerr << "  n=" << n << ", t=" << t << ": "
-                 << graphCache[n][t].size() << " classes\n";
-        }
-    }
-
-    for (int n = 1; n <= CAP; ++n) {
-        for (int t = 1; t < n; ++t) {
-            const auto& graphs = graphCache[n][t];
-            for (int m = 1; m <= CAP; ++m) {
-                for (int k = m; k <= CAP; ++k) {
-                    for (size_t gi = 0; gi < graphs.size(); ++gi) {
-                        AlaInstance A = buildAla(m, graphs[gi], k);
-                        ThreeCordialResult r = find3CordialLabeling(A);
-
-                        string why;
-                        bool ok = r.cordial ? verifyConcrete(A,r,why)
-                                            : independentlyVerifyNotCordial(A);
-                        if (!ok) {
-                            if (why.empty()) why = "independent NOT-CORDIAL verification failed";
-                            cerr << "FATAL VERIFICATION FAILURE at instance "
-                                 << (totalInstances+1) << ": " << why << '\n';
-                            return 2;
+                        // Find D composition directly through a small vector scan.
+                        int di = -1;
+                        for (int q = 0; q < static_cast<int>(compsD.size()); ++q) {
+                            if (compsD[q] == cd) {
+                                di = q;
+                                break;
+                            }
                         }
+                        if (di < 0) continue;
 
-                        records.push_back({m, n, k, t, graphs[gi], r});
+                        array<int,3> added = completeBipartiteEdgeColors(ca, cb);
+                        add3(added, completeBipartiteEdgeColors(cc, cd));
 
-                        ++totalInstances;
-                        if (r.cordial) ++cordialInstances;
-                        else ++nonCordialInstances;
+                        for (const auto& te : targetE) {
+                            const array<int,3> neededBC = sub3(te, added);
+                            if (!nonnegative3(neededBC)) continue;
+                            if (neededBC[0] + neededBC[1] + neededBC[2] != Ebc) continue;
 
-                        detailed << "------------------------------------------------------------\n";
-                        detailed << "Instance " << totalInstances << '\n';
-                        detailed << "Parameters: m=" << m << ", n=" << n
-                                 << ", k=" << k << ", t=" << t << '\n';
-                        detailed << "G isomorphism class: " << (gi+1)
-                                 << " / " << graphs.size() << '\n';
-                        detailed << "|V(Ala)| = " << A.N
-                                 << ", |E(Ala)| = " << A.edges.size() << '\n';
-                        detailed << "G adjacency matrix (rows B, columns C):\n";
-                        detailed << matrixString(graphs[gi]) << '\n';
-                        detailed << "Result: " << (r.cordial ? "3-CORDIAL" : "NOT 3-CORDIAL") << '\n';
-                        if (r.cordial) {
-                            detailed << "  Vertex counts: (" << r.vertexCounts[0] << ','
-                                      << r.vertexCounts[1] << ',' << r.vertexCounts[2] << ")\n";
-                            detailed << "  Edge counts:   (" << r.edgeCounts[0] << ','
-                                      << r.edgeCounts[1] << ',' << r.edgeCounts[2] << ")\n";
-                            writeLabeling(detailed,A,r);
+                            const int e0 = neededBC[0];
+                            const int e1 = neededBC[1];
+                            const int ei =
+                                e0 * (2 * Ebc - e0 + 3) / 2 + e1;
+                            const size_t pos =
+                                (bi * compsN.size() + ci) * static_cast<size_t>(edgeStates) + ei;
+
+                            if (witness[pos] == NO_WITNESS) {
+                                witness[pos] = static_cast<uint16_t>((ai << 8) | di);
+                            }
                         }
-                        detailed << '\n';
-
-                        summary << "m=" << m << ", n=" << n << ", k=" << k
-                                << ", t=" << t << ", G_class=" << (gi+1)
-                                << '/' << graphs.size() << ": "
-                                << (r.cordial ? "3-CORDIAL" : "NOT 3-CORDIAL") << '\n';
                     }
                 }
             }
         }
     }
 
-    detailed.flush();
-    summary.flush();
+    bool lookup(const array<int,3>& cb,
+                const array<int,3>& cc,
+                const array<int,3>& eb,
+                array<int,3>& countA,
+                array<int,3>& countD) const {
+        const auto itB = compIndex.find(encodeComposition(cb, n + 1));
+        const auto itC = compIndex.find(encodeComposition(cc, n + 1));
+        if (itB == compIndex.end() || itC == compIndex.end()) {
+            throw runtime_error("composition index lookup failed");
+        }
 
-    if (!finalVerificationPass(records)) {
-        detailed << "VERIFICATION: FINAL PASS FAILED\n";
-        summary << "VERIFICATION: FINAL PASS FAILED\n";
-        return 3;
+        const int e0 = eb[0];
+        const int e1 = eb[1];
+        const int ei = e0 * (2 * Ebc - e0 + 3) / 2 + e1;
+        const int edgeStates = (Ebc + 1) * (Ebc + 2) / 2;
+
+        const size_t pos =
+            (static_cast<size_t>(itB->second) * compsN.size() + static_cast<size_t>(itC->second)) *
+            static_cast<size_t>(edgeStates) + ei;
+
+        const uint16_t w = witness[pos];
+        if (w == NO_WITNESS) return false;
+
+        const int ai = (w >> 8) & 0xFF;
+        const int di = w & 0xFF;
+        countA = compsA[ai];
+        countD = compsD[di];
+        return true;
+    }
+};
+
+ThreeCordialResult find3CordialLabeling(const AlaInstance& A,
+                                        const CompletionCache& cache) {
+    const int n = A.n;
+    array<int,3> bCount{0,0,0};
+    array<int,3> cCount{0,0,0};
+    vector<uint8_t> labelB(n,0), labelC(n,0);
+    array<array<array<int,3>,3>,CAP> contribution{};
+    ThreeCordialResult result;
+    bool found = false;
+
+    function<void(int,array<int,3>&)> enumC;
+    function<void(int)> enumB;
+
+    enumC = [&](int j, array<int,3>& eBC) {
+        if (found) return;
+
+        if (j == n) {
+            array<int,3> countA{}, countD{};
+            if (!cache.lookup(bCount, cCount, eBC, countA, countD)) return;
+
+            array<int,3> v = bCount;
+            add3(v, cCount);
+            add3(v, countA);
+            add3(v, countD);
+            if (!balanced3(v)) return;
+
+            array<int,3> e = eBC;
+            add3(e, completeBipartiteEdgeColors(countA, bCount));
+            add3(e, completeBipartiteEdgeColors(cCount, countD));
+            if (!balanced3(e)) return;
+
+            result.cordial = true;
+            result.countA = countA;
+            result.countD = countD;
+            result.labelB = labelB;
+            result.labelC = labelC;
+            result.vertexCounts = v;
+            result.edgeCounts = e;
+            found = true;
+            return;
+        }
+
+        for (int col = 0; col < 3 && !found; ++col) {
+            labelC[j] = static_cast<uint8_t>(col);
+            ++cCount[col];
+            add3(eBC, contribution[j][col]);
+
+            enumC(j + 1, eBC);
+
+            add3(eBC, array<int,3>{
+                -contribution[j][col][0],
+                -contribution[j][col][1],
+                -contribution[j][col][2]
+            });
+            --cCount[col];
+        }
+    };
+
+    enumB = [&](int i) {
+        if (found) return;
+
+        if (i == n) {
+            for (int j = 0; j < n; ++j) {
+                for (int col = 0; col < 3; ++col) {
+                    contribution[j][col] = {0,0,0};
+                    for (int bi = 0; bi < n; ++bi) {
+                        if ((A.G.rows[bi] >> j) & 1U) {
+                            ++contribution[j][col][(labelB[bi] + col) % 3];
+                        }
+                    }
+                }
+            }
+
+            array<int,3> eBC{0,0,0};
+            enumC(0, eBC);
+            return;
+        }
+
+        const int limit = (i == 0) ? 1 : 3;
+        for (int col = 0; col < limit && !found; ++col) {
+            labelB[i] = static_cast<uint8_t>(col);
+            ++bCount[col];
+            enumB(i + 1);
+            --bCount[col];
+        }
+    };
+
+    enumB(0);
+    return result;
+}
+
+// --------------------------------------------------------------------------
+// Materialization and concrete verification
+// --------------------------------------------------------------------------
+
+vector<uint8_t> materializeLabels(const AlaInstance& A,
+                                  const ThreeCordialResult& r) {
+    vector<uint8_t> label(A.N, 0);
+    int pos = 0;
+
+    for (int col = 0; col < 3; ++col) {
+        for (int z = 0; z < r.countA[col]; ++z) {
+            label[pos++] = static_cast<uint8_t>(col);
+        }
     }
 
-    detailed << "============================================================\n";
+    for (int i = 0; i < A.n; ++i) {
+        label[pos++] = r.labelB[i];
+    }
+    for (int i = 0; i < A.n; ++i) {
+        label[pos++] = r.labelC[i];
+    }
+
+    pos = A.m + 2 * A.n;
+    for (int col = 0; col < 3; ++col) {
+        for (int z = 0; z < r.countD[col]; ++z) {
+            label[pos++] = static_cast<uint8_t>(col);
+        }
+    }
+
+    return label;
+}
+
+bool verifyConcrete(const AlaInstance& A,
+                    const ThreeCordialResult& r,
+                    string& why) {
+    if (!r.cordial) {
+        why = "concrete verification received a non-cordial result";
+        return false;
+    }
+
+    if (r.labelB.size() != static_cast<size_t>(A.n) ||
+        r.labelC.size() != static_cast<size_t>(A.n)) {
+        why = "stored B/C label vector has wrong size";
+        return false;
+    }
+
+    if (accumulate(r.countA.begin(), r.countA.end(), 0) != A.m ||
+        accumulate(r.countD.begin(), r.countD.end(), 0) != A.k) {
+        why = "A/D color counts have wrong totals";
+        return false;
+    }
+
+    vector<uint8_t> labels;
+    try {
+        labels = materializeLabels(A, r);
+    } catch (const exception& ex) {
+        why = string("label materialization failed: ") + ex.what();
+        return false;
+    }
+
+    if (labels.size() != static_cast<size_t>(A.N)) {
+        why = "materialized labeling has wrong length";
+        return false;
+    }
+
+    const auto vc = countColors(labels);
+    const auto ec = edgeColorCounts(A, labels);
+
+    if (!balanced3(vc)) {
+        why = "vertex-color classes are not balanced";
+        return false;
+    }
+    if (!balanced3(ec)) {
+        why = "edge-color classes are not balanced";
+        return false;
+    }
+    if (vc != r.vertexCounts) {
+        why = "stored vertex counts disagree with direct counts";
+        return false;
+    }
+    if (ec != r.edgeCounts) {
+        why = "stored edge counts disagree with direct counts";
+        return false;
+    }
+
+    // Direct total checks.
+    if (accumulate(vc.begin(), vc.end(), 0) != A.N) {
+        why = "vertex counts do not sum to |V|";
+        return false;
+    }
+    if (accumulate(ec.begin(), ec.end(), 0) != static_cast<int>(A.edges.size())) {
+        why = "edge counts do not sum to |E|";
+        return false;
+    }
+
+    return true;
+}
+
+// --------------------------------------------------------------------------
+// Independent full status verifier
+//
+// This does NOT use CompletionCache and does not call find3CordialLabeling.
+// It directly enumerates all normalized B/C labelings (b1 fixed to 0), then
+// directly enumerates every possible A and D color-count composition. That is
+// exhaustive because all vertices inside A are twins, and likewise inside D:
+// only their color counts affect either vertex balance or edge-color counts.
+// --------------------------------------------------------------------------
+
+bool independentStatusCheck(const AlaInstance& A,
+                            bool expectedCordial,
+                            ThreeCordialResult* witnessOut = nullptr) {
+    const int n = A.n;
+    const auto compsA = compositions3(A.m);
+    const auto compsD = compositions3(A.k);
+    vector<uint8_t> labelB(n,0), labelC(n,0);
+    array<int,3> bCount{0,0,0}, cCount{0,0,0};
+    bool found = false;
+
+    // For a selected B-labeling, compute the contribution of each C vertex
+    // to the BC edge-color counts for each possible C color.
+    array<array<array<int,3>,3>,CAP> contrib{};
+
+    function<bool(const array<int,3>&, const array<int,3>&,
+                  const array<int,3>&)> checkAD =
+        [&](const array<int,3>& bcVertex,
+            const array<int,3>& eBC,
+            const array<int,3>& /*unused*/) -> bool {
+            for (const auto& ca : compsA) {
+                for (const auto& cd : compsD) {
+                    array<int,3> v = bcVertex;
+                    add3(v, ca);
+                    add3(v, cd);
+                    if (!balanced3(v)) continue;
+
+                    array<int,3> e = eBC;
+                    add3(e, completeBipartiteEdgeColors(ca, bCount));
+                    add3(e, completeBipartiteEdgeColors(cCount, cd));
+                    if (!balanced3(e)) continue;
+
+                    if (witnessOut) {
+                        witnessOut->cordial = true;
+                        witnessOut->countA = ca;
+                        witnessOut->countD = cd;
+                        witnessOut->labelB = labelB;
+                        witnessOut->labelC = labelC;
+                        witnessOut->vertexCounts = v;
+                        witnessOut->edgeCounts = e;
+                    }
+                    return true;
+                }
+            }
+            return false;
+        };
+
+    function<void(int,array<int,3>&)> enumC;
+    function<void(int)> enumB;
+
+    enumC = [&](int j, array<int,3>& eBC) {
+        if (found) return;
+
+        if (j == n) {
+            const array<int,3> bcVertex{
+                bCount[0] + cCount[0],
+                bCount[1] + cCount[1],
+                bCount[2] + cCount[2]
+            };
+            array<int,3> dummy{0,0,0};
+            if (checkAD(bcVertex, eBC, dummy)) {
+                found = true;
+            }
+            return;
+        }
+
+        for (int col = 0; col < 3 && !found; ++col) {
+            labelC[j] = static_cast<uint8_t>(col);
+            ++cCount[col];
+            add3(eBC, contrib[j][col]);
+
+            enumC(j + 1, eBC);
+
+            add3(eBC, array<int,3>{
+                -contrib[j][col][0],
+                -contrib[j][col][1],
+                -contrib[j][col][2]
+            });
+            --cCount[col];
+        }
+    };
+
+    enumB = [&](int i) {
+        if (found) return;
+
+        if (i == n) {
+            for (int j = 0; j < n; ++j) {
+                for (int col = 0; col < 3; ++col) {
+                    contrib[j][col] = {0,0,0};
+                    for (int bi = 0; bi < n; ++bi) {
+                        if ((A.G.rows[bi] >> j) & 1U) {
+                            ++contrib[j][col][(labelB[bi] + col) % 3];
+                        }
+                    }
+                }
+            }
+
+            array<int,3> eBC{0,0,0};
+            enumC(0, eBC);
+            return;
+        }
+
+        const int limit = (i == 0) ? 1 : 3;
+        for (int col = 0; col < limit && !found; ++col) {
+            labelB[i] = static_cast<uint8_t>(col);
+            ++bCount[col];
+            enumB(i + 1);
+            --bCount[col];
+        }
+    };
+
+    enumB(0);
+
+    if (witnessOut && !found) witnessOut->cordial = false;
+    return found == expectedCordial;
+}
+
+// --------------------------------------------------------------------------
+// Output
+// --------------------------------------------------------------------------
+
+void writeLabeling(ostream& out,
+                   const AlaInstance& A,
+                   const ThreeCordialResult& r) {
+    const auto labels = materializeLabels(A, r);
+    out << "  Vertex labels:\n";
+    for (int i = 0; i < A.N; ++i) {
+        out << "    " << vertexName(i, A) << '=' << static_cast<int>(labels[i]);
+        if (i + 1 < A.N) out << ", ";
+    }
+    out << "\n";
+}
+
+int main(int argc, char** argv) {
+    int requestedThreads = 1;
+
+    if (argc == 3 && string(argv[1]) == "--threads") {
+        requestedThreads = stoi(argv[2]);
+        if (requestedThreads < 1) {
+            cerr << "ERROR: --threads must be >= 1\n";
+            return 1;
+        }
+    } else if (argc != 1) {
+        cerr << "Usage: " << argv[0] << " [--threads N]\n";
+        return 1;
+    }
+
+    const string detailedFile = "ala_3_cordial_with_labelings.txt";
+    const string summaryFile = "ala_3_cordial_results.txt";
+
+    cerr << "Ala Z_3-cordial search, CAP=" << CAP
+         << ", threads=" << requestedThreads << '\n';
+    cerr << "Graph isomorphism: side-preserving only (B and C are not swapped).\n";
+    cerr << "Final verifier: independent, no CompletionCache.\n";
+
+    ofstream detailed(detailedFile), summary(summaryFile);
+    if (!detailed || !summary) {
+        cerr << "ERROR: cannot open output files.\n";
+        return 1;
+    }
+
+    detailed << "Ala(m,G,k) 3-CORDIAL LABELING SEARCH\n";
+    detailed << "=====================================\n\n";
+    detailed << "Definition: f:V -> {0,1,2}; edge uv gets (f(u)+f(v)) mod 3.\n";
+    detailed << "All 3 vertex-color classes and all 3 edge-color classes differ by at most 1.\n";
+    detailed << "Parameter bounds: 1 <= m,k,n,t <= " << CAP << "\n";
+    detailed << "Restrictions: m <= k, t < n\n";
+    detailed << "G: all t-regular bipartite graphs up to side-preserving bipartite isomorphism.\n";
+    detailed << "A and D are attached to the distinguished B and C sides respectively.\n\n";
+
+    summary << "Ala(m,G,k) 3-CORDIALITY SUMMARY\n";
+    summary << "==============================\n\n";
+    summary << "Definition: f:V -> {0,1,2}; edge label=(f(u)+f(v)) mod 3.\n";
+    summary << "Parameter bounds: 1 <= m,k,n,t <= " << CAP << "\n";
+    summary << "Restrictions: m <= k, t < n\n";
+    summary << "G: all t-regular bipartite graphs up to side-preserving bipartite isomorphism.\n\n";
+
+    // Cache all graph classes.
+    array<array<vector<BipartiteGraph>, CAP + 1>, CAP + 1> graphCache;
+
+    cerr << "Generating non-isomorphic regular bipartite graphs...\n";
+    for (int n = 2; n <= CAP; ++n) {
+        for (int t = 1; t < n; ++t) {
+            graphCache[n][t] = enumerateRegularBipartiteGraphs(n, t);
+            cerr << "  n=" << n << ", t=" << t
+                 << ": " << graphCache[n][t].size() << " side-preserving classes\n";
+        }
+    }
+
+    long long totalInstances = 0;
+    long long cordialInstances = 0;
+    long long nonCordialInstances = 0;
+    long long verifiedInstances = 0;
+
+    // We keep every result so that a final pass can re-check all of them after
+    // the main output generation has completed.
+    vector<VerificationRecord> allRecords;
+
+    for (int n = 2; n <= CAP; ++n) {
+        for (int t = 1; t < n; ++t) {
+            const auto& graphs = graphCache[n][t];
+            if (graphs.empty()) continue;
+
+            for (int m = 1; m <= CAP; ++m) {
+                for (int k = m; k <= CAP; ++k) {
+                    const int Ebc = n * t;
+                    const CompletionCache cache(n, m, k, Ebc);
+
+                    vector<ThreeCordialResult> results(graphs.size());
+                    vector<bool> verified(graphs.size(), false);
+                    atomic<size_t> nextIndex{0};
+                    atomic<bool> failure{false};
+                    mutex failureMutex;
+                    string firstFailure;
+
+                    auto worker = [&]() {
+                        while (!failure.load()) {
+                            const size_t gi = nextIndex.fetch_add(1);
+                            if (gi >= graphs.size()) break;
+
+                            AlaInstance A = buildAla(m, graphs[gi], k);
+                            ThreeCordialResult r = find3CordialLabeling(A, cache);
+
+                            // First verify any positive answer concretely.
+                            string why;
+                            if (r.cordial && !verifyConcrete(A, r, why)) {
+                                lock_guard<mutex> lock(failureMutex);
+                                if (!failure.load()) {
+                                    firstFailure =
+                                        "Concrete verification failed for m=" + to_string(m) +
+                                        ", n=" + to_string(n) +
+                                        ", k=" + to_string(k) +
+                                        ", t=" + to_string(t) +
+                                        ", G_class=" + to_string(gi + 1) +
+                                        ": " + why;
+                                }
+                                failure = true;
+                                break;
+                            }
+
+                            results[gi] = std::move(r);
+                            verified[gi] = true;
+                        }
+                    };
+
+                    const int useThreads =
+                        min<int>(requestedThreads, max<size_t>(1, graphs.size()));
+                    vector<thread> workers;
+                    workers.reserve(useThreads);
+                    for (int q = 0; q < useThreads; ++q) {
+                        workers.emplace_back(worker);
+                    }
+                    for (auto& th : workers) th.join();
+
+                    if (failure.load()) {
+                        cerr << "FATAL: " << firstFailure << '\n';
+                        return 2;
+                    }
+
+                    // Independent status verification for every graph class.
+                    for (size_t gi = 0; gi < graphs.size(); ++gi) {
+                        AlaInstance A = buildAla(m, graphs[gi], k);
+                        const bool expected = results[gi].cordial;
+                        ThreeCordialResult independentWitness;
+
+                        if (!independentStatusCheck(
+                                A, expected, expected ? &independentWitness : nullptr)) {
+                            cerr << "FATAL: independent status verification failed for "
+                                 << "m=" << m << ", n=" << n << ", k=" << k
+                                 << ", t=" << t << ", G_class=" << (gi + 1) << '\n';
+                            return 3;
+                        }
+
+                        // Positive answers are additionally checked against the
+                        // independently discovered witness, not merely the main one.
+                        if (expected) {
+                            string why;
+                            if (!verifyConcrete(A, independentWitness, why)) {
+                                cerr << "FATAL: independent witness failed direct verification for "
+                                     << "m=" << m << ", n=" << n << ", k=" << k
+                                     << ", t=" << t << ", G_class=" << (gi + 1)
+                                     << ": " << why << '\n';
+                                return 4;
+                            }
+                        }
+
+                        VerificationRecord rec;
+                        rec.m = m;
+                        rec.n = n;
+                        rec.k = k;
+                        rec.t = t;
+                        rec.gClass = gi + 1;
+                        rec.G = graphs[gi];
+                        rec.result = results[gi];
+                        allRecords.push_back(std::move(rec));
+
+                        ++totalInstances;
+                        ++verifiedInstances;
+                        if (expected) ++cordialInstances;
+                        else ++nonCordialInstances;
+                    }
+                }
+            }
+        }
+    }
+
+    // Write files only after every instance has passed the independent checks.
+    summary << "TOTAL INSTANCES: " << totalInstances << '\n';
+    summary << "CORDIAL: " << cordialInstances << '\n';
+    summary << "NOT CORDIAL: " << nonCordialInstances << '\n';
+    summary << "VERIFIED: " << verifiedInstances << "\n\n";
+
     detailed << "TOTAL INSTANCES: " << totalInstances << '\n';
-    detailed << "3-CORDIAL: " << cordialInstances << '\n';
-    detailed << "NOT 3-CORDIAL: " << nonCordialInstances << '\n';
-    detailed << "VERIFICATION: PASSED FOR EVERY INSTANCE\n";
+    detailed << "CORDIAL: " << cordialInstances << '\n';
+    detailed << "NOT CORDIAL: " << nonCordialInstances << '\n';
+    detailed << "VERIFIED: " << verifiedInstances << "\n\n";
 
-    summary << "\nTOTAL INSTANCES: " << totalInstances << '\n';
-    summary << "3-CORDIAL: " << cordialInstances << '\n';
-    summary << "NOT 3-CORDIAL: " << nonCordialInstances << '\n';
-    summary << "VERIFICATION: PASSED FOR EVERY INSTANCE\n";
+    for (size_t idx = 0; idx < allRecords.size(); ++idx) {
+        const auto& rec = allRecords[idx];
+        AlaInstance A = buildAla(rec.m, rec.G, rec.k);
 
-    cout << "Finished. Total instances: " << totalInstances
-         << ", 3-cordial: " << cordialInstances
-         << ", not 3-cordial: " << nonCordialInstances << '\n';
-    cout << "Output: " << detailedFile << " and " << summaryFile << '\n';
+        summary << "m=" << rec.m
+                << ", n=" << rec.n
+                << ", k=" << rec.k
+                << ", t=" << rec.t
+                << ", G_class=" << rec.gClass
+                << ": " << (rec.result.cordial ? "CORDIAL" : "NOT CORDIAL")
+                << '\n';
+
+        detailed << "m=" << rec.m
+                 << ", n=" << rec.n
+                 << ", k=" << rec.k
+                 << ", t=" << rec.t
+                 << ", G_class=" << rec.gClass
+                 << ": " << (rec.result.cordial ? "CORDIAL" : "NOT CORDIAL")
+                 << '\n';
+        detailed << "  G adjacency matrix (rows B, columns C):\n";
+        detailed << matrixString(rec.G) << '\n';
+
+        if (rec.result.cordial) {
+            detailed << "  Vertex class counts: ["
+                     << rec.result.vertexCounts[0] << ", "
+                     << rec.result.vertexCounts[1] << ", "
+                     << rec.result.vertexCounts[2] << "]\n";
+            detailed << "  Edge class counts: ["
+                     << rec.result.edgeCounts[0] << ", "
+                     << rec.result.edgeCounts[1] << ", "
+                     << rec.result.edgeCounts[2] << "]\n";
+            writeLabeling(detailed, A, rec.result);
+        }
+        detailed << "\n";
+    }
+
+    // ----------------------------------------------------------------------
+    // FINAL POST-WRITE VERIFICATION PASS
+    // Reopen and verify the complete in-memory result set again. No output
+    // line is trusted merely because it was produced earlier.
+    // ----------------------------------------------------------------------
+    cerr << "Running final verification pass over " << allRecords.size()
+         << " recorded results...\n";
+
+    for (size_t idx = 0; idx < allRecords.size(); ++idx) {
+        const auto& rec = allRecords[idx];
+        AlaInstance A = buildAla(rec.m, rec.G, rec.k);
+
+        if (rec.result.cordial) {
+            string why;
+            if (!verifyConcrete(A, rec.result, why)) {
+                cerr << "FINAL VERIFICATION FAILED at result " << (idx + 1)
+                     << ": " << why << '\n';
+                return 5;
+            }
+        }
+
+        if (!independentStatusCheck(A, rec.result.cordial, nullptr)) {
+            cerr << "FINAL VERIFICATION FAILED at result " << (idx + 1)
+                 << ": independent status mismatch\n";
+            return 6;
+        }
+    }
+
+    cerr << "FINAL VERIFICATION PASSED: every recorded answer is correct.\n";
+    cerr << "TOTAL INSTANCES: " << totalInstances << '\n';
+    cerr << "CORDIAL: " << cordialInstances << '\n';
+    cerr << "NOT CORDIAL: " << nonCordialInstances << '\n';
+
     return 0;
 }
