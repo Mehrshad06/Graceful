@@ -87,14 +87,14 @@ void set_dist()
 void print()
 {
     if(started) tedad++;
-    cout << A << '\n';
+    cout << "---------------------";
+    if(started) cout << "answer " << tedad;
+    cout <<  "---------------------";
+    cout << '\n' << A << '\n';
     for(int i = 0; i < n; i++) cout << u[i] << " ";
     cout << '\n';
     for(int i = 0; i < n; i++) cout << v[i] << " ";
     cout << '\n' << B << '\n';
-    cout << "----------------------------------------------------";
-    if(started) cout << "*";
-    cout << '\n';
 }
 
 bool check(int ind, int x)
@@ -269,12 +269,28 @@ void solve(int ind)
     }
 }
 
+void checkmode()
+{
+    for(int i = 0; i < 2 * n + 2; i++)
+    {
+        cin >> ver[i];
+        mark[ver[i]] = 1;
+    }
+    A = ver[0];
+    B = ver[2 * n + 1];
+    for(int i = 0; i < n; i++)
+    {
+        u[i] = ver[i + 1];
+        v[i] = ver[i + n + 1];
+    }
+}
+
 int32_t main()
 {
     cout << "enter n:";
     cin >> n;
     setup();
-    cout << "enter -1 to start the search\n";
+    cout << "enter (-1) to start the search or (-2) to enter checkmode\n";
     while(1)
     {
         cout << "enter node (A, ui, vi, B) and number:";
@@ -284,6 +300,11 @@ int32_t main()
         if(node == "-1")
         {
             print();
+            break;
+        }
+        if(node == "-2")
+        {
+            checkmode();
             break;
         }
         int ind = 0;
@@ -306,9 +327,9 @@ int32_t main()
     }
     started = true;
     set_dist();
-    print();
+    // print();
     solve(0);
-    cout << tedad << '\n';
+    cout << "found " << tedad << '\n';
 }
 
 /*
@@ -333,4 +354,30 @@ n+1 n+2 n+3 ...... 2n
 /*
 3
 A 0 u 0 12 u 1 11 u 2 10 v 0 2 v 1 8
+*/
+
+
+/*
+8
+A 0
+u 0 72
+u 1 71
+u 2 70
+u 3 69
+u 4 68
+u 5 67
+u 6 66
+u 7 65
+
+v 0 21
+v 1 14
+v 2 63
+v 3 54
+v 4 45
+v 5 37
+v 6 8
+v 7 29
+
+B 44
+
 */
