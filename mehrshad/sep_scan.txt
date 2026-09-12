@@ -1,0 +1,2 @@
+n =  9  (N = 10, m =  90) : 0 separated labelings  (exhaustive)  [141017779 nodes, 23.85s]
+n = 11  (N = 12, m = 132) : 0 separated labelings  (TIMED OUT)  [2682060800 nodes, 600.00s]

@@ -1,0 +1,1 @@
+n =  9  (N = 10, m =  90) : 0 labelings  (exhaustive)  [790925075 nodes, 89.96s]

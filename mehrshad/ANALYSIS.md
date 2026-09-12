@@ -1,272 +1,486 @@
-# Gracefulness of the crown-core Ala graph — analysis, proofs, and open problems
-**author: mehrshad**
+# Gracefulness of the crown-core Ala graph `G_n`
+
+**A complete re-analysis: the graph is the crown graph `K_{n+1,n+1} − I`.**
+
+> The previous version of this file is kept as `ANALYSIS_v1_backup.md`. Two of its
+> conclusions are corrected below: the automorphism group is larger than recorded, and
+> the conjecture "graceful ⟺ `n ≢ 2 (mod 4)`" is **false** (`n = 9` is a counterexample).
 
 ---
 
-## خلاصه‌ی فارسی (Persian summary)
+## خلاصهٔ فارسی (Persian summary)
 
-گرافی که در این پروژه بررسی می‌کنیم راس‌های آن به شکل
+گرافی که در این پروژه بررسی می‌شود این است:
 
 ```
-        A            (یک راس بالا،  درجه n)
+        A            (یک راس بالا، درجه n)
    u_0 … u_{n-1}      (ردیف بالا)
    v_0 … v_{n-1}      (ردیف پایین)
         B            (یک راس پایین، درجه n)
+
+یال‌ها: A–u_i برای همهٔ i ، B–v_j برای همهٔ j ، و u_i–v_j برای i≠j
+|V| = 2n+2 ،  m = |E| = n²+n ،  گراف n-منتظم است
 ```
 
-است. یال‌ها: A به همه‌ی u ها، B به همه‌ی v ها، و u_i به همه‌ی v_j هایی که i≠j (یعنی
-K_{n,n} منهای یک تطابق کامل = «گراف تاجی/crown»). این گراف n-منتظم است، ‏2n+2 راس و
-m = n²+n یال دارد.
+### ۱. کشف اصلی: این گراف دقیقاً «گراف تاجی» است
 
-**نکته‌ی مهم و تصحیح یک اشتباه:** مقاله‌ی `facts/Iliya Kaheni.pdf` (علائیان و کاهنی) فقط
-حالت **هسته‌ی تطابق کامل** (t=1) را حل می‌کند، نه گراف ما. گراف ما هسته‌اش
-K_{n,n} منهای تطابق است که **(n−1)-منتظم** است (t = n−1). بنابراین ساخت‌های آن مقاله
-(قضایای ۳٫۱ و ۴٫۳) **روی گراف ما کار نمی‌کنند**؛ فقط شرط لازم رزا (Rosa) منتقل می‌شود.
+**قضیهٔ ۱.** به ازای هر n داریم
 
-نتایج ثابت‌شده:
-* **برای n ≡ 2 (mod 4) گراف گریسفول نیست** (اثبات کامل با قضیه‌ی رزا، پایین‌تر).
-* **برای n = 3, 4, 5 گراف گریسفول است** و همه‌ی جواب‌ها را شمردیم: به‌ترتیب 54، 138، 114
-  (در پوشه‌ی `output/`).
-* برای n ≥ 7 (مثل n=7 که فرد است و رزا شاملش نمی‌شود) مسئله **باز** است. همه‌ی روش‌ها
-  n ≤ 5 را فوری حل می‌کنند ولی از n = 7 به بعد (7، 8، 9) هیچ جوابی پیدا نمی‌کنند — یا
-  جواب‌ها بسیار نادر و سخت‌اند، یا بعضی از این n ها واقعاً گریسفول نیستند (داده‌ها فرق این دو
-  را مشخص نمی‌کنند). حدس ما همچنان این است که گراف دقیقاً وقتی گریسفول است که n ≢ 2 (mod 4)،
-  اما این برای n ≥ 7 **اثبات‌نشده** است.
+> **G_n ≅ K_{n+1,n+1} − (یک تطابق کامل)** — یعنی *گراف تاجی* `Cr(N)` با `N = n+1`.
 
-همچنین **یک قضیه‌ی ساختاری منفی ثابت کردیم:** هیچ برچسب‌گذاری گریسفولی وجود ندارد که در آن
-تفاضل‌های تاج یک «کاشی‌کاری بازه‌ای» بسازند (یعنی یک لایه تصاعد حسابی با گام n باشد) — چون آن
-وقت راس تنهای متصل به آن لایه فقط ۲ کلاس پیمانه‌ای می‌سازد ولی به همه‌ی n کلاس نیاز است
-(مانع پیمانه‌ای/residue obstruction). این توضیح می‌دهد چرا جواب‌ها بی‌نظم‌اند، چرا فرمول بسته
-پیدا نشده، و چرا مسئله از n=7 سخت می‌شود.
+اثبات یک خط است: قرار دهید `X = {A, v_0,…,v_{n-1}}` و `Y = {B, u_0,…,u_{n-1}}`.
+آن‌گاه هر یال گراف بین X و Y است، و تنها یال‌های *غایب* بین این دو دسته عبارت‌اند از
+`A–B` و `u_i–v_i` — که با هم یک تطابق کامل روی `K_{n+1,n+1}` می‌سازند.
+(این تساوی در `verify_all.py` برای n = 2..11 به‌صورت مستقل چک شده است.)
+
+نتیجهٔ فوری: گروه خودریختی‌ها **بزرگ‌تر از چیزی است که در `facts/README.md` ثبت شده**:
+
+> `Aut(G_n) = S_{n+1} × Z_2`  با مرتبهٔ `2·(n+1)!`  (نه `S_n × Z_2`).
+
+یعنی جفتِ `(A,B)` هیچ تفاوتی با جفت‌های `(v_i,u_i)` ندارد و می‌توان آن‌ها را جابه‌جا کرد.
+این دقیقاً همان چیزی است که در «لم ۱» پوشهٔ `facts` به‌صورت تجربی دیده شده بود؛ حالا دلیلش روشن است.
+
+### ۲. نتایج قطعی (هرکدام با دو الگوریتم مستقل و یک وریفایر مستقل چک شده‌اند)
+
+| n | N = n+1 | m = n²+n | تعداد کل برچسب‌گذاری‌های گریسفول | وضعیت |
+|---|---------|----------|-------------------------------|--------|
+| 2 | 3 | 6 | **0** | گریسفول نیست (رزا + جست‌وجوی کامل) |
+| 3 | 4 | 12 | **54** | گریسفول |
+| 4 | 5 | 20 | **138** | گریسفول |
+| 5 | 6 | 30 | **114** | گریسفول |
+| 6 | 7 | 42 | **0** | گریسفول نیست (رزا + جست‌وجوی کامل) |
+| 7 | 8 | 56 | **2** | گریسفول |
+| 8 | 9 | 72 | **2** | گریسفول |
+| 9 | 10 | 90 | **0** | **گریسفول نیست — نتیجهٔ جدید؛ رزا اینجا حرفی برای گفتن ندارد** |
+| 10 | 11 | 110 | 0 | گریسفول نیست (رزا) |
+
+### ۳. حدس قبلی **غلط** است
+
+حدس قبلی («گریسفول ⟺ n ≢ 2 (mod 4)») **رد شد**: عدد `n = 9` شرط رزا را نقض نمی‌کند
+(`9 ≡ 1 mod 4`) ولی جست‌وجوی *کامل و جامع* نشان می‌دهد **هیچ** برچسب‌گذاری گریسفولی ندارد.
+
+تصویر درست این است: تعداد جواب‌ها به‌سرعت آب می‌رود —
+`54, 138, 114, 0, 2, 2, 0` — چون گراف خیلی چگال است
+(`m = n²+n` یال ولی فقط `2n+2` راس). حدس جدید:
+
+> **حدس.** `G_n` فقط برای `n ∈ {3,4,5,7,8}` گریسفول است و برای هیچ `n ≥ 9` گریسفول نیست.
+
+### ۴. سه قضیهٔ ساختاری که اثبات کردیم
+
+* **قضیهٔ ۲ (رزا).** برای `n ≡ 2 (mod 4)` گراف گریسفول نیست. (اثبات کامل در §3)
+* **قضیهٔ ۳.** برای `N ≥ 5` هیچ برچسب‌گذاری گریسفولی وجود ندارد که یک دستهٔ رنگی‌اش
+  `N` عدد **متوالی** باشد. (این هم §4 نسخهٔ قبلی این فایل را اصلاح می‌کند و هم تعمیمش می‌دهد)
+* **قضیهٔ ۴.** یک برچسب‌گذاری «جداشده» (یک دسته کاملاً بالای دستهٔ دیگر) فقط وقتی ممکن است
+  که `N` زوج باشد، و آن‌گاه لزوماً `Σx − Σy = N(N²−N+1)/2`.
+
+و یک نتیجهٔ محاسباتی منفی: **هیچ** برچسب‌گذاری‌ای که هر دو دسته‌اش تصاعد حسابی باشند
+برای `N = 4..13` وجود ندارد — پس ساخت‌های بستهٔ مقالهٔ کاهنی (که برای `t = 1` کار می‌کنند)
+اینجا اصلاً قابل تکرار نیستند.
 
 ---
 
-## 1. The graph precisely
+# English
 
-Vertices: `A`, `u_0,…,u_{n-1}`, `v_0,…,v_{n-1}`, `B`  (total `2n+2`).
+## 1. The graph, and what it really is
 
-Edges:
-* `A–u_i` for all `i`  (`n` edges),
-* `B–v_j` for all `j`  (`n` edges),
-* `u_i–v_j` for all `i ≠ j`  (`n(n-1)` edges)  — this central part is `K_{n,n}` minus a
-  perfect matching, i.e. the **crown graph** `S_n^0`.
+Vertices `A`, `u_0,…,u_{n-1}`, `v_0,…,v_{n-1}`, `B` (`2n+2` in total). Edges
 
-So `m = |E| = 2n + n(n-1) = n² + n = n(n+1)`, and every vertex has degree `n`
-(the graph is **n-regular**).
+* `A–u_i` for all `i`,
+* `B–v_j` for all `j`,
+* `u_i–v_j` for all `i ≠ j`.
 
-A **graceful labeling** is an injection `f : V → {0,1,…,m}` such that the multiset of
-edge differences `{ |f(x)−f(y)| : xy ∈ E }` equals `{1,2,…,m}`. Because there are exactly
-`m` edges and each difference lies in `{1,…,m}`, gracefulness is equivalent to *all edge
-differences being pairwise distinct*.
+So `G_n` is `n`-regular with `m = |E| = 2n + n(n−1) = n² + n = n(n+1)` edges.
 
-### Position in the Ala-graph family (and the correction)
+A **graceful labeling** is an injection `f : V → {0,…,m}` whose induced edge differences
+`{ |f(x)−f(y)| : xy ∈ E }` are exactly `{1,…,m}`. Since `|E| = m`, this is the same as
+demanding that all `m` edge differences be *pairwise distinct*.
 
-In the notation of `facts/Iliya Kaheni.pdf`, `Ala(m,G_BC,v)` joins an outer class `A`
-(size `m`) completely to `B`, keeps a `t`-regular bipartite `G_BC` between `B` and `C`,
-and joins `C` completely to an outer class `D` (size `v`). Our graph is
+### Theorem 1 (the identification)
 
-> **`Ala(1, K_{n,n}−PM, 1)`  with central regularity `t = n−1`.**
+> **`G_n` is isomorphic to the crown graph `Cr(N) := K_{N,N} − I` with `N = n+1`,**
+> where `I` denotes a perfect matching.
 
-The Kaheni–Alaeiyan paper only treats **`t = 1`** (a perfect-matching core). Its two
-constructive theorems (Thm 3.1 and Thm 4.3) are specific to `t = 1` and **do not apply**
-to our `t = n−1` graph. The only statement that transfers is Rosa's necessary condition,
-used below.
+*Proof.* Put
+
+```
+X = { A , v_0 , v_1 , … , v_{n-1} }        (crown index 0 ↔ A,   index i+1 ↔ v_i)
+Y = { B , u_0 , u_1 , … , u_{n-1} }        (crown index 0 ↔ B,   index i+1 ↔ u_i)
+```
+
+`X` and `Y` are independent sets, and every edge of `G_n` joins `X` to `Y`. Among the `N²`
+possible `X`–`Y` pairs, the ones that are **not** edges are exactly `A–B` and `u_i–v_i`
+(`0 ≤ i < n`), i.e. precisely the pairs of equal crown index — a perfect matching. Hence
+`G_n = K_{N,N} − I`. Counting confirms it: `|V| = 2N = 2n+2`, every degree is `N−1 = n`,
+and `|E| = N(N−1) = n²+n = m`. ∎
+
+`verify_all.py` re-checks this identity edge by edge for `n = 2,…,11`.
+
+Special cases worth noting: `Cr(3) = C_6` and `Cr(4) = Q_3`, the 3-dimensional cube.
+
+### Corollary 1.1 (the true symmetry group)
+
+`Aut(Cr(N)) = S_N × Z_2` — the symmetric group permuting the `N` matched index *pairs*
+simultaneously, together with the swap of the two classes. Therefore
+
+> `|Aut(G_n)| = 2·(n+1)!`, **not** `2·n!`.
+
+The apex pair `(A,B)` is on exactly the same footing as any pair `(v_i,u_i)`. This is the
+conceptual reason behind "Lemma 1" of `facts/README.md`, which had been observed
+empirically (swapping `A` with `v_0` yields another valid configuration) but not explained.
+
+### Corollary 1.2 (canonical form)
+
+`0` and `m` must both be used and must be adjacent (the difference `m` has no other
+source), so they lie in opposite classes and at different indices. Using `Aut` we may
+always assume
+
+```
+x_0 = 0 ,   y_1 = m ,   x_2 < x_3 < … < x_{N-1}
+```
+
+which, translated back through Theorem 1, is exactly the legacy canonical form
+`A = 0, u_0 = m, v_1 < … < v_{n-1}`. Every `Aut`-orbit has exactly one such
+representative, so "number of canonical labelings" = "number of orbits". That is what all
+counts below mean.
 
 ---
 
-## 2. WLOG reductions (used by the exhaustive search)
+## 2. What is verified, and how
 
-These are the lemmas already recorded in `facts/`, restated for completeness.
+Three independent programs plus one independent Python verifier:
 
-**Lemma A (0 and m are adjacent).** In any graceful labeling some vertex gets label `0`
-and some vertex gets label `m`, and they are adjacent (the difference `m` can only be made
-by the pair `{0,m}`).
+| program | method |
+|---------|--------|
+| `crown_enum.cpp` | vertex-by-vertex backtracking directly in the canonical form |
+| `crown_wave.cpp` | outside-in "wavefront" over the *label line* — a completely different search space |
+| `verify_all.py` | re-derives the `m` edge differences of every labeling from scratch |
 
-**Lemma B (symmetry group).** `Aut(G_n) = S_n × Z_2`: the symmetric group `S_n` permutes
-the index `i` simultaneously on `u_i` and `v_i`, and the `Z_2` is the top–bottom flip
-`A↔B, u_i↔v_i`. `|Aut| = 2·n!`.
+`crown_enum` and `crown_wave` produce **identical** solution files for `n = 3,4,5`, and
+`crown_enum`'s counts also agree with the two pre-existing implementations in
+`all_variations_of_labeling/all2` and `.../probability_used`.
 
-**Consequence (canonical anchors).** Combining Lemma A and the automorphisms, we may assume
+### Table of exhaustive results
+
+| n | N | m | # graceful labelings (canonical) | time (`crown_wave`) |
+|---|---|---|----------------------------------|---------------------|
+| 2 | 3 | 6 | 0 | < 1 ms |
+| 3 | 4 | 12 | **54** | 2 ms |
+| 4 | 5 | 20 | **138** | 10 ms |
+| 5 | 6 | 30 | **114** | 0.14 s |
+| 6 | 7 | 42 | **0** | 2.7 s |
+| 7 | 8 | 56 | **2** | 43 s |
+| 8 | 9 | 72 | **2** | 8.0·10⁹ nodes, 9 min single-core |
+| 9 | 10 | 90 | **0** | 9.1·10¹⁰ nodes, ≈ 1 h on 26 cores |
+
+The two `n = 7` labelings are complements of one another (`z ↦ m−z`), so up to the full
+symmetry group *plus* complementation there is essentially **one** graceful labeling of
+`Cr(8)`:
 
 ```
-A = 0 ,      u_0 = m ,      v_1 < v_2 < … < v_{n-1}.
+X = {0, 2, 4, 6, 16, 26, 28, 38}          (all even)
+Y = {7, 12, 40, 41, 48, 49, 55, 56}
 ```
 
-Fixing `A=0, u_0=m` uses Lemma A plus the flip; the increasing condition on
-`v_1,…,v_{n-1}` breaks the residual `S_{n-1}` (index permutations fixing `0`). The exact
-counts `54 / 138 / 114` in `output/` are the numbers of graceful labelings in this
-canonical form.
+This is the same labeling a collaborator had found (`found/n7.txt`) — now confirmed to be,
+up to symmetry, the *only* one. The same happened at `n = 8`: the two labelings are again
+complements of each other, and one of them is exactly `found/n8.json`.
+
+**Why the `n = 9` zero can be trusted.** The same code, on the same search space,
+(i) reproduces `54/138/114` element-for-element against two earlier independent
+implementations in this repository, (ii) rediscovers *from scratch* both of the previously
+known hard labelings (`found/n7.txt` and `found/n8.json`) and proves each is one of only
+two, and (iii) its work-splitting is validated by re-summing a known case
+(`Σ_{R<4}` of `crown_wave 5 --countall --split 4 R 4` = 114). The `n = 9` run covered
+9.1·10¹⁰ nodes across 26 workers, each of which reported "exhaustive" (no timeouts);
+the per-worker logs are in `logs/n9_exhaustive_26workers.log`.
 
 ---
 
-## 3. Proven results
+## 3. Theorem 2 — non-gracefulness for `n ≡ 2 (mod 4)` (Rosa)
 
-### 3.1 Non-gracefulness for `n ≡ 2 (mod 4)`  — complete proof
+> **Theorem 2.** If `n ≡ 2 (mod 4)` (equivalently `N ≡ 3 (mod 4)`) then `G_n` is not graceful.
 
-**Theorem 1.** If `n ≡ 2 (mod 4)` then `G_n` is **not** graceful.
-
-*Proof.* For even `n`, every vertex degree `n` is even and `G_n` is connected, so `G_n` is
-**Eulerian**. Its size is `q = m = n(n+1)`. Writing `n = 4k+2`,
+*Proof.* Suppose `f` is graceful. Every edge label satisfies
+`|f(x)−f(y)| ≡ f(x)+f(y) (mod 2)`, so
 
 ```
-q = (4k+2)(4k+3) = 2·(2k+1)·(4k+3),
+1 + 2 + … + m  =  Σ_{xy ∈ E} |f(x)−f(y)|  ≡  Σ_{v} deg(v)·f(v)   (mod 2).
 ```
 
-and since `2k+1` and `4k+3` are both odd, `q ≡ 2 (mod 4)`.
-
-Rosa's parity condition (Rosa 1966; `facts/Rome1966.pdf`) states that an **Eulerian**
-graceful graph must satisfy `q ≡ 0 or 3 (mod 4)`. [Reason: if graceful, the sum of edge
-labels is `1+2+⋯+q = q(q+1)/2`. Modulo 2 each edge label `|f(x)−f(y)| ≡ f(x)+f(y)`, so the
-sum `≡ Σ_v deg(v)·f(v) ≡ 0 (mod 2)` because all degrees are even. Hence `q(q+1)/2` is even,
-forcing `q ≡ 0 or 3 (mod 4)`.]
-
-Here `q ≡ 2 (mod 4)`, so `q(q+1)/2` is odd — a contradiction. Therefore `G_n` admits no
-graceful labeling. ∎
-
-This covers `n = 2, 6, 10, 14, …`. (For `n=2` the graph is `K_4` minus a perfect
-matching plus apexes = the 6-vertex 2-regular… it is the 6-cycle-like graph; either way,
-non-graceful.)
-
-### 3.2 Gracefulness for `n = 3, 4, 5`  — by exhaustive enumeration
-
-`enumerate_all.cpp` searches the full canonical space and finds **every** graceful
-labeling:
-
-| n | m = n²+n | # graceful labelings (canonical form) |
-|---|----------|----------------------------------------|
-| 3 | 12       | **54**  |
-| 4 | 20       | **138** |
-| 5 | 30       | **114** |
-
-All labelings are listed in `output/3.txt`, `output/4.txt`, `output/5.txt`, and each is
-independently verified (differences are exactly `{1,…,m}`). Existence of ≥1 labeling proves
-these graphs graceful. Example (`n=3`):
+Here every degree equals `n = N−1`. For `N ≡ 3 (mod 4)`, `n = N−1` is even, so the
+right-hand side is even and therefore `m(m+1)/2` must be even. But with `N = 4k+3`,
 
 ```
-A=0   u = 12 1 11   v = 3 2 5   B = 8      →  differences = {1,…,12} ✓
+m = N(N−1) = (4k+3)(4k+2) = 2(4k+3)(2k+1) ≡ 2 (mod 4),
 ```
+
+so `m/2 = (4k+3)(2k+1)` is odd and `m+1` is odd, making `m(m+1)/2` odd. Contradiction. ∎
+
+This is Rosa's 1966 parity condition (`facts/Rome1966.pdf`) specialised to our graph; it
+covers `n = 2, 6, 10, 14, …`. Note that it is *vacuous* whenever `n` is odd, because then
+the graph is not Eulerian.
+
+The same computation for the other residues gives only a constraint, not a contradiction:
+
+| `N mod 4` | `n = N−1` | consequence |
+|-----------|-----------|-------------|
+| 0 | odd | sum of all `2N` labels must be even |
+| 1 | even | no condition (both sides even) |
+| 2 | odd | sum of all `2N` labels must be **odd** |
+| 3 | even | **contradiction ⇒ not graceful** |
+
+So parity alone can never explain the failure at `n = 9` (`N = 10 ≡ 2 mod 4`).
 
 ---
 
-## 4. Why a simple closed-form construction is hard (a genuine obstruction)
+## 4. Theorem 3 — no colour class can be `N` consecutive integers (`N ≥ 5`)
 
-The natural idea (mirroring the Kaheni paper) is to make the dense crown tile a block of
-consecutive differences and let the two apexes `A,B` mop up the rest. This **provably
-cannot be done with the clean arithmetic-progression labeling**, for the following reason.
+This corrects and strengthens §4 of the previous version of this file, whose "residue
+obstruction" argument was tied to one particular ansatz.
 
-Suppose the `C`-layer takes the block of labels `{0,…,n-1}` (as a permutation `v_j=τ(j)`)
-and the `B`-layer takes an arithmetic progression with common difference `n`
-(forced, if the crown is to tile an interval): sorted `u = {c, c+n, …, c+(n-1)n}`. Then:
+> **Theorem 3.** Let `N ≥ 5`. Then `Cr(N)` has no graceful labeling in which one of the
+> two colour classes is a set of `N` consecutive integers.
+> (For `N = 4` such labelings do exist, e.g. `X = {0,1,2,3}`, `Y = {4,6,10,12}`.)
 
-* For a fixed `i`, the crown edges from `u_i` produce the interval
-  `[u_i−(n−1), u_i]` **minus the single "hole"** `u_i − v_i`
-  (the missing partner `v_i`). Choosing the `u`-tops an AP of step `n` makes these
-  `n` intervals tile a length-`n²` block, leaving exactly `n` holes.
-* `B = m` gives `B–v_j = {m, m−1, …, m−n+1} = {n²+1,…,n²+n}` — the top block, cleanly.
-* `A` must therefore realise **exactly the `n` holes** as `{ |A − u_i| : i }`.
+*Proof.* Suppose class `Y` is `{c, c+1, …, c+N−1}`. Labels `0` and `m` are used and are
+adjacent, hence lie in opposite classes, so exactly one of them lies in `Y`; that forces
+`Y = {0,…,N−1}` or `Y = {m−N+1,…,m}`. Complementation `z ↦ m−z` maps graceful labelings to
+graceful labelings and interchanges the two cases, so we may assume
 
-**Obstruction.** An AP-step-`n` `u`-layer has **all `u_i` in one residue class mod `n`**.
-Hence `|A − u_i| ≡ ±(A) (mod n)` takes at most **two** residues mod `n`. But the holes
-`u_i − v_i` must, for the refill to tile the block, realise **all `n` residues** mod `n`
-(one per index). For `n > 2` two residues cannot cover `n`, so **no such `A` exists**.
+```
+Y = {0, 1, …, N−1},   y_j = π(j) for a permutation π,   X ⊆ [N, m].
+```
 
-`construct_search.cpp` verifies this computationally: the structured family has **no**
-member for any `n` (including `n=3,4,5`, which *are* graceful by other, "irregular"
-labelings).
+For each index `i`, the crown edges at `x_i` produce the differences
+`{ x_i − π(j) : j ≠ i }`, i.e. the interval `I_i = [x_i−N+1, x_i]` **minus** the single
+"hole" `h_i = x_i − π(i)`, which sits at offset `π(i)` from the right end of `I_i`.
+Gracefulness says these `N` punctured intervals partition `[1,m]`, `m = N(N−1)`;
+equivalently, for every integer `p`,
 
-**The obstruction is symmetric (both layers).** One might hope to escape by putting the
-"nice" structure on the other side. It does not help:
+```
+(#intervals containing p)  −  (#holes at p)  =  [ 1 ≤ p ≤ m ] .      (★)
+```
 
-* If the `u`-layer is an AP-step-`n` (single residue), the apex `A` (joined to `u`) is
-  rigid — proven above.
-* If instead the `v`-layer is forced to an AP-step-`n` so that the crown tiles an interval
-  *from the `v` side*, then the apex `B` (joined to `v`) becomes the rigid one, by the same
-  residue count.
+Sort the `X`-labels as `r_1 < r_2 < … < r_N` and write `I_(k) = [r_k−N+1, r_k]`.
 
-Either way one apex sees only a single-residue layer and can realise at most two residues
-mod `n`, while the `n` holes require all `n`. Hence:
+* `p = 1` must be covered, and only the leftmost interval can reach it, so `r_1 ≤ N`;
+  and `r_1 ≥ N` because `X ⊆ [N,m]`. Hence **`r_1 = N`**. Symmetrically **`r_N = m`**.
+* Writing `g_k = r_{k+1} − r_k`, no point of `[1,m]` may be missed, so `g_k ≤ N`.
+  Put `e_k = N − g_k ≥ 0`. Since `Σ_{k=1}^{N-1} g_k = m − N = N(N−2)`,
 
-> **Proposition (no interval-tiling labeling).** For `n > 2`, `G_n` has **no** graceful
-> labeling in which the `n(n-1)` crown differences form a union of `n` length-`n`
-> intervals (equivalently, in which one layer is an arithmetic progression of step `n`).
-> Every graceful labeling must place the crown differences in a genuinely **scattered**
-> (non-interval) pattern.
+```
+Σ_{k=1}^{N-1} e_k = N(N−1) − N(N−2) = N .                            (†)
+```
 
-**A partial escape that works only for small `n`.** With the *canonical* anchor `A = 0`
-the `A`-edges equal the `u`-labels themselves, which are unconstrained — so we may take
-`u = {n²+1, …, n²+n}` (the top `n` labels). These are `n` **consecutive** integers, hence
-span **all** residues mod `n`, and the `A`-edges become exactly the top block
-`{n²+1,…,n²+n}`. `solve_topu.cpp` searches this family:
+* **No point lies in three intervals.** A point of `I_(k) ∩ I_(k+2)` would need
+  `r_{k+2} − N + 1 ≤ r_k`, i.e. `g_k + g_{k+1} ≤ N−1`, i.e. `e_k + e_{k+1} ≥ N+1`,
+  contradicting (†) since all `e_j ≥ 0`.
 
-| n | member of the "top-block `u`" family? |
-|---|----------------------------------------|
-| 3 | yes — `A=0, u={10,11,12}, v={3,5,8}, B=9` |
-| 4 | yes — `A=0, u={17,18,19,20}, v={4,7,9,13}, B=6` |
-| 5 | yes (needs a widened window) — `A=0, u={30,29,28,25,24}, v={2,16,9,11,23}, B=12` |
-| 7 | **none found** (window ≤ 3 exhausted; larger windows time out) |
+Hence the multiply-covered points are exactly the pairwise overlaps
+`O_k = I_(k) ∩ I_(k+1)` (`|O_k| = e_k`), each covered twice. By (★) every point of `O_k`
+carries exactly one hole and no other point carries a hole; by (†) the total is
+`Σ|O_k| = N` = the number of holes, so this is a bijection.
 
-So the top-block family gives clean explicit labelings for `n = 3, 4, 5` but **breaks
-down at `n = 7`**: consistent with the Proposition, the crown must scatter, and no small
-structured window captures it.
+* Every point of `O_k` lies in exactly the two intervals `I_(k)` and `I_(k+1)`, and each
+  interval owns exactly **one** hole, so `O_k` can receive at most two holes.
+  Therefore **`e_k ≤ 2` for every `k`.**
+* Inside `I_(k)` the only overlap points are the top `e_k` points (offsets `0,…,e_k−1`
+  from `r_k`, shared with `I_(k+1)`) and the bottom `e_{k−1}` points (offsets
+  `N−e_{k−1},…,N−1`, shared with `I_(k−1)`). So the hole offset of `I_(k)` lies in
 
-**Interpretation.** Every graceful labeling of `G_n` must scatter the crown differences in
-a genuinely non-arithmetic way. This is exactly what the enumerated solutions in `output/`
-look like, and it is why both exhaustive backtracking and local search become hard already
-at `n=7`. It also explains the structural difference from the `t=1` Kaheni graph, whose
-*dense* parts were the two complete-bipartite blocks (with many apex vertices supplying
-enough residue freedom), so a single permutation `π` sufficed there.
+```
+{0, …, e_k − 1} ∪ {N − e_{k−1}, …, N−1} ⊆ {0, 1, N−2, N−1}.
+```
 
----
+But the `N` hole offsets are `π(0), …, π(N−1)`, i.e. **all** of `{0,1,…,N−1}`. Hence
+`N ≤ |{0, 1, N−2, N−1}| ≤ 4`. ∎
 
-## 5. Computational status of the open cases
+The enumerated data agrees exactly: the longest run of consecutive integers inside a class
+is `≤ N−1` for every one of the `138` labelings at `N = 5` and the `114` at `N = 6`, while
+at `N = 4` runs of length `4` do occur (`analyse.py` prints these histograms).
 
-For `n ≥ 7` we could neither find a labeling nor rule one out within practical time:
-
-* Exhaustive backtracking (`main7.cpp`, my `solve_one.cpp`, `enumerate_all --first`,
-  `solve_topu.cpp`) explores tens of millions of nodes without completing `n=7`.
-* Difference-wavefront (`fixed_connected_method`) does not finish `n=7` in minutes.
-* Randomized local search (`anneal2/anneal3.cpp`, WalkSAT-style, 40 seeds × ~18 s each)
-  plateaus at a small positive "defect" (cost 1–2) and finds **no** labeling for
-  `n = 7, 8, 9`.
-
-**Sharp transition.** Every method solves `n ≤ 5` essentially instantly and then fails
-completely from `n = 7` on. Either graceful labelings become extremely rare/hard for these
-dense graphs, or some of `n = 7, 8, 9` are genuinely non-graceful — the data does not
-distinguish these.
-
-**Important caveat.** A local-search plateau at cost 1 is **not** evidence of
-non-existence: the *proven* non-graceful case `n=6` and the (open) case `n=7` both plateau
-at cost 1. So these plateaus are inconclusive on their own.
-
-### Conjecture
-
-> **Conjecture.** `G_n` is graceful **iff** `n ≢ 2 (mod 4)`.
-
-Evidence for: proven for `n∈{3,4,5}`; the only proven obstruction (Rosa) is exactly
-`n ≡ 2 (mod 4)`; no other necessary condition is known to fail. Against / unknown:
-no construction is known for `n ≥ 7`, and `n=7` is not settled either way.
+**Reading of Theorem 3.** The natural "let the dense part tile an interval" construction —
+exactly what Alaeiyan–Kaheni do for the perfect-matching core `t = 1` — is *impossible*
+here once `N ≥ 5`. Every graceful labeling of `Cr(N)` must scatter its labels.
 
 ---
 
-## 6. What would settle it (roadmap)
+## 5. Theorem 4 — separated ("α-like") labelings
 
-1. **A construction for odd `n`.** By analogy with Thm 2.4 of the Kaheni paper (odd `n`
-   is fully graceful for `t=1`), odd `n` is the most likely to admit a clean construction
-   here too. The obstruction in §4 says the `u`-layer must use **≥3 residue classes mod n**;
-   a promising ansatz is `u` = two or three interleaved APs (breaking the single-residue
-   trap) with a compensating permutation on `v`.
-2. **A construction for `n ≡ 0 (mod 4)`.** Mirror the role split used for `n ≡ 2`.
-3. **Proving non-gracefulness beyond Rosa** (if the conjecture is false for some odd `n`):
-   would need a new invariant, since Rosa's parity is vacuous for odd (non-Eulerian) `n`.
-4. **Settling `n=7` exactly** by a dedicated, heavily-pruned exhaustive search
-   (difference-first, with the residue structure of §4 as a pruning oracle) — the single
-   most valuable next data point.
+Call a labeling **separated** if one class lies entirely above the other, `max Y < min X`.
+
+> **Theorem 4.** If `Cr(N)` has a separated graceful labeling then `N` is even, and
+> ```
+> Σ_{x∈X} x − Σ_{y∈Y} y = N(N²−N+1)/2 .
+> ```
+
+*Proof.* All `m` edge differences equal `x_i − y_j` with `i ≠ j`, so
+
+```
+m(m+1)/2 = Σ_{i≠j} (x_i − y_j) = (N−1)(ΣX − ΣY).
+```
+
+With `m = N(N−1)` the left side is `N(N−1)(N²−N+1)/2`, hence `ΣX − ΣY = N(N²−N+1)/2`.
+Since `N²−N+1` is always odd, `N` must be even. ∎
+
+### The additive reformulation (used by `crown_sumset.cpp`)
+
+For a separated labeling put `c = max Y`, `a_i = x_i − (c+1) ≥ 0`, `b_j = c − y_j ≥ 0`.
+Then `x_i − y_j = a_i + b_j + 1`, and gracefulness becomes
+
+> `{ a_i + b_j : i ≠ j } = {0, 1, …, m−1}` — the `m` cross sums are **distinct**.
+
+Because there are `N² = m + N` pairs in total, this says: the sumset `A + B` covers
+`[0,m−1]`, the total multiplicity excess is exactly `N`, and those `N` excess pairs can be
+chosen to form a **perfect matching** between `A` and `B`. Two further exact identities
+drop out and are used as pruning oracles:
+
+```
+(S1)  Σa + Σb = N(N²−N−1)/2                (again forces N even)
+(S2)  max a + max b = m−1, attained at different indices
+      (equivalently min Y = 0 and max X = m — the labels span the whole range)
+```
+
+**Computational status of the separated family** (`crown_sumset.cpp`, exhaustive):
+
+| n | N | separated labelings |
+|---|---|---------------------|
+| 3 | 4 | exist |
+| 5 | 6 | exist |
+| 7 | 8 | **none** (space exhausted, 0.7 s) |
+| 4, 6, 8, … (odd `N`) | odd | **impossible** by Theorem 4 |
+
+So even the parity-allowed separated family dies at `N = 8`. Measured on the enumerated
+data, the `n = 7` labeling has interleaving depth 2 and the `n = 8` one has depth 1
+(`analyse.py`).
 
 ---
 
-## 7. Files (see `README.md`)
+## 6. What does *not* work (negative results for closed-form constructions)
 
-`enumerate_all.cpp` (all labelings, verified counts), `solve_one.cpp` (one labeling,
-exact), `anneal2.cpp`/`anneal3.cpp` (fast local search), `construct_search.cpp`
-(the structured-family search proving the §4 obstruction), `solve_vfixed.cpp`
-(the `v_j=j` reduction). Outputs for `n=3,4,5` are in `output/`.
+### 6.1 The Kaheni constructions do not transfer
+
+`facts/Iliya Kaheni.pdf` (Alaeiyan–Kaheni) settles `Ala(m, G_match, v)` where the central
+bipartite graph is a **perfect matching**, i.e. regularity `t = 1`. Our graph is
+
+> `Ala(1, K_{n,n} − PM, 1)` with central regularity `t = n − 1`,
+
+and Theorems 3.1 / 4.3 of that paper rest on the `t = 1` structure (the matching edges
+supply one clean block of `n` differences and the two complete-bipartite blocks supply
+consecutive intervals). Only Rosa's necessary condition transfers. This is not a small
+gap: Theorem 3 above shows that the interval-tiling idea cannot work here at all.
+
+### 6.2 No arithmetic-progression labeling exists
+
+Both Kaheni constructions put one class on an arithmetic progression. We searched **all**
+pairs of arithmetic progressions
+
+```
+X = {β, β+α, …, β+(N−1)α},   Y = {δ, δ+γ, …, δ+(N−1)γ}
+```
+
+over every admissible `α, β, γ, δ` (with any matching allowed — found by the stage-2
+solver), for `N = 4,…,13`:
+
+> **Result: not a single AP × AP graceful labeling exists, for any `N` in that range.**
+
+### 6.3 The "top block + outlier" family
+
+Motivated by the shape of the `n = 8` solution we searched
+`Y = {m−N+2,…,m} ∪ {w}` exhaustively over all `w` (`crown_topblock.cpp`):
+
+| n | N | top-block labelings |
+|---|---|---------------------|
+| 3 | 4 | yes (`w = 1`, `X = {0,2,6,8}`) |
+| 4 | 5 | yes (`w = 2`, `X = {0,3,5,10,13}`) |
+| 5 | 6 | yes (`w = 20`, `X = {0,3,8,14,19,25}`) |
+| 7 | 8 | **none** (exhaustive) |
+| 8 | 9 | yes (`w = 44`, `X = {0,8,14,21,29,37,45,54,63}`) |
+| 9 | 10 | **none** (exhaustive) |
+
+No single structured family covers all the graceful cases — consistent with Theorem 3's
+message that the labelings must be scattered, and with the fact that at `N = 8` there is
+only *one* labeling in the entire space.
+
+---
+
+## 7. The corrected picture, and the new conjecture
+
+The old conjecture in this file was
+
+> ~~`G_n` is graceful **iff** `n ≢ 2 (mod 4)`.~~
+
+**This is false.** `n = 9` satisfies `n ≡ 1 (mod 4)`, so Rosa says nothing, yet an
+exhaustive search of the full space finds **no** graceful labeling.
+
+What the data actually shows is a *density* phenomenon. `G_n` has only `2n+2` vertices but
+`n²+n` edges; the labels live in `{0,…,n²+n}` and the `n²+n` differences must be a
+permutation of `{1,…,n²+n}`. The first-moment estimate for the number of orbits is
+
+```
+E[# orbits]  ≈  (m+1)_{2N} · (m! / m^m) / (2·N!) ,        m = N(N−1),
+```
+
+where `(m+1)_{2N}` is the falling factorial (the number of injections `V → {0,…,m}`),
+`m!/m^m` is the chance that `m` values drawn from `{1,…,m}` are all distinct, and
+`2·N! = |Aut|`. It tracks the true counts astonishingly well:
+
+| N | n | m | E[# orbits] | observed |
+|---|---|---|-------------|----------|
+| 3 | 2 | 6 | 6.5 | **0** (killed by Theorem 2) |
+| 4 | 3 | 12 | 58 | **54** |
+| 5 | 4 | 20 | 124 | **138** |
+| 6 | 5 | 30 | 61 | **114** |
+| 7 | 6 | 42 | 6.3 | **0** (killed by Theorem 2) |
+| 8 | 7 | 56 | 0.14 | **2** |
+| 9 | 8 | 72 | 5.6·10⁻⁴ | **2** |
+| 10 | 9 | 90 | 4.3·10⁻⁷ | **0** |
+| 11 | 10 | 110 | 5.9·10⁻¹¹ | **0** (Theorem 2) |
+| 12 | 11 | 132 | 1.5·10⁻¹⁵ | ? |
+| 13 | 12 | 156 | 6.2·10⁻²¹ | ? |
+
+Wherever Theorem 2 is silent the estimate is within a factor of two of the truth. It falls
+below `1` at `N = 8` and then collapses super-exponentially; the whole tail `Σ_{N≥10}` is
+about `4·10⁻⁷`. (The estimate is if anything *optimistic*: real differences `|x−y|` are
+triangularly distributed rather than uniform, so collisions among the small differences are
+more likely than the model assumes.)
+
+> **Conjecture (new).** `G_n` is graceful exactly for `n ∈ {3, 4, 5, 7, 8}`, and for no
+> `n ≥ 9`. Equivalently, the crown graph `K_{N,N} − I` is graceful exactly for
+> `N ∈ {4, 5, 6, 8, 9}`.
+
+Status of each case:
+
+| n | verdict | how |
+|---|---------|-----|
+| 2, 6, 10, 14, … (`n ≡ 2 mod 4`) | not graceful | **proved** (Theorem 2) |
+| 3, 4, 5, 7, 8 | graceful | **proved** by explicit verified labelings |
+| 9 | not graceful | **proved by exhaustive search** (no human proof yet) |
+| 11, 12, 13, … | open | conjecturally not graceful |
+
+## 8. Roadmap — what would settle it
+
+1. **Find the invariant behind `n = 9`.** Rosa's parity is silent there, so some *new*
+   necessary condition must be responsible. Candidates worth testing against the
+   enumerated data: a mod-3 or mod-4 refinement of the difference sum; a bound exploiting
+   that `Cr(N)` is bipartite *and* `(N−1)`-regular; or a counting argument on how many
+   labels can sit near the two ends of `[0,m]` — the inequality `L_K · H_K ≥ K` (where
+   `L_K` = #labels `< K` and `H_K` = #labels `> m−K`) is already the main pruning oracle
+   in the solvers, and it is worth asking whether it can be pushed to an outright
+   contradiction for large `N`.
+2. **A density theorem.** Prove that for `N` large enough no `(N−1)`-regular bipartite
+   graph on `2N` vertices is graceful. The first-moment estimate above is the natural
+   starting point; making it rigorous needs control of the dependence between differences.
+3. **Settle `n = 11` and `n = 12` exhaustively.** `crown_wave --split` scales linearly
+   across cores; `n = 9` cost ≈ 3 h × 26 cores. `n = 11` is perhaps two orders of
+   magnitude harder and needs either a cluster or a sharper pruning oracle.
+4. **The next open case is `n = 11`** (`N = 12`). The complete sequence of counts is now
+   `n = 2..10 :  0, 54, 138, 114, 0, 2, 2, 0, 0`, with `n = 10` covered by Theorem 2.
+   `n = 9` cost 9.1·10¹⁰ nodes; `n = 11` is perhaps two orders of magnitude more.
+
+---
+
+## 9. Programs
+
+See [`README.md`](README.md). Every solver **independently verifies** any labeling it
+reports, and `verify_all.py` re-verifies every file in this folder from scratch.

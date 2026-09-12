@@ -1778,7 +1778,7 @@ static Options parse_options(
     if (home) {
         o.data_dir =
             fs::path(home) /
-            "Downloads" /
+            "C:/Me/Graceful/all_variations_of_labeling/probability_used" /
             "graceful_analysis";
     } else {
         o.data_dir =
