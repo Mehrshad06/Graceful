@@ -1,0 +1,14 @@
+Core-Lemma experiments for Ala 3-cordiality (3|n reduces to the Core Lemma)
+==========================================================================
+== (E1) circulant cores, 3|n: index coloring -> EXACT balance ==
+   checked 37438 circulant cores, EXACT-balance failures = 0
+== (E2) abelian Cayley cores on Z3xZ3 (incl. non-circulant): EXACT balance ==
+   checked 511 Z3xZ3 Cayley cores, EXACT-balance failures = 0
+== (E3/E4) random cores, 3|n: FULL(within-1) and EXACT Core Lemma via search over f ==
+   n=6: within1-fails=0/100   exact-fails=0/100
+   n=9: within1-fails=0/160   exact-fails=0/160
+   n=12: within1-fails=0/220   exact-fails=0/220
+   n=15: within1-fails=0/280   exact-fails=0/280
+==========================================================================
+Summary: circulant & Z3xZ3-Cayley proven exact (0 fail); random cores show
+both the within-1 Core Lemma and its EXACT form (Conjecture) never fail.

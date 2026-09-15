@@ -1,0 +1,19 @@
+STRESS HUNT  (n up to 20, 6 random cores per (n,t), seed=777)
+emphasis: 3 does NOT divide n, large t, small m,v.
+
+n=9 done: tested=378 solved=378 flagged=0
+n=10 done: tested=810 solved=810 flagged=0
+n=11 done: tested=1296 solved=1296 flagged=0
+n=12 done: tested=1836 solved=1836 flagged=0
+n=13 done: tested=2430 solved=2430 flagged=0
+n=14 done: tested=3078 solved=3078 flagged=0
+n=15 done: tested=3780 solved=3780 flagged=0
+n=16 done: tested=4536 solved=4536 flagged=0
+n=17 done: tested=5346 solved=5346 flagged=0
+n=18 done: tested=6210 solved=6210 flagged=0
+n=19 done: tested=7128 solved=7128 flagged=0
+n=20 done: tested=8100 solved=8100 flagged=0
+
+DONE. tested=8100  solved(3-cordial, verified)=8100  flagged=0
+NO COUNTEREXAMPLE FOUND.
+EXIT=0
