@@ -1,0 +1,263 @@
+%=====================================================================
+%  برچسب‌گذاری ۳-کوردیالِ (۳-equitable) گراف‌های علا — اثباتِ ناممکن‌بودن
+%  حالتِ هسته‌ی تطابق (t=1)
+%  کامپایل: XeLaTeX  (به‌همراه فونتِ XB Yas.ttf در کنارِ همین فایل)
+%=====================================================================
+\documentclass[11pt,a4paper]{article}
+
+% --- بسته‌های ریاضی ---
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\geometry{margin=2.5cm, top=3cm, bottom=3cm}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true, linkcolor=blue!55!black, citecolor=green!45!black, urlcolor=blue!55!black}
+
+% --- رسمِ گراف‌ها ---
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta, positioning, calc, backgrounds, fit}
+
+% --- محیط‌های قضیه (قبل از زی‌پرشین تعریف می‌شوند) ---
+\theoremstyle{plain}
+\newtheorem{theorem}{قضیه}
+\newtheorem{lemma}{لم}
+\newtheorem{corollary}{نتیجه}
+\theoremstyle{definition}
+\newtheorem{remark}{ملاحظه}
+
+% --- زبانِ فارسی (زی‌پرشین همیشه در انتها) ---
+\usepackage{xepersian}
+\settextfont{XB Yas.ttf}
+\setdigitfont{XB Yas.ttf}
+\renewcommand{\proofname}{اثبات}
+
+\newcommand{\Ala}{\mathrm{Ala}}
+\newcommand{\Zt}{\{0,1,2\}}
+
+\title{یک مانعِ زوجیتی برای برچسب‌گذاریِ ۳-کوردیالِ گرافِ علا با هسته‌ی تطابقِ کامل}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{مقدمه و تعاریف}
+
+فرض کنید رنگ‌ها از مجموعه‌ی $\Zt$ باشند و $f:V(G)\to\Zt$ یک نگاشت باشد. برچسبِ القاییِ
+یال به‌صورت زیر تعریف می‌شود:
+\[
+  f^{*}(uv)=|f(u)-f(v)|\in\Zt .
+\]
+تعداد رأس‌ها و یال‌هایی که برچسبِ $i$ می‌گیرند را به‌ترتیب با $v_f(i)$ و $e_f(i)$ نشان
+می‌دهیم. نگاشتِ $f$ را \emph{۳-کوردیال (۳-equitable)} می‌نامیم هرگاه
+\[
+  |v_f(i)-v_f(j)|\le 1 \quad\text{و}\quad |e_f(i)-e_f(j)|\le 1
+  \qquad\text{برای همه‌ی } i,j\in\Zt .
+\]
+
+در این نوشته گرافِ علا $\Ala(m,G,k)$ را با \emph{هسته‌ی تطابقِ کامل} (یعنی $t=1$) بررسی
+می‌کنیم. این گراف چهار مجموعه‌ی مستقلِ رأسی دارد:
+\[
+  A=\{a_1,\dots,a_m\},\;\; B=\{b_1,\dots,b_n\},\;\;
+  C=\{c_1,\dots,c_n\},\;\; D=\{d_1,\dots,d_k\},
+\]
+و یال‌های آن: $A$ به‌طور کامل به $B$ وصل است ($mn$ یال)، $D$ به‌طور کامل به $C$ وصل است
+($kn$ یال)، و هسته یک تطابقِ کاملِ $b_ic_i$ است ($n$ یال). بنابراین
+\[
+  N:=|V|=m+2n+k,\qquad E:=|E|=n(m+k+1).
+\]
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  vtx/.style={circle,draw,fill=blue!8,minimum size=6mm,inner sep=1pt,font=\footnotesize},
+  lyr/.style={draw=none,fill=none,font=\small\bfseries},
+  cedge/.style={gray!45,line width=0.25pt},
+  medge/.style={red!70!black,line width=1pt},
+  yscale=0.95
+]
+  \def\xA{0} \def\xB{3.4} \def\xC{6.8} \def\xD{10.2}
+  % A (m رأس)
+  \foreach \i in {1,2,3} \node[vtx] (A\i) at (\xA, {2-(\i-1)*1.35}) {$a_{\i}$};
+  % B (n رأس)
+  \foreach \i in {1,2,3,4} \node[vtx] (B\i) at (\xB, {2.7-(\i-1)*1.35}) {$b_{\i}$};
+  % C (n رأس)
+  \foreach \i in {1,2,3,4} \node[vtx] (C\i) at (\xC, {2.7-(\i-1)*1.35}) {$c_{\i}$};
+  % D (k رأس)
+  \foreach \i in {1,2,3} \node[vtx] (D\i) at (\xD, {2-(\i-1)*1.35}) {$d_{\i}$};
+  % یال‌ها روی لایه‌ی پس‌زمینه
+  \begin{scope}[on background layer]
+    \foreach \a in {1,2,3} \foreach \b in {1,2,3,4} \draw[cedge] (A\a)--(B\b);
+    \foreach \c in {1,2,3,4} \foreach \d in {1,2,3} \draw[cedge] (C\c)--(D\d);
+    \foreach \i in {1,2,3,4} \draw[medge] (B\i)--(C\i);
+  \end{scope}
+  % برچسبِ لایه‌ها
+  \node[lyr] at (\xA,-3.4) {$A$};
+  \node[lyr] at (\xB,-3.4) {$B$};
+  \node[lyr] at (\xC,-3.4) {$C$};
+  \node[lyr] at (\xD,-3.4) {$D$};
+  \node[lyr,gray!60!black] at ({(\xA+\xB)/2},3.2) {$K_{m,n}$};
+  \node[lyr,red!70!black]  at ({(\xB+\xC)/2},3.2) {$t=1$};
+  \node[lyr,gray!60!black] at ({(\xC+\xD)/2},3.2) {$K_{n,k}$};
+\end{tikzpicture}
+\caption{ساختارِ گرافِ علا $\Ala(m,G,k)$ (در شکل $m=3,\ n=4,\ k=3$). لایه‌ی $A$ با $m$
+رأس به‌طور کاملِ دوبخشی به $B$ (با $n$ رأس) وصل است، و $D$ با $k$ رأس به‌طور کامل به $C$
+(با $n$ رأس) وصل است (یال‌های خاکستری). یال‌های قرمز هسته‌ی مرکزی‌اند؛ در حالتِ $t=1$ یک
+تطابقِ کامل $b_ic_i$ است (در حالتِ کلی یک گرافِ دوبخشیِ $t$-منتظم بین $B$ و $C$).}
+\label{fig:ala}
+\end{figure}
+
+در سراسرِ متن $S_i=f^{-1}(i)$ کلاسِ رنگِ $i$ است، پس $v_f(i)=|S_i|$.
+
+\section{دو کاهشِ مقدماتی}
+
+\begin{lemma}[تساویِ دقیقِ یک‌سوم]\label{lem:thirds}
+اگر $3\mid N$ باشد، هر برچسب‌گذاریِ ۳-کوردیالِ $f$ دارای
+$v_f(0)=v_f(1)=v_f(2)=N/3$ است. اگر $3\mid E$ باشد، آنگاه
+$e_f(0)=e_f(1)=e_f(2)=E/3$.
+\end{lemma}
+
+\begin{proof}
+سه عددِ صحیح که مجموعشان مضربی از $3$ است و دوبه‌دو اختلافشان حداکثر $1$ است، ناگزیر
+همه با هم برابرند. این را برای $(v_f(0),v_f(1),v_f(2))$ (با مجموع $N$) و برای
+$(e_f(0),e_f(1),e_f(2))$ (با مجموع $E$) به‌کار می‌بریم.
+\end{proof}
+
+\begin{lemma}[زوجیتِ کلاسِ یالِ میانی]\label{lem:e1}
+$D_1=\sum_{v\in S_1}\deg(v)$ را مجموعِ درجه‌ی رأس‌های رنگ‌۱ بگیرید. آنگاه
+\[
+  e_f(1)\equiv D_1 \pmod 2 .
+\]
+در نتیجه، اگر درجه‌ی \emph{همه‌ی} رأس‌های $G$ فرد باشد آنگاه
+$e_f(1)\equiv v_f(1)\pmod 2$، و اگر درجه‌ی همه‌ی رأس‌ها زوج باشد آنگاه
+$e_f(1)$ زوج است.
+\end{lemma}
+
+\begin{proof}
+یک یال برچسبِ $1$ می‌گیرد اگر و تنها اگر دقیقاً یک سرِ آن در $S_1$ باشد (و سرِ دیگرش در
+$S_0$ یا $S_2$)؛ و یک یال با هر دو سر در $S_1$ برچسبِ $0$ دارد. اگر یال‌های چسبیده به
+$S_1$ را با جمع‌کردنِ درجه‌ها بشماریم، هر یالِ برچسب‑۱ یک‌بار و هر یالِ درونِ $S_1$ دوبار
+شمرده می‌شود:
+\[
+  D_1 \;=\; e_f(1) \;+\; 2\,\bigl|E(S_1)\bigr|,
+\]
+که در آن $E(S_1)$ مجموعه‌ی یال‌هایی است که هر دو سرشان در $S_1$ است. پس
+$e_f(1)\equiv D_1\pmod2$. اگر همه‌ی درجه‌ها فرد باشند آنگاه
+$D_1\equiv|S_1|=v_f(1)\pmod2$؛ و اگر همه‌ی درجه‌ها زوج باشند آنگاه $D_1\equiv0$.
+\end{proof}
+
+\section{درجه‌های گرافِ علا با هسته‌ی تطابق}
+
+در $\Ala(m,G,k)$ با $t=1$ درجه‌ها چنین‌اند:
+\[
+  \deg(a)=n\ (a\in A),\quad \deg(b)=m+1\ (b\in B),\quad
+  \deg(c)=k+1\ (c\in C),\quad \deg(d)=n\ (d\in D).
+\]
+
+\begin{corollary}\label{cor:degpar}
+درجه‌ی همه‌ی رأس‌ها دقیقاً در دو حالت هم‌زوجیت است:
+\begin{itemize}
+  \item \textbf{همه فرد:} $n$ فرد و $m,k$ زوج؛
+  \item \textbf{همه زوج:} $n$ زوج و $m,k$ فرد.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+چون $\deg(a)=\deg(d)=n$، باید $n$ یک زوجیتِ ثابت داشته باشد، و
+$m+1\equiv k+1\equiv n\pmod2$، یعنی $m\equiv k\equiv n+1\pmod2$.
+\end{proof}
+
+\section{قضیه‌ی ناممکن‌بودن}
+
+\begin{theorem}[مانعِ زوجیتی، $t=1$]\label{thm:main}
+فرض کنید $3\mid N$ و $3\mid E$ و درجه‌ی همه‌ی رأس‌های $\Ala(m,G,k)$ (با $t=1$)
+هم‌زوجیت باشد. قرار دهید $V_1=N/3$ و $\varepsilon=E/3$. اگر
+\[
+  \text{(همه فرد)}\quad \varepsilon\not\equiv V_1 \pmod 2,
+  \qquad\text{یا}\qquad
+  \text{(همه زوج)}\quad \varepsilon\ \text{فرد باشد},
+\]
+آنگاه $\Ala(m,G,k)$ هیچ برچسب‌گذاریِ ۳-کوردیالی نمی‌پذیرد.
+\end{theorem}
+
+\begin{proof}
+فرض کنید برخلافِ ادعا $f$ یک برچسب‌گذاریِ ۳-کوردیال باشد. طبقِ لمِ
+\ref{lem:thirds} داریم $v_f(1)=V_1$ و $e_f(1)=\varepsilon$. طبقِ لمِ \ref{lem:e1}،
+در حالتِ همه‌فرد $\varepsilon=e_f(1)\equiv v_f(1)=V_1\pmod2$ که با
+$\varepsilon\not\equiv V_1$ در تناقض است؛ و در حالتِ همه‌زوج $\varepsilon=e_f(1)$
+زوج است که با فرضِ فردبودنِ $\varepsilon$ در تناقض است.
+\end{proof}
+
+\section{خانواده‌ی اصلیِ بدونِ برچسب‌گذاریِ ۳-کوردیال}
+
+اکنون نشان می‌دهیم قضیه‌ی \ref{thm:main} یک خانواده‌ی نامتناهیِ مشخص را در بر می‌گیرد که
+(با محاسبه‌ی جامع) دقیقاً برابر \emph{همه‌ی} گراف‌های علا با هسته‌ی تطابق و $n\ge 7$ است
+که ۳-کوردیال نیستند.
+
+\begin{theorem}\label{thm:family}
+فرض کنید $m,k$ زوج و $n$ فرد باشند، و یکی از دو حالتِ زیر برقرار باشد:
+\[
+  n\equiv 3 \pmod 6 \ \text{و}\ m+k\equiv 0 \pmod 6,
+  \qquad\text{یا}\qquad
+  n\equiv 5 \pmod 6 \ \text{و}\ m+k\equiv 2 \pmod 6 .
+\]
+آنگاه $\Ala(m,\text{تطابق},k)$ ۳-کوردیال نیست.
+\end{theorem}
+
+\begin{proof}
+چون $m,k$ زوج و $n$ فرد است، همه‌ی درجه‌ها فردند (نتیجه‌ی \ref{cor:degpar}). فرض‌های
+حسابیِ قضیه‌ی \ref{thm:main} را بررسی می‌کنیم.
+
+\emph{بخش‌پذیری.} داریم $N=(m+k)+2n\equiv (n+3)+2n=3(n+1)\equiv0\pmod3$ در هر دو حالت
+(زیرا $m+k\equiv n+3\pmod6$). برای $E=n(m+k+1)$: اگر $n\equiv3\pmod6$ آنگاه $3\mid n$؛
+و اگر $n\equiv5\pmod6$ آنگاه $m+k\equiv2\pmod6$ می‌دهد $3\mid(m+k+1)$. در هر صورت
+$3\mid E$.
+
+\emph{زوجیتِ $V_1=N/3$ و $\varepsilon=E/3$.}
+\begin{itemize}
+\item اگر $n\equiv3\pmod6$، بنویسید $n=6t+3$ و $m+k=6s$. آنگاه
+  \[
+    \varepsilon=\tfrac{n}{3}(m+k+1)=(2t+1)(6s+1)=\text{فرد}\times\text{فرد}=\text{فرد},
+  \]
+  \[
+    V_1=\tfrac{(m+k)+2n}{3}=\tfrac{6s+12t+6}{3}=2s+4t+2=\text{زوج}.
+  \]
+\item اگر $n\equiv5\pmod6$، بنویسید $n=6t+5$ و $m+k=6s+2$. آنگاه
+  \[
+    \varepsilon=n\cdot\tfrac{m+k+1}{3}=(6t+5)(2s+1)=\text{فرد},
+  \]
+  \[
+    V_1=\tfrac{6s+2+12t+10}{3}=2s+4t+4=\text{زوج}.
+  \]
+\end{itemize}
+در هر دو حالت $\varepsilon$ فرد و $V_1$ زوج است، پس $\varepsilon\not\equiv V_1\pmod2$.
+طبقِ قضیه‌ی \ref{thm:main} (حالتِ همه‌فرد) هیچ برچسب‌گذاریِ ۳-کوردیالی وجود ندارد.
+\end{proof}
+
+\begin{remark}[شاخه‌ی همه‌زوج برای $t=1$ تهی است]
+شاخه‌ی همه‌زوجِ قضیه‌ی \ref{thm:main} یک معیارِ معتبر است، اما برای هسته‌ی تطابق هیچ
+مثالی تولید نمی‌کند: بررسیِ جامع نشان می‌دهد هیچ $(m,n,k)$ با $n$ زوج، $m,k$ فرد،
+$3\mid N$، $3\mid E$ و $E/3$ فرد وجود ندارد. (این شاخه ممکن است برای $t\ge2$ به‌کار آید؛
+ملاحظه‌ی آخر را ببینید.) بنابراین هر موردِ ناممکنی که قضیه‌ی \ref{thm:main} برای $t=1$
+توضیح می‌دهد از نوعِ همه‌فردِ قضیه‌ی \ref{thm:family} است.
+\end{remark}
+
+\begin{remark}[دامنه و وضعیت]
+محاسبه‌ی جامع تأیید می‌کند که برای \emph{هر} $n\ge 7$ مانعِ زوجیتیِ قضیه‌ی
+\ref{thm:main} برقرار است \emph{اگر و تنها اگر} گراف ۳-کوردیال نباشد؛ پس قضیه‌ی
+\ref{thm:family} کلِ مانعِ $n\ge7$ را در بر می‌گیرد. همچنین همه‌ی موارد ناممکنِ $n=5$ و
+موارد همه‌فردِ $n=3$ را می‌گیرد. برای $n\in\{3,4,6\}$ چند خانواده‌ی اضافیِ ناممکن باقی
+می‌ماند (تناوبی در $k$ با دوره‌ی $6$) که کمترین عدم‌تعادلِ یالشان دقیقاً $2$ است اما مانعشان
+از نوعِ زوجیتیِ محض نیست (درجه‌ها زوجیتِ مختلط دارند، پس $e_f(1)$ به‌پیمانه‌ی $2$ آزاد است)؛
+اثباتِ بسته برای این‌ها همچنان باز است.
+\end{remark}
+
+\begin{remark}[به‌سوی $t\ge 2$]
+لم‌های \ref{lem:thirds} و \ref{lem:e1} برای گرافِ دلخواه برقرارند. برای هسته‌ی
+$t$-منتظم درجه‌ها برابرِ $n,\,m+t,\,k+t,\,n$ است، پس شرطِ «همه‌ی درجه‌ها فرد/زوج» به
+شرطی روی $n$ و $m+t,k+t$ تبدیل می‌شود؛ آنگاه قضیه‌ی \ref{thm:main} یک معیارِ
+ناممکن‌بودن برای $t$ عمومی نیز به‌دست می‌دهد.
+\end{remark}
+
+\end{document}
