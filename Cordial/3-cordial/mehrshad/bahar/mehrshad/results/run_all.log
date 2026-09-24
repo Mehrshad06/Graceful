@@ -1,0 +1,25 @@
+n=1 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=2 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=3 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=4 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=5 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=6 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=7 G=200 exit=0 time=1s  unresolved=0 zones=0 
+n=8 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=9 G=200 exit=0 time=3s  unresolved=0 zones=3 
+n=10 G=200 exit=0 time=0s  unresolved=0 zones=0 
+n=11 G=221 exit=0 time=9s  unresolved=0 zones=3 
+n=12 G=256 exit=0 time=0s  unresolved=0 zones=0 
+n=13 G=293 exit=0 time=2s  unresolved=0 zones=0 
+n=14 G=334 exit=0 time=2s  unresolved=0 zones=0 
+n=15 G=377 exit=0 time=24s  unresolved=0 zones=3 
+n=16 G=424 exit=0 time=37s  unresolved=0 zones=0 
+n=17 G=473 exit=0 time=58s  unresolved=0 zones=3 
+n=18 G=526 exit=0 time=6s  unresolved=0 zones=0 
+n=19 G=581 exit=0 time=13s  unresolved=0 zones=0 
+n=20 G=640 exit=0 time=301s  unresolved=0 zones=0 
+n=21 G=701 exit=0 time=88s  unresolved=0 zones=3 
+n=22 G=766 exit=0 time=149s  unresolved=0 zones=0 
+n=23 G=833 exit=0 time=252s  unresolved=0 zones=3 
+n=24 G=904 exit=0 time=99s  unresolved=0 zones=0 
+ALLDONE

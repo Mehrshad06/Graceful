@@ -1,0 +1,6 @@
+n=9 CLO=-3: active tuples=142 (degenerate=0), m0=205
+verification m in [205,400]: tested=23458 yes=1708 mismatches=0
+n=9 rows [16,205): solver calls=3393, NO points=2497 -> results/zone_rows_n9.txt
+n=11 CLO=5: active tuples=392 (degenerate=0), m0=419
+verification m in [419,700]: tested=69888 yes=15223 mismatches=0
+n=11 rows [12,419): solver calls=19763, NO points=10880 -> results/zone_rows_n11.txt

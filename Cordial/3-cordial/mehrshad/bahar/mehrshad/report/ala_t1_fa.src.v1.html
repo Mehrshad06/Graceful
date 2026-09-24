@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>برچسب‌گذاری ۳-کوردیال گراف علا (t=1)</title>
+<style>
+@font-face { font-family: "XBYas"; src: url("file:///C:/Users/User/AppData/Local/Microsoft/Windows/Fonts/XB%20Yas.ttf"); }
+@page { size: A4; margin: 17mm 15mm 18mm 15mm; }
+:root { --ink:#1b1b1b; --muted:#555; --rule:#c9d3de; --accent:#1d4e89; --thm:#f3f7fc; --lem:#f7f7f2; --warn:#fff5e6; }
+body { font-family: "XBYas", "Tahoma", sans-serif; font-size: 12.2pt; line-height: 1.85; color: var(--ink); background:#fff; }
+h1 { font-size: 20pt; color: var(--accent); text-align:center; margin: 0 0 4mm 0; line-height:1.5; }
+h2 { font-size: 15pt; color: var(--accent); border-bottom: 1.5px solid var(--rule); padding-bottom: 1mm; margin-top: 9mm; page-break-after: avoid; }
+h3 { font-size: 13pt; color: #22436b; margin-top: 6mm; page-break-after: avoid; }
+h4 { font-size: 12pt; margin: 3mm 0 1mm 0; color:#22436b; }
+p { text-align: justify; margin: 1.6mm 0; }
+.sub { text-align:center; color: var(--muted); font-size: 11pt; margin-bottom: 6mm; }
+.m { font-family: "Cambria Math", "Times New Roman", serif; font-style: normal; unicode-bidi: isolate; direction: ltr; white-space: nowrap; }
+.m.w { white-space: normal; overflow-wrap: anywhere; }
+.m i, i.v { font-family: "Cambria Math", "Times New Roman", serif; font-style: italic; }
+.eq { direction: ltr; text-align: center; font-family: "Cambria Math", "Times New Roman", serif; margin: 2.5mm 0; font-size: 12pt; }
+.eq.l { text-align:left; padding-left: 8mm; }
+.box { border: 1px solid var(--rule); border-radius: 4px; padding: 2.5mm 4mm; margin: 3mm 0; page-break-inside: avoid; }
+.thm { background: var(--thm); border-right: 4px solid var(--accent); }
+.lem { background: var(--lem); border-right: 4px solid #8a8a5c; }
+.def { background: #f6f3fb; border-right: 4px solid #6b4f9e; }
+.warn { background: var(--warn); border-right: 4px solid #d08a1e; }
+.box .ttl { font-weight: bold; color: var(--accent); }
+.lem .ttl { color: #5f5f35; } .def .ttl { color:#4b3577; } .warn .ttl { color:#9a5b00; }
+.proof { margin: 1mm 0 3mm 0; padding-right: 3mm; border-right: 2px dotted #bbb; }
+.proof::before { content: "اثبات. "; font-weight: bold; }
+.qed { float:left; }
+table.t { border-collapse: collapse; margin: 2mm auto; font-size: 10pt; line-height: 1.45; }
+table.t th, table.t td { border: 1px solid #b8c4d2; padding: 1mm 2mm; text-align: center; vertical-align: middle; }
+table.t th { background: #e9f0f8; }
+table.lab td.mono, .mono { font-family: Consolas, "Courier New", monospace; font-size: 9pt; word-break: break-all; }
+table.lab { font-size: 9.2pt; width: 100%; }
+.cls { border: 1px solid var(--rule); border-radius: 4px; padding: 1mm 3mm; margin: 2mm 0; page-break-inside: avoid; font-size: 10.6pt; line-height: 1.6; }
+.cls ul { margin: 0; padding-right: 5mm; }
+.cls small { color: #777; font-size: 8pt; }
+.small { font-size: 9pt; }
+.grids { display: flex; flex-wrap: wrap; justify-content: center; gap: 3mm; direction: ltr; }
+.grids svg { width: 57mm; height: auto; }
+.legend { text-align:center; font-size: 10pt; color: var(--muted); }
+.sw { display:inline-block; width: 10px; height: 10px; border:1px solid #888; vertical-align: middle; }
+ul, ol { margin: 1mm 0; }
+li { margin: 0.6mm 0; overflow-wrap: anywhere; }
+html, body { overflow-x: hidden; }
+.toc li { margin: 0; }
+.pb { page-break-before: always; }
+.center { text-align:center; }
+.fig { text-align:center; margin: 3mm 0; }
+code, .code { font-family: Consolas, monospace; direction: ltr; unicode-bidi: isolate; font-size: 10pt; background: #f4f4f4; padding: 0 1mm; }
+</style>
+</head>
+<body>
+
+<h1>برچسب‌گذاری ۳-کوردیال گراف علا با هسته‌ی تطابق <span class="m">(t = 1)</span><br><span style="font-size:14pt">قضیه‌ی مشخصه، اثبات‌ها، دسته‌بندی و برچسب‌ها</span></h1>
+<div class="sub">پوشه‌ی کار: <code>C:\Me\Graceful\Cordial\3-cordial\mehrshad\bahar\mehrshad</code> — همه‌ی کدها به زبان ++C — تاریخ: ۲۵ سپتامبر ۲۰۲۶</div>
+
+<div class="box thm">
+<span class="ttl">خلاصه‌ی نتایج.</span>
+برای گراف علای <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> با هسته‌ی تطابق کامل (<span class="m"><i>t</i> = 1</span>):
+<ol>
+<li><b>قضیه‌ی مشخصه (قضیه‌ی ۱):</b> یک شرط لازم و کافیِ صریح (دستگاهی از چند معادله‌ی صحیح) که دقیقاً می‌گوید گراف ۳-کوردیال هست یا نه، همراه با ساختِ صریحِ برچسب‌ها. آزمونِ آن زمانی مستقل از بزرگیِ <span class="m"><i>m</i>, <i>k</i></span> دارد.</li>
+<li><b>خانواده‌های اثبات‌شده‌ی «نیست»:</b> قضیه‌ی زوجیت (<span class="m"><i>n</i></span> فرد، <span class="m"><i>m</i>, <i>k</i></span> زوج) و قضیه‌ی زوجیتِ دوردست (وقتی <span class="m"><i>k</i></span> خیلی بزرگ‌تر از <span class="m"><i>m</i></span> است).</li>
+<li><b>قضیه‌ی تناوب:</b> برای <span class="m"><i>m</i>, <i>n</i></span> ثابت، از یک آستانه‌ی صریح به بعد وضعیت فقط به <span class="m"><i>k</i> mod 3</span> بستگی دارد.</li>
+<li><b>لم‌های بالابری</b> که از یک برچسب‌گذاری، برچسب‌گذاری گراف‌های بزرگ‌تر را می‌سازند.</li>
+<li><b>قاعده‌ی برچسب‌زنی صریح (بخش ۸، قضیه‌ی ۱۱):</b> <span class="m">B</span> = <span class="m"><i>q</i></span> تا ۱ و بقیه ۲، <span class="m">C</span> = همه ۲، و تعداد برچسب‌های <span class="m">A</span> و <span class="m">D</span> با شش فرمولِ بسته. اثباتش با شمردن مستقیم یال‌هاست. برای <span class="m"><i>n</i> ≤ 24</span> و <span class="m"><i>m</i> ≥ 2<i>n</i><sup>2</sup>+4<i>n</i></span> همه‌ی گراف‌های ۳-کوردیالِ بررسی‌شده را برچسب می‌زند (جز ناحیه‌ی میانی).</li>
+<li><b>اثبات‌های دستیِ «نیست» (بخش ۹):</b> مانعِ بخش‌پذیری (قضیه‌ی ۱۳)، سطرهای استثنایی <span class="m"><i>n</i> = 4</span> و <span class="m"><i>n</i> = 7</span>، و نوار دوردستِ <span class="m"><i>n</i> = 3</span> (قضیه‌ی ۱۴).</li>
+<li><b>برای <span class="m"><i>n</i> ∈ {1, 2, 10}</span>:</b> گراف به ازای <b>همه‌ی</b> <span class="m"><i>m</i>, <i>k</i> ≥ 1</span> ۳-کوردیال است (برای <span class="m"><i>n</i> = 1</span> با فرمول صریح).</li>
+<li><b>دسته‌بندیِ کامل</b> (برای همه‌ی <span class="m"><i>m</i>, <i>k</i></span>) برای هر <span class="m">1 ≤ <i>n</i> ≤ 24</span> به‌جز <span class="m"><i>n</i> ∈ {9, 11, 15, 17, 21, 23}</span>. برای این شش مقدار هم همه‌چیز حل شده جز یک «ناحیه‌ی میانی» که روی آن تصمیم‌گیری دقیق است و داده‌ی کاملش را داریم.</li>
+<li>برچسب‌گذاری صریح و راستی‌آزمایی‌شده برای همه‌ی حالت‌های «هست» در بازه‌های محاسبه‌شده (فایل پیوست).</li>
+</ol>
+</div>
+
+<div class="box warn"><span class="ttl">درباره‌ی نام‌گذاری.</span>
+برچسب‌گذاری‌ای که در این پروژه «۳-کوردیال» نامیده شده (برچسب یال = قدرمطلقِ اختلاف، و تعادلِ هم‌زمانِ رأس‌ها و یال‌ها) در ادبیات با نام <b>3-equitable</b> شناخته می‌شود. در این متن همان تعریفِ پروژه را به کار می‌بریم و آن را «۳-کوردیال» می‌نامیم.</div>
+
+<h2>۱. تعریف‌ها و نمادها</h2>
+
+<div class="box def"><span class="ttl">تعریف ۱ (گراف علا).</span>
+گراف <span class="m">Ala(<i>m</i>, <i>G</i>, <i>v</i>)</span> چهار مجموعه‌ی مستقل رأسی دارد:
+<span class="m">A = {<i>a</i><sub>1</sub>,…,<i>a<sub>m</sub></i>}</span>،
+<span class="m">B = {<i>b</i><sub>1</sub>,…,<i>b<sub>n</sub></i>}</span>،
+<span class="m">C = {<i>c</i><sub>1</sub>,…,<i>c<sub>n</sub></i>}</span>،
+<span class="m">D = {<i>d</i><sub>1</sub>,…,<i>d<sub>v</sub></i>}</span>.
+بین <span class="m">A</span> و <span class="m">B</span> گراف دوبخشی کامل <span class="m"><i>K</i><sub><i>m</i>,<i>n</i></sub></span>، بین <span class="m">C</span> و <span class="m">D</span> گراف دوبخشی کامل <span class="m"><i>K</i><sub><i>n</i>,<i>v</i></sub></span>، و بین <span class="m">B</span> و <span class="m">C</span> یک گراف دوبخشی <span class="m"><i>t</i></span>-منتظم <span class="m"><i>G</i></span> (هسته) قرار دارد.
+در این نوشته <span class="m"><i>t</i> = 1</span> است، یعنی هسته یک <b>تطابق کامل</b> است. همه‌ی تطابق‌های کامل یکریخت‌اند، پس بی‌آن‌که از کلیت کم شود، هسته را <span class="m">{<i>b<sub>i</sub>c<sub>i</sub></i> : 1 ≤ <i>i</i> ≤ <i>n</i>}</span> می‌گیریم. برای راحتی به جای <span class="m"><i>v</i></span> می‌نویسیم <span class="m"><i>k</i></span> و گراف را با <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> نشان می‌دهیم.
+</div>
+
+<div class="fig">
+<svg width="560" height="150" viewBox="0 0 560 150" xmlns="http://www.w3.org/2000/svg" font-family="Cambria Math, Times New Roman" font-size="15" direction="ltr">
+ <g stroke="#9fb3c8" stroke-width="1">
+  <line x1="70" y1="40" x2="200" y2="30"/><line x1="70" y1="40" x2="200" y2="75"/><line x1="70" y1="40" x2="200" y2="120"/>
+  <line x1="70" y1="100" x2="200" y2="30"/><line x1="70" y1="100" x2="200" y2="75"/><line x1="70" y1="100" x2="200" y2="120"/>
+  <line x1="360" y1="30" x2="490" y2="40"/><line x1="360" y1="75" x2="490" y2="40"/><line x1="360" y1="120" x2="490" y2="40"/>
+  <line x1="360" y1="30" x2="490" y2="100"/><line x1="360" y1="75" x2="490" y2="100"/><line x1="360" y1="120" x2="490" y2="100"/>
+ </g>
+ <g stroke="#b0302a" stroke-width="2.2"><line x1="200" y1="30" x2="360" y2="30"/><line x1="200" y1="75" x2="360" y2="75"/><line x1="200" y1="120" x2="360" y2="120"/></g>
+ <g fill="#1d4e89"><circle cx="70" cy="40" r="6"/><circle cx="70" cy="100" r="6"/><circle cx="200" cy="30" r="6"/><circle cx="200" cy="75" r="6"/><circle cx="200" cy="120" r="6"/>
+ <circle cx="360" cy="30" r="6"/><circle cx="360" cy="75" r="6"/><circle cx="360" cy="120" r="6"/><circle cx="490" cy="40" r="6"/><circle cx="490" cy="100" r="6"/></g>
+ <text x="40" y="75" font-style="italic">A (m)</text><text x="185" y="148" font-style="italic">B (n)</text><text x="345" y="148" font-style="italic">C (n)</text><text x="500" y="75" font-style="italic">D (k)</text>
+ <text x="118" y="18" font-size="13">K<tspan font-size="10" dy="3">m,n</tspan></text><text x="258" y="18" font-size="13" fill="#b0302a">matching b_i c_i</text><text x="408" y="18" font-size="13">K<tspan font-size="10" dy="3">n,k</tspan></text>
+</svg>
+<div class="small">شکل ۱: ساختار <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> با هسته‌ی تطابق (یال‌های قرمز).</div>
+</div>
+
+<p>تعداد رأس‌ها و یال‌ها و درجه‌ها:</p>
+<div class="eq"><i>N</i> = |V| = <i>m</i> + 2<i>n</i> + <i>k</i>,&nbsp;&nbsp;&nbsp; <i>E</i> = |E| = <i>mn</i> + <i>n</i> + <i>nk</i> = <i>n</i>(<i>m</i> + <i>k</i> + 1),&nbsp;&nbsp;&nbsp;
+deg <i>a<sub>i</sub></i> = <i>n</i>, deg <i>b<sub>i</sub></i> = <i>m</i>+1, deg <i>c<sub>i</sub></i> = <i>k</i>+1, deg <i>d<sub>j</sub></i> = <i>n</i>.</div>
+
+<div class="box def"><span class="ttl">تعریف ۲ (برچسب‌گذاری ۳-کوردیال).</span>
+تابع <span class="m"><i>f</i> : V → {0, 1, 2}</span> به هر یال <span class="m"><i>uv</i></span> برچسب <span class="m">|<i>f</i>(<i>u</i>) − <i>f</i>(<i>v</i>)|</span> را می‌دهد. فرض کنید <span class="m"><i>v<sub>f</sub></i>(<i>i</i>)</span> تعداد رأس‌های با برچسب <span class="m"><i>i</i></span> و <span class="m"><i>e<sub>f</sub></i>(<i>i</i>)</span> تعداد یال‌های با برچسب <span class="m"><i>i</i></span> باشد. <span class="m"><i>f</i></span> <b>۳-کوردیال</b> است اگر برای همه‌ی <span class="m"><i>i</i>, <i>j</i></span>:
+<span class="m">|<i>v<sub>f</sub></i>(<i>i</i>) − <i>v<sub>f</sub></i>(<i>j</i>)| ≤ 1</span> و <span class="m">|<i>e<sub>f</sub></i>(<i>i</i>) − <i>e<sub>f</sub></i>(<i>j</i>)| ≤ 1</span>.
+گراف ۳-کوردیال است اگر چنین <span class="m"><i>f</i></span> ای داشته باشد.</div>
+
+<p><b>سه‌تایی متعادل.</b> برای عدد صحیح <span class="m"><i>T</i></span>، سه‌تایی <span class="m">(<i>x</i><sub>0</sub>, <i>x</i><sub>1</sub>, <i>x</i><sub>2</sub>)</span> با مجموع <span class="m"><i>T</i></span> را متعادل می‌گوییم اگر اختلاف دوبه‌دوی مؤلفه‌ها حداکثر ۱ باشد؛ یعنی هر مؤلفه <span class="m">⌊<i>T</i>/3⌋</span> یا <span class="m">⌈<i>T</i>/3⌉</span> است. پس <span class="m"><i>f</i></span> ۳-کوردیال است اگر و تنها اگر <span class="m">(<i>v<sub>f</sub></i>(0), <i>v<sub>f</sub></i>(1), <i>v<sub>f</sub></i>(2))</span> سه‌تایی متعادلِ <span class="m"><i>N</i></span> و <span class="m">(<i>e<sub>f</sub></i>(0), <i>e<sub>f</sub></i>(1), <i>e<sub>f</sub></i>(2))</span> سه‌تایی متعادلِ <span class="m"><i>E</i></span> باشد. برای هر <span class="m"><i>T</i></span> حداکثر سه سه‌تایی متعادل وجود دارد.</p>
+
+<h2>۲. لم‌های پایه</h2>
+
+<p>قرار دهید <span class="m"><i>S</i> = <i>f</i><sup>−1</sup>(1)</span> (رأس‌های با برچسب ۱). علامت <span class="m">σ</span> را این‌طور تعریف کنید: <span class="m">σ(<i>v</i>) = +1</span> اگر <span class="m"><i>f</i>(<i>v</i>) = 0</span>، <span class="m">σ(<i>v</i>) = 0</span> اگر <span class="m"><i>f</i>(<i>v</i>) = 1</span>، و <span class="m">σ(<i>v</i>) = −1</span> اگر <span class="m"><i>f</i>(<i>v</i>) = 2</span>.</p>
+
+<div class="box lem"><span class="ttl">لم ۱ (لم برش).</span> <span class="m"><i>e<sub>f</sub></i>(1)</span> برابر است با تعداد یال‌هایی که دقیقاً یک سرشان در <span class="m"><i>S</i></span> است (اندازه‌ی برشِ <span class="m"><i>S</i></span>).</div>
+<div class="proof"><span class="m">|<i>x</i> − <i>y</i>| = 1</span> با <span class="m"><i>x</i>, <i>y</i> ∈ {0,1,2}</span> دقیقاً وقتی رخ می‌دهد که <span class="m">{<i>x</i>, <i>y</i>} = {0,1}</span> یا <span class="m">{1,2}</span>، یعنی دقیقاً یکی از دو برچسب ۱ باشد. <span class="qed">∎</span></div>
+
+<div class="box lem"><span class="ttl">لم ۲ (لم علامت).</span>
+<span class="m"><i>e<sub>f</sub></i>(0) − <i>e<sub>f</sub></i>(2) = Σ<sub><i>uv</i>∈E</sub> σ(<i>u</i>)σ(<i>v</i>) + <i>e</i>(<i>S</i>)</span>، که <span class="m"><i>e</i>(<i>S</i>)</span> تعداد یال‌های با هر دو سر در <span class="m"><i>S</i></span> است.</div>
+<div class="proof">یال‌ها را دسته‌بندی کنید. اگر هیچ سری در <span class="m"><i>S</i></span> نباشد: زوج‌های <span class="m">(0,0), (2,2)</span> برچسب ۰ و <span class="m">σσ = +1</span> دارند؛ زوج‌های <span class="m">(0,2), (2,0)</span> برچسب ۲ و <span class="m">σσ = −1</span>. اگر دقیقاً یک سر در <span class="m"><i>S</i></span> باشد، برچسب ۱ است و <span class="m">σσ = 0</span>؛ در هیچ طرفی شمرده نمی‌شود. اگر هر دو سر در <span class="m"><i>S</i></span> باشد، برچسب ۰ است و <span class="m">σσ = 0</span>؛ این یال‌ها را <span class="m"><i>e</i>(<i>S</i>)</span> می‌شمارد. <span class="qed">∎</span></div>
+
+<div class="box lem"><span class="ttl">لم ۳ (لم زوجیت).</span> <span class="m"><i>e<sub>f</sub></i>(1) ≡ Σ<sub><i>v</i>∈<i>S</i></sub> deg(<i>v</i>) (mod 2)</span>.</div>
+<div class="proof"><span class="m">Σ<sub><i>v</i>∈<i>S</i></sub> deg(<i>v</i>) = 2<i>e</i>(<i>S</i>) + |∂<i>S</i>|</span> و طبق لم ۱ داریم <span class="m">|∂<i>S</i>| = <i>e<sub>f</sub></i>(1)</span>. <span class="qed">∎</span></div>
+
+<p><b>پارامترهای لایه‌ها.</b> برای لایه‌ی <span class="m">A</span> تعریف کنید <span class="m"><i>p</i> = |<i>S</i> ∩ A|</span> و <span class="m"><i>a</i> = Σ<sub><i>v</i>∈A</sub> σ(<i>v</i>)</span> (یعنی تعداد صفرها منهای تعداد دوها). به همین ترتیب <span class="m">(<i>q</i>, <i>b</i>)</span> برای <span class="m">B</span>، <span class="m">(<i>r</i>, <i>c</i>)</span> برای <span class="m">C</span> و <span class="m">(<i>s</i>, <i>d</i>)</span> برای <span class="m">D</span>. چون <span class="m"><i>m</i> − <i>p</i></span> رأسِ غیرِ ۱ در <span class="m">A</span> هر کدام ±۱ سهم دارند:</p>
+<div class="eq">0 ≤ <i>p</i> ≤ <i>m</i>,&nbsp;&nbsp; |<i>a</i>| ≤ <i>m</i> − <i>p</i>,&nbsp;&nbsp; <i>a</i> ≡ <i>m</i> − <i>p</i> (mod 2)&nbsp;&nbsp;&nbsp;&nbsp;(و مشابهاً برای <i>B</i>, <i>C</i>, <i>D</i> با <i>n</i>, <i>n</i>, <i>k</i>)</div>
+<p>و برعکس، هر <span class="m">(<i>p</i>, <i>a</i>)</span> با این شرایط با قرار دادن <span class="m">(<i>m</i>−<i>p</i>+<i>a</i>)/2</span> صفر، <span class="m"><i>p</i></span> یک و <span class="m">(<i>m</i>−<i>p</i>−<i>a</i>)/2</span> دو در <span class="m">A</span> ساخته می‌شود. به این شرایط <b>(R1)</b> می‌گوییم.</p>
+
+<div class="box lem"><span class="ttl">لم ۴ (لایه‌های کامل).</span> در زیرگراف کامل <span class="m">A–B</span>: تعداد یال‌های برش <span class="m"><i>p</i>(<i>n</i>−<i>q</i>) + <i>q</i>(<i>m</i>−<i>p</i>)</span>، تعداد یال‌های درونِ <span class="m"><i>S</i></span> برابر <span class="m"><i>pq</i></span>، و <span class="m">Σσσ' = <i>ab</i></span> است. در <span class="m">C–D</span> به همین ترتیب <span class="m"><i>r</i>(<i>k</i>−<i>s</i>) + <i>s</i>(<i>n</i>−<i>r</i>)</span>، <span class="m"><i>rs</i></span> و <span class="m"><i>cd</i></span>.</div>
+<div class="proof">در گراف کامل هر رأس <span class="m">A</span> به همه‌ی رأس‌های <span class="m">B</span> وصل است؛ پس شمارش‌ها حاصل‌ضرب‌اند و <span class="m">Σ<sub><i>u</i>∈A, <i>w</i>∈B</sub> σ(<i>u</i>)σ(<i>w</i>) = (Σσ(<i>u</i>))(Σσ(<i>w</i>)) = <i>ab</i></span>. <span class="qed">∎</span></div>
+
+<div class="box lem"><span class="ttl">لم ۵ (لم هسته‌ی تطابق).</span>
+فرض کنید <span class="m">μ</span> تعداد <span class="m"><i>i</i></span> هایی باشد که <span class="m"><i>f</i>(<i>b<sub>i</sub></i>) = <i>f</i>(<i>c<sub>i</sub></i>) = 1</span>، و <span class="m">I</span> مجموعه‌ی زوج‌های <span class="m"><i>b<sub>i</sub>c<sub>i</sub></i></span> که هیچ سرشان ۱ نیست، با <span class="m"><i>L</i> = |I|</span>. قرار دهید
+<span class="m">β = Σ<sub><i>i</i>∈I</sub> σ(<i>b<sub>i</sub></i>)</span>،
+<span class="m">γ = Σ<sub><i>i</i>∈I</sub> σ(<i>c<sub>i</sub></i>)</span>،
+<span class="m"><i>X</i> = Σ<sub><i>i</i>∈I</sub> σ(<i>b<sub>i</sub></i>)σ(<i>c<sub>i</sub></i>)</span>. آن‌گاه:
+<div class="eq l">(R2a)&nbsp; max(0, <i>q</i>+<i>r</i>−<i>n</i>) ≤ μ ≤ min(<i>q</i>, <i>r</i>),&nbsp;&nbsp; <i>L</i> = <i>n</i> − <i>q</i> − <i>r</i> + μ<br>
+(R2b)&nbsp; |β| ≤ <i>L</i>, |γ| ≤ <i>L</i>, β ≡ γ ≡ <i>L</i> (mod 2), |β − <i>b</i>| ≤ <i>r</i> − μ, |γ − <i>c</i>| ≤ <i>q</i> − μ<br>
+(R2c)&nbsp; |β+γ| − <i>L</i> ≤ <i>X</i> ≤ <i>L</i> − |β−γ|,&nbsp;&nbsp; <i>X</i> ≡ |β+γ| − <i>L</i> (mod 4)</div>
+و سهم هسته: برش <span class="m">(<i>q</i>−μ) + (<i>r</i>−μ)</span>، یال درونِ <span class="m"><i>S</i></span> برابر <span class="m">μ</span>، و <span class="m">Σσσ' = <i>X</i></span>.
+برعکس، برای هر اعداد صحیح که در (R1) برای <span class="m">B, C</span> و در (R2a)–(R2c) صدق کنند، برچسب‌گذاریِ <span class="m">B ∪ C</span> با همین پارامترها وجود دارد.</div>
+<div class="proof">
+(R2a): تعداد زوج‌های (۱،۱) از <span class="m"><i>q</i></span> و <span class="m"><i>r</i></span> بیشتر نیست، و تعداد زوج‌هایی که هیچ سرشان ۱ نیست، یعنی <span class="m"><i>n</i> − (<i>q</i> + <i>r</i> − μ)</span>، نامنفی است.
+(R2b): از <span class="m"><i>n</i> − <i>q</i></span> رأسِ غیرِ ۱ در <span class="m">B</span>، دقیقاً <span class="m"><i>r</i> − μ</span> تا به رأس‌های ۱ در <span class="m">C</span> وصل‌اند و بقیه (<span class="m"><i>L</i></span> تا) در <span class="m">I</span> هستند. پس <span class="m"><i>b</i> − β</span> مجموع <span class="m"><i>r</i> − μ</span> جمله‌ی ±۱ است و β مجموع <span class="m"><i>L</i></span> جمله‌ی ±۱. برای γ هم همین‌طور.
+(R2c): در <span class="m">I</span> فرض کنید θ تعداد زوج‌های (۰،۰)، <span class="m">β<sub>0</sub> = (<i>L</i>+β)/2</span> تعداد صفرهای طرف <span class="m">B</span> و <span class="m">γ<sub>0</sub> = (<i>L</i>+γ)/2</span> باشد. آن‌گاه تعداد زوج‌های (۰،۲)، (۲،۰) و (۲،۲) به ترتیب <span class="m">β<sub>0</sub>−θ</span>، <span class="m">γ<sub>0</sub>−θ</span> و <span class="m"><i>L</i>−β<sub>0</sub>−γ<sub>0</sub>+θ</span> است، پس <span class="m"><i>X</i> = 4θ − <i>L</i> − β − γ</span>. θ دقیقاً همه‌ی اعداد صحیحِ <span class="m">max(0, β<sub>0</sub>+γ<sub>0</sub>−<i>L</i>) ≤ θ ≤ min(β<sub>0</sub>, γ<sub>0</sub>)</span> را می‌گیرد؛ با جای‌گذاری دو سر بازه، (R2c) به‌دست می‌آید.
+عکس: <span class="m"><i>i</i> = (<i>b</i> + (<i>r</i>−μ) − β)/2</span> صفر و <span class="m">(<i>r</i>−μ) − <i>i</i></span> دو از <span class="m">B</span> را به <span class="m"><i>r</i>−μ</span> رأسِ ۱ در <span class="m">C</span> وصل کنید. شرط <span class="m">|β−<i>b</i>| ≤ <i>r</i>−μ</span> یعنی <span class="m">0 ≤ <i>i</i> ≤ <i>r</i>−μ</span>، و <span class="m">|β| ≤ <i>L</i></span> یعنی <span class="m"><i>i</i></span> از تعداد صفرها و <span class="m">(<i>r</i>−μ)−<i>i</i></span> از تعداد دوهای <span class="m">B</span> بیشتر نیست. همین کار را برای <span class="m">C</span> انجام دهید، μ زوجِ (۱،۱) بسازید، و <span class="m">I</span> را با <span class="m">θ = (<i>X</i> + <i>L</i> + β + γ)/4</span> زوجِ (۰،۰) جفت کنید؛ طبق (R2c)، θ صحیح و در بازه است. <span class="qed">∎</span></div>
+
+<h2>۳. قضیه‌ی مشخصه</h2>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۱ (قضیه‌ی مشخصه).</span>
+<span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> ۳-کوردیال است <b>اگر و تنها اگر</b> اعداد صحیحِ <span class="m"><i>p</i>, <i>q</i>, <i>r</i>, <i>s</i>, <i>a</i>, <i>b</i>, <i>c</i>, <i>d</i>, μ, β, γ, <i>X</i></span>، یک سه‌تایی متعادلِ <span class="m">(<i>v</i><sub>0</sub>, <i>v</i><sub>1</sub>, <i>v</i><sub>2</sub>)</span> از <span class="m"><i>N</i></span> و یک سه‌تایی متعادلِ <span class="m">(<i>e</i><sub>0</sub>, <i>e</i><sub>1</sub>, <i>e</i><sub>2</sub>)</span> از <span class="m"><i>E</i></span> وجود داشته باشند که در (R1)، (R2a)–(R2c) و روابط زیر صدق کنند:
+<div class="eq l">(R3)&nbsp; <i>p</i> + <i>q</i> + <i>r</i> + <i>s</i> = <i>v</i><sub>1</sub>,&nbsp;&nbsp;&nbsp; <i>a</i> + <i>b</i> + <i>c</i> + <i>d</i> = <i>v</i><sub>0</sub> − <i>v</i><sub>2</sub><br>
+(R4)&nbsp; <i>n</i>(<i>p</i> + <i>s</i>) + (<i>m</i>+1)<i>q</i> + (<i>k</i>+1)<i>r</i> − 2(<i>pq</i> + <i>rs</i> + μ) = <i>e</i><sub>1</sub><br>
+(R5)&nbsp; <i>ab</i> + <i>cd</i> + <i>X</i> + <i>pq</i> + <i>rs</i> + μ = <i>e</i><sub>0</sub> − <i>e</i><sub>2</sub></div>
+در این صورت برچسب‌گذاری را می‌توان صریحاً از این اعداد ساخت.</div>
+<div class="proof">
+(⇐) لایه‌ها را طبق (R1) و هسته را طبق لم ۵ بسازید. آن‌گاه <span class="m"><i>v<sub>f</sub></i>(1) = |<i>S</i>| = <i>p</i>+<i>q</i>+<i>r</i>+<i>s</i> = <i>v</i><sub>1</sub></span> و <span class="m"><i>v<sub>f</sub></i>(0) − <i>v<sub>f</sub></i>(2) = Σσ = <i>v</i><sub>0</sub> − <i>v</i><sub>2</sub></span>؛ چون <span class="m"><i>v<sub>f</sub></i>(0) + <i>v<sub>f</sub></i>(2) = <i>N</i> − <i>v</i><sub>1</sub> = <i>v</i><sub>0</sub> + <i>v</i><sub>2</sub></span>، سه‌تاییِ رأس‌ها دقیقاً <span class="m">(<i>v</i><sub>0</sub>, <i>v</i><sub>1</sub>, <i>v</i><sub>2</sub>)</span> است. طبق لم ۱ و لم‌های ۴ و ۵،
+<span class="m"><i>e<sub>f</sub></i>(1) = [<i>p</i>(<i>n</i>−<i>q</i>) + <i>q</i>(<i>m</i>−<i>p</i>)] + [(<i>q</i>−μ) + (<i>r</i>−μ)] + [<i>r</i>(<i>k</i>−<i>s</i>) + <i>s</i>(<i>n</i>−<i>r</i>)]</span>
+که بعد از ساده‌سازی همان سمت چپ (R4) است. طبق لم ۲، <span class="m"><i>e<sub>f</sub></i>(0) − <i>e<sub>f</sub></i>(2) = (<i>ab</i> + <i>X</i> + <i>cd</i>) + (<i>pq</i> + μ + <i>rs</i>)</span> که همان (R5) است. پس سه‌تاییِ یال‌ها هم <span class="m">(<i>e</i><sub>0</sub>, <i>e</i><sub>1</sub>, <i>e</i><sub>2</sub>)</span> و متعادل است.
+(⇒) اگر <span class="m"><i>f</i></span> ۳-کوردیال باشد، پارامترها را از روی <span class="m"><i>f</i></span> بخوانید؛ همان محاسبه نشان می‌دهد که با سه‌تایی‌های متعادلِ خودِ <span class="m"><i>f</i></span> در همه‌ی روابط صدق می‌کنند. <span class="qed">∎</span></div>
+
+<div class="box lem"><span class="ttl">نتیجه‌ی ۱ (الگوریتم تصمیم).</span>
+برای هر <span class="m">(<i>q</i>, <i>r</i>, μ, <i>b</i>, <i>c</i>, <i>X</i>)</span> و هر یک از حداکثر ۹ جفت هدف، (R3) و (R4) عدد <span class="m"><i>p</i></span> را (اگر <span class="m"><i>q</i> ≠ <i>r</i></span>) به‌صورت خطی تعیین می‌کنند: <span class="m"><i>p</i>(<i>q</i>−<i>r</i>) = <i>H</i> − <i>rW</i></span> که <span class="m"><i>W</i> = <i>v</i><sub>1</sub>−<i>q</i>−<i>r</i></span> و <span class="m">2<i>H</i> = <i>nW</i> + (<i>m</i>+1)<i>q</i> + (<i>k</i>+1)<i>r</i> − 2μ − <i>e</i><sub>1</sub></span>. سپس (R3) و (R5) عدد <span class="m"><i>a</i></span> را (اگر <span class="m"><i>b</i> ≠ <i>c</i></span>) تعیین می‌کنند: <span class="m"><i>a</i>(<i>b</i>−<i>c</i>) = (<i>e</i><sub>0</sub>−<i>e</i><sub>2</sub>) − <i>e</i>(<i>S</i>) − <i>X</i> − <i>c</i>(<i>v</i><sub>0</sub>−<i>v</i><sub>2</sub>−<i>b</i>−<i>c</i>)</span>. در حالت‌های <span class="m"><i>q</i> = <i>r</i></span> یا <span class="m"><i>b</i> = <i>c</i></span> فقط وجودِ عددی در یک بازه با زوجیتِ معین لازم است. پس آزمون با <span class="m">O(<i>n</i><sup>6</sup>)</span> عمل حسابی انجام می‌شود و <b>به بزرگی <span class="m"><i>m</i></span> و <span class="m"><i>k</i></span> بستگی ندارد</b>.
+پیاده‌سازی: <code>solver.h</code>. هر برچسبی که تولید شود مستقیماً روی خودِ گراف (با شمردن همه‌ی یال‌ها) راستی‌آزمایی می‌شود.</div>
+
+<p><b>راستی‌آزمایی مستقل.</b> حل‌کننده با یک جست‌وجوی جامعِ مستقل (شمارش همه‌ی جدول‌های ۳×۳ زوج‌ها و همه‌ی بردارهای شمارش) برای <span class="m"><i>n</i> ≤ 7</span> و <span class="m"><i>m</i>, <i>k</i> ≤ 12</span> مقایسه شد (۱۰۰۸ حالت، صفر اختلاف). همچنین با نتایجِ قبلیِ پروژه (فایل <code>t1_no_cases.txt</code>، <span class="m"><i>n</i>, <i>m</i>, <i>k</i> ≤ 16</span>) دقیقاً یکسان است.</p>
+
+<h2>۴. قضیه‌های ساختاری</h2>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۲ (تقارن).</span> <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>) ≅ Ala(<i>k</i>, <i>n</i>, <i>m</i>)</span> (با جابه‌جایی <span class="m">A ↔ D</span> و <span class="m">B ↔ C</span>). پس وضعیت نسبت به <span class="m"><i>m</i> ↔ <i>k</i></span> متقارن است.</div>
+
+<div class="box lem"><span class="ttl">لم ۶ (هدف‌های زوجیت).</span>
+«برای هر جفت سه‌تاییِ متعادلِ <span class="m">(<i>v</i>, <i>e</i>)</span> داریم <span class="m"><i>e</i><sub>1</sub> ≢ <i>v</i><sub>1</sub> (mod 2)</span>» اگر و تنها اگر <span class="m"><i>N</i> ≡ <i>E</i> ≡ 0 (mod 3)</span> و <span class="m"><i>N</i> ≢ <i>E</i> (mod 2)</span>.</div>
+<div class="proof">اگر <span class="m"><i>N</i> ≢ 0 (mod 3)</span>، هر دو مقدارِ <span class="m">⌊<i>N</i>/3⌋</span> و <span class="m">⌈<i>N</i>/3⌉</span> به‌عنوان <span class="m"><i>v</i><sub>1</sub></span> در یک سه‌تایی متعادل ظاهر می‌شوند (دو زوجیتِ متفاوت)، پس می‌توان <span class="m"><i>v</i><sub>1</sub> ≡ <i>e</i><sub>1</sub></span> را انتخاب کرد. برای <span class="m"><i>E</i></span> هم همین‌طور. اگر هر دو بر ۳ بخش‌پذیر باشند، <span class="m"><i>v</i><sub>1</sub> = <i>N</i>/3 ≡ <i>N</i></span> و <span class="m"><i>e</i><sub>1</sub> = <i>E</i>/3 ≡ <i>E</i> (mod 2)</span>. <span class="qed">∎</span> (این لم برای <span class="m"><i>n</i>, <i>m</i>, <i>k</i> ≤ 60</span> با برنامه هم بررسی شد.)</div>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۳ (قضیه‌ی زوجیت).</span>
+اگر <span class="m"><i>n</i></span> فرد و <span class="m"><i>m</i>, <i>k</i></span> زوج باشند و
+<span class="m">(<i>n</i> ≡ 3 (mod 6) و <i>m</i>+<i>k</i> ≡ 0 (mod 6))</span> یا <span class="m">(<i>n</i> ≡ 5 (mod 6) و <i>m</i>+<i>k</i> ≡ 2 (mod 6))</span>،
+آن‌گاه <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> ۳-کوردیال <b>نیست</b>.</div>
+<div class="proof">همه‌ی درجه‌ها (<span class="m"><i>n</i>, <i>m</i>+1, <i>k</i>+1, <i>n</i></span>) فردند، پس طبق لم ۳ برای هر <span class="m"><i>f</i></span> داریم <span class="m"><i>e<sub>f</sub></i>(1) ≡ |<i>S</i>| = <i>v<sub>f</sub></i>(1) (mod 2)</span>. اینجا <span class="m"><i>N</i></span> زوج و <span class="m"><i>E</i> = <i>n</i>(<i>m</i>+<i>k</i>+1)</span> فرد است. اگر <span class="m">3 | <i>n</i></span>، آن‌گاه <span class="m"><i>E</i> ≡ 0</span> و <span class="m"><i>N</i> ≡ <i>m</i>+<i>k</i> (mod 3)</span>. اگر <span class="m"><i>n</i> ≡ 5 (mod 6)</span>، آن‌گاه <span class="m"><i>E</i> ≡ 0 ⇔ <i>m</i>+<i>k</i> ≡ 2 (mod 3)</span> و در این صورت <span class="m"><i>N</i> ≡ <i>m</i>+<i>k</i>+1 ≡ 0</span>. (برای <span class="m"><i>n</i> ≡ 1 (mod 6)</span> هیچ‌وقت <span class="m"><i>N</i> ≡ <i>E</i> ≡ 0</span> نمی‌شود.) با شرط زوج‌بودن <span class="m"><i>m</i>+<i>k</i></span>، شرط‌های قضیه دقیقاً همان شرطِ لم ۶ هستند. <span class="qed">∎</span></div>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۴ (C برچسب ۱ ندارد).</span>
+اگر <span class="m"><i>k</i> ≥ <i>K<sub>r</sub></i>(<i>m</i>, <i>n</i>) := 6<i>mn</i> + 2<i>m</i> + 6<i>n</i><sup>2</sup> + 10<i>n</i> + 6</span>، در هر جوابِ قضیه‌ی ۱ (و در نتیجه در هر برچسب‌گذاری ۳-کوردیال) داریم <span class="m"><i>r</i> = 0</span>. به‌طور متقارن، اگر <span class="m"><i>m</i> ≥ <i>K<sub>r</sub></i>(<i>k</i>, <i>n</i>)</span> آن‌گاه <span class="m"><i>q</i> = 0</span>.</div>
+<div class="proof">فرض کنید <span class="m"><i>r</i> ≥ 1</span>. طبق (R3)، <span class="m"><i>d</i> = δ − <i>a</i> − <i>b</i> − <i>c</i></span> با <span class="m">δ = <i>v</i><sub>0</sub> − <i>v</i><sub>2</sub> ∈ {−1, 0, 1}</span>، پس
+<span class="m"><i>ab</i> + <i>cd</i> = <i>a</i>(<i>b</i>−<i>c</i>) − <i>c</i>(<i>b</i>+<i>c</i>) + <i>c</i>δ ≥ −2<i>mn</i> − 2<i>n</i><sup>2</sup> − <i>n</i></span>. همچنین <span class="m"><i>X</i> ≥ −<i>L</i> ≥ −<i>n</i></span> و <span class="m"><i>e</i><sub>0</sub>−<i>e</i><sub>2</sub> ≤ 1</span>. از (R5):
+<span class="m"><i>pq</i> + <i>rs</i> + μ ≤ 2<i>mn</i> + 2<i>n</i><sup>2</sup> + 2<i>n</i> + 1</span>. از طرف دیگر <span class="m"><i>rs</i> ≥ <i>s</i> = <i>v</i><sub>1</sub> − <i>p</i> − <i>q</i> − <i>r</i> ≥ (<i>N</i>−2)/3 − <i>m</i> − 2<i>n</i> = (<i>k</i> − 2<i>m</i> − 4<i>n</i> − 2)/3</span>. پس <span class="m"><i>k</i> ≤ 6<i>mn</i> + 2<i>m</i> + 6<i>n</i><sup>2</sup> + 10<i>n</i> + 5</span>، که تناقض است. <span class="qed">∎</span></div>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۵ (تناوب).</span>
+فرض کنید <span class="m"><i>K</i>*(<i>m</i>, <i>n</i>) = max(<i>K<sub>r</sub></i>(<i>m</i>, <i>n</i>), 2<i>m</i> + 4<i>n</i> + 3)</span>. برای هر <span class="m"><i>k</i> ≥ <i>K</i>*</span>:
+<span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> ۳-کوردیال است ⇔ <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>+3)</span> ۳-کوردیال است.
+یعنی برای <span class="m"><i>m</i>, <i>n</i></span> ثابت، از <span class="m"><i>K</i>*</span> به بعد وضعیت فقط به <span class="m"><i>k</i> mod 3</span> بستگی دارد، و کلِ سطر با محاسبه‌ی متناهیِ <span class="m"><i>k</i> < <i>K</i>* + 3</span> به‌طور کامل معلوم می‌شود.</div>
+<div class="proof">طبق قضیه‌ی ۴، در <span class="m"><i>k</i></span> و <span class="m"><i>k</i>+3</span> داریم <span class="m"><i>r</i> = 0</span> (پس <span class="m">μ = 0</span>). نگاشت <span class="m"><i>s</i> ↦ <i>s</i>+1</span> با <span class="m"><i>v</i><sub>1</sub> ↦ <i>v</i><sub>1</sub>+1</span> و <span class="m"><i>e</i><sub>1</sub> ↦ <i>e</i><sub>1</sub>+<i>n</i></span> (سه‌تایی‌های متعادلِ <span class="m"><i>N</i>+3</span> و <span class="m"><i>E</i>+3<i>n</i></span> دقیقاً انتقال‌یافته‌ی سه‌تایی‌های <span class="m"><i>N</i></span> و <span class="m"><i>E</i></span> هستند) و بقیه‌ی پارامترها بدون تغییر، جوابِ <span class="m"><i>k</i></span> را به جوابِ <span class="m"><i>k</i>+3</span> می‌برد: (R4) با <span class="m"><i>r</i>=0</span> دقیقاً <span class="m"><i>n</i></span> واحد زیاد می‌شود، (R5) عوض نمی‌شود، <span class="m"><i>k</i>−<i>s</i></span> دو واحد زیاد می‌شود (زوجیت و کران <span class="m"><i>d</i></span> حفظ می‌شود). برای عکس، نگاشت <span class="m"><i>s</i> ↦ <i>s</i>−1</span> را به کار ببرید. کافی است <span class="m"><i>s</i> ≥ 1</span> و <span class="m">|<i>d</i>| ≤ <i>k</i> − (<i>s</i>−1)</span> باشد. چون <span class="m">|<i>d</i>| ≤ 1 + <i>m</i> + 2<i>n</i></span> و <span class="m"><i>s</i> ≤ <i>v</i><sub>1</sub> ≤ (<i>m</i>+2<i>n</i>+<i>k</i>+5)/3</span>، هر دو شرط از <span class="m"><i>k</i> ≥ 2<i>m</i> + 4<i>n</i> + 3</span> نتیجه می‌شوند. <span class="qed">∎</span></div>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۶ (زوجیتِ دوردست).</span>
+اگر <span class="m"><i>n</i></span> فرد، <span class="m"><i>m</i></span> زوج، <span class="m"><i>k</i></span> فرد، <span class="m"><i>k</i> ≥ <i>K<sub>r</sub></i>(<i>m</i>, <i>n</i>)</span> و
+<span class="m">(<i>n</i> ≡ 3 (mod 6) و <i>m</i>+<i>k</i> ≡ 3 (mod 6))</span> یا <span class="m">(<i>n</i> ≡ 5 (mod 6) و <i>m</i>+<i>k</i> ≡ 5 (mod 6))</span>،
+آن‌گاه <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> ۳-کوردیال <b>نیست</b>. (حالت متقارن: <span class="m"><i>m</i></span> فرد، <span class="m"><i>k</i></span> زوج، <span class="m"><i>m</i> ≥ <i>K<sub>r</sub></i>(<i>k</i>, <i>n</i>)</span>.)</div>
+<div class="proof">طبق قضیه‌ی ۴، <span class="m"><i>r</i> = μ = 0</span>. از (R4) و (R3):
+<span class="m"><i>e</i><sub>1</sub> = <i>n</i>(<i>p</i>+<i>s</i>) + (<i>m</i>+1)<i>q</i> − 2<i>pq</i> ≡ <i>p</i> + <i>s</i> + <i>q</i> = <i>v</i><sub>1</sub> (mod 2)</span>
+(چون <span class="m"><i>n</i></span> و <span class="m"><i>m</i>+1</span> فردند). اینجا <span class="m"><i>N</i></span> فرد و <span class="m"><i>E</i></span> زوج است، و مثل اثبات قضیه‌ی ۳، شرط‌ها معادل <span class="m"><i>N</i> ≡ <i>E</i> ≡ 0 (mod 3)</span> هستند. طبق لم ۶ هیچ هدفی با <span class="m"><i>e</i><sub>1</sub> ≡ <i>v</i><sub>1</sub></span> وجود ندارد. <span class="qed">∎</span></div>
+
+<p>در نتیجه‌های بخش ۶ خواهیم دید که برای <span class="m"><i>n</i> ∈ {3, 5, 7, …}</span> این «نوارهای دوردست» در واقع از خطی مثل <span class="m"><i>k</i> = 2<i>m</i> + <i>c</i></span> شروع می‌شوند (نه از <span class="m"><i>K<sub>r</sub></i></span>). این را با روش بخش ۵ به‌طور دقیق اثبات کرده‌ایم.</p>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۷ (لم‌های بالابری).</span>
+فرض کنید <span class="m"><i>f</i></span> یک برچسب‌گذاری ۳-کوردیالِ <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> با پارامترهای <span class="m">(<i>q</i>, <i>r</i>, <i>b</i>, <i>c</i>)</span> برای <span class="m">B</span> و <span class="m">C</span> باشد.
+<ol>
+<li><b>(L1)</b> اگر <span class="m"><i>r</i> = 0</span> (هیچ رأسِ <span class="m">C</span> برچسب ۱ ندارد): با افزودن سه رأس به <span class="m">D</span> با برچسب‌های <span class="m">0, 1, 2</span>، برچسب‌گذاری ۳-کوردیالِ <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>+3)</span> به‌دست می‌آید.</li>
+<li><b>(L1')</b> اگر <span class="m"><i>q</i> = 0</span>: با افزودن سه رأس به <span class="m">A</span> با برچسب‌های <span class="m">0, 1, 2</span>، برچسب‌گذاری ۳-کوردیالِ <span class="m">Ala(<i>m</i>+3, <i>n</i>, <i>k</i>)</span> به‌دست می‌آید.</li>
+<li><b>(L3)</b> اگر <span class="m"><i>q</i> = 0</span>، <span class="m"><i>r</i> ≥ 1</span>، <span class="m"><i>D</i> = <i>b</i> − <i>c</i> ≠ 0</span> و عدد <span class="m"><i>t</i> ≥ 1</span> چنان باشد که <span class="m">Δ := −3<i>tr</i>/<i>D</i></span> صحیح، <span class="m">|Δ| ≤ 3<i>t</i></span> و <span class="m">Δ ≡ <i>t</i> (mod 2)</span>: به <span class="m">A</span>، <span class="m">3<i>t</i></span> رأس با برچسب‌های ۰ و ۲ اضافه کنید به طوری که (تعداد ۰ − تعداد ۲) = Δ؛ به <span class="m">D</span>، <span class="m">3<i>t</i></span> رأس با برچسب ۱ و <span class="m">3<i>t</i></span> رأس با برچسب‌های ۰ و ۲ با (تعداد ۰ − تعداد ۲) = −Δ اضافه کنید. نتیجه برچسب‌گذاری ۳-کوردیالِ <span class="m">Ala(<i>m</i>+3<i>t</i>, <i>n</i>, <i>k</i>+6<i>t</i>)</span> است که باز هم <span class="m"><i>q</i> = 0</span> و همان <span class="m"><i>r</i>, <i>b</i>, <i>c</i></span> را دارد.</li>
+<li><b>(L3')</b> حالت متقارنِ (L3) با <span class="m"><i>r</i> = 0</span>: از <span class="m">(<i>m</i>, <i>k</i>)</span> به <span class="m">(<i>m</i>+6<i>t</i>, <i>k</i>+3<i>t</i>)</span>.</li>
+</ol></div>
+<div class="proof">
+(L1): رأس جدیدِ <span class="m">D</span> با برچسب ۰ به همه‌ی <span class="m">C</span> وصل است و یال‌هایی با شمارش <span class="m">(<i>z</i><sub>0</sub>, <i>r</i>, <i>z</i><sub>2</sub>)</span> برای برچسب‌های <span class="m">(0,1,2)</span> می‌سازد (<span class="m"><i>z<sub>i</sub></i></span> = تعداد رأس‌های <span class="m">C</span> با برچسب <span class="m"><i>i</i></span>). رأس ۱ شمارش <span class="m">(<i>r</i>, <i>z</i><sub>0</sub>+<i>z</i><sub>2</sub>, 0)</span> و رأس ۲ شمارش <span class="m">(<i>z</i><sub>2</sub>, <i>r</i>, <i>z</i><sub>0</sub>)</span> می‌سازد. جمع: <span class="m">(<i>n</i>, <i>n</i>+<i>r</i>, <i>n</i>−<i>r</i>) = (<i>n</i>, <i>n</i>, <i>n</i>)</span>. رأس‌ها هم <span class="m">(1,1,1)</span> زیاد می‌شوند. اضافه کردن یک بردار ثابتِ <span class="m">(<i>x</i>, <i>x</i>, <i>x</i>)</span> تعادل را حفظ می‌کند. (L1') مشابه است.
+(L3): چون <span class="m"><i>q</i> = 0</span>، <span class="m">B</span> فقط برچسب‌های ۰ و ۲ دارد (<span class="m"><i>b</i> = <i>y</i><sub>0</sub> − <i>y</i><sub>2</sub></span>). یال‌های جدیدِ <span class="m">A–B</span> برچسب ۱ ندارند و در آن‌ها (تعداد ۰ − تعداد ۲) = <span class="m">Δ<i>b</i></span>. در <span class="m">D</span>، هر رأسِ ۱ شمارش <span class="m">(<i>r</i>, <i>n</i>−<i>r</i>, 0)</span> می‌سازد و هر رأسِ ۰ یا ۲ دقیقاً <span class="m"><i>r</i></span> یالِ ۱. پس کلِ یال‌های ۱ی جدید <span class="m">3<i>t</i>(<i>n</i>−<i>r</i>) + 3<i>tr</i> = 3<i>tn</i></span> است، و (تعداد ۰ − تعداد ۲) در یال‌های جدید برابر <span class="m">Δ<i>b</i> + 3<i>tr</i> − Δ<i>c</i> = Δ<i>D</i> + 3<i>tr</i> = 0</span> است. تعداد کل یال‌های جدید <span class="m">9<i>tn</i></span> است، پس هر برچسب دقیقاً <span class="m">3<i>tn</i></span> یال جدید دارد. تعداد رأس‌های جدید هر برچسب هم <span class="m">3<i>t</i></span> است: صفرها <span class="m">(3<i>t</i>+Δ)/2 + (3<i>t</i>−Δ)/2</span>، دوها به همین ترتیب، و یک‌ها <span class="m">3<i>t</i></span>. شرط‌های <span class="m">|Δ| ≤ 3<i>t</i></span> و <span class="m">Δ ≡ 3<i>t</i> (mod 2)</span> صحیح و نامنفی بودن تعدادها را تضمین می‌کنند. <span class="qed">∎</span>
+(این چهار لم علاوه بر اثبات، روی ۴۵۴۸ برچسب‌گذاری صریح هم با برنامه آزموده شدند؛ صفر خطا.)</div>
+
+<h2>۵. روش اثبات برای هر n ثابت (اثبات کامپیوتری)</h2>
+
+<p>برای یک <span class="m"><i>n</i></span> ثابت، برنامه‌ی <code>classify2.cpp</code> دسته‌بندیِ کامل را برای <b>همه‌ی</b> <span class="m"><i>m</i>, <i>k</i> ≥ 1</span> تولید می‌کند. هر مرحله فقط از قضیه‌های بالا و محاسبه‌ی دقیقِ صحیح (بدون اعشار) استفاده می‌کند:</p>
+<ol>
+<li><b>کلاس‌ها و خط‌ها.</b> «کلاسِ <span class="m"><i>q</i></span>» یعنی <span class="m">(<i>m</i> mod 3, <i>k</i> mod 6)</span>. حرکت‌های (L1') و (L3) کلاسِ <span class="m"><i>q</i></span> را حفظ می‌کنند. درون هر کلاس، نقاط روی خط‌های <span class="m"><i>k</i> − 2<i>m</i> = <i>c</i></span> قرار دارند: (L3) روی خط حرکت می‌کند و (L1') از خطِ <span class="m"><i>c</i></span> به خطِ <span class="m"><i>c</i>−6</span> می‌رود.</li>
+<li><b>پوشش (برای «هست»).</b> در یک شبکه‌ی متناهی، برای هر نقطه برچسب‌گذاری‌های با <span class="m"><i>q</i> = 0</span> (و <span class="m"><i>t</i></span>های مجاز برای (L3)) محاسبه می‌شوند. سپس خط‌ها از بالا به پایین پردازش می‌شوند و مجموعه‌ی نقاطی که با بالابری به‌دست می‌آیند محاسبه می‌شود. بیرون از شبکه این مجموعه از یک بازگشتی با گامِ برگشتِ محدود پیروی می‌کند، پس با بررسی تساوی روی یک پنجره‌ی متناوب (بعد از شبکه) تناوبش اثبات می‌شود. اولین خطِ <span class="m"><i>c</i><sub>top</sub></span> که از یک <span class="m"><i>M</i></span> به بعد کاملاً پوشیده شود پیدا می‌شود؛ طبق (L1')، همه‌ی خط‌های پایین‌تر هم پوشیده‌اند. نتیجه: همه‌ی نقاطِ کلاس با <span class="m"><i>k</i> ≤ 2<i>m</i> + <i>c</i><sub>top</sub></span> و <span class="m"><i>k</i> ≥ 2<i>M</i> + <i>c</i><sub>top</sub></span> ۳-کوردیال‌اند. با تقارن (قضیه‌ی ۲)، ناحیه‌ی «سمت <span class="m"><i>r</i></span>»، یعنی <span class="m"><i>m</i> ≤ 2<i>k</i> + <i>c</i>'<sub>top</sub></span>، هم به‌دست می‌آید.</li>
+<li><b>کلاس‌هایی که هر دو سمت را دارند.</b> نقاطی که در هیچ‌کدام از دو ناحیه نیستند در یک مربعِ کران‌دار یا در سطرها/ستون‌های کوچک هستند و دقیقاً بررسی می‌شوند.</li>
+<li><b>نوارهای «نیست» (برهانِ برنامه‌ریزیِ خطی).</b> برای یک چندتاییِ ثابتِ <span class="m">(<i>q</i>, <i>r</i>, μ, <i>b</i>, <i>c</i>, <i>X</i>)</span> و یک هدف ثابت، روابط (R1)–(R5) نسبت به متغیرهای حقیقیِ <span class="m">(<i>m</i>, <i>k</i>, <i>p</i>, <i>a</i>)</span> <b>خطی</b> هستند. برای ناحیه‌ای مثل <span class="m">{<i>m</i> ≡ <i>α</i>, <i>k</i> ≡ <i>κ</i> (mod 6), <i>m</i> ≥ <i>m</i><sub>0</sub>, <i>k</i> ≥ 2<i>m</i> + <i>c</i>}</span>، ابتدا زوجیتِ صورتِ کسرِ (R4) (که روی کلاس ثابت است) دقیقاً بررسی می‌شود. سپس با حذف فوریه–موتسکین با حساب کسریِ دقیق (<code>__int128</code>) نشان داده می‌شود که حتی جوابِ حقیقی ندارد. اگر این برای <b>همه‌ی</b> چندتایی‌ها برقرار باشد، طبق قضیه‌ی ۱ هیچ گرافی در آن ناحیه ۳-کوردیال نیست. (آزمون کنترلی: روی ناحیه‌هایی که نقطه‌ی «هست» دارند، این روش درست شکست می‌خورد.)</li>
+<li><b>سطرهای استثنایی.</b> برای <span class="m"><i>m</i></span>های کوچک، هر سطر با قضیه‌ی ۵ و محاسبه‌ی دقیقِ <span class="m"><i>k</i> < <i>K</i>* + 3</span> کاملاً مشخص می‌شود. ستون‌ها با تقارن به‌دست می‌آیند. برنامه سازگاری را هم چک می‌کند: هر نقطه‌ای که با یک قضیه «نیست» اعلام شده باید در محاسبه‌ی دقیق هم «نیست» باشد.</li>
+</ol>
+<p>اگر همه‌ی کلاس‌ها به یکی از حالت‌های بالا برسند، خروجی یک <b>دسته‌بندیِ کامل و اثبات‌شده</b> برای آن <span class="m"><i>n</i></span> است. در غیر این صورت ناحیه‌ی باقی‌مانده صریحاً گزارش می‌شود.</p>
+
+<h2 class="pb">۶. نتایج</h2>
+
+<h3>۶.۱ حالت n = 1: همیشه ۳-کوردیال (با فرمول صریح)</h3>
+<div class="box thm"><span class="ttl">قضیه‌ی ۸.</span> برای هر <span class="m"><i>m</i>, <i>k</i> ≥ 1</span>، <span class="m">Ala(<i>m</i>, 1, <i>k</i>)</span> ۳-کوردیال است.</div>
+<div class="proof">بنویسید <span class="m"><i>m</i> = <i>m</i><sub>0</sub> + 3<i>i</i></span> و <span class="m"><i>k</i> = <i>k</i><sub>0</sub> + 3<i>j</i></span> با <span class="m"><i>m</i><sub>0</sub>, <i>k</i><sub>0</sub> ∈ {1,2,3}</span>. جدول زیر برای هر <span class="m">(<i>m</i><sub>0</sub>, <i>k</i><sub>0</sub>)</span> یک برچسب‌گذاری ۳-کوردیال با <span class="m"><i>f</i>(<i>b</i><sub>1</sub>) = <i>f</i>(<i>c</i><sub>1</sub>) = 2</span> (یعنی <span class="m"><i>q</i> = <i>r</i> = 0</span>) می‌دهد. سپس <span class="m"><i>i</i></span> بار سه‌تاییِ <span class="m">0,1,2</span> را به <span class="m">A</span> (L1') و <span class="m"><i>j</i></span> بار به <span class="m">D</span> (L1) اضافه کنید. <span class="qed">∎</span></div>
+<!--INC:frag/bases_n1.html-->
+
+<h3>۶.۲ حالت‌های n = 2 و n = 10: همیشه ۳-کوردیال</h3>
+<div class="box thm"><span class="ttl">قضیه‌ی ۹.</span> برای هر <span class="m"><i>m</i>, <i>k</i> ≥ 1</span>، <span class="m">Ala(<i>m</i>, 2, <i>k</i>)</span> و <span class="m">Ala(<i>m</i>, 10, <i>k</i>)</span> ۳-کوردیال‌اند.</div>
+<div class="proof">(کامپیوتری) برای هر یک از ۱۸ کلاسِ <span class="m">(<i>m</i> mod 3, <i>k</i> mod 6)</span> یک برچسب‌گذاریِ پایه با <span class="m"><i>q</i> = 0</span> و <span class="m"><i>b</i>−<i>c</i> ∈ {±<i>r</i>, ±3<i>r</i>}</span> وجود دارد. با (L1') و (L3) این برچسب‌گذاری یک مخروطِ <span class="m">{2(<i>m</i>−<i>m</i><sub>0</sub>) ≥ <i>k</i>−<i>k</i><sub>0</sub> ≥ 0}</span> را می‌پوشاند و با تقارن، مخروطِ قرینه هم پوشیده می‌شود. اجتماعِ این مخروط‌ها همه‌ی نقاط را جز یک مربعِ کران‌دار و سطرها/ستون‌های کوچک می‌پوشاند. سطرهای کوچک با (L1) از پایه‌های با <span class="m"><i>r</i> = 0</span> پوشیده می‌شوند و مربع (برای <span class="m"><i>n</i> = 2</span>: <span class="m">[1,9]<sup>2</sup></span>؛ برای <span class="m"><i>n</i> = 10</span>: <span class="m">[1,13]<sup>2</sup></span>) دقیقاً بررسی شد. همه «هست». پایه‌های <span class="m"><i>n</i> = 2</span> در جدول زیر آمده‌اند (برنامه: <code>coverprove.cpp</code>). <span class="qed">∎</span></div>
+<!--INC:frag/bases_n2.html-->
+<p class="small">در بازه‌ی <span class="m"><i>n</i> ≤ 40</span>، فقط <span class="m"><i>n</i> = 1, 2, 10</span> این ویژگی را دارند؛ برای هر <span class="m"><i>n</i></span> دیگر حداقل یک گراف غیرِ ۳-کوردیال وجود دارد.</p>
+
+<h3>۶.۳ حالت n = 3: دسته‌بندی کامل</h3>
+<div class="box thm"><span class="ttl">قضیه‌ی ۱۰.</span> فرض کنید <span class="m"><i>m</i> ≤ <i>k</i></span> (حالت دیگر با تقارن). <span class="m">Ala(<i>m</i>, 3, <i>k</i>)</span> ۳-کوردیال <b>نیست</b> اگر و تنها اگر یکی از این‌ها برقرار باشد:
+<ol>
+<li><span class="m"><i>m</i>, <i>k</i></span> زوج و <span class="m"><i>m</i> + <i>k</i> ≡ 0 (mod 6)</span> (قضیه‌ی ۳)؛</li>
+<li><span class="m"><i>m</i></span> زوج، <span class="m"><i>m</i> ≥ 4</span>، <span class="m"><i>k</i> ≥ 2<i>m</i> + 3</span> و <span class="m"><i>k</i> ≡ 2<i>m</i> + 3 (mod 6)</span> (نوار دوردست)؛</li>
+<li><span class="m"><i>m</i> = 1</span> و (<span class="m"><i>k</i> ≥ 9, <i>k</i> ≡ 0 (mod 3)</span> یا <span class="m"><i>k</i> ≥ 11, <i>k</i> ≡ 2 (mod 3)</span>)؛</li>
+<li><span class="m"><i>m</i> = 2</span> و <span class="m"><i>k</i> ≥ 10, <i>k</i> ≡ 1 (mod 3)</span>؛</li>
+<li><span class="m"><i>m</i> = 3</span> و (<span class="m"><i>k</i> = 7</span> یا <span class="m"><i>k</i> ≥ 13, <i>k</i> ≡ 1 (mod 3)</span>).</li>
+</ol></div>
+<div class="proof">خروجیِ روش بخش ۵ (فایل <code>results/cls_n3.txt</code>): سه کلاسِ کاملِ زوجیت، سه نوارِ دوردست که با برهان LP برای <span class="m"><i>m</i> ≥ 4</span> اثبات شده‌اند (بقیه‌ی کلاس‌ها پوشش کامل دارند)، سطرهای <span class="m"><i>m</i> < 10</span> که دقیقاً با قضیه‌ی ۵ محاسبه شدند، و مربعِ باقی‌مانده که دقیقاً بررسی شد. <span class="qed">∎</span></div>
+<p class="small">نکته: در سطرِ <span class="m"><i>m</i> = 2</span>، نقطه‌ی <span class="m"><i>k</i> = 7</span> (که در الگوی نوار قرار می‌گیرد) ۳-کوردیال <b>هست</b>. برچسب آن در جدول مثال‌های بخش ۷ آمده است.</p>
+
+<h3>۶.۴ خلاصه‌ی دسته‌بندی برای n ≤ 24</h3>
+<p>جدول زیر برای هر <span class="m"><i>n</i></span> نشان می‌دهد که دسته‌بندی از چه قطعه‌هایی ساخته شده است. «دسته‌بندی کامل» یعنی برای همه‌ی <span class="m"><i>m</i>, <i>k</i></span> اثبات‌شده است.</p>
+<!--INC:frag/cls_summary.html-->
+
+<div class="box warn"><span class="ttl">ساختار کلی (مشاهده‌شده و در بالا اثبات‌شده برای n ≤ 24).</span>
+<ul>
+<li>برای <span class="m"><i>n</i></span> زوج و <span class="m"><i>n</i> ≡ 1 (mod 6)</span>: همه‌ی گراف‌های غیرِ ۳-کوردیال در <b>تعداد متناهی سطر</b> <span class="m"><i>m</i> ∈ R(<i>n</i>)</span> (و ستون‌های متقارن) قرار دارند و هر سطر از جایی به بعد با دوره‌ی ۳ تکرار می‌شود. برای برخی <span class="m"><i>n</i></span>های زوج این سطرها تا حدود <span class="m"><i>m</i> ≈ 0.58<i>n</i><sup>2</sup></span> ادامه دارند (مثلاً <span class="m"><i>n</i> = 16</span>: سطرهای فرد تا ۱۴۹). گاهی علاوه بر سطرها چند <b>نقطه‌ی پراکنده</b> هم وجود دارد؛ مثلاً برای <span class="m"><i>n</i> = 16</span> نقاطِ <span class="m">(349, 369)</span> و <span class="m">(359, 359)</span> «نیست» هستند، در حالی که <span class="m">(358, 359)</span> «هست» است.</li>
+<li>برای <span class="m"><i>n</i> ≡ 3, 5 (mod 6)</span>: علاوه بر این‌ها، کلاس‌های کاملِ زوجیت (قضیه‌ی ۳) و «نوارهای دوردست» (<span class="m"><i>m</i></span> زوج، <span class="m"><i>k</i></span> فرد، <span class="m"><i>k</i></span> بزرگ نسبت به <span class="m"><i>m</i></span>) وجود دارند. برای <span class="m"><i>n</i> = 3, 5</span> نوار دقیقاً از خطِ <span class="m"><i>k</i> = 2<i>m</i> + <i>n</i></span> شروع می‌شود. برای <span class="m"><i>n</i> ≥ 9</span> بین ناحیه‌ی اثبات‌شده‌ی «هست» (<span class="m"><i>k</i> ≤ 2<i>m</i> + <i>c</i></span>) و ناحیه‌ی اثبات‌شده‌ی «نیست» (<span class="m"><i>k</i> ≥ <i>K<sub>r</sub></i></span>) یک <b>ناحیه‌ی میانی</b> وجود دارد که در آن وضعیت به بخش‌پذیری بستگی دارد (برچسب‌گذاری‌هایی با <span class="m"><i>r</i></span> فرد، مثلاً <span class="m"><i>r</i> = 1, <i>q</i> ∈ {3,4,5}</span>). روی هر خطِ <span class="m"><i>k</i> = 2<i>m</i> + <i>c</i></span> وضعیت نهایتاً متناوب است (اجتماع متناهی از تصاعدهای حسابی) اما دوره‌اش بزرگ است. قضیه‌ی ۱ هر نقطه‌ی این ناحیه را دقیقاً تعیین می‌کند.</li>
+<li>هیچ فرمول ساده‌ی واحدی (مثلاً همنهشتی‌ای به پیمانه‌ی ثابت) برای همه‌ی <span class="m"><i>n</i></span> وجود ندارد: مجموعه‌ی سطرهای استثنایی به ساختار حسابیِ <span class="m"><i>n</i>(2<i>n</i>−1)/3</span> و شمارنده‌هایش وابسته است. پاسخِ کامل و دقیق برای هر <span class="m"><i>n</i></span> همان قضیه‌ی ۱ به‌علاوه‌ی روش بخش ۵ است.</li>
+</ul></div>
+
+<h3>۶.۵ دسته‌بندی تفصیلی برای هر n</h3>
+<p>در هر بلوک، «سطر <span class="m"><i>m</i> = …</span>» یعنی برای آن <span class="m"><i>m</i></span> (با <span class="m"><i>k</i> ≥ <i>m</i></span>) دقیقاً کدام <span class="m"><i>k</i></span>ها «نیست» هستند؛ نقاطی که با کلاس‌های زوجیت یا نوارهای اثبات‌شده توضیح داده می‌شوند تکرار نشده‌اند. <span class="m"><i>K</i>*</span> آستانه‌ی قضیه‌ی ۵ است.</p>
+<!--INC:frag/cls_all.html-->
+
+<h3>۶.۶ مثالی از ناحیه‌ی میانی: n = 9، خطِ k = 2m − 3</h3>
+<p>در کلاس‌های <span class="m"><i>m</i> ≡ 0, 2, 4, <i>k</i> ≡ 3, 1, 5 (mod 6)</span>، خطِ <span class="m"><i>k</i> = 2<i>m</i> − 3</span> درست بالای ناحیه‌ی اثبات‌شده‌ی «هست» قرار دارد. محاسبه‌ی دقیق (قضیه‌ی ۱) برای <span class="m"><i>m</i> ≤ 3000</span> نشان می‌دهد که نقاطِ «نیست» روی این خط پراکنده‌اند. مثلاً برای <span class="m"><i>m</i> ≡ 0 (mod 6)</span>: <span class="m w" dir="ltr">m = 60, 102, 132, 150, 162, 180, 192, 210, 216, 228, …</span> (۱۸۵ نقطه تا ۳۰۰۰)؛ برای <span class="m"><i>m</i> ≡ 2</span>: <span class="m w" dir="ltr">68, 92, 98, 116, 146, 152, …</span> (۲۶۱ نقطه)؛ برای <span class="m"><i>m</i> ≡ 4</span>: <span class="m w" dir="ltr">70, 100, 106, 136, 154, 202, …</span> (۱۳۸ نقطه). نقاطِ «هست» روی این خط از برچسب‌گذاری‌هایی با <span class="m"><i>r</i> = 1</span> و <span class="m"><i>q</i> ∈ {3, 4, 5}</span> می‌آیند. شرط‌های بخش‌پذیری آن‌ها (بر <span class="m"><i>q</i> − 1</span> و بر <span class="m"><i>b</i> − <i>c</i> ∈ {10, …, 14}</span>) باعث می‌شوند الگو فقط با دوره‌ای بسیار بزرگ متناوب باشد. خط‌های بالاتر (<span class="m"><i>k</i> = 2<i>m</i> + 3, 2<i>m</i> + 9, …</span>) هم همین رفتار را دارند و فقط وقتی <span class="m"><i>k</i></span> از حدود <span class="m"><i>K<sub>r</sub></i></span> بگذرد همه «نیست» می‌شوند (قضیه‌ی ۶). داده‌ی کاملِ «نیست»ها برای <span class="m"><i>n</i> ≤ 24</span> و <span class="m">1 ≤ <i>m</i> ≤ <i>k</i> ≤ 300</span> در فایل‌های <code>scanA300.txt</code> و <code>scanB.txt</code> است.</p>
+
+<h3>۶.۷ تصویر وضعیت (1 ≤ m, k ≤ 60)</h3>
+<p class="legend"><span class="sw" style="background:#b0302a"></span> ۳-کوردیال نیست &nbsp;&nbsp; <span class="sw" style="background:#eef4fb"></span> ۳-کوردیال هست &nbsp;&nbsp; (سطر = <span class="m"><i>m</i></span>، ستون = <span class="m"><i>k</i></span>)</p>
+<div class="grids">
+<!--INC:frag/grid_n3.svg--><!--INC:frag/grid_n4.svg--><!--INC:frag/grid_n5.svg-->
+<!--INC:frag/grid_n6.svg--><!--INC:frag/grid_n7.svg--><!--INC:frag/grid_n8.svg-->
+<!--INC:frag/grid_n9.svg--><!--INC:frag/grid_n11.svg--><!--INC:frag/grid_n12.svg-->
+</div>
+<p>تعداد گراف‌های غیرِ ۳-کوردیال در <span class="m">1 ≤ <i>m</i> ≤ <i>k</i> ≤ 60</span>:</p>
+<!--INC:frag/counts.html-->
+
+<h2 class="pb">۷. برچسب‌ها</h2>
+<p>جدول زیر چند برچسب‌گذاری ۳-کوردیالِ صریح را نشان می‌دهد. برای <span class="m">A</span> و <span class="m">D</span> برچسب‌ها به ترتیبِ <span class="m"><i>a</i><sub>1</sub>…<i>a<sub>m</sub></i></span> و <span class="m"><i>d</i><sub>1</sub>…<i>d<sub>k</sub></i></span> نوشته شده‌اند، و برای هسته زوج‌های <span class="m">(<i>f</i>(<i>b<sub>i</sub></i>), <i>f</i>(<i>c<sub>i</sub></i>))</span> آمده‌اند (<span class="m"><i>b<sub>i</sub></i></span> به <span class="m"><i>c<sub>i</sub></i></span> وصل است). ستون‌های آخر شمارش رأس‌ها و یال‌های با برچسب ۰، ۱، ۲ هستند. همه مستقیماً روی گراف بررسی شده‌اند.</p>
+<!--INC:frag/examples.html-->
+<p><b>برچسب برای هر گراف دلخواه.</b> برنامه‌ی <code>probe.exe m n k</code> برای هر <span class="m">(<i>m</i>, <i>n</i>, <i>k</i>)</span> پاسخ را می‌دهد و در صورت «هست»، پارامترهای قضیه‌ی ۱ و برچسب‌گذاری راستی‌آزمایی‌شده را چاپ می‌کند. فایل <code>labelings_all.txt</code> برچسب‌گذاری صریحِ همه‌ی گراف‌های ۳-کوردیال با <span class="m"><i>n</i> ≤ 8</span> و <span class="m">1 ≤ <i>m</i> ≤ <i>k</i> ≤ 15</span> را دارد (۹۱۷ گراف ۳-کوردیال و ۴۳ غیرِ ۳-کوردیال)؛ همه‌ی این برچسب‌ها راستی‌آزمایی شده‌اند.</p>
+<p><b>ساختن برچسب از پارامترها (الگوریتم).</b> با داشتن جوابِ قضیه‌ی ۱: در <span class="m">A</span> تعداد <span class="m">(<i>m</i>−<i>p</i>+<i>a</i>)/2</span> صفر، <span class="m"><i>p</i></span> یک و <span class="m">(<i>m</i>−<i>p</i>−<i>a</i>)/2</span> دو بگذارید (برای <span class="m">D</span> هم به همین شکل). در هسته <span class="m">μ</span> زوجِ (۱،۱)، <span class="m"><i>i</i></span> زوجِ (۰،۱)، <span class="m"><i>r</i>−μ−<i>i</i></span> زوجِ (۲،۱)، <span class="m"><i>j</i></span> زوجِ (۱،۰)، <span class="m"><i>q</i>−μ−<i>j</i></span> زوجِ (۱،۲) بسازید، و در <span class="m">I</span>، θ زوجِ (۰،۰)، <span class="m">β<sub>0</sub>−θ</span> زوجِ (۰،۲)، <span class="m">γ<sub>0</sub>−θ</span> زوجِ (۲،۰) و بقیه را (۲،۲) بگذارید (لم ۵).</p>
+
+<h2 class="pb">۸. روش برچسب‌زنی صریح (با فرمول)</h2>
+<p>در این بخش یک <b>قاعده‌ی مشخص</b> برای برچسب‌زدن می‌دهیم. هر وقت عددهای این قاعده صحیح و نامنفی باشند، برچسب‌گذاری حاصل <b>حتماً</b> ۳-کوردیال است. اثباتش فقط شمردن مستقیم یال‌هاست و به کامپیوتر نیازی ندارد.</p>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۱۱ (خانواده‌ی <span class="m">F<sub><i>q</i></sub></span>).</span>
+فرض کنید <span class="m">1 ≤ <i>q</i> ≤ <i>n</i></span>، و <span class="m">(<i>v</i><sub>0</sub>, <i>v</i><sub>1</sub>, <i>v</i><sub>2</sub>)</span> و <span class="m">(<i>e</i><sub>0</sub>, <i>e</i><sub>1</sub>, <i>e</i><sub>2</sub>)</span> سه‌تایی‌های متعادلِ <span class="m"><i>N</i></span> و <span class="m"><i>E</i></span> باشند و <span class="m"><i>K</i><sub>1</sub> = <i>n v</i><sub>1</sub> − <i>e</i><sub>1</sub></span>. قرار دهید
+<div class="eq"><i>x</i><sub>0</sub> = (<i>n v</i><sub>0</sub> − <i>e</i><sub>2</sub>)/<i>q</i>,&nbsp;&nbsp; <i>p</i> = (<i>K</i><sub>1</sub> + <i>q</i>(<i>m</i>+1−<i>n</i>))/(2<i>q</i>),&nbsp;&nbsp; <i>x</i><sub>2</sub> = <i>m</i> − <i>p</i> − <i>x</i><sub>0</sub>,<br>
+<i>s</i> = <i>v</i><sub>1</sub> − <i>q</i> − <i>p</i>,&nbsp;&nbsp; <i>w</i><sub>0</sub> = <i>v</i><sub>0</sub> − <i>x</i><sub>0</sub>,&nbsp;&nbsp; <i>w</i><sub>2</sub> = <i>k</i> − <i>s</i> − <i>w</i><sub>0</sub>.</div>
+اگر این شش عدد صحیح و نامنفی باشند، برچسب‌گذاری زیر ۳-کوردیال است:
+<ul>
+<li><span class="m">B</span>: <span class="m"><i>q</i></span> رأس با برچسب ۱ و <span class="m"><i>n</i>−<i>q</i></span> رأس با برچسب ۲؛ <span class="m">C</span>: همه ۲ (<span class="m"><i>b<sub>i</sub></i></span> به <span class="m"><i>c<sub>i</sub></i></span> وصل است)؛</li>
+<li><span class="m">A</span>: <span class="m"><i>x</i><sub>0</sub></span> صفر، <span class="m"><i>p</i></span> یک، <span class="m"><i>x</i><sub>2</sub></span> دو؛ &nbsp; <span class="m">D</span>: <span class="m"><i>w</i><sub>0</sub></span> صفر، <span class="m"><i>s</i></span> یک، <span class="m"><i>w</i><sub>2</sub></span> دو.</li>
+</ul>
+<b>حالت قرینه:</b> همین قاعده را برای <span class="m">Ala(<i>k</i>, <i>n</i>, <i>m</i>)</span> به کار ببرید و نقش <span class="m">A ↔ D</span> و <span class="m">B ↔ C</span> را عوض کنید.</div>
+<div class="proof">یال‌ها را با برچسبشان می‌شماریم. در <span class="m">A–B</span>: رأس‌های ۰ و ۲ی <span class="m">A</span> با رأس‌های ۱ی <span class="m">B</span> یالِ ۱ می‌سازند (<span class="m">(<i>x</i><sub>0</sub>+<i>x</i><sub>2</sub>)<i>q</i></span> یال). رأس‌های ۱ی <span class="m">A</span> با رأس‌های ۲ی <span class="m">B</span> یالِ ۱ می‌سازند (<span class="m"><i>p</i>(<i>n</i>−<i>q</i>)</span> یال). صفرهای <span class="m">A</span> با دوهای <span class="m">B</span> یالِ ۲ می‌سازند (<span class="m"><i>x</i><sub>0</sub>(<i>n</i>−<i>q</i>)</span>)، و بقیه‌ی یال‌های <span class="m">A–B</span> برچسب ۰ دارند. در هسته <span class="m"><i>q</i></span> زوجِ (۱،۲) با برچسب ۱ و <span class="m"><i>n</i>−<i>q</i></span> زوجِ (۲،۲) با برچسب ۰ داریم. در <span class="m">C–D</span> (که <span class="m">C</span> همه ۲ است) هر صفرِ <span class="m">D</span> دقیقاً <span class="m"><i>n</i></span> یالِ ۲، هر یکِ <span class="m">D</span> دقیقاً <span class="m"><i>n</i></span> یالِ ۱، و هر دوی <span class="m">D</span> دقیقاً <span class="m"><i>n</i></span> یالِ ۰ می‌سازد. پس:
+<div class="eq"><i>e</i><sub><i>f</i></sub>(1) = <i>q</i>(<i>m</i>−<i>p</i>) + <i>p</i>(<i>n</i>−<i>q</i>) + <i>q</i> + <i>ns</i>,&nbsp;&nbsp;&nbsp; <i>e</i><sub><i>f</i></sub>(2) = <i>x</i><sub>0</sub>(<i>n</i>−<i>q</i>) + <i>n w</i><sub>0</sub>,<br>
+<i>v</i><sub><i>f</i></sub>(0) = <i>x</i><sub>0</sub> + <i>w</i><sub>0</sub>,&nbsp;&nbsp;&nbsp; <i>v</i><sub><i>f</i></sub>(1) = <i>p</i> + <i>q</i> + <i>s</i>.</div>
+با جای‌گذاری تعریف‌ها: <span class="m"><i>v<sub>f</sub></i>(0) = <i>v</i><sub>0</sub></span> و <span class="m"><i>v<sub>f</sub></i>(1) = <i>v</i><sub>1</sub></span> مستقیم به‌دست می‌آیند. همچنین <span class="m"><i>e<sub>f</sub></i>(2) = <i>x</i><sub>0</sub>(<i>n</i>−<i>q</i>) + <i>n</i>(<i>v</i><sub>0</sub>−<i>x</i><sub>0</sub>) = <i>n v</i><sub>0</sub> − <i>q x</i><sub>0</sub> = <i>e</i><sub>2</sub></span>. برای <span class="m"><i>e<sub>f</sub></i>(1)</span>:
+<span class="m"><i>e<sub>f</sub></i>(1) = −2<i>qp</i> + <i>n</i>(<i>p</i>+<i>s</i>) + <i>q</i>(<i>m</i>+1) = −2<i>qp</i> + <i>n</i>(<i>v</i><sub>1</sub>−<i>q</i>) + <i>q</i>(<i>m</i>+1) = <i>n v</i><sub>1</sub> − <i>K</i><sub>1</sub> = <i>e</i><sub>1</sub></span>.
+چون مجموع‌ها <span class="m"><i>N</i></span> و <span class="m"><i>E</i></span> هستند، <span class="m"><i>v<sub>f</sub></i>(2) = <i>v</i><sub>2</sub></span> و <span class="m"><i>e<sub>f</sub></i>(0) = <i>e</i><sub>0</sub></span> هم خودبه‌خود برقرارند. پس هر دو سه‌تایی متعادل‌اند. <span class="qed">∎</span></div>
+
+<div class="box thm"><span class="ttl">نتیجه‌ی ۱۲ (حالت <span class="m"><i>q</i> = 1</span>، برای هر <span class="m"><i>n</i> ≥ 2</span>).</span>
+اگر
+<span class="m"><i>m</i> ≥ 2<i>n</i><sup>2</sup> + 3</span>،
+<span class="m">2<i>k</i> ≥ <i>m</i> + 2<i>n</i><sup>2</sup> − 6<i>n</i> + 15</span> و
+<span class="m">2<i>k</i> ≥ <i>m</i> − 6<i>n</i><sup>2</sup> + 20<i>n</i> + 1</span>،
+و «شرط زوجیتِ» زیر برقرار نباشد، آن‌گاه <span class="m">F<sub>1</sub></span> یک برچسب‌گذاری ۳-کوردیالِ صریح برای <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> می‌دهد:
+<div class="eq"><i>E</i> ≡ 0 (mod 3) و [ (<i>N</i> ≡ 0 (mod 3) و (<i>nN</i> − <i>E</i>)/3 ≢ <i>m</i>+1−<i>n</i> (mod 2)) یا (<i>N</i> ≢ 0 (mod 3)، <i>n</i> زوج، و <i>E</i>/3 ≢ <i>m</i>+1 (mod 2)) ].</div>
+(با تقارن، همین برای <span class="m"><i>m</i> ↔ <i>k</i></span> هم برقرار است.)</div>
+<div class="proof">برای <span class="m"><i>q</i> = 1</span>، عدد <span class="m"><i>x</i><sub>0</sub></span> همیشه صحیح است و <span class="m"><i>p</i></span> صحیح است اگر و تنها اگر <span class="m"><i>K</i><sub>1</sub> ≡ <i>m</i>+1−<i>n</i> (mod 2)</span>. اگر <span class="m"><i>E</i> ≢ 0 (mod 3)</span>، <span class="m"><i>e</i><sub>1</sub></span> دو مقدار متوالی می‌تواند بگیرد، پس زوجیتِ <span class="m"><i>K</i><sub>1</sub></span> آزاد است. اگر <span class="m"><i>E</i> ≡ 0</span> ولی <span class="m"><i>N</i> ≢ 0</span> و <span class="m"><i>n</i></span> فرد باشد، <span class="m"><i>v</i><sub>1</sub></span> دو مقدار دارد و باز آزاد است. در حالت‌های باقی‌مانده، <span class="m"><i>K</i><sub>1</sub></span> یا <span class="m"><i>K</i><sub>1</sub> mod 2</span> ثابت است و همان شرط بالا به‌دست می‌آید.
+برای نامنفی‌بودن: چون <span class="m"><i>v<sub>i</sub></i> ∈ [(<i>N</i>−2)/3, (<i>N</i>+2)/3]</span> و <span class="m"><i>e<sub>i</sub></i> ∈ [(<i>E</i>−2)/3, (<i>E</i>+2)/3]</span> و <span class="m"><i>nN</i> − <i>E</i> = <i>n</i>(2<i>n</i>−1)</span>، هر دو عدد <span class="m"><i>K</i><sub>1</sub></span> و <span class="m"><i>x</i><sub>0</sub></span> در بازه‌ی <span class="m">[(2<i>n</i><sup>2</sup>−3<i>n</i>−2)/3, (2<i>n</i><sup>2</sup>+<i>n</i>+2)/3]</span> هستند. از این نتیجه می‌شود:
+<span class="m"><i>x</i><sub>2</sub> = (<i>m</i> − <i>K</i><sub>1</sub> − 1 + <i>n</i>)/2 − <i>x</i><sub>0</sub> ≥ 0</span> وقتی <span class="m"><i>m</i> ≥ 2<i>n</i><sup>2</sup>+3</span>؛
+<span class="m"><i>s</i> = <i>v</i><sub>1</sub> − 1 − <i>p</i> ≥ 0</span> وقتی <span class="m">2<i>k</i> ≥ <i>m</i> + 2<i>n</i><sup>2</sup> − 6<i>n</i> + 15</span>؛
+<span class="m"><i>w</i><sub>0</sub> ≥ 0</span> وقتی <span class="m"><i>m</i> + <i>k</i> ≥ 2<i>n</i><sup>2</sup> − <i>n</i> + 4</span>؛
+و <span class="m"><i>w</i><sub>2</sub> = <i>k</i> + 1 + <i>p</i> + <i>x</i><sub>0</sub> − <i>v</i><sub>0</sub> − <i>v</i><sub>1</sub> ≥ 0</span> وقتی <span class="m">2<i>k</i> ≥ <i>m</i> − 6<i>n</i><sup>2</sup> + 20<i>n</i> + 1</span>. <span class="qed">∎</span>
+(این نتیجه روی ۷۳۶٬۰۴۳ حالت با برنامه هم آزموده شد؛ صفر خطا.)</div>
+
+<div class="box lem"><span class="ttl">دستور کار (روش برچسب‌زنی).</span> برای یک <span class="m">(<i>m</i>, <i>n</i>, <i>k</i>)</span> داده‌شده:
+<ol>
+<li><span class="m"><i>N</i> = <i>m</i>+2<i>n</i>+<i>k</i></span> و <span class="m"><i>E</i> = <i>n</i>(<i>m</i>+<i>k</i>+1)</span> و سه‌تایی‌های متعادلشان را بنویسید (حداکثر ۳ تا برای هر کدام).</li>
+<li>برای <span class="m"><i>q</i> = 1, 2, …, <i>n</i></span> و هر جفت سه‌تایی، شش عددِ قضیه‌ی ۱۱ را حساب کنید. اولین جایی که هر شش عدد صحیح و نامنفی شدند، برچسب‌ها را طبق قضیه‌ی ۱۱ بزنید. اگر نشد، همین کار را برای <span class="m">Ala(<i>k</i>, <i>n</i>, <i>m</i>)</span> بکنید (حالت قرینه).</li>
+<li>اگر باز هم نشد، روش کلی بخش ۳ (قضیه‌ی ۱) را به کار ببرید. آن روش یا برچسب را می‌سازد یا ثابت می‌کند گراف ۳-کوردیال نیست.</li>
+</ol></div>
+<!--INC:frag/famexample.html-->
+
+<h3>۸.۱ این قاعده چقدر کافی است؟</h3>
+<p>جدول زیر برای هر <span class="m"><i>n</i> ≤ 24</span> نشان می‌دهد چه سهمی از گراف‌های ۳-کوردیال با خودِ فرمول (قضیه‌ی ۱۱ یا قرینه‌اش) برچسب می‌خورند. همه‌ی این برچسب‌ها روی گراف راستی‌آزمایی شدند. ستون آخر نتیجه‌ی مهم است: در بازه‌ی <span class="m"><i>T</i> ≤ <i>m</i> ≤ <i>T</i>+36</span>، <span class="m"><i>m</i> ≤ <i>k</i> ≤ 3<i>m</i></span> (با <span class="m"><i>T</i> = 2<i>n</i><sup>2</sup>+4<i>n</i></span>)، <b>هر</b> گراف ۳-کوردیال با این فرمول برچسب می‌خورد، جز نقاطِ ناحیه‌ی میانی برای <span class="m"><i>n</i> ≡ 3, 5 (mod 6)</span>، <span class="m"><i>n</i> ≥ 9</span>. (برای <span class="m"><i>n</i> ≤ 16</span> همین در بازه‌ی بزرگ‌ترِ <span class="m"><i>T</i> ≤ <i>m</i> ≤ <i>T</i>+120</span>، <span class="m"><i>m</i> ≤ <i>k</i> ≤ 5<i>m</i></span> هم بررسی شد.) همه‌ی نقاطِ باقی‌مانده در کلاس‌های زوجیتِ دوردست و نزدیک یا بالای خطِ <span class="m"><i>k</i> = 2<i>m</i></span> هستند.</p>
+<!--INC:frag/famcov.html-->
+<div class="box warn"><span class="ttl">چرا یک قاعده‌ی واحد برای همه‌ی حالت‌ها وجود ندارد؟</span>
+<ul>
+<li>وقتی <span class="m"><i>m</i></span> کوچک است (کمتر از حدود <span class="m">2<i>n</i><sup>2</sup></span>)، برچسب‌گذاری‌های لازم ساختار متنوع‌تری دارند (مثلاً رأس ۱ هم در <span class="m">B</span> و هم در <span class="m">C</span>).</li>
+<li>در ناحیه‌ی میانی (<span class="m"><i>n</i> ≡ 3, 5 (mod 6)</span>، <span class="m"><i>n</i> ≥ 9</span>)، برچسب‌گذاری‌ها لزوماً تعداد <b>فردی</b> رأسِ ۱ در <span class="m">C</span> دارند (زوجیت) و وجودشان به بخش‌پذیری وابسته است (بخش ۶.۶).</li>
+<li>نقاطِ پراکنده‌ای مثل <span class="m">(359, 16, 359)</span> «نیست» هستند ولی همسایه‌شان «هست». هیچ فرمول ساده‌ای نمی‌تواند این مرز را دقیقاً رسم کند.</li>
+</ul>
+برای این حالت‌ها روش کلیِ قضیه‌ی ۱ (که آن هم صریح است) پاسخ را می‌دهد.</div>
+
+<h2>۹. اثباتِ دستیِ «نیست»</h2>
+<p>قضیه‌های ۳ و ۶ (زوجیت) اثبات دستی دارند. در این بخش نشان می‌دهیم که خانواده‌های دیگر هم با دو ابزارِ ساده اثبات دستی دارند: <b>معادله‌ی برش</b> (R4) و <b>معادله‌ی تفاضل</b> (R5).</p>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۱۳ (مانعِ بخش‌پذیری).</span>
+اگر <span class="m"><i>k</i> ≥ <i>K<sub>r</sub></i>(<i>m</i>, <i>n</i>)</span> و <span class="m">Ala(<i>m</i>, <i>n</i>, <i>k</i>)</span> ۳-کوردیال باشد، آن‌گاه سه‌تایی‌های متعادلی با <span class="m"><i>K</i><sub>1</sub> = <i>nv</i><sub>1</sub> − <i>e</i><sub>1</sub></span> و اعداد صحیحِ <span class="m">0 ≤ <i>q</i> ≤ <i>n</i></span> و <span class="m">0 ≤ <i>p</i> ≤ <i>m</i></span> وجود دارند به‌طوری که
+<div class="eq"><i>q</i>(2<i>p</i> + <i>n</i> − <i>m</i> − 1) = <i>K</i><sub>1</sub>.</div></div>
+<div class="proof">طبق قضیه‌ی ۴، <span class="m"><i>r</i> = μ = 0</span>. با قرار دادن <span class="m"><i>s</i> = <i>v</i><sub>1</sub> − <i>p</i> − <i>q</i></span> در (R4)، داریم <span class="m"><i>n</i>(<i>v</i><sub>1</sub>−<i>q</i>) + (<i>m</i>+1)<i>q</i> − 2<i>pq</i> = <i>e</i><sub>1</sub></span>، که همان رابطه‌ی بالاست. <span class="qed">∎</span></div>
+
+<div class="box lem"><span class="ttl">مثال ۱: <span class="m"><i>n</i> = 4</span>، سطرهای <span class="m"><i>m</i> = 1, 3, 5</span>.</span>
+فرض کنید <span class="m"><i>k</i> ≥ <i>K<sub>r</sub></i>(<i>m</i>, 4) = 26<i>m</i> + 142</span> و <span class="m"><i>m</i> + <i>k</i> ≡ 1 (mod 3)</span> (یعنی <span class="m"><i>m</i>=1: <i>k</i> ≡ 0</span>، <span class="m"><i>m</i>=3: <i>k</i> ≡ 1</span>، <span class="m"><i>m</i>=5: <i>k</i> ≡ 2</span>). آن‌گاه <span class="m"><i>N</i> = <i>m</i>+<i>k</i>+8 ≡ 0</span>، پس <span class="m"><i>v</i><sub>1</sub> = <i>N</i>/3</span>. همچنین <span class="m"><i>E</i> = 4(<i>m</i>+<i>k</i>+1) ≡ 2 (mod 3)</span>، پس <span class="m"><i>e</i><sub>1</sub> ∈ {(<i>E</i>−2)/3, (<i>E</i>+1)/3}</span>. نتیجه: <span class="m"><i>K</i><sub>1</sub> = (28 − ε)/3 ∈ {10, 9}</span>.
+معادله‌ی قضیه‌ی ۱۳ می‌شود <span class="m"><i>q</i>(2<i>p</i> + 3 − <i>m</i>) = <i>K</i><sub>1</sub></span>. سمت چپ زوج است، پس <span class="m"><i>K</i><sub>1</sub> = 10</span> و <span class="m"><i>q</i>(<i>p</i> + (3−<i>m</i>)/2) = 5</span>:
+<ul>
+<li><span class="m"><i>m</i> = 1</span>: <span class="m"><i>q</i>(<i>p</i>+1) = 5</span> با <span class="m"><i>q</i> ≤ 4</span> و <span class="m"><i>p</i>+1 ≤ 2</span>: ناممکن.</li>
+<li><span class="m"><i>m</i> = 3</span>: <span class="m"><i>qp</i> = 5</span> با <span class="m"><i>q</i> ≤ 4</span> و <span class="m"><i>p</i> ≤ 3</span>: ناممکن.</li>
+<li><span class="m"><i>m</i> = 5</span>: <span class="m"><i>q</i>(<i>p</i>−1) = 5</span> با <span class="m"><i>q</i> ≤ 4</span> و <span class="m"><i>p</i>−1 ≤ 4</span>: ناممکن.</li>
+</ul>
+پس هیچ‌کدام ۳-کوردیال نیستند. (بخش متناهیِ <span class="m"><i>k</i> < <i>K<sub>r</sub></i></span> با محاسبه‌ی دقیق بررسی شده است؛ جدول <span class="m"><i>n</i> = 4</span> در بخش ۶.۵.)</div>
+
+<div class="box lem"><span class="ttl">مثال ۲: <span class="m"><i>n</i> = 4</span>، سطر <span class="m"><i>m</i> = 2</span> (مانعِ معادله‌ی تفاضل).</span>
+فرض کنید <span class="m"><i>k</i> ≡ 0 (mod 3)</span> و <span class="m"><i>k</i> ≥ 194</span>. آن‌گاه <span class="m"><i>E</i> = 4(<i>k</i>+3) ≡ 0</span>، پس <span class="m"><i>e</i><sub>1</sub> = <i>E</i>/3</span> و <span class="m">Δ = 0</span>. همچنین <span class="m"><i>N</i> ≡ 1</span>، پس <span class="m"><i>K</i><sub>1</sub> ∈ {8, 12}</span>. معادله‌ی <span class="m"><i>q</i>(2<i>p</i>+1) = <i>K</i><sub>1</sub></span> با <span class="m"><i>p</i> ≤ 2</span> و <span class="m"><i>q</i> ≤ 4</span> فقط یک جواب دارد: <span class="m"><i>p</i> = 1, <i>q</i> = 4, <i>K</i><sub>1</sub> = 12</span>. این یعنی <span class="m"><i>v</i><sub>1</sub> = ⌈<i>N</i>/3⌉</span> و در نتیجه <span class="m">δ = 0</span>. پس همه‌ی <span class="m">B</span> برچسب ۱ دارند: <span class="m"><i>b</i> = 0</span>، <span class="m"><i>L</i> = 0</span>، <span class="m"><i>X</i> = 0</span>.
+معادله‌ی (R5) می‌شود <span class="m"><i>cd</i> + <i>pq</i> = 0</span>، یعنی <span class="m"><i>cd</i> = −4</span>، و (R3) می‌شود <span class="m"><i>d</i> = −<i>a</i> − <i>c</i></span>. پس <span class="m"><i>c</i>(<i>a</i>+<i>c</i>) = 4</span> با <span class="m"><i>a</i> ∈ {±1}</span> (چون <span class="m">|<i>a</i>| ≤ <i>m</i>−<i>p</i> = 1</span> و <span class="m"><i>a</i></span> فرد است) و <span class="m"><i>c</i> ∈ {0, ±2, ±4}</span>. اگر <span class="m"><i>c</i> = ±2</span> آن‌گاه <span class="m"><i>a</i> = 0</span>، و اگر <span class="m"><i>c</i> = ±4</span> آن‌گاه <span class="m"><i>a</i> = ∓3</span>؛ هر دو ناممکن‌اند. پس ۳-کوردیال نیست.</div>
+
+<div class="box lem"><span class="ttl">مثال ۳: <span class="m"><i>n</i> = 7</span>، سطر <span class="m"><i>m</i> = 4</span>.</span>
+برای <span class="m"><i>k</i> ≡ 1 (mod 3)</span> و <span class="m"><i>k</i> ≥ 546</span>: <span class="m"><i>E</i> = 7(<i>k</i>+5) ≡ 0</span> و <span class="m"><i>N</i> ≡ 1</span>، پس <span class="m"><i>K</i><sub>1</sub> ∈ {28, 35}</span>. معادله‌ی <span class="m"><i>q</i>(2<i>p</i>+2) = <i>K</i><sub>1</sub></span> زوج است، پس <span class="m"><i>q</i>(<i>p</i>+1) = 14</span> با <span class="m"><i>q</i> ≤ 7</span> و <span class="m"><i>p</i> ≤ 4</span>. تنها جواب <span class="m"><i>q</i> = 7, <i>p</i> = 1</span> است. پس همه‌ی <span class="m">B</span> برچسب ۱ دارند، <span class="m"><i>v</i><sub>1</sub> = ⌊<i>N</i>/3⌋</span> و <span class="m">δ = ±1</span>. (R5) می‌شود <span class="m"><i>cd</i> = −7</span> با <span class="m"><i>d</i> = δ − <i>a</i> − <i>c</i></span>، <span class="m">|<i>a</i>| ≤ 3</span> و <span class="m"><i>c</i></span> فرد. از <span class="m"><i>cd</i> = −7</span> نتیجه می‌شود <span class="m">{|<i>c</i>|, |<i>d</i>|} = {1, 7}</span>، و در هر چهار حالت <span class="m">|<i>a</i>| = |δ ± 6| ≥ 5</span> به‌دست می‌آید. تناقض است، پس ۳-کوردیال نیست.</div>
+
+<div class="box thm"><span class="ttl">قضیه‌ی ۱۴ (نوار دوردستِ <span class="m"><i>n</i> = 3</span>، اثبات دستی).</span>
+اگر <span class="m"><i>m</i> ≥ 10</span> زوج، <span class="m"><i>k</i> ≥ 2<i>m</i> + 3</span> و <span class="m"><i>m</i> + <i>k</i> ≡ 3 (mod 6)</span>، آن‌گاه <span class="m">Ala(<i>m</i>, 3, <i>k</i>)</span> ۳-کوردیال نیست.</div>
+<div class="proof">اینجا <span class="m"><i>N</i> = <i>m</i>+<i>k</i>+6 ≡ 0</span>، <span class="m"><i>E</i> = 3(<i>m</i>+<i>k</i>+1) ≡ 0</span>، <span class="m"><i>N</i></span> فرد و <span class="m"><i>E</i></span> زوج است. پس <span class="m"><i>v</i><sub>1</sub> = <i>N</i>/3</span> فرد، <span class="m"><i>e</i><sub>1</sub> = <i>E</i>/3</span> زوج و <span class="m"><i>K</i><sub>1</sub> = 5</span>. درجه‌های <span class="m">A, B, D</span> فردند و درجه‌ی <span class="m">C</span> زوج. طبق لم ۳، <span class="m"><i>e</i><sub>1</sub> ≡ <i>p</i>+<i>q</i>+<i>s</i> = <i>v</i><sub>1</sub> − <i>r</i></span>، پس <span class="m"><i>r</i></span> فرد است: <span class="m"><i>r</i> ∈ {1, 3}</span>. شکل دیگرِ (R4):
+<span class="m"><i>q</i>(2<i>p</i>+2−<i>m</i>) + <i>r</i>(2<i>s</i>+2−<i>k</i>) + 2μ = 5</span> است (با <span class="m"><i>s</i> = <i>v</i><sub>1</sub>−<i>p</i>−<i>q</i>−<i>r</i></span> و <span class="m"><i>v</i><sub>1</sub> = (<i>m</i>+<i>k</i>+6)/3</span>).
+<b><span class="m"><i>r</i> = 3</span>:</b> <span class="m">2<i>s</i>+2−<i>k</i> = (2<i>m</i>−<i>k</i>)/3 − 2<i>p</i> − 2<i>q</i> ≤ −1 − 2<i>p</i> − 2<i>q</i></span>، پس <span class="m">2<i>p</i>(<i>q</i>−3) − <i>q</i>(<i>m</i>+4) + 2μ ≥ 8</span>. اما با <span class="m"><i>q</i> ≤ 3</span> و <span class="m">μ ≤ <i>q</i></span> سمت چپ ≤ 0 است. تناقض.
+<b><span class="m"><i>r</i> = 1</span>:</b> <span class="m">2<i>s</i>+2−<i>k</i> = (2<i>m</i>−<i>k</i>+12)/3 − 2<i>p</i> − 2<i>q</i> ≤ 3 − 2<i>p</i> − 2<i>q</i></span>، پس <span class="m">2<i>p</i>(<i>q</i>−1) ≥ <i>qm</i> + 2 − 2μ</span> با <span class="m">μ ≤ min(<i>q</i>, 1)</span>. حالت <span class="m"><i>q</i> ≤ 1</span> ناممکن است. پس <span class="m"><i>q</i> = 2</span> (که <span class="m"><i>p</i> ≥ <i>m</i></span> می‌دهد) یا <span class="m"><i>q</i> = 3</span> (که <span class="m"><i>p</i> ≥ 3<i>m</i>/4</span> می‌دهد).
+از طرف دیگر، از (R5) با <span class="m">|<i>a</i>| ≤ <i>m</i>−<i>p</i></span>، <span class="m">|<i>b</i>| ≤ 1</span>، <span class="m">|<i>c</i>| ≤ 2</span>، <span class="m">|<i>d</i>| ≤ 1+|<i>a</i>|+3</span> و <span class="m"><i>X</i> ≥ −3</span> به‌دست می‌آید
+<span class="m"><i>pq</i> ≤ <i>pq</i>+<i>rs</i>+μ ≤ 1 + 3 + 3(<i>m</i>−<i>p</i>) + 8</span>، یعنی <span class="m"><i>p</i>(<i>q</i>+3) ≤ 3<i>m</i> + 12</span>. برای <span class="m"><i>q</i> = 2</span> این یعنی <span class="m">5<i>m</i> ≤ 3<i>m</i>+12</span> (پس <span class="m"><i>m</i> ≤ 6</span>)، و برای <span class="m"><i>q</i> = 3</span> یعنی <span class="m">4.5<i>m</i> ≤ 3<i>m</i>+12</span> (پس <span class="m"><i>m</i> ≤ 8</span>). هر دو با <span class="m"><i>m</i> ≥ 10</span> تناقض دارند. <span class="qed">∎</span>
+(برای <span class="m"><i>m</i> ∈ {2, 4, 6, 8}</span> محاسبه‌ی دقیق نشان می‌دهد نوار از <span class="m"><i>m</i> = 4</span> شروع می‌شود و <span class="m">(2, 3, 7)</span> «هست» است.)</div>
+
+<p><b>نکته‌ی کلی.</b> همین روش (قضیه‌ی ۱۳ به‌علاوه‌ی (R5)) برای هر سطر یا نوارِ دیگری هم به کار می‌رود: اگر برای هیچ مقسوم‌علیهِ <span class="m"><i>q</i> ≤ <i>n</i></span> از <span class="m"><i>K</i><sub>1</sub></span> معادله‌ی قضیه‌ی ۱۳ جواب نداشته باشد، گراف ۳-کوردیال نیست. اگر جواب داشته باشد، (R5) یک معادله‌ی کوچک در <span class="m"><i>a</i>, <i>c</i></span> می‌دهد که مثل مثال‌های ۲ و ۳ حل می‌شود. در واقع قضیه‌ی ۱ دقیقاً همین استدلال است، به‌صورت نظام‌مند و برای همه‌ی حالت‌ها.</p>
+
+<h2>۱۰. جمع‌بندی: چه چیزی اثبات شد و چه چیزی باز است</h2>
+<ul>
+<li><b>اثبات کامل (ریاضی):</b> لم‌های ۱ تا ۶، قضیه‌ی مشخصه (۱)، تقارن (۲)، زوجیت (۳)، <span class="m"><i>r</i> = 0</span> برای <span class="m"><i>k</i></span> بزرگ (۴)، تناوب (۵)، زوجیت دوردست (۶)، لم‌های بالابری (۷)، حالت <span class="m"><i>n</i> = 1</span> (قضیه‌ی ۸)، <b>قاعده‌ی برچسب‌زنی صریح</b> (قضیه‌ی ۱۱ و نتیجه‌ی ۱۲)، مانعِ بخش‌پذیری (قضیه‌ی ۱۳)، نوار <span class="m"><i>n</i> = 3</span> (قضیه‌ی ۱۴) و مثال‌های دستیِ بخش ۹.</li>
+<li><b>اثبات کامپیوتری (دقیق، با حساب صحیح):</b> حالت‌های <span class="m"><i>n</i> = 2, 10</span> (همیشه «هست»)، و دسته‌بندی کامل برای هر <span class="m"><i>n</i> ≤ 24</span> جز <span class="m">{9, 11, 15, 17, 21, 23}</span>. برای این شش مقدار هم همه‌چیز جز «ناحیه‌ی میانی» در کلاس‌های زوجیتِ دوردست اثبات شده است.</li>
+<li><b>باز / در حد داده:</b> توصیفِ بسته‌ی ناحیه‌ی میانی برای <span class="m"><i>n</i> ≡ 3, 5 (mod 6)</span>، <span class="m"><i>n</i> ≥ 9</span> (برای هر نقطه‌ی مشخص با قضیه‌ی ۱ جواب دقیق داریم)، و اجرای روش بخش ۵ برای <span class="m"><i>n</i> > 24</span> (الگوریتم آماده است؛ فقط زمان محاسبه لازم است).</li>
+<li>برای <span class="m"><i>t</i> ≥ 2</span> (هسته‌ی منتظمِ عمومی) کاری در این نوشته انجام نشده است. آن‌جا پاسخ ممکن است به ساختار خودِ <span class="m"><i>G</i></span> هم بستگی داشته باشد.</li>
+</ul>
+
+<h3>پیوست: فایل‌ها (همه در پوشه‌ی <code>bahar\mehrshad</code>، به زبان ++C)</h3>
+<table class="t small">
+<tr><th>فایل</th><th>کار</th></tr>
+<tr><td dir=ltr>solver.h</td><td>حل‌کننده‌ی دقیقِ قضیه‌ی ۱ + ساخت برچسب + راستی‌آزمایی روی گراف</td></tr>
+<tr><td dir=ltr>validate.cpp</td><td>مقایسه با جست‌وجوی جامعِ مستقل</td></tr>
+<tr><td dir=ltr>scan.cpp</td><td>فهرست حالت‌های «نیست» در یک بازه</td></tr>
+<tr><td dir=ltr>test_lifts.cpp</td><td>آزمون تجربیِ لم‌های بالابری</td></tr>
+<tr><td dir=ltr>paritytable.cpp</td><td>بررسی لم ۶ و همنهشتی‌های قضیه‌های ۳ و ۶</td></tr>
+<tr><td dir=ltr>coverprove.cpp</td><td>اثبات «همیشه هست» (n = 1, 2, 10)</td></tr>
+<tr><td dir=ltr>stripno.cpp</td><td>برهانِ LP (فوریه–موتسکین) برای نوارهای «نیست»</td></tr>
+<tr><td dir=ltr>classify2.cpp</td><td>دسته‌بندیِ کامل برای یک n ثابت (بخش ۵)</td></tr>
+<tr><td dir=ltr>family3.cpp</td><td>قاعده‌ی برچسب‌زنی صریح F<sub>q</sub> (قضیه‌ی ۱۱) و آزمون پوشش</td></tr>
+<tr><td dir=ltr>corq1.cpp, famreport.cpp, zonecheck.cpp</td><td>آزمون نتیجه‌ی ۱۲، جدول پوشش، بررسی ناحیه‌ی میانی</td></tr>
+<tr><td dir=ltr>probe.cpp</td><td>پاسخ و برچسب برای یک (m, n, k) دلخواه</td></tr>
+<tr><td dir=ltr>report.cpp, classhtml.cpp, assemble.cpp</td><td>تولید این گزارش</td></tr>
+<tr><td dir=ltr>results/cls_n*.txt</td><td>خروجیِ خامِ دسته‌بندی برای n = 1..24</td></tr>
+<tr><td dir=ltr>labelings_all.txt</td><td>برچسب‌گذاری‌های صریح</td></tr>
+</table>
+
+</body>
+</html>

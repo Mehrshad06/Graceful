@@ -1,0 +1,17 @@
+n=15 CLO=-9: active tuples=3548 (degenerate=0), m0=1393
+verification m in [1393,1423]: tested=25670 yes=9805 mismatches=0
+n=15 rows [22,1393): solver calls=367080, NO points=142256 -> results/zone_rows_n15.txt
+n=15 total time 12s
+n=17 CLO=5: active tuples=5924 (degenerate=0), m0=2077
+verification m in [2077,2107]: tested=43881 yes=18896 mismatches=0
+n=17 rows [15,2077): solver calls=988682, NO points=341323 -> results/zone_rows_n17.txt
+n=17 total time 29s
+n=21 CLO=-15: active tuples=20332 (degenerate=0), m0=4429
+verification m in [4429,4459]: tested=118811 yes=59231 mismatches=0
+n=21 rows [26,4429): solver calls=6109941, NO points=1764207 -> results/zone_rows_n21.txt
+n=21 total time 298s
+n=23 CLO=5: active tuples=28536 (degenerate=0), m0=5847
+verification m in [5847,5877]: tested=173924 yes=91013 mismatches=0
+n=23 rows [16,5847): solver calls=12095215, NO points=3266931 -> results/zone_rows_n23.txt
+n=23 total time 776s
+ZONEDONE
