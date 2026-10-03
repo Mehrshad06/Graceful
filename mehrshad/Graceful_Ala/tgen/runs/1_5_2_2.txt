@@ -1,0 +1,6 @@
+Ala(m=1, n=5, t=2, k=2)  q=25  [verified]
+  A: 0
+  B: 25 24 23 22 21
+  C: 15 17 7 8 2
+  D: 20 6
+m=1 n=5 t=2 k=2 q=25 : solutions=1  nodes=157  0.00s

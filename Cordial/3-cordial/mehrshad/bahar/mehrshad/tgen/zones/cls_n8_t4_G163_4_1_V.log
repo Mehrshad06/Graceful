@@ -1,0 +1,13 @@
+(mode V: transposed core G^T, coordinates (m,k) below are (k,m) of the original)
+ZONE n=8 t=4 G163 [11100010 11011000 11010100 10101100 01100011 00111001 00010111 00001111]  class m=1 k=4 (mod 6)  mode W k>=2m-3
+m0 = 111 : for m,k >= m0 in the zone, YES <=> some active element works.
+active elements: 14 ; by (q,r): (4,1):14
+window check (m in [m0,m0+40]): 0 points, 0 YES, mismatches full-vs-active = 0
+map (rows m, columns k = 112, 112+6, ... ; '.'=YES '#'=NO):
+  115                     
+  121                     
+  127                     
+  133                     
+  139                     
+  145                     
+  151                     

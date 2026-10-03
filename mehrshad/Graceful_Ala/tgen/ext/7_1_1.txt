@@ -1,0 +1,6 @@
+Ala(m=1, n=7, t=1, k=1)  q=21  [verified]
+  A: 21
+  B: 0 1 2 3 4 5 6
+  C: 14 11 15 12 16 13 17
+  D: 10
+m=1 n=7 t=1 k=1 q=21 : solutions=1  nodes=6131069  1.79s

@@ -34,3 +34,8 @@ g++ -O2 -static -std=c++17 -pthread <file>.cpp -o <file>.exe
 ./report.exe && ./classhtml.exe 1 24 results && ./assemble.exe 24
 chrome --headless=new --no-pdf-header-footer --print-to-pdf=Ala_t1_3cordial_fa.pdf report/ala_t1_fa.html
 ```
+
+## بخش دوم: t کلی (هسته‌ی t-منتظمِ دلخواه) — ۳۰ سپتامبر ۲۰۲۶
+- گزارش: `Ala_general_t_3cordial_fa.pdf`
+- کدها و داده‌ها: پوشه‌ی `tgen/` (راهنما: `tgen/README.md`)
+- خلاصه: شرط لازم و کافی برای هر هسته (پروفایل)، دسته‌بندی گراف‌های بزرگ برای هر n, t, G، مانعِ تازه‌ی ۲-ادیک، دسته‌بندیِ کامل برای n ≤ 8 (همه‌ی ۳۹۱ هسته)، و ۲۹٬۶۵۸ برچسبِ صریح.

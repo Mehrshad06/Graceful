@@ -1,0 +1,22 @@
+CLASSIFICATION n=4 t=1 core G1 = [1000 0100 0010 0001] (G ~ G^T)  (grid 150, lifting steps <= 6)
+|Pi(G)| = 475 profile elements
+rows m < 12 and columns k < 12 computed exactly (3-periodic from K*; Kr = 6mn+2m+6n^2+7n+3nt+6)
+  row m=1: NO for k in { 9 15 }  U {k>=21, =0 (mod 3)}   [K*=168]
+  row m=2: NO for k in { 12 15 }  U {k>=21, =0 (mod 3)}   [K*=194]
+  row m=3: NO for k in { 7 13 }  U {k>=19, =1 (mod 3)}   [K*=220]
+  row m=5: NO for k in { 5 11 }  U {k>=17, =2 (mod 3)}   [K*=272]
+  row m=7: NO for k in { 3 }   [K*=324]
+  row m=9: NO for k in { 1 }   [K*=376]
+  row m=11: NO for k in { 5 }   [K*=428]
+  column k=1: NO for m in { 9 15 }  U {m>=21, =0 (mod 3)}   [K*=168]
+  column k=2: NO for m in { 12 15 }  U {m>=21, =0 (mod 3)}   [K*=194]
+  column k=3: NO for m in { 7 13 }  U {m>=19, =1 (mod 3)}   [K*=220]
+  column k=5: NO for m in { 5 11 }  U {m>=17, =2 (mod 3)}   [K*=272]
+  column k=7: NO for m in { 3 }   [K*=324]
+  column k=9: NO for m in { 1 }   [K*=376]
+  column k=11: NO for m in { 5 }   [K*=428]
+box [12,60]^2 outside proved-NO regions and zones/irregular lines checked exactly; sporadic NO: none
+q-side (G) per (m%3,k%6): [0,0:ok c=0 M=3][0,1:ok c=-11 M=9][0,2:ok c=-4 M=6][0,3:ok c=-3 M=3][0,4:ok c=-2 M=3][0,5:ok c=-1 M=3][1,0:ok c=-2 M=4][1,1:ok c=-1 M=1][1,2:ok c=0 M=1][1,3:ok c=-11 M=10][1,4:ok c=-4 M=4][1,5:ok c=-3 M=4][2,0:ok c=-4 M=5][2,1:ok c=-3 M=2][2,2:ok c=-2 M=2][2,3:ok c=-1 M=2][2,4:ok c=0 M=2][2,5:ok c=-11 M=11]
+q-side (G^T) per (k%3,m%6): [0,0:ok c=0 M=3][0,1:ok c=-11 M=9][0,2:ok c=-4 M=6][0,3:ok c=-3 M=3][0,4:ok c=-2 M=3][0,5:ok c=-1 M=3][1,0:ok c=-2 M=4][1,1:ok c=-1 M=1][1,2:ok c=0 M=1][1,3:ok c=-11 M=10][1,4:ok c=-4 M=4][1,5:ok c=-3 M=4][2,0:ok c=-4 M=5][2,1:ok c=-3 M=2][2,2:ok c=-2 M=2][2,3:ok c=-1 M=2][2,4:ok c=0 M=2][2,5:ok c=-11 M=11]
+witnesses verified on the real graph: 116760
+All other (m,k) are 3-cordial.

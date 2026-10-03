@@ -1,0 +1,1 @@
+n=8 t=5 g=3 : sum condition fails (no solution)

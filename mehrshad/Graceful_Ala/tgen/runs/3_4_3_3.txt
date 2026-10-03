@@ -1,0 +1,6 @@
+Ala(m=3, n=4, t=3, k=3)  q=36  [verified]
+  A: 0 9 19
+  B: 36 35 34 33
+  C: 29 14 24 3
+  D: 32 1 23
+m=3 n=4 t=3 k=3 q=36 : solutions=1  nodes=670  0.00s

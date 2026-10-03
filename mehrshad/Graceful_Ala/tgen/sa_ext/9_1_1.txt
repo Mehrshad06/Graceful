@@ -1,0 +1,6 @@
+Ala(m=1, n=9, t=1, k=1)  q=27  [verified, ext-ansatz]
+  A: 27
+  B: 0 6 3 5 2 7 4 8 1
+  C: 15 10 12 22 20 9 11 18 17
+  D: 23
+m=1 n=9 t=1 k=1 : FOUND (ext)  0.02s

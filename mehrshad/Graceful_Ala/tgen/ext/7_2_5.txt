@@ -1,0 +1,1 @@
+m=1 n=7 t=2 k=5 q=56 : UNKNOWN (timeout)  nodes=42074112  120.15s

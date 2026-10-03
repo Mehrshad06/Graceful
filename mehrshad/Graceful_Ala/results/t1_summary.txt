@@ -1,0 +1,9 @@
+t = 1 (perfect matching core), 1 <= n <= 60, 1 <= m,k <= 40
+Claim: graceful <=> NOT (n = 2 mod 4 and m,k odd)
+
+graceful (constructed and verified): 90000
+   by E: 12000   by E': 6000   by O: 48000   by Q: 24000
+not graceful (Rosa: n=2 mod 4, m,k odd): 6000
+failures / uncovered: 0
+
+Each construction on its whole domain: E 48000 ok, O 48000 ok, Q 24000 ok, failures 0

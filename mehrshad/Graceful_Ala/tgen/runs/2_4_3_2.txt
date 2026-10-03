@@ -1,0 +1,6 @@
+Ala(m=2, n=4, t=3, k=2)  q=28  [verified]
+  A: 0 14
+  B: 28 27 26 25
+  C: 22 20 11 3
+  D: 1 2
+m=2 n=4 t=3 k=2 q=28 : solutions=1  nodes=12  0.00s

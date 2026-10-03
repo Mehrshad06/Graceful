@@ -1,0 +1,1 @@
+n=8 t=4 g=4 : found 0 solutions  (L=-19, nodes=541968)

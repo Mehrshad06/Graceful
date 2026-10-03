@@ -1,0 +1,1 @@
+n=8 t=6 g=3 : found 0 solutions  (L=-20, nodes=11368320)

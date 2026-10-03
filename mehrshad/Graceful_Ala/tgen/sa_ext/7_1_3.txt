@@ -1,0 +1,6 @@
+Ala(m=1, n=7, t=1, k=3)  q=35  [verified, ext-ansatz]
+  A: 35
+  B: 0 6 3 2 5 4 1
+  C: 14 34 30 17 21 27 11
+  D: 10 9 8
+m=1 n=7 t=1 k=3 : FOUND (ext)  0.23s

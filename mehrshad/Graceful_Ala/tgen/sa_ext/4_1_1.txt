@@ -1,0 +1,6 @@
+Ala(m=1, n=4, t=1, k=1)  q=12  [verified, ext-ansatz]
+  A: 12
+  B: 2 1 3 0
+  C: 10 4 9 7
+  D: 5
+m=1 n=4 t=1 k=1 : FOUND (ext)  0.00s

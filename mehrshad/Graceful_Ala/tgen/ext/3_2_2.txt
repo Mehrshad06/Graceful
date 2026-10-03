@@ -1,0 +1,6 @@
+Ala(m=1, n=3, t=2, k=2)  q=15  [verified]
+  A: 15
+  B: 0 1 2
+  C: 10 12 7
+  D: 3 9
+m=1 n=3 t=2 k=2 q=15 : solutions=1  nodes=232  0.00s

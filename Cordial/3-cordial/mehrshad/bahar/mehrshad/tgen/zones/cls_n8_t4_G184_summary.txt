@@ -1,0 +1,9 @@
+class (0,5) mode V c=-3 : m0=97 ; active elements: 14 ; by (q,r): (4,1):14 ; window mismatches=0
+class (1,1) mode D c=0 : m0=156 ; active elements: 328 ; by (q,r): (1,3):144 (1,5):32 (3,1):124 (5,1):28 ; window mismatches=0
+class (1,4) mode W c=-3 : m0=111 ; active elements: 14 ; by (q,r): (4,1):14 ; window mismatches=0
+class (2,3) mode V c=-3 : m0=104 ; active elements: 14 ; by (q,r): (4,1):14 ; window mismatches=0
+class (3,2) mode W c=-3 : m0=104 ; active elements: 12 ; by (q,r): (4,1):12 ; window mismatches=0
+class (3,5) mode D c=0 : m0=156 ; active elements: 332 ; by (q,r): (1,3):146 (1,5):32 (3,1):126 (5,1):28 ; window mismatches=0
+class (4,1) mode V c=-3 : m0=111 ; active elements: 14 ; by (q,r): (4,1):14 ; window mismatches=0
+class (5,0) mode W c=-3 : m0=97 ; active elements: 16 ; by (q,r): (4,1):16 ; window mismatches=0
+class (5,3) mode D c=0 : m0=156 ; active elements: 332 ; by (q,r): (1,3):148 (1,5):32 (3,1):124 (5,1):28 ; window mismatches=0

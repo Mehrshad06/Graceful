@@ -1,0 +1,7 @@
+n=6 t=3, 7 cores; box [1,100]^2
+  (4,14): NO only for G1 (1 of 7 cores)
+  (14,4): NO only for G1 (1 of 7 cores)
+  -> 2 G-dependent points; cores involved (core:count): G1:2
+G1 = [111000 111000 111000 000111 000111 000111]
+G2 = [111000 111000 110100 001011 000111 000111]
+G3 = [111000 111000 100110 010101 001011 000111]

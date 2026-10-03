@@ -1,0 +1,6 @@
+Ala(m=1, n=6, t=4, k=3)  q=48  [verified]
+  A: 48
+  B: 0 1 2 3 4 5
+  C: 36 39 42 21 18 15
+  D: 12 13 14
+m=1 n=6 t=4 k=3 q=48 : solutions=1  nodes=2364778  3.64s

@@ -1,0 +1,1 @@
+n=9 t=3 g=3 : found 0 solutions  (L=-13, nodes=16640)

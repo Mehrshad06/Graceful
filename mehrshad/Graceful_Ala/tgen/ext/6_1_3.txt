@@ -1,0 +1,1 @@
+m=1 n=6 t=1 k=3 q=30 : NONE (exhaustive)  nodes=12491691  9.56s

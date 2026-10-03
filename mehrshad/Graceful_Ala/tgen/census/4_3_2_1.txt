@@ -1,0 +1,1 @@
+n=4 t=3 g=2 : found 0 solutions  (L=-7, nodes=324)

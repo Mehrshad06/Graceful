@@ -1,0 +1,1 @@
+m=1 n=10 t=4 k=4 : not found (ext) (best cost 1)  40.00s

@@ -1,0 +1,6 @@
+m=1 n=5 t=2 k=1 : YES  [EXT]
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 1 4 2 3 0
+  C: 14 12 6 8 15
+  D: 5

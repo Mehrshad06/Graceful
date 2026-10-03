@@ -1,0 +1,126 @@
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 15 10 5 16 9
+  D: 17
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 15 7 5 16 12
+  D: 17
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 15 7 10 6 17
+  D: 5
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 15 12 11 16
+  D: 9
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 7 15 6 11 16
+  D: 5
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 7 15 6 11 16
+  D: 17
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 12 15 11 7 5
+  D: 18
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 8 15 13 9 5
+  D: 18
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 6 13 16 12 8
+  D: 5
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 11 16 15 12
+  D: 9
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 11 16 15 10
+  D: 7
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 11 16 6 12
+  D: 18
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 13 6 12 17 7
+  D: 5
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 7 9 12 17 16
+  D: 11
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 8 6 12 17 16
+  D: 15
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 7 6 12 17 16
+  D: 8
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 13 5 9 14 18
+  D: 15
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 13 8 12 18
+  D: 16
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 5 13 11 10 18
+  D: 7
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 6 11 14 10 18
+  D: 15
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 9 8 14 13 18
+  D: 12
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 8 6 14 13 18
+  D: 15
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 6 8 14 13 18
+  D: 9
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 6 8 14 7 18
+  D: 17
+Ala(m=1, n=5, t=2, k=1)  q=20  [verified]
+  A: 20
+  B: 0 1 2 3 4
+  C: 7 9 12 15 18
+  D: 13
+m=1 n=5 t=2 k=1 q=20 : solutions=25 (up to symmetry)  nodes=703  0.00s

@@ -1,0 +1,6 @@
+Ala(m=1, n=10, t=2, k=2)  q=50  [verified, ext-ansatz]
+  A: 50
+  B: 9 1 2 7 4 5 8 3 6 0
+  C: 15 23 19 41 44 40 18 34 22 38
+  D: 43 11
+m=1 n=10 t=2 k=2 : FOUND (ext)  1.29s

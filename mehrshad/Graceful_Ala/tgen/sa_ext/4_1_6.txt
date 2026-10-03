@@ -1,0 +1,6 @@
+Ala(m=1, n=4, t=1, k=6)  q=32  [verified, ext-ansatz]
+  A: 32
+  B: 1 2 3 0
+  C: 24 28 31 21
+  D: 17 4 12 18 29 6
+m=1 n=4 t=1 k=6 : FOUND (ext)  0.22s

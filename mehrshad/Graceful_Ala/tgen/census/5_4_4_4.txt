@@ -1,0 +1,1 @@
+n=5 t=4 g=4 : sum condition fails (no solution)

@@ -1,0 +1,1 @@
+n=7 t=5 g=4 : found 0 solutions  (L=-23, nodes=53328)

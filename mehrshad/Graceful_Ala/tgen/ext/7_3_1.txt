@@ -1,0 +1,6 @@
+Ala(m=1, n=7, t=3, k=1)  q=35  [verified]
+  A: 35
+  B: 0 1 2 3 4 5 6
+  C: 26 28 16 20 27 9 17
+  D: 19
+m=1 n=7 t=3 k=1 q=35 : solutions=1  nodes=11742196  12.05s

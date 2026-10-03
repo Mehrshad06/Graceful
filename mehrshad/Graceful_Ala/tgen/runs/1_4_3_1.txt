@@ -1,0 +1,6 @@
+Ala(m=1, n=4, t=3, k=1)  q=20  [verified]
+  A: 0
+  B: 20 19 18 17
+  C: 6 4 14 9
+  D: 7
+m=1 n=4 t=3 k=1 q=20 : solutions=1  nodes=60  0.00s

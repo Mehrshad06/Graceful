@@ -1,0 +1,6 @@
+Ala(m=2, n=5, t=3, k=3)  q=40  [verified]
+  A: 0 8
+  B: 40 39 38 37 36
+  C: 20 28 14 4 15
+  D: 1 10 13
+m=2 n=5 t=3 k=3 q=40 : solutions=1  nodes=7017  0.00s

@@ -1,0 +1,1 @@
+n=6 t=3 g=1 : found 0 solutions  (L=-6, nodes=24870)

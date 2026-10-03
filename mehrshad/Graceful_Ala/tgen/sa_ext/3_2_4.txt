@@ -1,0 +1,6 @@
+Ala(m=1, n=3, t=2, k=4)  q=21  [verified, ext-ansatz]
+  A: 21
+  B: 1 2 0
+  C: 14 19 8
+  D: 4 17 3 7
+m=1 n=3 t=2 k=4 : FOUND (ext)  0.07s

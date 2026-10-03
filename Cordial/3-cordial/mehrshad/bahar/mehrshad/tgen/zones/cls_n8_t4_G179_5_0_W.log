@@ -1,0 +1,12 @@
+ZONE n=8 t=4 G179 [11110000 11101000 10011100 01010110 00101101 00110011 01001011 10000111]  class m=5 k=0 (mod 6)  mode W k>=2m-3
+m0 = 97 : for m,k >= m0 in the zone, YES <=> some active element works.
+active elements: 14 ; by (q,r): (4,1):14
+window check (m in [m0,m0+40]): 4 points, 3 YES, mismatches full-vs-active = 0
+map (rows m, columns k = 102, 102+6, ... ; '.'=YES '#'=NO):
+  101                  ..#
+  107                    .
+  113                     
+  119                     
+  125                     
+  131                     
+  137                     

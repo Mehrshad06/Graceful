@@ -1,0 +1,6 @@
+Ala(m=1, n=3, t=2, k=1)  q=12  [verified]
+  A: 0
+  B: 12 11 10
+  C: 8 6 2
+  D: 9
+m=1 n=3 t=2 k=1 q=12 : solutions=1  nodes=11  0.00s

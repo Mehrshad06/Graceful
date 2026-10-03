@@ -1,0 +1,4 @@
+n=5 t=3, 2 cores; box [1,100]^2
+  -> 0 G-dependent points; cores involved (core:count):
+G1 = [00111 00111 11001 11010 11100]
+G2 = [00111 01011 10101 11010 11100]

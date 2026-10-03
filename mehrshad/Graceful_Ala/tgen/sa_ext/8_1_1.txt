@@ -1,0 +1,6 @@
+Ala(m=1, n=8, t=1, k=1)  q=24  [verified, ext-ansatz]
+  A: 24
+  B: 5 0 7 4 2 3 1 6
+  C: 14 8 17 19 13 16 15 22
+  D: 20
+m=1 n=8 t=1 k=1 : FOUND (ext)  0.02s

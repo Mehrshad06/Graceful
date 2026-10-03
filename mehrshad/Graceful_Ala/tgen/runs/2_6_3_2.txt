@@ -1,0 +1,6 @@
+Ala(m=2, n=6, t=3, k=2)  q=42  [verified]
+  A: 0 12
+  B: 42 41 40 39 38 37
+  C: 24 25 20 32 34 3
+  D: 1 35
+m=2 n=6 t=3 k=2 q=42 : solutions=1  nodes=1637  0.00s

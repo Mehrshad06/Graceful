@@ -1,0 +1,6 @@
+Ala(m=1, n=4, t=2, k=2)  q=20  [verified, ext-ansatz]
+  A: 20
+  B: 0 3 1 2
+  C: 13 10 15 17
+  D: 19 18
+m=1 n=4 t=2 k=2 : FOUND (ext)  0.00s

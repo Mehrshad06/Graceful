@@ -1,0 +1,6 @@
+Ala(m=1, n=8, t=3, k=3)  q=56  [verified, ext-ansatz]
+  A: 56
+  B: 2 3 5 1 6 4 7 0
+  C: 44 41 38 35 32 29 52 47
+  D: 23 49 51
+m=1 n=8 t=3 k=3 : FOUND (ext)  27.79s

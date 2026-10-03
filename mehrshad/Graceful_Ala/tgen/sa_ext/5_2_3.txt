@@ -1,0 +1,6 @@
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified, ext-ansatz]
+  A: 30
+  B: 2 1 0 4 3
+  C: 12 21 18 8 28
+  D: 5 7 6
+m=1 n=5 t=2 k=3 : FOUND (ext)  0.21s

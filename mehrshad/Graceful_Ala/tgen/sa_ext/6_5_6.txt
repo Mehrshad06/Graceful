@@ -1,0 +1,1 @@
+m=1 n=6 t=5 k=6 : not found (ext) (best cost 1)  40.00s

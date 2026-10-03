@@ -1,0 +1,361 @@
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 6 8 25
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 6 25 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 8 6 25
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 25 6 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 8 25 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 22 26 13 12
+  D: 25 8 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 7 11 20
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 7 20 11
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 11 7 20
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 20 7 11
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 11 20 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 23 26 12 24
+  D: 20 11 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 26 17 8
+  D: 7 6 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 23 26 12 18
+  D: 7 6 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 13 16 27 8
+  D: 7 6 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 23 8 11 27 18
+  D: 7 6 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 7 8 9
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 7 9 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 8 7 9
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 9 7 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 8 9 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 13 23 19 10 28
+  D: 9 8 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 7 8 9
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 7 9 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 8 7 9
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 9 7 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 8 9 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 13 24 10 28
+  D: 9 8 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 5 8 25
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 5 25 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 5 29 12
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 5 12 29
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 5 6 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 5 7 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 8 5 25
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 25 5 8
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 29 5 12
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 12 5 29
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 6 5 7
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 7 5 6
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 8 25 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 12 10 19 24 28
+  D: 25 8 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 29 12 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 14 18 9 24 28
+  D: 12 29 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 6 7 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 8 18 21 12 28
+  D: 7 6 5
+Ala(m=1, n=5, t=2, k=3)  q=30  [verified]
+  A: 30
+  B: 0 1 2 3 4
+  C: 18 8 11 22 28
+  D: 7 6 5
+m=1 n=5 t=2 k=3 q=30 : solutions=72 (up to symmetry)  nodes=14950  0.01s
