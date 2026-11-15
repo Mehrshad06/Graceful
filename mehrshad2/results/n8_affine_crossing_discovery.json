@@ -1,0 +1,682 @@
+[
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 8,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6545,
+      "NO_CERTIFIED_LIFT": 16
+    },
+    "hits": [],
+    "seconds": 0.46899999999914144
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 4,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6553,
+      "NO_CERTIFIED_LIFT": 8
+    },
+    "hits": [],
+    "seconds": 0.4529999999995198
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 2,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6555,
+      "NO_CERTIFIED_LIFT": 6
+    },
+    "hits": [],
+    "seconds": 0.43699999999989814
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 1,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6557,
+      "NO_CERTIFIED_LIFT": 4
+    },
+    "hits": [],
+    "seconds": 0.4220000000004802
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 3,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6553,
+      "NO_CERTIFIED_LIFT": 8
+    },
+    "hits": [],
+    "seconds": 0.6409999999996217
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 5,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6545,
+      "NO_CERTIFIED_LIFT": 16
+    },
+    "hits": [],
+    "seconds": 1.7340000000003783
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 6,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6541,
+      "NO_CERTIFIED_LIFT": 20
+    },
+    "hits": [],
+    "seconds": 1.6720000000004802
+  },
+  {
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "step": 7,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        22,
+        10,
+        21,
+        9,
+        28,
+        16,
+        23,
+        11
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6545,
+      "NO_CERTIFIED_LIFT": 16
+    },
+    "hits": [],
+    "seconds": 1.7340000000003783
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 8,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6513,
+      "NO_CERTIFIED_LIFT": 48
+    },
+    "hits": [],
+    "seconds": 1.7189999999991414
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 4,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6553,
+      "NO_CERTIFIED_LIFT": 8
+    },
+    "hits": [],
+    "seconds": 1.625
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 2,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6557,
+      "NO_CERTIFIED_LIFT": 4
+    },
+    "hits": [],
+    "seconds": 1.5
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 1,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6558,
+      "NO_CERTIFIED_LIFT": 3
+    },
+    "hits": [],
+    "seconds": 1.515000000001237
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 3,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6553,
+      "NO_CERTIFIED_LIFT": 8
+    },
+    "hits": [],
+    "seconds": 1.375
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 5,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6553,
+      "NO_CERTIFIED_LIFT": 8
+    },
+    "hits": [],
+    "seconds": 1.4380000000001019
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 6,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6549,
+      "NO_CERTIFIED_LIFT": 12
+    },
+    "hits": [],
+    "seconds": 1.7189999999991414
+  },
+  {
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "step": 7,
+    "seed_layers": [
+      [
+        32
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        24,
+        13,
+        17,
+        9,
+        26,
+        25,
+        16,
+        10
+      ],
+      [
+        8
+      ]
+    ],
+    "counts": {
+      "INCOMPATIBLE_ENDPOINT_CONSTANTS": 6537,
+      "NO_CERTIFIED_LIFT": 24
+    },
+    "hits": [],
+    "seconds": 2.0460000000002765
+  }
+]

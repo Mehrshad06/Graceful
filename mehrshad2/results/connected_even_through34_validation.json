@@ -1,0 +1,6 @@
+{
+  "checks": 784,
+  "failures": 0,
+  "theorem": "Every connected even core n=4..34 and every positive m,k",
+  "proof": "PROOFS_FA_connected_even_through34.md"
+}

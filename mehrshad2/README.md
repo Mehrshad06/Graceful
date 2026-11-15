@@ -1,5 +1,9 @@
 # راهنمای فایل‌های جدید
 
+نقشهٔ کلیِ پژوهش: **RESEARCH_MAP_FA.md**. تازه‌ترین قضیه: **تمام هسته‌های تک‌دوری با n زوج از ۴ تا ۳۴، برای هر m,k مثبت**؛ فرمول و اثبات فارسی در **PROOFS_FA_connected_even_through34.md**. روشِ جمع اختلاف‌ها و انتقالِ یال‌ها در **PROOFS_FA_moment_guidance.md** و **PROOFS_FA_three_edge_core_trades.md** آمده است.
+
+فرمول‌های تازه با **تمام m,k مثبت**: **PROOFS_FA_new_full_outer.md**؛ پنج هستهٔ n=8 و دو هسته در n=16,20. اثبات مستقیمِ تک‌دوری n=8: **PROOFS_FA_n8_connected_all_outer.md**؛ اجرا **new_full_outer_formulas.py**.
+
 پیشرفتِ جدیدِ دو اندازهٔ بیرونی: **PROOFS_FA_two_outer_progress.md**؛ تمام هسته‌های ۳<=n<=۱۰ با min(m,k)<=3 و ۳<=n<=۱۲ با min(m,k)<=2. اجراگرِ مشترک: **basic_proved_formulas.py**؛ جدول و اثبات سطرها: **PROOFS_FA_small_outer_catalog.md**.
 
 تازه‌ترین قضیه: **تمام هسته‌ها برای ۳<=n<=۱۴ با min(m,k)=1**؛ فرمول و اثبات فارسی در **PROOFS_FA_one_outer_through14.md** و اجرا در **one_outer_through14.py**. پارامترِ بیرونیِ دیگر نامحدود است.

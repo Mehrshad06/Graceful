@@ -1,0 +1,404 @@
+{
+  "checked": 33,
+  "failures": 0,
+  "rows": [
+    {
+      "parts": [
+        2,
+        3,
+        3
+      ],
+      "n": 8,
+      "L": 2,
+      "tau": 1,
+      "S_low": 19,
+      "high_small": 1,
+      "high_large": 0
+    },
+    {
+      "parts": [
+        2,
+        6
+      ],
+      "n": 8,
+      "L": 2,
+      "tau": 1,
+      "S_low": 19,
+      "high_small": 1,
+      "high_large": 0
+    },
+    {
+      "parts": [
+        3,
+        5
+      ],
+      "n": 8,
+      "L": 2,
+      "tau": 1,
+      "S_low": 19,
+      "high_small": 1,
+      "high_large": 0
+    },
+    {
+      "parts": [
+        4,
+        4
+      ],
+      "n": 8,
+      "L": 2,
+      "tau": 1,
+      "S_low": 19,
+      "high_small": 2,
+      "high_large": 1
+    },
+    {
+      "parts": [
+        8
+      ],
+      "n": 8,
+      "L": 2,
+      "tau": 1,
+      "S_low": 19,
+      "high_small": 1,
+      "high_large": 0
+    },
+    {
+      "parts": [
+        2,
+        4,
+        6
+      ],
+      "n": 12,
+      "L": 3,
+      "tau": 0,
+      "S_low": 45,
+      "high_small": 2,
+      "high_large": 2
+    },
+    {
+      "parts": [
+        4,
+        4,
+        4
+      ],
+      "n": 12,
+      "L": 3,
+      "tau": 0,
+      "S_low": 45,
+      "high_small": 2,
+      "high_large": 2
+    },
+    {
+      "parts": [
+        4,
+        8
+      ],
+      "n": 12,
+      "L": 3,
+      "tau": 0,
+      "S_low": 45,
+      "high_small": 2,
+      "high_large": 2
+    },
+    {
+      "parts": [
+        12
+      ],
+      "n": 12,
+      "L": 3,
+      "tau": 0,
+      "S_low": 45,
+      "high_small": 2,
+      "high_large": 2
+    },
+    {
+      "parts": [
+        4,
+        12
+      ],
+      "n": 16,
+      "L": 4,
+      "tau": 1,
+      "S_low": 81,
+      "high_small": 4,
+      "high_large": 3
+    },
+    {
+      "parts": [
+        6,
+        10
+      ],
+      "n": 16,
+      "L": 4,
+      "tau": 1,
+      "S_low": 81,
+      "high_small": 6,
+      "high_large": 5
+    },
+    {
+      "parts": [
+        7,
+        9
+      ],
+      "n": 16,
+      "L": 4,
+      "tau": 1,
+      "S_low": 81,
+      "high_small": 4,
+      "high_large": 3
+    },
+    {
+      "parts": [
+        16
+      ],
+      "n": 16,
+      "L": 4,
+      "tau": 1,
+      "S_low": 81,
+      "high_small": 3,
+      "high_large": 2
+    },
+    {
+      "parts": [
+        2,
+        18
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        3,
+        7,
+        10
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 6,
+      "high_large": 5
+    },
+    {
+      "parts": [
+        3,
+        17
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 4,
+      "high_large": 3
+    },
+    {
+      "parts": [
+        4,
+        16
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 4,
+      "high_large": 3
+    },
+    {
+      "parts": [
+        5,
+        6,
+        9
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 6,
+      "high_large": 5
+    },
+    {
+      "parts": [
+        6,
+        7,
+        7
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 6,
+      "high_large": 5
+    },
+    {
+      "parts": [
+        6,
+        14
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 4,
+      "high_large": 3
+    },
+    {
+      "parts": [
+        7,
+        13
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        9,
+        11
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        20
+      ],
+      "n": 20,
+      "L": 5,
+      "tau": 1,
+      "S_low": 128,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        3,
+        6,
+        15
+      ],
+      "n": 24,
+      "L": 6,
+      "tau": 0,
+      "S_low": 186,
+      "high_small": 4,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        3,
+        21
+      ],
+      "n": 24,
+      "L": 6,
+      "tau": 0,
+      "S_low": 186,
+      "high_small": 4,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        10,
+        14
+      ],
+      "n": 24,
+      "L": 6,
+      "tau": 0,
+      "S_low": 186,
+      "high_small": 4,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        24
+      ],
+      "n": 24,
+      "L": 6,
+      "tau": 0,
+      "S_low": 186,
+      "high_small": 4,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        5,
+        23
+      ],
+      "n": 28,
+      "L": 7,
+      "tau": 1,
+      "S_low": 254,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        7,
+        21
+      ],
+      "n": 28,
+      "L": 7,
+      "tau": 1,
+      "S_low": 254,
+      "high_small": 7,
+      "high_large": 6
+    },
+    {
+      "parts": [
+        11,
+        17
+      ],
+      "n": 28,
+      "L": 7,
+      "tau": 1,
+      "S_low": 254,
+      "high_small": 5,
+      "high_large": 4
+    },
+    {
+      "parts": [
+        28
+      ],
+      "n": 28,
+      "L": 7,
+      "tau": 1,
+      "S_low": 254,
+      "high_small": 7,
+      "high_large": 6
+    },
+    {
+      "parts": [
+        2,
+        5,
+        25
+      ],
+      "n": 32,
+      "L": 8,
+      "tau": 1,
+      "S_low": 333,
+      "high_small": 6,
+      "high_large": 5
+    },
+    {
+      "parts": [
+        32
+      ],
+      "n": 32,
+      "L": 8,
+      "tau": 1,
+      "S_low": 333,
+      "high_small": 6,
+      "high_large": 5
+    }
+  ],
+  "scope": "Independent necessary moment/count identities; not sufficient gracefulness tests"
+}

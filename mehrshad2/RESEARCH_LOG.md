@@ -1,5 +1,55 @@
 # Research log after the n=10/n=14 certificate stage
 
+## Moment guidance and exact cycle-merging trades
+
+The two missing n=8 cores were tried with two-stream parity templates,
+valid two-exception prefixes, intermediate-slope affine seed lifts, and
+three/four-edge label-set trades; no all-outer formula for them resulted.
+These are restricted-template failures, not graph-negative proofs.
+
+For the single-stream exceptional-D template, derived the exact necessary
+identity 3*S_low=n^2-3n/2+3*L-tau and hence tau=n^2 mod3. This exposed
+the wrong low-C choice for n divisible by3. Guided synthesis found full
+connected formulas for n=12,16,20 and several disconnected full families.
+Low-set optimization also excludes permanent exceptional/stream difference
+collisions; the final exact certificate remains mandatory.
+
+Implemented a same-slope three-edge switch preserving the entire affine
+difference multiset. Replaying13 moves produced11 new core formulas;
+in particular it merged seeds into connected n=24,28,32 with a single move
+each. The expanded all-outer catalog now has33 certified cores,13035 full
+graph checks and33 rejected corruptions. Forty-four further graph checks
+accompany exact replay of every trade. Connected even n=4..34 is now proved
+for all positive m,k, verified on784 parameter pairs including1000,997.
+R still handles every n=2 mod4 beyond this interval as well.
+
+Persian proof files: PROOFS_FA_moment_guidance.md,
+PROOFS_FA_three_edge_core_trades.md, PROOFS_FA_connected_even_through34.md.
+RESEARCH_MAP_FA.md records the global coverage and actual unresolved gaps.
+No arbitrary-n existence theorem for the normalized construction or for
+the availability of a merging trade has been asserted.
+
+## Full-parameter breakthrough after revisiting the search restrictions
+
+Searched all-k certificates with seed m0=1,B step1 for even n, instead of
+only growing fixed-k tables or forcing both core label sets to be APs.
+Found five complete n=8 core families: (8),(4,4),(2,6),(3,5),(2,3,3).
+Each is valid for every positive m,k, including both odd. The connected
+C16 formula has D=[9]+[17+8l:0<=l<k-1] and two constant C labels8,11.
+A residue-strip partition gives a short direct Persian proof. Two other
+new all-m/all-k cores were incidental exact certificates: (6,10),n=16;
+(7,13),n=20. new_full_outer_formulas.py freezes seven certificates and
+passed2765 full graph checks plus seven rejected corruptions. The basic
+dispatcher includes them and its4320 prior-range checks still pass.
+
+For the old R interval template with n=2r, summing all core differences
+forces delta=(5r-1)/2; even r is impossible for that template. This explains
+why a naive even replication of R cannot solve n divisible by4. The new
+exceptional-D template escapes the hypothesis. A moment-normalized trial
+for larger n was tested but not promoted to a universal construction;
+raw failures and exact positive incidental certificates are retained.
+The n=8 cores (2,2,2,2) and (2,2,4) remain outside an all-outer formula.
+
 ## Further continuation: two nontrivial outer layers
 
 Found AP-B step1 seeds for every n=7,8,9 core at k=2 and3, and every

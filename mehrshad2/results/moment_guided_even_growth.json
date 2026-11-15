@@ -1,0 +1,619 @@
+[
+  {
+    "parts": [
+      16
+    ],
+    "n": 16,
+    "m0": 1,
+    "B_step": 1,
+    "D_start": 33,
+    "D_affine": [
+      [
+        0,
+        17
+      ]
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          4,
+          12
+        ],
+        "m0": 1,
+        "B_step": 1,
+        "B_order": [
+          1,
+          5,
+          15,
+          12,
+          0,
+          7,
+          6,
+          2,
+          4,
+          14,
+          11,
+          8,
+          3,
+          9,
+          13,
+          10
+        ],
+        "D_start": 33,
+        "D_affine": [
+          [
+            0,
+            17
+          ]
+        ],
+        "C_affine": [
+          [
+            16,
+            5
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            16,
+            36
+          ],
+          [
+            16,
+            32
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            40
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            39
+          ],
+          [
+            0,
+            16
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 16,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          16
+        ],
+        "m0": 1,
+        "B_step": 1,
+        "B_order": [
+          0,
+          4,
+          14,
+          6,
+          8,
+          3,
+          15,
+          13,
+          1,
+          5,
+          2,
+          12,
+          9,
+          10,
+          7,
+          11
+        ],
+        "D_start": 33,
+        "D_affine": [
+          [
+            0,
+            17
+          ]
+        ],
+        "C_affine": [
+          [
+            16,
+            27
+          ],
+          [
+            16,
+            25
+          ],
+          [
+            16,
+            36
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            32
+          ],
+          [
+            16,
+            29
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            0,
+            16
+          ],
+          [
+            0,
+            24
+          ],
+          [
+            16,
+            22
+          ],
+          [
+            16,
+            30
+          ],
+          [
+            0,
+            22
+          ],
+          [
+            16,
+            40
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            0,
+            19
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 16,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 2,
+    "cuts": 2,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": false,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "certificate": {
+      "parts": [
+        16
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        4,
+        14,
+        6,
+        8,
+        3,
+        15,
+        13,
+        1,
+        5,
+        2,
+        12,
+        9,
+        10,
+        7,
+        11
+      ],
+      "D_start": 33,
+      "D_affine": [
+        [
+          0,
+          17
+        ]
+      ],
+      "C_affine": [
+        [
+          16,
+          27
+        ],
+        [
+          16,
+          25
+        ],
+        [
+          16,
+          36
+        ],
+        [
+          16,
+          7
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          16,
+          32
+        ],
+        [
+          16,
+          29
+        ],
+        [
+          16,
+          19
+        ],
+        [
+          0,
+          16
+        ],
+        [
+          0,
+          24
+        ],
+        [
+          16,
+          22
+        ],
+        [
+          16,
+          30
+        ],
+        [
+          0,
+          22
+        ],
+        [
+          16,
+          40
+        ],
+        [
+          16,
+          5
+        ],
+        [
+          0,
+          19
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 16,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.3440000000009604,
+    "candidate_C": 50,
+    "possible_edges": 679,
+    "variables": 745,
+    "constraints": 247
+  },
+  {
+    "parts": [
+      20
+    ],
+    "n": 20,
+    "m0": 1,
+    "B_step": 1,
+    "D_start": 41,
+    "D_affine": [
+      [
+        0,
+        21
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": false,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 63,
+    "possible_edges": 1069,
+    "variables": 1152,
+    "constraints": 307
+  },
+  {
+    "parts": [
+      28
+    ],
+    "n": 28,
+    "m0": 1,
+    "B_step": 1,
+    "D_start": 57,
+    "D_affine": [
+      [
+        0,
+        29
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": false,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.031000000000858563,
+    "candidate_C": 89,
+    "possible_edges": 2113,
+    "variables": 2230,
+    "constraints": 431
+  },
+  {
+    "parts": [
+      32
+    ],
+    "n": 32,
+    "m0": 1,
+    "B_step": 1,
+    "D_start": 65,
+    "D_affine": [
+      [
+        0,
+        33
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          5,
+          25
+        ],
+        "m0": 1,
+        "B_step": 1,
+        "B_order": [
+          18,
+          28,
+          1,
+          31,
+          5,
+          10,
+          15,
+          0,
+          21,
+          20,
+          23,
+          22,
+          16,
+          4,
+          3,
+          2,
+          25,
+          8,
+          9,
+          7,
+          13,
+          24,
+          27,
+          11,
+          12,
+          26,
+          6,
+          14,
+          19,
+          17,
+          29,
+          30
+        ],
+        "D_start": 65,
+        "D_affine": [
+          [
+            0,
+            33
+          ]
+        ],
+        "C_affine": [
+          [
+            32,
+            78
+          ],
+          [
+            32,
+            21
+          ],
+          [
+            0,
+            46
+          ],
+          [
+            0,
+            43
+          ],
+          [
+            32,
+            61
+          ],
+          [
+            32,
+            24
+          ],
+          [
+            32,
+            72
+          ],
+          [
+            32,
+            64
+          ],
+          [
+            32,
+            48
+          ],
+          [
+            32,
+            75
+          ],
+          [
+            32,
+            5
+          ],
+          [
+            32,
+            39
+          ],
+          [
+            32,
+            17
+          ],
+          [
+            32,
+            57
+          ],
+          [
+            32,
+            62
+          ],
+          [
+            32,
+            54
+          ],
+          [
+            32,
+            45
+          ],
+          [
+            32,
+            12
+          ],
+          [
+            0,
+            48
+          ],
+          [
+            32,
+            70
+          ],
+          [
+            32,
+            51
+          ],
+          [
+            32,
+            35
+          ],
+          [
+            32,
+            73
+          ],
+          [
+            0,
+            35
+          ],
+          [
+            0,
+            40
+          ],
+          [
+            32,
+            59
+          ],
+          [
+            0,
+            32
+          ],
+          [
+            32,
+            4
+          ],
+          [
+            0,
+            51
+          ],
+          [
+            32,
+            42
+          ],
+          [
+            0,
+            38
+          ],
+          [
+            32,
+            65
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 32,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "cuts": 3,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": false,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 8.23399999999856,
+    "candidate_C": 102,
+    "possible_edges": 2767,
+    "variables": 2901,
+    "constraints": 496
+  }
+]

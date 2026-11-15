@@ -1,0 +1,7 @@
+{
+  "certificates": 112,
+  "replayed_moves": 265,
+  "graph_checks": 448,
+  "failures": 0,
+  "scope": "Exact affine-difference preservation for every m,k; graph checks supplement the proof"
+}

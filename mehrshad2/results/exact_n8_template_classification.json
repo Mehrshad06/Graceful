@@ -1,0 +1,738 @@
+{
+  "models": 25,
+  "integer_nodes": 853,
+  "core_counts": {
+    "(2, 2, 4)": 1,
+    "(2, 3, 3)": 3,
+    "(2, 6)": 13,
+    "(3, 5)": 11,
+    "(4, 4)": 6,
+    "(8,)": 49
+  },
+  "witnesses": [
+    {
+      "parts": [
+        2,
+        6
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        7,
+        4,
+        3,
+        5,
+        6
+      ],
+      "C_affine": [
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          17
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "parts": [
+        3,
+        5
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        1,
+        6,
+        2,
+        7,
+        4,
+        3,
+        5
+      ],
+      "C_affine": [
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          8
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "parts": [
+        8
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        6,
+        5,
+        3,
+        4,
+        7,
+        2,
+        1
+      ],
+      "C_affine": [
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          17
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "parts": [
+        4,
+        4
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        3,
+        6,
+        2,
+        1,
+        5,
+        7,
+        4
+      ],
+      "C_affine": [
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "parts": [
+        2,
+        3,
+        3
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        1,
+        5,
+        0,
+        7,
+        4,
+        2,
+        6,
+        3
+      ],
+      "C_affine": [
+        [
+          8,
+          14
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "parts": [
+        2,
+        2,
+        4
+      ],
+      "m0": 1,
+      "B_step": 1,
+      "B_order": [
+        0,
+        4,
+        1,
+        6,
+        2,
+        7,
+        3,
+        5
+      ],
+      "C_affine": [
+        [
+          8,
+          13
+        ],
+        [
+          0,
+          8
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          19
+        ]
+      ],
+      "D_start": 17,
+      "D_affine": [
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 8,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    }
+  ],
+  "models_details": [
+    {
+      "high0": [
+        3
+      ],
+      "high2": [],
+      "nodes": 3,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4
+      ],
+      "high2": [],
+      "nodes": 216,
+      "solutions": 33,
+      "parts": {
+        "(2, 6)": 5,
+        "(3, 5)": 5,
+        "(8,)": 18,
+        "(4, 4)": 4,
+        "(2, 3, 3)": 1
+      }
+    },
+    {
+      "high0": [
+        5
+      ],
+      "high2": [],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        7
+      ],
+      "high2": [],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        8
+      ],
+      "high2": [],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        3,
+        4
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        3,
+        5
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 17,
+      "solutions": 1,
+      "parts": {
+        "(8,)": 1
+      }
+    },
+    {
+      "high0": [
+        3,
+        7
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 104,
+      "solutions": 9,
+      "parts": {
+        "(2, 6)": 2,
+        "(3, 5)": 2,
+        "(8,)": 3,
+        "(2, 2, 4)": 1,
+        "(4, 4)": 1
+      }
+    },
+    {
+      "high0": [
+        3,
+        8
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 15,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        5
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 114,
+      "solutions": 13,
+      "parts": {
+        "(8,)": 10,
+        "(2, 6)": 3
+      }
+    },
+    {
+      "high0": [
+        4,
+        7
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 66,
+      "solutions": 7,
+      "parts": {
+        "(3, 5)": 3,
+        "(8,)": 4
+      }
+    },
+    {
+      "high0": [
+        4,
+        8
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 18,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        5,
+        7
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        5,
+        8
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        7,
+        8
+      ],
+      "high2": [
+        2
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        5
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 80,
+      "solutions": 8,
+      "parts": {
+        "(8,)": 7,
+        "(2, 6)": 1
+      }
+    },
+    {
+      "high0": [
+        4,
+        7
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 80,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        8
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 78,
+      "solutions": 8,
+      "parts": {
+        "(2, 6)": 2,
+        "(8,)": 4,
+        "(3, 5)": 1,
+        "(4, 4)": 1
+      }
+    },
+    {
+      "high0": [
+        5,
+        7
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        5,
+        8
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        7,
+        8
+      ],
+      "high2": [
+        3
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        5,
+        7
+      ],
+      "high2": [
+        2,
+        3
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        5,
+        8
+      ],
+      "high2": [
+        2,
+        3
+      ],
+      "nodes": 5,
+      "solutions": 0,
+      "parts": {}
+    },
+    {
+      "high0": [
+        4,
+        7,
+        8
+      ],
+      "high2": [
+        2,
+        3
+      ],
+      "nodes": 45,
+      "solutions": 4,
+      "parts": {
+        "(8,)": 2,
+        "(2, 3, 3)": 2
+      }
+    },
+    {
+      "high0": [
+        5,
+        7,
+        8
+      ],
+      "high2": [
+        2,
+        3
+      ],
+      "nodes": 1,
+      "solutions": 0,
+      "parts": {}
+    }
+  ],
+  "scope": "Exhaustive only for B=[0,7], A=8(k+3), D=[9]+AP(17,8,k-1), fixed C in [8,16], moving C=8k+c with 2<=c<=23, and all positive k. No graph-negative claim."
+}

@@ -7,6 +7,7 @@ from general_t2 import verify,partitions
 from proved_periodic_formulas import construct as periodic,reverse_components,UnprovedCase
 from fixed_outer_formulas import construct as fixed
 from small_outer_catalog import construct as small
+from new_full_outer_formulas import construct as full
 from one_outer_through14 import construct as one
 from audit_t2 import R,S
 from n3_all_outer import construct as n3
@@ -27,7 +28,7 @@ def construct(m,k,parts):
  if n in [10,14]:
   c=next(c for c in json.loads((ROOT/'results'/'R_trade_formula_certificates.json').read_text()) if c['n']==n and c['parts']==parts);return trade(m,k,c)
  if n<=14 and min(m,k)==1:return one(m,k,parts)
- for build in [periodic,fixed,small]:
+ for build in [full,periodic,fixed,small]:
   try:return build(m,k,parts)
   except UnprovedCase:pass
  raise UnprovedCase('No formula in this dispatcher; other lift modules may apply; not a nongracefulness verdict')

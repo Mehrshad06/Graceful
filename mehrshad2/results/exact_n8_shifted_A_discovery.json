@@ -1,0 +1,6 @@
+{
+  "models": 130,
+  "nodes": 0,
+  "certificate": null,
+  "scope": "Exact positive certificate search in a shifted-A template; failure gives no graph-negative conclusion"
+}

@@ -15,19 +15,22 @@ from trade_formulas import canonical_orders
 from general_t2 import verify,partitions
 ROOT=Path(__file__).resolve().parent
 
-def solve(parts,delta,prefix,m0=2,g=2,seconds=3,free_A=False,offsets=None):
+def solve(parts,delta,prefix,m0=2,g=2,seconds=3,free_A=False,offsets=None,allowed_C=None,low_C_count=None):
     started=time.monotonic();parts=list(parts);n=sum(parts);E=len(prefix);p=n if offsets is None else n*len(offsets);Q=n*(m0+2) if offsets is None else n*(m0+E+2);B=[g*i for i in range(n)];AB=Counter(Q-a-b for a in range(m0) for b in B)
     check,build=(certify,construct) if offsets is None else (multi_certify,multi_construct)
     out=dict(parts=parts,n=n,m0=m0,B_step=g,D_start=delta,D_affine=prefix,status='NO_VERIFIED_CERTIFICATE',incidental_certificates=[],iterations=0,cuts=0,scope='Restricted symbolic certificate search; no graph-negative conclusion')
     out['free_A']=free_A
     if offsets is not None:out['D_offsets']=offsets
     if any(a not in [0,p] for a,c in prefix) or (not free_A and any(v>1 for v in AB.values())):return out
+    if len({tuple(x) for x in prefix})!=len(prefix) or any(a==0 and c in B for a,c in prefix):
+        out['rejection']='permanent vertex collision in the fixed prefix';return out
     if free_A:AB=Counter()
     candidates=[]
     for slope in [0,p]:
         domain=range(delta) if slope==0 else range(delta-n*(E+1)+1,Q+1)
         if offsets is not None:domain=range(min(offsets)) if slope==0 else range(max(offsets)-p+1,Q+1)
         for c in domain:
+            if allowed_C is not None and (slope,c) not in allowed_C:continue
             if slope==0 and (c in B or [0,c] in prefix):continue
             if slope==p and ((not free_A and c in [Q-a for a in range(m0)]) or [p,c] in prefix):continue
             starts=[delta-c if slope==0 else n*(E+1)+c-delta] if offsets is None else [d-c if slope==0 else p+c-d for d in offsets]
@@ -81,6 +84,7 @@ def solve(parts,delta,prefix,m0=2,g=2,seconds=3,free_A=False,offsets=None):
     for b in range(n):add([(bv(j,b),1) for j in range(colors)],1)
     for c in range(Cn):add([(zv(j,c),1) for j in range(colors)],0,1)
     for residue in range(1,p+1):add([(zv(j,c),1) for j in range(colors) for c,d in enumerate(candidates) if residue in d['residues']],1)
+    if low_C_count is not None:add([(zv(j,c),1) for j in range(colors) for c,d in enumerate(candidates) if d['slope']==0],low_C_count)
     for j,size in enumerate(parts):
         add([(bv(j,b),1) for b in range(n)],size);add([(zv(j,c),1) for c in range(Cn)],size)
         for b in range(n):add([(xv(j,e),1) for e,(bb,c,kind,v) in enumerate(edges) if bb==b]+[(bv(j,b),-2)],0)

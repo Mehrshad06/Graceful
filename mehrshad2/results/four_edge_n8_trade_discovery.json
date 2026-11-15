@@ -1,0 +1,51 @@
+{
+  "certificates": [],
+  "searches": [
+    {
+      "parts": [
+        2,
+        3,
+        3
+      ],
+      "states": 13,
+      "seconds": 0.014999999999417923,
+      "queue_remaining": 0
+    },
+    {
+      "parts": [
+        2,
+        6
+      ],
+      "states": 13,
+      "seconds": 0.01600000000144064,
+      "queue_remaining": 0
+    },
+    {
+      "parts": [
+        3,
+        5
+      ],
+      "states": 13,
+      "seconds": 0.030999999999039574,
+      "queue_remaining": 0
+    },
+    {
+      "parts": [
+        4,
+        4
+      ],
+      "states": 4,
+      "seconds": 0.0,
+      "queue_remaining": 0
+    },
+    {
+      "parts": [
+        8
+      ],
+      "states": 13,
+      "seconds": 0.031000000000858563,
+      "queue_remaining": 0
+    }
+  ],
+  "scope": "Restricted finite label-set trades; no graph-negative verdict"
+}
