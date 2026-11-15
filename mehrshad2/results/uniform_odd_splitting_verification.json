@@ -1,0 +1,153 @@
+{
+  "residual_cases_verified": 7,
+  "local_factorization_verified": true,
+  "random_monodromy_checks": 252,
+  "max_pair_factors_checked": 3656,
+  "full_graph_checks": 6,
+  "graphs": [
+    {
+      "m": 1,
+      "k": 1,
+      "s": 21,
+      "base_half_length": 386,
+      "partition": [
+        10,
+        11
+      ],
+      "parts": [
+        3860,
+        4246
+      ],
+      "pair_factors": 384,
+      "witness": "uniform_split_s21_r386_m1_k1.json.gz",
+      "sha256": "baea6460e447c7ee955fc6e6bda7f81b503bb20dfbf45509b5d64126b71e24ea"
+    },
+    {
+      "m": 2,
+      "k": 3,
+      "s": 21,
+      "base_half_length": 38,
+      "partition": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      "parts": [
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        38,
+        76
+      ],
+      "pair_factors": 36,
+      "witness": "uniform_split_s21_r38_m2_k3.json.gz",
+      "sha256": "b39311e045c60f1d468542be029f02a3106af38d12b06ce74a6395bc4752f278"
+    },
+    {
+      "m": 3,
+      "k": 2,
+      "s": 23,
+      "base_half_length": 490,
+      "partition": [
+        4,
+        9,
+        10
+      ],
+      "parts": [
+        1960,
+        4410,
+        4900
+      ],
+      "pair_factors": 490,
+      "witness": "uniform_split_s23_r490_m3_k2.json.gz",
+      "sha256": "19689207a0eda139b545fbced5c53af42cc13d4574d700ebbd2f01e0194a5b49"
+    },
+    {
+      "m": 1,
+      "k": 2,
+      "s": 25,
+      "base_half_length": 558,
+      "partition": [
+        12,
+        13
+      ],
+      "parts": [
+        6696,
+        7254
+      ],
+      "pair_factors": 556,
+      "witness": "uniform_split_s25_r558_m1_k2.json.gz",
+      "sha256": "94d8e93b99460a7a23409df6bfb95336d4e2cc32a1d3add537a8252ee2fe0972"
+    },
+    {
+      "m": 2,
+      "k": 1,
+      "s": 27,
+      "base_half_length": 674,
+      "partition": [
+        8,
+        19
+      ],
+      "parts": [
+        5392,
+        12806
+      ],
+      "pair_factors": 674,
+      "witness": "uniform_split_s27_r674_m2_k1.json.gz",
+      "sha256": "5a3653d61c6e0df0dc56d758e0b5009f6e764af28f28558e939a8ac446cae2bb"
+    },
+    {
+      "m": 3,
+      "k": 3,
+      "s": 29,
+      "base_half_length": 734,
+      "partition": [
+        7,
+        7,
+        15
+      ],
+      "parts": [
+        5138,
+        5138,
+        11010
+      ],
+      "pair_factors": 734,
+      "witness": "uniform_split_s29_r734_m3_k3.json.gz",
+      "sha256": "ec87242e328ed2df168d219516a530441e5b3c56fd54ac19de837043df4076e9"
+    }
+  ],
+  "search_performed": false,
+  "full_goal_complete": false
+}

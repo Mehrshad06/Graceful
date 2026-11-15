@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "local_pairs": 40,
+    "replicated_pairs": 480,
+    "pair_labelings": 17244,
+    "odd_R": 1500,
+    "odd_S": 600,
+    "random_large": 100
+  },
+  "failures": [],
+  "status": "finite checks passed; proofs in PROOFS_replication.md",
+  "families": [
+    "s identical cycles of length 2r, r even, any s>=1, m or k even",
+    "s identical cycles of length 2r, r=2 mod4 >=6, odd s, every m,k>=1"
+  ]
+}

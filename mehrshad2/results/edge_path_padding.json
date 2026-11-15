@@ -1,0 +1,486 @@
+[
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      2,
+      2,
+      2
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      2,
+      2,
+      2
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      2,
+      2,
+      2
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      6
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      2,
+      4
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 112,
+    "seconds": 0.0,
+    "n": 6,
+    "parts": [
+      2,
+      4
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.01599999999962165,
+    "n": 10,
+    "parts": [
+      3,
+      7
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      3,
+      7
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      10
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      4,
+      4
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      4,
+      4
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      4,
+      4
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      6
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      6
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      6
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      4,
+      6
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.014999999999417923,
+    "n": 10,
+    "parts": [
+      4,
+      6
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      5,
+      5
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      5,
+      5
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      8
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.01600000000144064,
+    "n": 10,
+    "parts": [
+      2,
+      8
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      3,
+      3,
+      4
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      3,
+      3,
+      4
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      3,
+      3,
+      4
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      3,
+      5
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      3,
+      5
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      3,
+      5
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.014999999999417923,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "component": 3
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "component": 3
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.01599999999962165,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "component": 4
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "component": 0
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "component": 1
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "component": 2
+  },
+  {
+    "status": "EXHAUSTED_TEMPLATE",
+    "cut_checks": 396,
+    "seconds": 0.0,
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "component": 3
+  }
+]

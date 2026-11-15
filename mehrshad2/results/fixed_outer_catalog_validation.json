@@ -1,0 +1,7 @@
+{
+  "certificates": 36,
+  "checks": 1944,
+  "failures": 0,
+  "all_m_proof": "PROOFS_periodic_certificates.md Section 4",
+  "scope": "One fixed outer size per seed, infinitely many values of the other size; no graph-negative claims."
+}

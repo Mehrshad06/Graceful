@@ -1,0 +1,6 @@
+2026-11-14: The first free-A batch stopped with Windows exit code 3221226356.
+Cause: discovery inputs with A=n*K+c and c>n*(m0+2) exceed q. The inherited
+assign method assumed all caller labels were in [0,q] and indexed who[x].
+The generator was corrected to reject x<0 or x>q before indexing. No certificate
+or theorem is based on the aborted part. The four completed E=0 groups were
+saved; the corrected batch is rerun from its deterministic inputs.

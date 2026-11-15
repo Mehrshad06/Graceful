@@ -1,0 +1,447 @@
+[
+  {
+    "n": 5,
+    "k": 20,
+    "D_start": 11,
+    "D_fixed": [
+      1
+    ],
+    "candidate_C": 15,
+    "possible_core_edges": 72,
+    "variables": 231,
+    "constraints": 295,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.030999999999039574,
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "scope": "Restricted discovery model only; no graph-negative claim",
+    "seed_labels": [
+      [
+        120,
+        119
+      ],
+      [
+        0,
+        6,
+        2,
+        8,
+        4
+      ],
+      [
+        110,
+        103,
+        106,
+        109,
+        5
+      ],
+      [
+        1,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36,
+        41,
+        46,
+        51,
+        56,
+        61,
+        66,
+        71,
+        76,
+        81,
+        86,
+        91,
+        96,
+        101
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        5
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "D_start": 11,
+      "D_fixed": [
+        1
+      ],
+      "C_affine": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 5,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    }
+  },
+  {
+    "n": 7,
+    "k": 20,
+    "D_start": 15,
+    "D_fixed": [
+      1
+    ],
+    "candidate_C": 21,
+    "possible_core_edges": 143,
+    "variables": 450,
+    "constraints": 497,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.0779999999977008,
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "scope": "Restricted discovery model only; no graph-negative claim",
+    "seed_labels": [
+      [
+        168,
+        167
+      ],
+      [
+        0,
+        12,
+        4,
+        2,
+        6,
+        10,
+        8
+      ],
+      [
+        143,
+        7,
+        153,
+        5,
+        152,
+        154,
+        155
+      ],
+      [
+        1,
+        15,
+        22,
+        29,
+        36,
+        43,
+        50,
+        57,
+        64,
+        71,
+        78,
+        85,
+        92,
+        99,
+        106,
+        113,
+        120,
+        127,
+        134,
+        141
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        6,
+        2,
+        1,
+        3,
+        5,
+        4
+      ],
+      "D_start": 15,
+      "D_fixed": [
+        1
+      ],
+      "C_affine": [
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          15
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 7,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    }
+  },
+  {
+    "n": 9,
+    "k": 20,
+    "D_start": 21,
+    "D_fixed": [
+      5
+    ],
+    "candidate_C": 30,
+    "possible_core_edges": 256,
+    "variables": 798,
+    "constraints": 789,
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 0.4690000000009604,
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "scope": "Restricted discovery model only; no graph-negative claim",
+    "seed_labels": [
+      [
+        216,
+        215
+      ],
+      [
+        0,
+        10,
+        8,
+        4,
+        6,
+        16,
+        2,
+        12,
+        14
+      ],
+      [
+        198,
+        7,
+        191,
+        196,
+        201,
+        195,
+        11,
+        1,
+        199
+      ],
+      [
+        5,
+        21,
+        30,
+        39,
+        48,
+        57,
+        66,
+        75,
+        84,
+        93,
+        102,
+        111,
+        120,
+        129,
+        138,
+        147,
+        156,
+        165,
+        174,
+        183
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        9
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        5,
+        4,
+        2,
+        3,
+        8,
+        1,
+        6,
+        7
+      ],
+      "D_start": 21,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          9,
+          18
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          9,
+          15
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          19
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 9,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    }
+  },
+  {
+    "n": 13,
+    "k": 20,
+    "D_start": 27,
+    "D_fixed": [
+      1
+    ],
+    "candidate_C": 39,
+    "possible_core_edges": 502,
+    "variables": 1545,
+    "constraints": 1395,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.20300000000133878,
+    "status": "NO_VERIFIED_WITNESS",
+    "scope": "Restricted discovery model only; no graph-negative claim"
+  },
+  {
+    "n": 13,
+    "k": 20,
+    "D_start": 29,
+    "D_fixed": [
+      5
+    ],
+    "candidate_C": 42,
+    "possible_core_edges": 531,
+    "variables": 1635,
+    "constraints": 1459,
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 5.077999999997701,
+    "status": "NO_VERIFIED_WITNESS",
+    "scope": "Restricted discovery model only; no graph-negative claim"
+  },
+  {
+    "n": 15,
+    "k": 20,
+    "D_start": 31,
+    "D_fixed": [
+      1
+    ],
+    "candidate_C": 45,
+    "possible_core_edges": 669,
+    "variables": 2052,
+    "constraints": 1789,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.3600000000005821,
+    "status": "NO_VERIFIED_WITNESS",
+    "scope": "Restricted discovery model only; no graph-negative claim"
+  },
+  {
+    "n": 17,
+    "k": 20,
+    "D_start": 35,
+    "D_fixed": [
+      1
+    ],
+    "candidate_C": 51,
+    "possible_core_edges": 861,
+    "variables": 2634,
+    "constraints": 2233,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.4220000000022992,
+    "status": "NO_VERIFIED_WITNESS",
+    "scope": "Restricted discovery model only; no graph-negative claim"
+  },
+  {
+    "n": 19,
+    "k": 20,
+    "D_start": 41,
+    "D_fixed": [
+      5
+    ],
+    "candidate_C": 60,
+    "possible_core_edges": 1124,
+    "variables": 3432,
+    "constraints": 2825,
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 5.15599999999904,
+    "status": "NO_VERIFIED_WITNESS",
+    "scope": "Restricted discovery model only; no graph-negative claim"
+  }
+]

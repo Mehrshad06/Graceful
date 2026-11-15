@@ -1,0 +1,24 @@
+{
+  "original_files_checked": 6124,
+  "original_files_changed": [],
+  "python_syntax_checked": [
+    "audit_project.py",
+    "audit_t2.py",
+    "core_trades.py",
+    "extract_priority.py",
+    "final_checks.py",
+    "general_t2.py",
+    "inspect_seeds.py",
+    "pysr_experiment.py",
+    "reject_two_C6_pair.py",
+    "replication.py",
+    "scan_pairs.py",
+    "scan_random_pairs.py",
+    "source_outline.py",
+    "target_trades.py",
+    "trade_formulas.py",
+    "verify_trade_certificates.py"
+  ],
+  "pysr_available_in_bundled_python": false,
+  "julia_on_path": null
+}

@@ -1,0 +1,14 @@
+{
+  "core_certificates": 78,
+  "checks": 15912,
+  "failures": 0,
+  "n_values": [
+    7,
+    8,
+    9,
+    11,
+    12,
+    13
+  ],
+  "scope": "Complete core coverage for these n and min(m,k)=1; not an arbitrary-n theorem"
+}

@@ -1,0 +1,6 @@
+{
+  "checks": 10800,
+  "failures": 0,
+  "theorem": "For n=3 the only simple 2-regular bipartite core is C6. Ala(m,C6,k) is graceful for all positive m,k by explicit parity formulas.",
+  "proof": "PROOFS_n3_all_outer.md"
+}

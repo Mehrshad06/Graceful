@@ -1,0 +1,9 @@
+{
+  "attempts": 667,
+  "counts": {
+    "NO_CERTIFIED_LIFT": 667
+  },
+  "seconds": 0.6560000000026776,
+  "certified_lifts": [],
+  "scope": "Bounded proposed affine directions and AP partitions; no graph-negative conclusion"
+}

@@ -1,0 +1,7 @@
+{
+  "checks": 1440,
+  "failures": 0,
+  "seed_family": "S, n=4..40 divisible by4, m0=1,k0=2",
+  "extension": "g=1,h=2,a,b=0..11",
+  "proof": "PROOFS_outer_extension.md"
+}

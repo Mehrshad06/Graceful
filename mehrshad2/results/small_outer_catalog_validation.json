@@ -1,0 +1,6 @@
+{
+  "certificates": 83,
+  "checks": 8632,
+  "failures": 0,
+  "scope": "Exact fixed-k formulas for every m; component reversal gives symmetric ranges"
+}

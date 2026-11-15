@@ -1,0 +1,1920 @@
+[
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "k": 2,
+    "B_step": 2,
+    "seed": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 5,
+      "k": 2,
+      "parts": [
+        2,
+        3
+      ],
+      "q": 35,
+      "nodes": 42,
+      "seconds": 5.49e-05,
+      "labels": [
+        35,
+        34,
+        25,
+        0,
+        2,
+        4,
+        6,
+        8,
+        24,
+        20,
+        11,
+        17,
+        22,
+        26,
+        12
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 42,
+        "seconds": 5.49e-05,
+        "labels": [
+          35,
+          34,
+          25,
+          0,
+          2,
+          4,
+          6,
+          8,
+          24,
+          20,
+          11,
+          17,
+          22,
+          26,
+          12
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 1448,
+        "seconds": 0.002095,
+        "labels": [
+          35,
+          34,
+          25,
+          0,
+          4,
+          2,
+          6,
+          8,
+          20,
+          14,
+          15,
+          11,
+          30,
+          12,
+          26
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 7062,
+        "seconds": 0.0088854,
+        "labels": [
+          35,
+          34,
+          16,
+          0,
+          6,
+          2,
+          4,
+          8,
+          21,
+          19,
+          3,
+          27,
+          28,
+          25,
+          10
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 11529,
+        "seconds": 0.0114209,
+        "labels": [
+          35,
+          34,
+          21,
+          0,
+          8,
+          2,
+          4,
+          6,
+          7,
+          22,
+          26,
+          20,
+          9,
+          32,
+          18
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 603,
+        "seconds": 0.0007624,
+        "labels": [
+          35,
+          34,
+          25,
+          2,
+          4,
+          0,
+          6,
+          8,
+          26,
+          22,
+          15,
+          14,
+          19,
+          10,
+          16
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 3476,
+        "seconds": 0.0038751,
+        "labels": [
+          35,
+          34,
+          24,
+          2,
+          6,
+          0,
+          4,
+          8,
+          16,
+          15,
+          11,
+          25,
+          27,
+          10,
+          23
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 890,
+        "seconds": 0.0011265,
+        "labels": [
+          35,
+          34,
+          25,
+          2,
+          8,
+          0,
+          4,
+          6,
+          11,
+          15,
+          14,
+          20,
+          28,
+          10,
+          26
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 1025,
+        "seconds": 0.0012872,
+        "labels": [
+          35,
+          34,
+          25,
+          4,
+          6,
+          0,
+          2,
+          8,
+          28,
+          16,
+          1,
+          20,
+          17,
+          12,
+          14
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 488,
+        "seconds": 0.0007168,
+        "labels": [
+          35,
+          34,
+          25,
+          4,
+          8,
+          0,
+          2,
+          6,
+          28,
+          19,
+          22,
+          7,
+          16,
+          10,
+          20
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 2,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 35,
+        "nodes": 325,
+        "seconds": 0.0004225,
+        "labels": [
+          35,
+          34,
+          25,
+          6,
+          8,
+          0,
+          2,
+          4,
+          26,
+          18,
+          9,
+          24,
+          17,
+          10,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "k": 4,
+    "B_step": 2,
+    "seed": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 5,
+      "k": 4,
+      "parts": [
+        2,
+        3
+      ],
+      "q": 45,
+      "nodes": 28049,
+      "seconds": 0.045041,
+      "labels": [
+        45,
+        44,
+        31,
+        0,
+        2,
+        4,
+        6,
+        8,
+        35,
+        30,
+        19,
+        24,
+        40,
+        14,
+        43,
+        18,
+        26
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 28049,
+        "seconds": 0.045041,
+        "labels": [
+          45,
+          44,
+          31,
+          0,
+          2,
+          4,
+          6,
+          8,
+          35,
+          30,
+          19,
+          24,
+          40,
+          14,
+          43,
+          18,
+          26
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 91058,
+        "seconds": 0.121631,
+        "labels": []
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 31198,
+        "seconds": 0.0446357,
+        "labels": [
+          45,
+          44,
+          12,
+          0,
+          6,
+          2,
+          4,
+          8,
+          34,
+          31,
+          23,
+          37,
+          27,
+          5,
+          7,
+          20,
+          36
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 40866,
+        "seconds": 0.0599916,
+        "labels": [
+          45,
+          44,
+          12,
+          0,
+          8,
+          2,
+          4,
+          6,
+          25,
+          21,
+          29,
+          33,
+          38,
+          3,
+          5,
+          40,
+          24
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 71082,
+        "seconds": 0.0991947,
+        "labels": [
+          45,
+          44,
+          30,
+          2,
+          4,
+          0,
+          6,
+          8,
+          5,
+          29,
+          23,
+          18,
+          41,
+          39,
+          9,
+          10,
+          12
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 59980,
+        "seconds": 0.0800967,
+        "labels": [
+          45,
+          44,
+          33,
+          2,
+          6,
+          0,
+          4,
+          8,
+          3,
+          21,
+          22,
+          34,
+          36,
+          38,
+          10,
+          13,
+          16
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 27445,
+        "seconds": 0.0409362,
+        "labels": [
+          45,
+          44,
+          18,
+          2,
+          8,
+          0,
+          4,
+          6,
+          37,
+          27,
+          9,
+          31,
+          36,
+          3,
+          35,
+          14,
+          16
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 102945,
+        "seconds": 0.137509,
+        "labels": [
+          44,
+          41,
+          30,
+          4,
+          6,
+          0,
+          2,
+          8,
+          38,
+          16,
+          5,
+          45,
+          9,
+          36,
+          34,
+          22,
+          24
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 44569,
+        "seconds": 0.0615103,
+        "labels": [
+          45,
+          44,
+          26,
+          4,
+          8,
+          0,
+          2,
+          6,
+          39,
+          37,
+          1,
+          19,
+          18,
+          5,
+          9,
+          12,
+          16
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 4,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 45,
+        "nodes": 86420,
+        "seconds": 0.121206,
+        "labels": [
+          45,
+          44,
+          22,
+          6,
+          8,
+          0,
+          2,
+          4,
+          41,
+          37,
+          1,
+          34,
+          9,
+          11,
+          13,
+          28,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "k": 6,
+    "B_step": 2,
+    "seed": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 5,
+      "k": 6,
+      "parts": [
+        2,
+        3
+      ],
+      "q": 55,
+      "nodes": 77055,
+      "seconds": 0.150035,
+      "labels": [
+        55,
+        54,
+        44,
+        6,
+        8,
+        0,
+        2,
+        4,
+        47,
+        40,
+        3,
+        45,
+        24,
+        10,
+        36,
+        16,
+        19,
+        30,
+        22
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 145409,
+        "seconds": 0.301032,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 156673,
+        "seconds": 0.301451,
+        "labels": []
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 133796,
+        "seconds": 0.252836,
+        "labels": []
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 141843,
+        "seconds": 0.270782,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 163841,
+        "seconds": 0.300162,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 163841,
+        "seconds": 0.301373,
+        "labels": []
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 128646,
+        "seconds": 0.233975,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 168961,
+        "seconds": 0.302006,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 164865,
+        "seconds": 0.30174,
+        "labels": []
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 6,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 55,
+        "nodes": 77055,
+        "seconds": 0.150035,
+        "labels": [
+          55,
+          54,
+          44,
+          6,
+          8,
+          0,
+          2,
+          4,
+          47,
+          40,
+          3,
+          45,
+          24,
+          10,
+          36,
+          16,
+          19,
+          30,
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "k": 7,
+    "B_step": 2,
+    "seed": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 5,
+      "k": 7,
+      "parts": [
+        2,
+        3
+      ],
+      "q": 60,
+      "nodes": 134895,
+      "seconds": 0.296088,
+      "labels": [
+        60,
+        59,
+        49,
+        2,
+        4,
+        0,
+        6,
+        8,
+        52,
+        48,
+        31,
+        26,
+        45,
+        10,
+        12,
+        18,
+        20,
+        55,
+        30,
+        43
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 132097,
+        "seconds": 0.300709,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 139265,
+        "seconds": 0.302079,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 136193,
+        "seconds": 0.300866,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 138241,
+        "seconds": 0.301884,
+        "labels": []
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 134895,
+        "seconds": 0.296088,
+        "labels": [
+          60,
+          59,
+          49,
+          2,
+          4,
+          0,
+          6,
+          8,
+          52,
+          48,
+          31,
+          26,
+          45,
+          10,
+          12,
+          18,
+          20,
+          55,
+          30,
+          43
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 140289,
+        "seconds": 0.300092,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 138241,
+        "seconds": 0.300801,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 144385,
+        "seconds": 0.301972,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 137217,
+        "seconds": 0.302117,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 7,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 60,
+        "nodes": 137217,
+        "seconds": 0.301482,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "k": 8,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 115713,
+        "seconds": 0.301329,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 124929,
+        "seconds": 0.300359,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 118785,
+        "seconds": 0.301394,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 116737,
+        "seconds": 0.30092,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 124929,
+        "seconds": 0.302094,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 120833,
+        "seconds": 0.300632,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 117761,
+        "seconds": 0.301607,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 123905,
+        "seconds": 0.300119,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 119809,
+        "seconds": 0.302182,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 5,
+        "k": 8,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 65,
+        "nodes": 130049,
+        "seconds": 0.302107,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 5,
+    "k": 9,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 69633,
+        "seconds": 0.30351,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 64513,
+        "seconds": 0.300293,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 65537,
+        "seconds": 0.300171,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 68609,
+        "seconds": 0.304919,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 64513,
+        "seconds": 0.30448,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 62465,
+        "seconds": 0.300533,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 71681,
+        "seconds": 0.302478,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 66561,
+        "seconds": 0.302483,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 64513,
+        "seconds": 0.30207,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 49153,
+        "seconds": 0.302695,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 63489,
+        "seconds": 0.300102,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 80,
+        "nodes": 64513,
+        "seconds": 0.300386,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 7,
+    "k": 9,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 47105,
+        "seconds": 0.305448,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 46081,
+        "seconds": 0.304889,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 46081,
+        "seconds": 0.301209,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 52225,
+        "seconds": 0.303255,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 45057,
+        "seconds": 0.301189,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 49153,
+        "seconds": 0.301754,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 52225,
+        "seconds": 0.30303,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 47105,
+        "seconds": 0.300566,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 46081,
+        "seconds": 0.308448,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 47105,
+        "seconds": 0.304487,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 41985,
+        "seconds": 0.302517,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 53249,
+        "seconds": 0.308427,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 5,
+    "k": 11,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 53249,
+        "seconds": 0.302081,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 53249,
+        "seconds": 0.301278,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 56321,
+        "seconds": 0.301378,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 55297,
+        "seconds": 0.303995,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 53249,
+        "seconds": 0.302353,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 52225,
+        "seconds": 0.301133,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 58369,
+        "seconds": 0.303389,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 55297,
+        "seconds": 0.302524,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 52225,
+        "seconds": 0.305499,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 53249,
+        "seconds": 0.303225,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 58369,
+        "seconds": 0.30545,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 5,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 90,
+        "nodes": 56321,
+        "seconds": 0.303721,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 7,
+    "k": 11,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 38913,
+        "seconds": 0.300028,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 41985,
+        "seconds": 0.303905,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 45057,
+        "seconds": 0.303619,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 46081,
+        "seconds": 0.303943,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 39937,
+        "seconds": 0.307466,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 44033,
+        "seconds": 0.308133,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 44033,
+        "seconds": 0.302652,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.305325,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.301941,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 45057,
+        "seconds": 0.304295,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 40961,
+        "seconds": 0.305713,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 7,
+        "n": 5,
+        "k": 11,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 40961,
+        "seconds": 0.301361,
+        "labels": []
+      }
+    ]
+  }
+]

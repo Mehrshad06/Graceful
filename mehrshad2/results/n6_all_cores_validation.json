@@ -1,0 +1,7 @@
+{
+  "checks": 14000,
+  "failures": 0,
+  "all_seeds_eligible_for_odd_lifts": true,
+  "theorem": "For n=6 all four simple 2-regular bipartite core types and every positive m,k have explicit graceful labelings.",
+  "proof": "PROOFS_n6_all_cores.md"
+}

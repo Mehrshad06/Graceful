@@ -1,0 +1,18 @@
+{
+  "catalogues": [
+    {
+      "s": 7,
+      "catalogue_rows_verified": 15,
+      "complete_partition_coverage": true,
+      "full_graph_checks": 210
+    },
+    {
+      "s": 9,
+      "catalogue_rows_verified": 30,
+      "complete_partition_coverage": true,
+      "full_graph_checks": 420
+    }
+  ],
+  "search_performed": false,
+  "full_goal_complete": false
+}

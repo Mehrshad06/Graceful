@@ -1,0 +1,5 @@
+{
+  "julia_smoke": 2,
+  "conversion": "FAILED",
+  "error": "MethodError: no method matching _unwrap_unionall(::Type{Vector{Py}})\nThe applicable method may be too new: running in world age 27806, while current world is 36847.\n\nClosest candidates are:\n  _unwrap_unionall(::Type{T}) where T (method too new to be called from this world context.)\n   @ PythonCall C:\\Me\\Graceful\\mehrshad2\\pysr_runtime\\julia_depot\\packages\\PythonCall\\x9Db0\\src\\Utils\\Utils.jl:145\n"
+}

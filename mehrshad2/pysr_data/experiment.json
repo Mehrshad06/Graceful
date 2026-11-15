@@ -1,0 +1,12 @@
+{
+  "rows": 3825,
+  "features": [
+    "n",
+    "nk",
+    "j"
+  ],
+  "known_target": "(nk+3*n)/2-j",
+  "purpose": "pipeline calibration on known R family, not new discovery",
+  "split": "hold out whole n/k parameter values; never random vertex rows",
+  "pysr_executed": false
+}

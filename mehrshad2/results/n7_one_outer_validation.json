@@ -1,0 +1,6 @@
+{
+  "checks": 1208,
+  "failures": 0,
+  "theorem": "Every n=7 simple 2-regular bipartite core, min(m,k)=1",
+  "proof": "PROOFS_FA_n7_one_outer.md"
+}

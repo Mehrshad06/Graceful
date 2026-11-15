@@ -1,0 +1,10 @@
+{
+  "counts": {
+    "odd_C4": 960,
+    "heterogeneous_cores": 300
+  },
+  "failures": 0,
+  "seed": 20261112,
+  "proof": "PROOFS_mixed_replication.md",
+  "claim": "Any odd number of arbitrary half-size-10 cores, or any odd number of arbitrary half-size-14 cores, all m,k. Also odd numbers of C4 cores, all m,k."
+}

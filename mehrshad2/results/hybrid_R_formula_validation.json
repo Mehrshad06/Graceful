@@ -1,0 +1,7 @@
+{
+  "certificates": 47,
+  "parameter_checks": 1128,
+  "all_passed": true,
+  "proof": "PROOFS_hybrid_R.md",
+  "scope": "Each certificate proves every m,k for its fixed core partition. No arbitrary-n existence theorem claimed."
+}

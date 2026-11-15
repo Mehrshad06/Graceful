@@ -1,0 +1,37 @@
+Using installed Julia and resolved project directly
+Prepared 504 exact training rows; loading Julia/PySR
+Precompiling SymbolicRegression...
+Timeout (0:01:30)!
+Thread 0x0000141c (most recent call first):
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\module.jl", line 27 in seval
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_import.py", line 97 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\__init__.py", line 20 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 51 in main
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 74 in <module>
+Timeout (0:01:30)!
+Thread 0x0000141c (most recent call first):
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\module.jl", line 27 in seval
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_import.py", line 97 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\__init__.py", line 20 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 51 in main
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 74 in <module>

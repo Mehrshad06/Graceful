@@ -1,0 +1,7 @@
+{
+  "checks": 4980,
+  "failures": 0,
+  "theorem": "For every n>=3, m>=1, Ala(m,C_(2n),1) is graceful by explicit formulas. Layer reversal gives Ala(1,C_(2n),k) for every k>=1.",
+  "proof": "PROOFS_connected_one_outer.md",
+  "discovery": "Exact symbolic interval identities, not fitted regression; three_segment_symbolic.cpp"
+}

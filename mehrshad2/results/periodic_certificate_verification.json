@@ -1,0 +1,55 @@
+{
+  "certificates": 4,
+  "parameter_checks": 80,
+  "corruption_checks": 12,
+  "complete_dispatch_graph_checks": 1408,
+  "certificates_summary": [
+    {
+      "n": 3,
+      "m0": 1,
+      "proof": {
+        "k_min": 1,
+        "n": 3,
+        "exception_count": 0,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "n": 3,
+      "m0": 2,
+      "proof": {
+        "k_min": 1,
+        "n": 3,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "n": 5,
+      "m0": 2,
+      "proof": {
+        "k_min": 2,
+        "n": 5,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    {
+      "n": 11,
+      "m0": 2,
+      "proof": {
+        "k_min": 2,
+        "n": 11,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    }
+  ],
+  "all_passed": true,
+  "full_goal_complete": false,
+  "proof": "PROOFS_periodic_certificates.md"
+}

@@ -1,0 +1,234 @@
+[
+  {
+    "exception_count": 0,
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "step": 2,
+    "cases": 3564,
+    "statuses": {
+      "EXHAUSTED": 3564
+    },
+    "certificates": [],
+    "elapsed": 0.35900000000037835
+  },
+  {
+    "exception_count": 0,
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "step": 2,
+    "cases": 5952,
+    "statuses": {
+      "EXHAUSTED": 5952
+    },
+    "certificates": [],
+    "elapsed": 0.48400000000037835
+  },
+  {
+    "exception_count": 0,
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "step": 2,
+    "cases": 2970,
+    "statuses": {
+      "EXHAUSTED": 2970
+    },
+    "certificates": [],
+    "elapsed": 0.5619999999998981
+  },
+  {
+    "exception_count": 0,
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "step": 2,
+    "cases": 4960,
+    "statuses": {
+      "EXHAUSTED": 4960
+    },
+    "certificates": [],
+    "elapsed": 0.6720000000004802
+  },
+  {
+    "exception_count": 1,
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "step": 2,
+    "cases": 79560,
+    "statuses": {
+      "EXHAUSTED": 79560
+    },
+    "certificates": [],
+    "elapsed": 2.6090000000003783
+  },
+  {
+    "exception_count": 1,
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "step": 2,
+    "cases": 140040,
+    "statuses": {
+      "EXHAUSTED": 140038,
+      "FOUND": 2
+    },
+    "certificates": [
+      {
+        "parts": [
+          5
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3
+        ],
+        "D_start": 11,
+        "D_fixed": [
+          1
+        ],
+        "A_affine": [
+          [
+            5,
+            20
+          ],
+          [
+            5,
+            19
+          ]
+        ],
+        "C_affine": [
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 5,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          5
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "D_start": 13,
+        "D_fixed": [
+          5
+        ],
+        "A_affine": [
+          [
+            5,
+            20
+          ],
+          [
+            5,
+            19
+          ]
+        ],
+        "C_affine": [
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 5,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "elapsed": 9.20299999999952
+  },
+  {
+    "exception_count": 1,
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "step": 2,
+    "cases": 66300,
+    "statuses": {
+      "EXHAUSTED": 66300
+    },
+    "certificates": [],
+    "elapsed": 11.20299999999952
+  },
+  {
+    "exception_count": 1,
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "step": 2,
+    "cases": 116700,
+    "statuses": {
+      "EXHAUSTED": 116700
+    },
+    "certificates": [],
+    "elapsed": 15.375
+  }
+]

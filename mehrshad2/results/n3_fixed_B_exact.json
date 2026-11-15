@@ -1,0 +1,304 @@
+[
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 3,
+    "k": 1,
+    "parts": [
+      3
+    ],
+    "q": 12,
+    "nodes": 6,
+    "seconds": 2.9e-05,
+    "labels": [
+      12,
+      0,
+      1,
+      2,
+      7,
+      9,
+      4,
+      3
+    ]
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 3,
+    "k": 2,
+    "parts": [
+      3
+    ],
+    "q": 15,
+    "nodes": 7,
+    "seconds": 1.73e-05,
+    "labels": [
+      15,
+      0,
+      1,
+      2,
+      10,
+      12,
+      7,
+      3,
+      9
+    ]
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 3,
+    "k": 3,
+    "parts": [
+      3
+    ],
+    "q": 18,
+    "nodes": 13,
+    "seconds": 2.08e-05,
+    "labels": [
+      18,
+      0,
+      1,
+      2,
+      13,
+      15,
+      8,
+      3,
+      17,
+      16
+    ]
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 3,
+    "k": 4,
+    "parts": [
+      3
+    ],
+    "q": 21,
+    "nodes": 74,
+    "seconds": 6e-05,
+    "labels": [
+      21,
+      0,
+      1,
+      2,
+      8,
+      14,
+      19,
+      3,
+      4,
+      7,
+      17
+    ]
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 5,
+    "parts": [
+      3
+    ],
+    "q": 24,
+    "nodes": 126,
+    "seconds": 0.0001554,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 6,
+    "parts": [
+      3
+    ],
+    "q": 27,
+    "nodes": 162,
+    "seconds": 0.0001421,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 7,
+    "parts": [
+      3
+    ],
+    "q": 30,
+    "nodes": 204,
+    "seconds": 0.0001995,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 8,
+    "parts": [
+      3
+    ],
+    "q": 33,
+    "nodes": 258,
+    "seconds": 0.0002824,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 9,
+    "parts": [
+      3
+    ],
+    "q": 36,
+    "nodes": 307,
+    "seconds": 0.0003902,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 10,
+    "parts": [
+      3
+    ],
+    "q": 39,
+    "nodes": 363,
+    "seconds": 0.0004786,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 11,
+    "parts": [
+      3
+    ],
+    "q": 42,
+    "nodes": 431,
+    "seconds": 0.0006516,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 12,
+    "parts": [
+      3
+    ],
+    "q": 45,
+    "nodes": 512,
+    "seconds": 0.000892,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 13,
+    "parts": [
+      3
+    ],
+    "q": 48,
+    "nodes": 597,
+    "seconds": 0.0011351,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 14,
+    "parts": [
+      3
+    ],
+    "q": 51,
+    "nodes": 696,
+    "seconds": 0.001491,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 15,
+    "parts": [
+      3
+    ],
+    "q": 54,
+    "nodes": 810,
+    "seconds": 0.0018418,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 16,
+    "parts": [
+      3
+    ],
+    "q": 57,
+    "nodes": 942,
+    "seconds": 0.0024075,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 17,
+    "parts": [
+      3
+    ],
+    "q": 60,
+    "nodes": 1092,
+    "seconds": 0.0029951,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 18,
+    "parts": [
+      3
+    ],
+    "q": 63,
+    "nodes": 1270,
+    "seconds": 0.0038058,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 19,
+    "parts": [
+      3
+    ],
+    "q": 66,
+    "nodes": 1460,
+    "seconds": 0.0046198,
+    "labels": []
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 3,
+    "k": 20,
+    "parts": [
+      3
+    ],
+    "q": 69,
+    "nodes": 1714,
+    "seconds": 0.0057396,
+    "labels": []
+  }
+]

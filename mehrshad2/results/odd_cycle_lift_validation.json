@@ -1,0 +1,6 @@
+{
+  "checks": 362,
+  "failures": 0,
+  "proof": "PROOFS_odd_cycle_lifts.md",
+  "claim": "A base cycle of half-length r with net 0/1 voltage v lifts to gcd(s,v) cycles of half-length rs/gcd(s,v), and the explicit Ala labeling remains graceful."
+}

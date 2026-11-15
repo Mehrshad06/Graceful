@@ -1,0 +1,1278 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "m0": 9,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.305331,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 38913,
+        "seconds": 0.308835,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.310085,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 44033,
+        "seconds": 0.30449,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.305029,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.30165,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 45057,
+        "seconds": 0.300589,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.300173,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.302598,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 35841,
+        "seconds": 0.317275,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 14337,
+        "seconds": 0.308663,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 16385,
+        "seconds": 0.308239,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 11,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 33793,
+        "seconds": 0.302246,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 36865,
+        "seconds": 0.308995,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 35841,
+        "seconds": 0.301313,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 39937,
+        "seconds": 0.304684,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 31745,
+        "seconds": 0.30327,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 31745,
+        "seconds": 0.306965,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 37889,
+        "seconds": 0.307112,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 33793,
+        "seconds": 0.305908,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 30721,
+        "seconds": 0.302537,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 32769,
+        "seconds": 0.317486,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 11265,
+        "seconds": 0.316887,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 110,
+        "nodes": 14337,
+        "seconds": 0.335165,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 13,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 30721,
+        "seconds": 0.30059,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 33793,
+        "seconds": 0.300652,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 33793,
+        "seconds": 0.300007,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 37889,
+        "seconds": 0.305744,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 30721,
+        "seconds": 0.305416,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 30721,
+        "seconds": 0.302295,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 35841,
+        "seconds": 0.303946,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 32769,
+        "seconds": 0.307777,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 29697,
+        "seconds": 0.307051,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 32769,
+        "seconds": 0.300484,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 15361,
+        "seconds": 0.322281,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 120,
+        "nodes": 12289,
+        "seconds": 0.308932,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 9,
+    "k": 9,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 35841,
+        "seconds": 0.301179,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.304905,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 39937,
+        "seconds": 0.311171,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 45057,
+        "seconds": 0.303511,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.304711,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 37889,
+        "seconds": 0.301623,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 39937,
+        "seconds": 0.301989,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.303125,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 34817,
+        "seconds": 0.303557,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.305477,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 18433,
+        "seconds": 0.335331,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          5
+        ],
+        "q": 100,
+        "nodes": 16385,
+        "seconds": 0.308251,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 9,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 35841,
+        "seconds": 0.300208,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 39937,
+        "seconds": 0.306085,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 33793,
+        "seconds": 0.303107,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 33793,
+        "seconds": 0.301689,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 38913,
+        "seconds": 0.305154,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 45057,
+        "seconds": 0.300384,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 33793,
+        "seconds": 0.305827,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 31745,
+        "seconds": 0.30641,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 33793,
+        "seconds": 0.306554,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 31745,
+        "seconds": 0.311785,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 11,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 31745,
+        "seconds": 0.302498,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 33793,
+        "seconds": 0.304326,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 28673,
+        "seconds": 0.302596,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 29697,
+        "seconds": 0.306984,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 36865,
+        "seconds": 0.302108,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 43009,
+        "seconds": 0.301926,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 32769,
+        "seconds": 0.304067,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 28673,
+        "seconds": 0.303725,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 30721,
+        "seconds": 0.302681,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 11,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 110,
+        "nodes": 31745,
+        "seconds": 0.300276,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 13,
+    "k": 9,
+    "B_step": 1,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 30721,
+        "seconds": 0.315587,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 31745,
+        "seconds": 0.304105,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 27649,
+        "seconds": 0.300924,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 27649,
+        "seconds": 0.30939,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 34817,
+        "seconds": 0.302756,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 34817,
+        "seconds": 0.306021,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 26625,
+        "seconds": 0.304501,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 24577,
+        "seconds": 0.313119,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 25601,
+        "seconds": 0.302293,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 13,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 120,
+        "nodes": 24577,
+        "seconds": 0.315533,
+        "labels": []
+      }
+    ]
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 9,
+    "k": 9,
+    "B_step": 2,
+    "seed": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 34817,
+        "seconds": 0.306038,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.304655,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 34817,
+        "seconds": 0.303474,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.302536,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 36865,
+        "seconds": 0.300382,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 44033,
+        "seconds": 0.304137,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 35841,
+        "seconds": 0.304475,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 32769,
+        "seconds": 0.300535,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 33793,
+        "seconds": 0.304952,
+        "labels": []
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 9,
+        "n": 5,
+        "k": 9,
+        "parts": [
+          2,
+          3
+        ],
+        "q": 100,
+        "nodes": 35841,
+        "seconds": 0.314457,
+        "labels": []
+      }
+    ]
+  }
+]

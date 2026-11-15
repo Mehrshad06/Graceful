@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "FOUND": 108,
+    "UNKNOWN": 12
+  },
+  "cases": 120,
+  "core_types": 20,
+  "symmetry_checks": [
+    {
+      "m": 1,
+      "k": 1,
+      "parts": [
+        3
+      ],
+      "sym_status": "FOUND",
+      "no_sym_status": "FOUND"
+    },
+    {
+      "m": 1,
+      "k": 2,
+      "parts": [
+        3
+      ],
+      "sym_status": "FOUND",
+      "no_sym_status": "FOUND"
+    },
+    {
+      "m": 1,
+      "k": 1,
+      "parts": [
+        2,
+        2
+      ],
+      "sym_status": "FOUND",
+      "no_sym_status": "FOUND"
+    },
+    {
+      "m": 2,
+      "k": 2,
+      "parts": [
+        2,
+        2
+      ],
+      "sym_status": "FOUND",
+      "no_sym_status": "FOUND"
+    },
+    {
+      "m": 1,
+      "k": 1,
+      "parts": [
+        2,
+        3
+      ],
+      "sym_status": "FOUND",
+      "no_sym_status": "FOUND"
+    }
+  ],
+  "zero_time_status": "UNKNOWN",
+  "negative_verifier_checks": "passed",
+  "scope": "n=3..8, 1<=m<=k<=3, every 2-regular bipartite simple core up to isomorphism; 1 second per instance; FOUND is a witness, not a general formula"
+}

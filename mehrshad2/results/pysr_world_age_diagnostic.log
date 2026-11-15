@@ -1,0 +1,54 @@
+Using installed Julia and resolved project directly
+Prepared 504 exact training rows; loading Julia/PySR
+Timeout (0:01:30)!
+Thread 0x00008af4 (most recent call first):
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\module.jl", line 27 in seval
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_import.py", line 97 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\__init__.py", line 20 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 51 in main
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 74 in <module>
+Julia/PySR ready; starting symbolic regression
+CONVERSION_DIAGNOSTIC: MethodError: no method matching _unwrap_unionall(::Type{Vector{Py}})
+The applicable method may be too new: running in world age 27806, while current world is 60702.
+
+Closest candidates are:
+  _unwrap_unionall(::Type{T}) where T (method too new to be called from this world context.)
+   @ PythonCall C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\Utils\Utils.jl:145
+
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 55, in main
+    try:jlconvert(jl.Array,[])
+        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\juliacall\__init__.py", line 22, in convert
+    return _convert(T, x)
+           ^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\callback.jl", line 58, in __call__
+    return self._jl_callmethod($(pyjl_methodnum(pyjlcallback_call)), args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+juliacall.JuliaError: <exception str() failed>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 74, in <module>
+    try:main()
+        ^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 60, in main
+    raise RuntimeError('Julia array conversion failed: '+message) from conversion_error
+RuntimeError: Julia array conversion failed: MethodError: no method matching _unwrap_unionall(::Type{Vector{Py}})
+The applicable method may be too new: running in world age 27806, while current world is 60702.
+
+Closest candidates are:
+  _unwrap_unionall(::Type{T}) where T (method too new to be called from this world context.)
+   @ PythonCall C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\Utils\Utils.jl:145
+

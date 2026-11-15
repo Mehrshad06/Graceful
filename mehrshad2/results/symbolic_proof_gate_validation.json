@@ -1,0 +1,11 @@
+{
+  "rejected": [
+    "parameter 0",
+    "parameter -1",
+    "parameter 1.0",
+    "float coefficient",
+    "empty A",
+    "noninteger partition"
+  ],
+  "failures": 0
+}

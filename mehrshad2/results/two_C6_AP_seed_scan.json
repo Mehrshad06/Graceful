@@ -1,0 +1,8242 @@
+[
+  {
+    "m": 1,
+    "k": 1,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 1,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 24,
+      "nodes": 92,
+      "seconds": 0.0002645,
+      "labels": [
+        24,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        18,
+        7,
+        11,
+        20,
+        17,
+        16,
+        15
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 92,
+        "seconds": 0.0002645,
+        "labels": [
+          24,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          18,
+          7,
+          11,
+          20,
+          17,
+          16,
+          15
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 2,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 30,
+      "nodes": 380,
+      "seconds": 0.0006133,
+      "labels": [
+        30,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        24,
+        17,
+        15,
+        26,
+        8,
+        12,
+        6,
+        27
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 380,
+        "seconds": 0.0006133,
+        "labels": [
+          30,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          24,
+          17,
+          15,
+          26,
+          8,
+          12,
+          6,
+          27
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 3,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 3,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 36,
+      "nodes": 3225,
+      "seconds": 0.0045178,
+      "labels": [
+        36,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        27,
+        30,
+        16,
+        7,
+        26,
+        17,
+        35,
+        33,
+        6
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 3225,
+        "seconds": 0.0045178,
+        "labels": [
+          36,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          27,
+          30,
+          16,
+          7,
+          26,
+          17,
+          35,
+          33,
+          6
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 4,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 4,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 42,
+      "nodes": 2634,
+      "seconds": 0.0039686,
+      "labels": [
+        42,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        31,
+        36,
+        29,
+        35,
+        37,
+        30,
+        13,
+        16,
+        25,
+        28
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 2634,
+        "seconds": 0.0039686,
+        "labels": [
+          42,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          31,
+          36,
+          29,
+          35,
+          37,
+          30,
+          13,
+          16,
+          25,
+          28
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 5,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 5,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 48,
+      "nodes": 20098,
+      "seconds": 0.0290423,
+      "labels": [
+        48,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        17,
+        40,
+        25,
+        41,
+        38,
+        46,
+        9,
+        13,
+        47,
+        20,
+        27
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 20098,
+        "seconds": 0.0290423,
+        "labels": [
+          48,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          17,
+          40,
+          25,
+          41,
+          38,
+          46,
+          9,
+          13,
+          47,
+          20,
+          27
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 6,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 6,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 54,
+      "nodes": 3614,
+      "seconds": 0.0052279,
+      "labels": [
+        54,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        43,
+        48,
+        41,
+        47,
+        49,
+        42,
+        13,
+        16,
+        25,
+        28,
+        37,
+        40
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 3614,
+        "seconds": 0.0052279,
+        "labels": [
+          54,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          43,
+          48,
+          41,
+          47,
+          49,
+          42,
+          13,
+          16,
+          25,
+          28,
+          37,
+          40
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 7,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 7,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 60,
+      "nodes": 3252,
+      "seconds": 0.0054778,
+      "labels": [
+        60,
+        0,
+        2,
+        4,
+        1,
+        3,
+        5,
+        28,
+        54,
+        52,
+        27,
+        26,
+        56,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        2,
+        4,
+        1,
+        3,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 38202,
+        "seconds": 0.0740206,
+        "labels": [],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 25427,
+        "seconds": 0.0505686,
+        "labels": [],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 19290,
+        "seconds": 0.0402826,
+        "labels": [],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 21939,
+        "seconds": 0.0495329,
+        "labels": [],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 22056,
+        "seconds": 0.0423321,
+        "labels": [],
+        "step": 1,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 3252,
+        "seconds": 0.0054778,
+        "labels": [
+          60,
+          0,
+          2,
+          4,
+          1,
+          3,
+          5,
+          28,
+          54,
+          52,
+          27,
+          26,
+          56,
+          7,
+          10,
+          13,
+          16,
+          19,
+          22,
+          25
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 8,
+    "step": 1,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 8,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 66,
+      "nodes": 4496,
+      "seconds": 0.0089422,
+      "labels": [
+        66,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        55,
+        60,
+        53,
+        59,
+        61,
+        54,
+        13,
+        16,
+        25,
+        28,
+        37,
+        40,
+        49,
+        52
+      ],
+      "step": 1,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 4496,
+        "seconds": 0.0089422,
+        "labels": [
+          66,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          55,
+          60,
+          53,
+          59,
+          61,
+          54,
+          13,
+          16,
+          25,
+          28,
+          37,
+          40,
+          49,
+          52
+        ],
+        "step": 1,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 1,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 1,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 24,
+      "nodes": 36,
+      "seconds": 3.99e-05,
+      "labels": [
+        24,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        15,
+        23,
+        21,
+        19,
+        14,
+        20,
+        16
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 36,
+        "seconds": 3.99e-05,
+        "labels": [
+          24,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          15,
+          23,
+          21,
+          19,
+          14,
+          20,
+          16
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 2,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 74,
+        "seconds": 7.47e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 103,
+        "seconds": 9.32e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 85,
+        "seconds": 8.82e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 60,
+        "seconds": 7.41e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 85,
+        "seconds": 8.72e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 40,
+        "seconds": 5.01e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 37,
+        "seconds": 6.31e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 13,
+        "seconds": 2.34e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 15,
+        "seconds": 2.53e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 14,
+        "seconds": 2.36e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 3,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 106,
+        "seconds": 0.0001119,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 139,
+        "seconds": 0.000155,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 113,
+        "seconds": 0.0001326,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 66,
+        "seconds": 9.36e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 131,
+        "seconds": 0.0001405,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 59,
+        "seconds": 7.34e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 53,
+        "seconds": 7.09e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 13,
+        "seconds": 2.37e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 16,
+        "seconds": 2.66e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 16,
+        "seconds": 2.56e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 4,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 140,
+        "seconds": 0.0001462,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 175,
+        "seconds": 0.0001879,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 139,
+        "seconds": 0.0001762,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 72,
+        "seconds": 0.0001081,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 193,
+        "seconds": 0.0002105,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 83,
+        "seconds": 0.0001174,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 84,
+        "seconds": 0.0001155,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 13,
+        "seconds": 2.55e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 16,
+        "seconds": 2.91e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 16,
+        "seconds": 2.61e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 5,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 165,
+        "seconds": 0.0001986,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 216,
+        "seconds": 0.0002487,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 164,
+        "seconds": 0.0002137,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 74,
+        "seconds": 0.0001293,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 262,
+        "seconds": 0.0003597,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 135,
+        "seconds": 0.0002079,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 130,
+        "seconds": 0.0001965,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 13,
+        "seconds": 2.57e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 16,
+        "seconds": 2.98e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 16,
+        "seconds": 2.72e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 6,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 186,
+        "seconds": 0.0002287,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 249,
+        "seconds": 0.0002991,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 211,
+        "seconds": 0.0002813,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 80,
+        "seconds": 0.0001313,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 377,
+        "seconds": 0.0004836,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 213,
+        "seconds": 0.0003476,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 199,
+        "seconds": 0.0003106,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 13,
+        "seconds": 2.85e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 16,
+        "seconds": 3.12e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 16,
+        "seconds": 2.88e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 7,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 217,
+        "seconds": 0.0002897,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 306,
+        "seconds": 0.0004077,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 266,
+        "seconds": 0.000355,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 87,
+        "seconds": 0.0001534,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 548,
+        "seconds": 0.0007429,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 354,
+        "seconds": 0.0005707,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 326,
+        "seconds": 0.0005008,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 13,
+        "seconds": 2.87e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 16,
+        "seconds": 3.1e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 16,
+        "seconds": 3.08e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 8,
+    "step": 2,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 256,
+        "seconds": 0.0003831,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 378,
+        "seconds": 0.0005474,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 362,
+        "seconds": 0.0005577,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 90,
+        "seconds": 0.0001847,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 798,
+        "seconds": 0.0013842,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 566,
+        "seconds": 0.0010923,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 519,
+        "seconds": 0.0009523,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 13,
+        "seconds": 2.84e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 16,
+        "seconds": 3.2e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 16,
+        "seconds": 3.14e-05,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 1,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 1,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 30,
+      "nodes": 31,
+      "seconds": 3.44e-05,
+      "labels": [
+        30,
+        29,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        18,
+        17,
+        12,
+        22,
+        19,
+        15,
+        21
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 31,
+        "seconds": 3.44e-05,
+        "labels": [
+          30,
+          29,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          18,
+          17,
+          12,
+          22,
+          19,
+          15,
+          21
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 2,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 36,
+      "nodes": 457,
+      "seconds": 0.0005194,
+      "labels": [
+        36,
+        35,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        24,
+        18,
+        23,
+        11,
+        15,
+        14,
+        1,
+        26
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 457,
+        "seconds": 0.0005194,
+        "labels": [
+          36,
+          35,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          24,
+          18,
+          23,
+          11,
+          15,
+          14,
+          1,
+          26
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 3,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 3,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 42,
+      "nodes": 4450,
+      "seconds": 0.0060858,
+      "labels": [
+        42,
+        41,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        30,
+        25,
+        20,
+        34,
+        35,
+        19,
+        13,
+        15,
+        33
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 4450,
+        "seconds": 0.0060858,
+        "labels": [
+          42,
+          41,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          30,
+          25,
+          20,
+          34,
+          35,
+          19,
+          13,
+          15,
+          33
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 4,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 4,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 48,
+      "nodes": 17001,
+      "seconds": 0.0281398,
+      "labels": [
+        48,
+        47,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        35,
+        36,
+        34,
+        11,
+        20,
+        33,
+        44,
+        7,
+        14,
+        18
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 17001,
+        "seconds": 0.0281398,
+        "labels": [
+          48,
+          47,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          35,
+          36,
+          34,
+          11,
+          20,
+          33,
+          44,
+          7,
+          14,
+          18
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 5,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 5,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 54,
+      "nodes": 3693,
+      "seconds": 0.0082039,
+      "labels": [
+        54,
+        53,
+        0,
+        2,
+        10,
+        4,
+        6,
+        8,
+        42,
+        36,
+        39,
+        29,
+        7,
+        32,
+        1,
+        47,
+        46,
+        9,
+        20
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        5,
+        2,
+        3,
+        4
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 93185,
+        "seconds": 0.201893,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 86017,
+        "seconds": 0.202058,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 91137,
+        "seconds": 0.200243,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 3693,
+        "seconds": 0.0082039,
+        "labels": [
+          54,
+          53,
+          0,
+          2,
+          10,
+          4,
+          6,
+          8,
+          42,
+          36,
+          39,
+          29,
+          7,
+          32,
+          1,
+          47,
+          46,
+          9,
+          20
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 6,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 6,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 60,
+      "nodes": 61587,
+      "seconds": 0.154364,
+      "labels": [
+        60,
+        59,
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        38,
+        48,
+        34,
+        46,
+        50,
+        36,
+        3,
+        9,
+        26,
+        27,
+        32,
+        33
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 61587,
+        "seconds": 0.154364,
+        "labels": [
+          60,
+          59,
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          38,
+          48,
+          34,
+          46,
+          50,
+          36,
+          3,
+          9,
+          26,
+          27,
+          32,
+          33
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 7,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 7,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 66,
+      "nodes": 60678,
+      "seconds": 0.173219,
+      "labels": [
+        66,
+        65,
+        0,
+        2,
+        10,
+        4,
+        6,
+        8,
+        49,
+        54,
+        50,
+        9,
+        57,
+        52,
+        7,
+        16,
+        46,
+        22,
+        40,
+        28,
+        34
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        1,
+        5,
+        2,
+        3,
+        4
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 69633,
+        "seconds": 0.202127,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 66561,
+        "seconds": 0.20016,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 65537,
+        "seconds": 0.202293,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 60678,
+        "seconds": 0.173219,
+        "labels": [
+          66,
+          65,
+          0,
+          2,
+          10,
+          4,
+          6,
+          8,
+          49,
+          54,
+          50,
+          9,
+          57,
+          52,
+          7,
+          16,
+          46,
+          22,
+          40,
+          28,
+          34
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 8,
+    "step": 2,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 8,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 72,
+      "nodes": 42606,
+      "seconds": 0.141104,
+      "labels": [
+        72,
+        71,
+        0,
+        8,
+        10,
+        2,
+        4,
+        6,
+        58,
+        60,
+        3,
+        56,
+        5,
+        57,
+        1,
+        11,
+        47,
+        17,
+        41,
+        23,
+        35,
+        29
+      ],
+      "step": 2,
+      "B_order": [
+        0,
+        4,
+        5,
+        1,
+        2,
+        3
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 61441,
+        "seconds": 0.202192,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 58369,
+        "seconds": 0.201391,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 58369,
+        "seconds": 0.202099,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 60417,
+        "seconds": 0.200201,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 61441,
+        "seconds": 0.20066,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 59393,
+        "seconds": 0.200442,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 58369,
+        "seconds": 0.201277,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 61441,
+        "seconds": 0.203113,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 57345,
+        "seconds": 0.201713,
+        "labels": [],
+        "step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 42606,
+        "seconds": 0.141104,
+        "labels": [
+          72,
+          71,
+          0,
+          8,
+          10,
+          2,
+          4,
+          6,
+          58,
+          60,
+          3,
+          56,
+          5,
+          57,
+          1,
+          11,
+          47,
+          17,
+          41,
+          23,
+          35,
+          29
+        ],
+        "step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 1,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 47,
+        "seconds": 3.2e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 37,
+        "seconds": 2.71e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 35,
+        "seconds": 2.92e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 26,
+        "seconds": 2.95e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 24,
+        "seconds": 2.33e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 20,
+        "seconds": 2.06e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 20,
+        "seconds": 2.46e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 12,
+        "seconds": 2.25e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 11,
+        "seconds": 1.76e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 24,
+        "nodes": 14,
+        "seconds": 2.29e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 2,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 1,
+      "n": 6,
+      "k": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 30,
+      "nodes": 76,
+      "seconds": 7.32e-05,
+      "labels": [
+        30,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        14,
+        29,
+        26,
+        18,
+        13,
+        17,
+        1,
+        7
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 1,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 76,
+        "seconds": 7.32e-05,
+        "labels": [
+          30,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          14,
+          29,
+          26,
+          18,
+          13,
+          17,
+          1,
+          7
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 3,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 256,
+        "seconds": 0.0002638,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 263,
+        "seconds": 0.0002935,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 165,
+        "seconds": 0.0001981,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 147,
+        "seconds": 0.0001732,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 90,
+        "seconds": 0.0001148,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 43,
+        "seconds": 6.28e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 57,
+        "seconds": 7.83e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 19,
+        "seconds": 3.34e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 23,
+        "seconds": 3.96e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 26,
+        "seconds": 4.87e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 4,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 359,
+        "seconds": 0.0011649,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 424,
+        "seconds": 0.0019252,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 261,
+        "seconds": 0.0008878,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 205,
+        "seconds": 0.0003677,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 150,
+        "seconds": 0.0002488,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 60,
+        "seconds": 0.0001039,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 94,
+        "seconds": 0.0001503,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 23,
+        "seconds": 3.79e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 26,
+        "seconds": 4.6e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 29,
+        "seconds": 4.42e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 5,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 466,
+        "seconds": 0.0008794,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 645,
+        "seconds": 0.0011148,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 371,
+        "seconds": 0.0006707,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 242,
+        "seconds": 0.0004022,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 220,
+        "seconds": 0.000447,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 82,
+        "seconds": 0.0001466,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 128,
+        "seconds": 0.0002247,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 24,
+        "seconds": 4.13e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 32,
+        "seconds": 5.09e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 38,
+        "seconds": 7.39e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 6,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 593,
+        "seconds": 0.0011814,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 898,
+        "seconds": 0.0017036,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 467,
+        "seconds": 0.000834,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 286,
+        "seconds": 0.0005093,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 274,
+        "seconds": 0.0005209,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 116,
+        "seconds": 0.0002094,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 174,
+        "seconds": 0.0003144,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 25,
+        "seconds": 4.52e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 38,
+        "seconds": 6.78e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 45,
+        "seconds": 6.92e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 7,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 776,
+        "seconds": 0.001402,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 1198,
+        "seconds": 0.0024829,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 546,
+        "seconds": 0.0010331,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 318,
+        "seconds": 0.0006254,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 389,
+        "seconds": 0.0007647,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 175,
+        "seconds": 0.0003445,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 238,
+        "seconds": 0.000482,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 26,
+        "seconds": 4.89e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 43,
+        "seconds": 8.25e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 50,
+        "seconds": 8.52e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 1,
+    "k": 8,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 975,
+        "seconds": 0.002083,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 1487,
+        "seconds": 0.0034617,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 627,
+        "seconds": 0.0013815,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 347,
+        "seconds": 0.0007522,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 508,
+        "seconds": 0.0010607,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 287,
+        "seconds": 0.0006113,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 347,
+        "seconds": 0.0007084,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 26,
+        "seconds": 5.33e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 52,
+        "seconds": 0.0001033,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 1,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 59,
+        "seconds": 0.0001087,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 1,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 176,
+        "seconds": 0.0001238,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 218,
+        "seconds": 0.000165,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 174,
+        "seconds": 0.0001326,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 173,
+        "seconds": 0.0001203,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 147,
+        "seconds": 0.0001072,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 86,
+        "seconds": 7.02e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 80,
+        "seconds": 5.98e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 67,
+        "seconds": 5.42e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 59,
+        "seconds": 5.85e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 30,
+        "nodes": 38,
+        "seconds": 4.23e-05,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 2,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 36,
+      "nodes": 508,
+      "seconds": 0.0009424,
+      "labels": [
+        36,
+        35,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        22,
+        34,
+        31,
+        28,
+        27,
+        24,
+        17,
+        30
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 508,
+        "seconds": 0.0009424,
+        "labels": [
+          36,
+          35,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          22,
+          34,
+          31,
+          28,
+          27,
+          24,
+          17,
+          30
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 3,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 1317,
+        "seconds": 0.002084,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 1338,
+        "seconds": 0.0018532,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 1010,
+        "seconds": 0.0012153,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 957,
+        "seconds": 0.0012439,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 999,
+        "seconds": 0.0012589,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 805,
+        "seconds": 0.0010381,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 650,
+        "seconds": 0.0006559,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 581,
+        "seconds": 0.0005809,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 614,
+        "seconds": 0.0006075,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 530,
+        "seconds": 0.0005539,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 4,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 2089,
+        "seconds": 0.0028739,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 2205,
+        "seconds": 0.0026948,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1757,
+        "seconds": 0.001984,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1539,
+        "seconds": 0.0018265,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1866,
+        "seconds": 0.0021826,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1443,
+        "seconds": 0.0016046,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1121,
+        "seconds": 0.0012797,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1082,
+        "seconds": 0.0011915,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1138,
+        "seconds": 0.0012842,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 909,
+        "seconds": 0.0010082,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 5,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 5,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 54,
+      "nodes": 247,
+      "seconds": 0.0005844,
+      "labels": [
+        54,
+        53,
+        0,
+        3,
+        9,
+        6,
+        12,
+        15,
+        52,
+        49,
+        40,
+        7,
+        46,
+        37,
+        16,
+        17,
+        35,
+        34,
+        33
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 3002,
+        "seconds": 0.0058079,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 247,
+        "seconds": 0.0005844,
+        "labels": [
+          54,
+          53,
+          0,
+          3,
+          9,
+          6,
+          12,
+          15,
+          52,
+          49,
+          40,
+          7,
+          46,
+          37,
+          16,
+          17,
+          35,
+          34,
+          33
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 6,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 3891,
+        "seconds": 0.0079913,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 3799,
+        "seconds": 0.0055659,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2697,
+        "seconds": 0.0037456,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2516,
+        "seconds": 0.003587,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 3674,
+        "seconds": 0.0053896,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2675,
+        "seconds": 0.003579,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2131,
+        "seconds": 0.0039095,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2105,
+        "seconds": 0.0029518,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2191,
+        "seconds": 0.0029549,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 2040,
+        "seconds": 0.0038908,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 7,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 4833,
+        "seconds": 0.0095633,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 4438,
+        "seconds": 0.007029,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 3019,
+        "seconds": 0.0047718,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 3025,
+        "seconds": 0.0049894,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 4478,
+        "seconds": 0.0072252,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 3396,
+        "seconds": 0.0061137,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 2761,
+        "seconds": 0.0045629,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 2600,
+        "seconds": 0.0051155,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 2837,
+        "seconds": 0.0040545,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 2765,
+        "seconds": 0.004257,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 2,
+    "k": 8,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 2,
+      "n": 6,
+      "k": 8,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 72,
+      "nodes": 378,
+      "seconds": 0.0007443,
+      "labels": [
+        72,
+        71,
+        0,
+        3,
+        9,
+        6,
+        12,
+        15,
+        70,
+        67,
+        58,
+        7,
+        64,
+        55,
+        16,
+        17,
+        53,
+        52,
+        51,
+        33,
+        34,
+        35
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "EXHAUSTED",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 5970,
+        "seconds": 0.0137036,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 2,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 378,
+        "seconds": 0.0007443,
+        "labels": [
+          72,
+          71,
+          0,
+          3,
+          9,
+          6,
+          12,
+          15,
+          70,
+          67,
+          58,
+          7,
+          64,
+          55,
+          16,
+          17,
+          53,
+          52,
+          51,
+          33,
+          34,
+          35
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 1,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 6,
+      "k": 1,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 36,
+      "nodes": 30,
+      "seconds": 4.22e-05,
+      "labels": [
+        36,
+        35,
+        34,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        17,
+        19,
+        24,
+        10,
+        5,
+        13
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 6,
+        "k": 1,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 36,
+        "nodes": 30,
+        "seconds": 4.22e-05,
+        "labels": [
+          36,
+          35,
+          34,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          18,
+          17,
+          19,
+          24,
+          10,
+          5,
+          13
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 2,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 6,
+      "k": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 42,
+      "nodes": 43,
+      "seconds": 6.59e-05,
+      "labels": [
+        42,
+        41,
+        40,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        24,
+        23,
+        19,
+        16,
+        21,
+        17,
+        2,
+        13
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 6,
+        "k": 2,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 42,
+        "nodes": 43,
+        "seconds": 6.59e-05,
+        "labels": [
+          42,
+          41,
+          40,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          24,
+          23,
+          19,
+          16,
+          21,
+          17,
+          2,
+          13
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 3,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 6,
+      "k": 3,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 48,
+      "nodes": 1095,
+      "seconds": 0.0036197,
+      "labels": [
+        48,
+        47,
+        46,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        30,
+        29,
+        31,
+        32,
+        18,
+        23,
+        45,
+        11,
+        28
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 6,
+        "k": 3,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 48,
+        "nodes": 1095,
+        "seconds": 0.0036197,
+        "labels": [
+          48,
+          47,
+          46,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          30,
+          29,
+          31,
+          32,
+          18,
+          23,
+          45,
+          11,
+          28
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 4,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 6,
+      "k": 4,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 54,
+      "nodes": 24869,
+      "seconds": 0.0589339,
+      "labels": [
+        54,
+        53,
+        52,
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        36,
+        34,
+        32,
+        28,
+        44,
+        39,
+        11,
+        50,
+        24,
+        37
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 6,
+        "k": 4,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 54,
+        "nodes": 24869,
+        "seconds": 0.0589339,
+        "labels": [
+          54,
+          53,
+          52,
+          0,
+          3,
+          6,
+          9,
+          12,
+          15,
+          36,
+          34,
+          32,
+          28,
+          44,
+          39,
+          11,
+          50,
+          24,
+          37
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 5,
+    "step": 3,
+    "status": "FOUND",
+    "witness": {
+      "status": "FOUND",
+      "m": 3,
+      "n": 6,
+      "k": 5,
+      "parts": [
+        3,
+        3
+      ],
+      "q": 60,
+      "nodes": 44625,
+      "seconds": 0.13782,
+      "labels": [
+        60,
+        59,
+        58,
+        0,
+        6,
+        9,
+        3,
+        12,
+        15,
+        42,
+        29,
+        45,
+        41,
+        22,
+        52,
+        11,
+        57,
+        20,
+        49,
+        28
+      ],
+      "step": 3,
+      "B_order": [
+        0,
+        2,
+        3,
+        1,
+        4,
+        5
+      ]
+    },
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 71681,
+        "seconds": 0.202094,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 67585,
+        "seconds": 0.200687,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 67585,
+        "seconds": 0.201689,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 65537,
+        "seconds": 0.201272,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "FOUND",
+        "m": 3,
+        "n": 6,
+        "k": 5,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 60,
+        "nodes": 44625,
+        "seconds": 0.13782,
+        "labels": [
+          60,
+          59,
+          58,
+          0,
+          6,
+          9,
+          3,
+          12,
+          15,
+          42,
+          29,
+          45,
+          41,
+          22,
+          52,
+          11,
+          57,
+          20,
+          49,
+          28
+        ],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 6,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 58369,
+        "seconds": 0.203637,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 54273,
+        "seconds": 0.20295,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 53249,
+        "seconds": 0.200565,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 51201,
+        "seconds": 0.203267,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 52225,
+        "seconds": 0.203659,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 53249,
+        "seconds": 0.200303,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 53249,
+        "seconds": 0.203177,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 56321,
+        "seconds": 0.201556,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 52225,
+        "seconds": 0.203518,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 6,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 66,
+        "nodes": 53249,
+        "seconds": 0.201986,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 7,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 51201,
+        "seconds": 0.200307,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 48129,
+        "seconds": 0.202542,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 46081,
+        "seconds": 0.203189,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 45057,
+        "seconds": 0.20432,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 46081,
+        "seconds": 0.203337,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 46081,
+        "seconds": 0.203494,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 45057,
+        "seconds": 0.202589,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 46081,
+        "seconds": 0.20161,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 46081,
+        "seconds": 0.202912,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 7,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 72,
+        "nodes": 45057,
+        "seconds": 0.20378,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "m": 3,
+    "k": 8,
+    "step": 3,
+    "status": "NO_WITNESS_IN_BOUNDED_TEMPLATES",
+    "witness": null,
+    "trials": [
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 43009,
+        "seconds": 0.202667,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 38913,
+        "seconds": 0.201852,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          3,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 38913,
+        "seconds": 0.205143,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          4,
+          2,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 37889,
+        "seconds": 0.202285,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          1,
+          5,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 39937,
+        "seconds": 0.201457,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          3,
+          1,
+          4,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 39937,
+        "seconds": 0.203811,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          4,
+          1,
+          3,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 39937,
+        "seconds": 0.201212,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          2,
+          5,
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 40961,
+        "seconds": 0.204567,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 40961,
+        "seconds": 0.204272,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "status": "UNKNOWN",
+        "m": 3,
+        "n": 6,
+        "k": 8,
+        "parts": [
+          3,
+          3
+        ],
+        "q": 78,
+        "nodes": 39937,
+        "seconds": 0.203121,
+        "labels": [],
+        "step": 3,
+        "B_order": [
+          0,
+          4,
+          5,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+]

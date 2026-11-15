@@ -1,0 +1,1598 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 94,
+    "variables": 161,
+    "constraints": 143
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 100,
+    "variables": 168,
+    "constraints": 145
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 25,
+    "possible_edges": 100,
+    "variables": 168,
+    "constraints": 147
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 24,
+    "possible_edges": 120,
+    "variables": 186,
+    "constraints": 144
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 85,
+    "variables": 153,
+    "constraints": 148
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 73,
+    "variables": 141,
+    "constraints": 148
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 71,
+    "variables": 139,
+    "constraints": 148
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 114,
+    "variables": 195,
+    "constraints": 168
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.014999999999417923,
+    "candidate_C": 30,
+    "possible_edges": 120,
+    "variables": 202,
+    "constraints": 170
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 120,
+    "variables": 202,
+    "constraints": 172
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 29,
+    "possible_edges": 145,
+    "variables": 225,
+    "constraints": 169
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 119,
+    "variables": 201,
+    "constraints": 173
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 93,
+    "variables": 175,
+    "constraints": 173
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 30,
+    "possible_edges": 91,
+    "variables": 173,
+    "constraints": 173
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 134,
+    "variables": 229,
+    "constraints": 193
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 236,
+    "constraints": 195
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 236,
+    "constraints": 197
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 34,
+    "possible_edges": 170,
+    "variables": 264,
+    "constraints": 194
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 236,
+    "constraints": 198
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 35,
+    "possible_edges": 125,
+    "variables": 221,
+    "constraints": 198
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 123,
+    "variables": 219,
+    "constraints": 198
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 154,
+    "variables": 263,
+    "constraints": 218
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.014999999999417923,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 270,
+    "constraints": 220
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 270,
+    "constraints": 222
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 39,
+    "possible_edges": 195,
+    "variables": 303,
+    "constraints": 219
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 270,
+    "constraints": 223
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 159,
+    "variables": 269,
+    "constraints": 223
+  },
+  {
+    "parts": [
+      5
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 159,
+    "variables": 269,
+    "constraints": 223
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 25,
+    "possible_edges": 94,
+    "variables": 285,
+    "constraints": 175
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 100,
+    "variables": 298,
+    "constraints": 177
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 100,
+    "variables": 298,
+    "constraints": 179
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.014999999999417923,
+    "candidate_C": 24,
+    "possible_edges": 120,
+    "variables": 335,
+    "constraints": 175
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 85,
+    "variables": 268,
+    "constraints": 180
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 73,
+    "variables": 244,
+    "constraints": 180
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 2,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 25,
+    "possible_edges": 71,
+    "variables": 240,
+    "constraints": 180
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 114,
+    "variables": 344,
+    "constraints": 205
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01600000000325963,
+    "candidate_C": 30,
+    "possible_edges": 120,
+    "variables": 357,
+    "constraints": 207
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 120,
+    "variables": 357,
+    "constraints": 209
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 29,
+    "possible_edges": 145,
+    "variables": 404,
+    "constraints": 205
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 30,
+    "possible_edges": 119,
+    "variables": 355,
+    "constraints": 210
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 93,
+    "variables": 303,
+    "constraints": 210
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 3,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 30,
+    "possible_edges": 91,
+    "variables": 299,
+    "constraints": 210
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 134,
+    "variables": 403,
+    "constraints": 235
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.014999999999417923,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 416,
+    "constraints": 237
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 416,
+    "constraints": 239
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 34,
+    "possible_edges": 170,
+    "variables": 473,
+    "constraints": 235
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 140,
+    "variables": 416,
+    "constraints": 240
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 35,
+    "possible_edges": 125,
+    "variables": 386,
+    "constraints": 240
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 4,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 35,
+    "possible_edges": 123,
+    "variables": 382,
+    "constraints": 240
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 6,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 154,
+    "variables": 462,
+    "constraints": 265
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 11,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 475,
+    "constraints": 267
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 475,
+    "constraints": 269
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 13,
+    "D_affine": [
+      [
+        0,
+        5
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.014999999999417923,
+    "candidate_C": 39,
+    "possible_edges": 195,
+    "variables": 542,
+    "constraints": 265
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 16,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 160,
+    "variables": 475,
+    "constraints": 270
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        1
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01599999999962165,
+    "candidate_C": 40,
+    "possible_edges": 159,
+    "variables": 473,
+    "constraints": 270
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "n": 5,
+    "m0": 5,
+    "B_step": 1,
+    "D_start": 21,
+    "D_affine": [
+      [
+        0,
+        3
+      ]
+    ],
+    "status": "NO_VERIFIED_CERTIFICATE",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "cuts": 0,
+    "scope": "Restricted symbolic certificate search; no graph-negative conclusion",
+    "free_A": true,
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "candidate_C": 40,
+    "possible_edges": 159,
+    "variables": 473,
+    "constraints": 270
+  }
+]

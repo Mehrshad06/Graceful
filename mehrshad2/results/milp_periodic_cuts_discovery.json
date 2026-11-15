@@ -1,0 +1,4438 @@
+[
+  {
+    "n": 5,
+    "k": 7,
+    "D_start": 11,
+    "D_fixed": [
+      1
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          5
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          3,
+          1,
+          4,
+          2
+        ],
+        "D_start": 11,
+        "D_fixed": [
+          1
+        ],
+        "C_affine": [
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            0,
+            5
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 5,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        55,
+        54
+      ],
+      [
+        0,
+        6,
+        2,
+        8,
+        4
+      ],
+      [
+        45,
+        38,
+        41,
+        44,
+        5
+      ],
+      [
+        1,
+        11,
+        16,
+        21,
+        26,
+        31,
+        36
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        5
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "D_start": 11,
+      "D_fixed": [
+        1
+      ],
+      "C_affine": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 5,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.0,
+    "variables": 87,
+    "constraints": 66,
+    "candidate_C": 15,
+    "possible_edges": 72
+  },
+  {
+    "n": 5,
+    "k": 7,
+    "D_start": 13,
+    "D_fixed": [
+      3
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.01600000000325963,
+    "variables": 94,
+    "constraints": 68,
+    "candidate_C": 17,
+    "possible_edges": 77
+  },
+  {
+    "n": 5,
+    "k": 7,
+    "D_start": 13,
+    "D_fixed": [
+      5
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          5
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          4,
+          3,
+          2,
+          1
+        ],
+        "D_start": 13,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 5,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        55,
+        54
+      ],
+      [
+        0,
+        8,
+        6,
+        4,
+        2
+      ],
+      [
+        45,
+        39,
+        3,
+        42,
+        46
+      ],
+      [
+        5,
+        13,
+        18,
+        23,
+        28,
+        33,
+        38
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        5
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        4,
+        3,
+        2,
+        1
+      ],
+      "D_start": 13,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          5,
+          10
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          11
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 5,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.0,
+    "variables": 96,
+    "constraints": 69,
+    "candidate_C": 18,
+    "possible_edges": 78
+  },
+  {
+    "n": 5,
+    "k": 7,
+    "D_start": 13,
+    "D_fixed": [
+      7
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0,
+    "variables": 99,
+    "constraints": 70,
+    "candidate_C": 19,
+    "possible_edges": 80
+  },
+  {
+    "n": 7,
+    "k": 7,
+    "D_start": 15,
+    "D_fixed": [
+      1
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          7
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          6,
+          2,
+          1,
+          3,
+          5,
+          4
+        ],
+        "D_start": 15,
+        "D_fixed": [
+          1
+        ],
+        "C_affine": [
+          [
+            7,
+            3
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            7,
+            15
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 7,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        77,
+        76
+      ],
+      [
+        0,
+        12,
+        4,
+        2,
+        6,
+        10,
+        8
+      ],
+      [
+        52,
+        7,
+        62,
+        5,
+        61,
+        63,
+        64
+      ],
+      [
+        1,
+        15,
+        22,
+        29,
+        36,
+        43,
+        50
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        6,
+        2,
+        1,
+        3,
+        5,
+        4
+      ],
+      "D_start": 15,
+      "D_fixed": [
+        1
+      ],
+      "C_affine": [
+        [
+          7,
+          3
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          15
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 7,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.046999999998661224,
+    "variables": 164,
+    "constraints": 92,
+    "candidate_C": 21,
+    "possible_edges": 143
+  },
+  {
+    "n": 7,
+    "k": 7,
+    "D_start": 17,
+    "D_fixed": [
+      3
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          7
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          4,
+          5,
+          6,
+          2,
+          1,
+          3
+        ],
+        "D_start": 17,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            17
+          ],
+          [
+            7,
+            14
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 7,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        77,
+        76
+      ],
+      [
+        0,
+        8,
+        10,
+        12,
+        4,
+        2,
+        6
+      ],
+      [
+        7,
+        5,
+        61,
+        60,
+        66,
+        63,
+        58
+      ],
+      [
+        3,
+        17,
+        24,
+        31,
+        38,
+        45,
+        52
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        4,
+        5,
+        6,
+        2,
+        1,
+        3
+      ],
+      "D_start": 17,
+      "D_fixed": [
+        3
+      ],
+      "C_affine": [
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          17
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 7,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.125,
+    "variables": 176,
+    "constraints": 94,
+    "candidate_C": 23,
+    "possible_edges": 153
+  },
+  {
+    "n": 7,
+    "k": 7,
+    "D_start": 17,
+    "D_fixed": [
+      5
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          7
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          3,
+          4,
+          1,
+          2,
+          5,
+          6
+        ],
+        "D_start": 17,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            7,
+            14
+          ],
+          [
+            7,
+            12
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            13
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 7,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        77,
+        76
+      ],
+      [
+        0,
+        6,
+        8,
+        2,
+        4,
+        10,
+        12
+      ],
+      [
+        63,
+        61,
+        3,
+        9,
+        64,
+        58,
+        62
+      ],
+      [
+        5,
+        17,
+        24,
+        31,
+        38,
+        45,
+        52
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        3,
+        4,
+        1,
+        2,
+        5,
+        6
+      ],
+      "D_start": 17,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          7,
+          14
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          7,
+          9
+        ],
+        [
+          7,
+          13
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 7,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.15599999999903957,
+    "variables": 179,
+    "constraints": 95,
+    "candidate_C": 24,
+    "possible_edges": 155
+  },
+  {
+    "n": 7,
+    "k": 7,
+    "D_start": 17,
+    "D_fixed": [
+      7
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          7
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          4,
+          6
+        ],
+        "D_start": 17,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            16
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            0,
+            9
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 7,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        77,
+        76
+      ],
+      [
+        0,
+        6,
+        10,
+        2,
+        4,
+        8,
+        12
+      ],
+      [
+        62,
+        59,
+        1,
+        56,
+        65,
+        64,
+        9
+      ],
+      [
+        7,
+        17,
+        24,
+        31,
+        38,
+        45,
+        52
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        3,
+        5,
+        1,
+        2,
+        4,
+        6
+      ],
+      "D_start": 17,
+      "D_fixed": [
+        7
+      ],
+      "C_affine": [
+        [
+          7,
+          13
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          16
+        ],
+        [
+          7,
+          15
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 7,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.15600000000267755,
+    "variables": 196,
+    "constraints": 98,
+    "candidate_C": 27,
+    "possible_edges": 169
+  },
+  {
+    "n": 9,
+    "k": 7,
+    "D_start": 19,
+    "D_fixed": [
+      1
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.18799999999828287,
+    "variables": 266,
+    "constraints": 118,
+    "candidate_C": 27,
+    "possible_edges": 239
+  },
+  {
+    "n": 9,
+    "k": 7,
+    "D_start": 21,
+    "D_fixed": [
+      3
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          4,
+          5
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          3,
+          5,
+          2,
+          1,
+          6,
+          8,
+          7,
+          4
+        ],
+        "D_start": 21,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            13
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 9,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          3,
+          6
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          1,
+          8,
+          4,
+          0,
+          3,
+          2,
+          6,
+          5,
+          7
+        ],
+        "D_start": 21,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            9,
+            19
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            5
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            9,
+            13
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 9,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          9
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          6,
+          2,
+          8,
+          3,
+          4,
+          7
+        ],
+        "D_start": 21,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            9,
+            21
+          ],
+          [
+            9,
+            9
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            9,
+            20
+          ],
+          [
+            9,
+            16
+          ],
+          [
+            9,
+            15
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 9,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 4,
+    "subtour_cuts": 6,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        99,
+        98
+      ],
+      [
+        0,
+        2,
+        10,
+        12,
+        4,
+        16,
+        6,
+        8,
+        14
+      ],
+      [
+        11,
+        7,
+        1,
+        84,
+        72,
+        82,
+        83,
+        79,
+        78
+      ],
+      [
+        3,
+        21,
+        30,
+        39,
+        48,
+        57,
+        66
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        9
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        1,
+        5,
+        6,
+        2,
+        8,
+        3,
+        4,
+        7
+      ],
+      "D_start": 21,
+      "D_fixed": [
+        3
+      ],
+      "C_affine": [
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          9,
+          21
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          9,
+          20
+        ],
+        [
+          9,
+          16
+        ],
+        [
+          9,
+          15
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 9,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.625,
+    "variables": 281,
+    "constraints": 126,
+    "candidate_C": 29,
+    "possible_edges": 252
+  },
+  {
+    "n": 9,
+    "k": 7,
+    "D_start": 21,
+    "D_fixed": [
+      5
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          9
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          1,
+          5,
+          8,
+          2,
+          6,
+          3,
+          7,
+          4
+        ],
+        "D_start": 21,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            9,
+            16
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            9,
+            17
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            9,
+            18
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 9,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        99,
+        98
+      ],
+      [
+        0,
+        2,
+        10,
+        16,
+        4,
+        12,
+        6,
+        14,
+        8
+      ],
+      [
+        79,
+        11,
+        3,
+        80,
+        82,
+        9,
+        74,
+        86,
+        81
+      ],
+      [
+        5,
+        21,
+        30,
+        39,
+        48,
+        57,
+        66
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        9
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        1,
+        5,
+        8,
+        2,
+        6,
+        3,
+        7,
+        4
+      ],
+      "D_start": 21,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          9,
+          16
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          9,
+          17
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          9,
+          18
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 9,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.10900000000037835,
+    "variables": 286,
+    "constraints": 121,
+    "candidate_C": 30,
+    "possible_edges": 256
+  },
+  {
+    "n": 9,
+    "k": 7,
+    "D_start": 21,
+    "D_fixed": [
+      7
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          9
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          2,
+          4,
+          7,
+          1,
+          3,
+          8,
+          5,
+          6
+        ],
+        "D_start": 21,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            9,
+            8
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            9,
+            18
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            9,
+            23
+          ],
+          [
+            9,
+            19
+          ],
+          [
+            9,
+            25
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 9,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        99,
+        98
+      ],
+      [
+        0,
+        4,
+        8,
+        14,
+        2,
+        6,
+        16,
+        10,
+        12
+      ],
+      [
+        71,
+        13,
+        81,
+        76,
+        3,
+        9,
+        86,
+        82,
+        88
+      ],
+      [
+        7,
+        21,
+        30,
+        39,
+        48,
+        57,
+        66
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        9
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        2,
+        4,
+        7,
+        1,
+        3,
+        8,
+        5,
+        6
+      ],
+      "D_start": 21,
+      "D_fixed": [
+        7
+      ],
+      "C_affine": [
+        [
+          9,
+          8
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          9,
+          18
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          9,
+          23
+        ],
+        [
+          9,
+          19
+        ],
+        [
+          9,
+          25
+        ]
+      ],
+      "proof": {
+        "k_min": 1,
+        "n": 9,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.06199999999807915,
+    "variables": 309,
+    "constraints": 124,
+    "candidate_C": 33,
+    "possible_edges": 276
+  },
+  {
+    "n": 13,
+    "k": 7,
+    "D_start": 27,
+    "D_fixed": [
+      1
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.11000000000058208,
+    "variables": 541,
+    "constraints": 170,
+    "candidate_C": 39,
+    "possible_edges": 502
+  },
+  {
+    "n": 13,
+    "k": 7,
+    "D_start": 29,
+    "D_fixed": [
+      3
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          13
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          1,
+          2,
+          4,
+          6,
+          5,
+          8,
+          7,
+          3,
+          10,
+          12,
+          11,
+          9
+        ],
+        "D_start": 29,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            13,
+            9
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            13,
+            28
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            13,
+            26
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            13,
+            29
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 13,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        143,
+        142
+      ],
+      [
+        0,
+        2,
+        4,
+        8,
+        12,
+        10,
+        16,
+        14,
+        6,
+        20,
+        24,
+        22,
+        18
+      ],
+      [
+        100,
+        15,
+        1,
+        114,
+        116,
+        119,
+        115,
+        117,
+        98,
+        11,
+        13,
+        118,
+        120
+      ],
+      [
+        3,
+        29,
+        42,
+        55,
+        68,
+        81,
+        94
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        13
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        5,
+        8,
+        7,
+        3,
+        10,
+        12,
+        11,
+        9
+      ],
+      "D_start": 29,
+      "D_fixed": [
+        3
+      ],
+      "C_affine": [
+        [
+          13,
+          9
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          13,
+          25
+        ],
+        [
+          13,
+          28
+        ],
+        [
+          13,
+          24
+        ],
+        [
+          13,
+          26
+        ],
+        [
+          13,
+          7
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          13,
+          27
+        ],
+        [
+          13,
+          29
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 13,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.13999999999941792,
+    "variables": 564,
+    "constraints": 172,
+    "candidate_C": 41,
+    "possible_edges": 523
+  },
+  {
+    "n": 13,
+    "k": 7,
+    "D_start": 29,
+    "D_fixed": [
+      5
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          13
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          9,
+          7,
+          8,
+          2,
+          5,
+          12,
+          6,
+          11,
+          1,
+          4,
+          3,
+          10
+        ],
+        "D_start": 29,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            13,
+            26
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            13,
+            24
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            27
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            13,
+            29
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 13,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        143,
+        142
+      ],
+      [
+        0,
+        18,
+        14,
+        16,
+        4,
+        10,
+        24,
+        12,
+        22,
+        2,
+        8,
+        6,
+        20
+      ],
+      [
+        117,
+        7,
+        13,
+        1,
+        115,
+        112,
+        114,
+        15,
+        106,
+        118,
+        100,
+        111,
+        120
+      ],
+      [
+        5,
+        29,
+        42,
+        55,
+        68,
+        81,
+        94
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        13
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        9,
+        7,
+        8,
+        2,
+        5,
+        12,
+        6,
+        11,
+        1,
+        4,
+        3,
+        10
+      ],
+      "D_start": 29,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          13,
+          26
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          13,
+          24
+        ],
+        [
+          13,
+          21
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          13,
+          27
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          13,
+          29
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 13,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.7190000000009604,
+    "variables": 573,
+    "constraints": 173,
+    "candidate_C": 42,
+    "possible_edges": 531
+  },
+  {
+    "n": 13,
+    "k": 7,
+    "D_start": 29,
+    "D_fixed": [
+      7
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          11
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          9,
+          10,
+          0,
+          11,
+          2,
+          6,
+          1,
+          12,
+          8,
+          3,
+          4,
+          7,
+          5
+        ],
+        "D_start": 29,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            13,
+            25
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            13,
+            30
+          ],
+          [
+            13,
+            33
+          ],
+          [
+            0,
+            3
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 13,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          5,
+          8
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          3,
+          8,
+          10,
+          4,
+          5,
+          0,
+          6,
+          12,
+          7,
+          9,
+          2,
+          1,
+          11
+        ],
+        "D_start": 29,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            13,
+            30
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            13,
+            33
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            25
+          ],
+          [
+            13,
+            22
+          ],
+          [
+            13,
+            21
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            13,
+            23
+          ],
+          [
+            0,
+            13
+          ]
+        ],
+        "proof": {
+          "k_min": 1,
+          "n": 13,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 3,
+    "subtour_cuts": 4,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 3.047000000002299,
+    "variables": 608,
+    "constraints": 180,
+    "candidate_C": 45,
+    "possible_edges": 563
+  },
+  {
+    "n": 15,
+    "k": 7,
+    "D_start": 31,
+    "D_fixed": [
+      1
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.09399999999732245,
+    "variables": 714,
+    "constraints": 196,
+    "candidate_C": 45,
+    "possible_edges": 669
+  },
+  {
+    "n": 15,
+    "k": 7,
+    "D_start": 33,
+    "D_fixed": [
+      3
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          4,
+          9
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          6,
+          2,
+          11,
+          14,
+          10,
+          1,
+          9,
+          5,
+          3,
+          4,
+          8,
+          7,
+          13,
+          12
+        ],
+        "D_start": 33,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            15,
+            24
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 15,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          5,
+          10
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          3,
+          8,
+          4,
+          7,
+          1,
+          6,
+          5,
+          10,
+          9,
+          2,
+          13,
+          12,
+          11,
+          14
+        ],
+        "D_start": 33,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            15,
+            30
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            0,
+            17
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 15,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 3,
+    "subtour_cuts": 5,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 3.014999999999418,
+    "variables": 742,
+    "constraints": 203,
+    "candidate_C": 47,
+    "possible_edges": 695
+  },
+  {
+    "n": 15,
+    "k": 7,
+    "D_start": 33,
+    "D_fixed": [
+      5
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          15
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          7,
+          3,
+          6,
+          13,
+          12,
+          11,
+          14,
+          10,
+          5,
+          4,
+          8,
+          2,
+          9,
+          1
+        ],
+        "D_start": 33,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            15,
+            22
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            21
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            15,
+            34
+          ],
+          [
+            15,
+            35
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            15,
+            11
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 15,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        165,
+        164
+      ],
+      [
+        0,
+        14,
+        6,
+        12,
+        26,
+        24,
+        22,
+        28,
+        20,
+        10,
+        8,
+        16,
+        4,
+        18,
+        2
+      ],
+      [
+        127,
+        118,
+        129,
+        122,
+        138,
+        126,
+        9,
+        11,
+        21,
+        139,
+        140,
+        136,
+        7,
+        113,
+        116
+      ],
+      [
+        5,
+        33,
+        48,
+        63,
+        78,
+        93,
+        108
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        15
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        7,
+        3,
+        6,
+        13,
+        12,
+        11,
+        14,
+        10,
+        5,
+        4,
+        8,
+        2,
+        9,
+        1
+      ],
+      "D_start": 33,
+      "D_fixed": [
+        5
+      ],
+      "C_affine": [
+        [
+          15,
+          22
+        ],
+        [
+          15,
+          13
+        ],
+        [
+          15,
+          24
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          15,
+          34
+        ],
+        [
+          15,
+          35
+        ],
+        [
+          15,
+          31
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          15,
+          8
+        ],
+        [
+          15,
+          11
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 15,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.6720000000022992,
+    "variables": 753,
+    "constraints": 199,
+    "candidate_C": 48,
+    "possible_edges": 705
+  },
+  {
+    "n": 15,
+    "k": 7,
+    "D_start": 33,
+    "D_fixed": [
+      7
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          6,
+          7
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          2,
+          12,
+          1,
+          3,
+          4,
+          11,
+          9,
+          14,
+          0,
+          6,
+          5,
+          10,
+          8,
+          7,
+          13
+        ],
+        "D_start": 33,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            15,
+            32
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            15,
+            29
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            27
+          ],
+          [
+            15,
+            24
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            15,
+            25
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            36
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            21
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            15,
+            37
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 15,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          15
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          8,
+          14,
+          1,
+          5,
+          6,
+          12,
+          9,
+          13,
+          10,
+          7,
+          11,
+          4,
+          2,
+          3
+        ],
+        "D_start": 33,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            15,
+            29
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            15,
+            23
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            26
+          ],
+          [
+            15,
+            31
+          ],
+          [
+            15,
+            33
+          ],
+          [
+            15,
+            22
+          ],
+          [
+            15,
+            34
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 15,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 2,
+    "subtour_cuts": 3,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        165,
+        164
+      ],
+      [
+        0,
+        16,
+        28,
+        2,
+        10,
+        12,
+        24,
+        18,
+        26,
+        20,
+        14,
+        22,
+        8,
+        4,
+        6
+      ],
+      [
+        134,
+        125,
+        23,
+        128,
+        114,
+        120,
+        11,
+        9,
+        15,
+        122,
+        131,
+        136,
+        138,
+        127,
+        139
+      ],
+      [
+        7,
+        33,
+        48,
+        63,
+        78,
+        93,
+        108
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        15
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        8,
+        14,
+        1,
+        5,
+        6,
+        12,
+        9,
+        13,
+        10,
+        7,
+        11,
+        4,
+        2,
+        3
+      ],
+      "D_start": 33,
+      "D_fixed": [
+        7
+      ],
+      "C_affine": [
+        [
+          15,
+          29
+        ],
+        [
+          15,
+          20
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          15,
+          23
+        ],
+        [
+          15,
+          9
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          15,
+          31
+        ],
+        [
+          15,
+          33
+        ],
+        [
+          15,
+          22
+        ],
+        [
+          15,
+          34
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 15,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 1.3279999999977008,
+    "variables": 794,
+    "constraints": 205,
+    "candidate_C": 51,
+    "possible_edges": 743
+  },
+  {
+    "n": 17,
+    "k": 7,
+    "D_start": 35,
+    "D_fixed": [
+      1
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.0470000000022992,
+    "variables": 912,
+    "constraints": 222,
+    "candidate_C": 51,
+    "possible_edges": 861
+  },
+  {
+    "n": 17,
+    "k": 7,
+    "D_start": 37,
+    "D_fixed": [
+      3
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          17
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          13,
+          15,
+          14,
+          12,
+          10,
+          1,
+          9,
+          8,
+          2,
+          4,
+          11,
+          5,
+          7,
+          16,
+          3,
+          6
+        ],
+        "D_start": 37,
+        "D_fixed": [
+          3
+        ],
+        "C_affine": [
+          [
+            17,
+            31
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            17,
+            37
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            17,
+            36
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            17,
+            33
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            17,
+            32
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            17,
+            30
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 17,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        187,
+        186
+      ],
+      [
+        0,
+        26,
+        30,
+        28,
+        24,
+        20,
+        2,
+        18,
+        16,
+        4,
+        8,
+        22,
+        10,
+        14,
+        32,
+        6,
+        12
+      ],
+      [
+        150,
+        142,
+        156,
+        19,
+        11,
+        155,
+        147,
+        126,
+        152,
+        1,
+        136,
+        128,
+        151,
+        15,
+        154,
+        13,
+        149
+      ],
+      [
+        3,
+        37,
+        54,
+        71,
+        88,
+        105,
+        122
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        17
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        13,
+        15,
+        14,
+        12,
+        10,
+        1,
+        9,
+        8,
+        2,
+        4,
+        11,
+        5,
+        7,
+        16,
+        3,
+        6
+      ],
+      "D_start": 37,
+      "D_fixed": [
+        3
+      ],
+      "C_affine": [
+        [
+          17,
+          31
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          17,
+          37
+        ],
+        [
+          0,
+          19
+        ],
+        [
+          0,
+          11
+        ],
+        [
+          17,
+          36
+        ],
+        [
+          17,
+          28
+        ],
+        [
+          17,
+          7
+        ],
+        [
+          17,
+          33
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          17,
+          32
+        ],
+        [
+          0,
+          15
+        ],
+        [
+          17,
+          35
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          17,
+          30
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 17,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 0.5319999999992433,
+    "variables": 943,
+    "constraints": 224,
+    "candidate_C": 53,
+    "possible_edges": 890
+  },
+  {
+    "n": 17,
+    "k": 7,
+    "D_start": 37,
+    "D_fixed": [
+      5
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          15
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          3,
+          6,
+          0,
+          7,
+          12,
+          4,
+          13,
+          2,
+          5,
+          10,
+          1,
+          11,
+          8,
+          9,
+          16,
+          15,
+          14
+        ],
+        "D_start": 37,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            17,
+            38
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            17,
+            33
+          ],
+          [
+            17,
+            27
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            17,
+            32
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 17,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          3,
+          14
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          1,
+          11,
+          4,
+          0,
+          16,
+          6,
+          15,
+          7,
+          12,
+          13,
+          9,
+          10,
+          5,
+          14,
+          3,
+          2,
+          8
+        ],
+        "D_start": 37,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            17,
+            11
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            32
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            17,
+            38
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            17,
+            33
+          ],
+          [
+            17,
+            30
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            0,
+            15
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            17,
+            27
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 17,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      },
+      {
+        "parts": [
+          4,
+          5,
+          8
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          6,
+          13,
+          11,
+          8,
+          0,
+          12,
+          2,
+          16,
+          5,
+          1,
+          15,
+          14,
+          3,
+          10,
+          7,
+          9,
+          4
+        ],
+        "D_start": 37,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            17,
+            9
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            38
+          ],
+          [
+            17,
+            28
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            17,
+            29
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            17,
+            37
+          ],
+          [
+            17,
+            32
+          ],
+          [
+            17,
+            35
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            0,
+            7
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 17,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 3,
+    "subtour_cuts": 7,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seconds": 3.2180000000007567,
+    "variables": 956,
+    "constraints": 232,
+    "candidate_C": 54,
+    "possible_edges": 902
+  },
+  {
+    "n": 17,
+    "k": 7,
+    "D_start": 37,
+    "D_fixed": [
+      7
+    ],
+    "status": "CERTIFIED_PARAMETER_FAMILY",
+    "incidental_certificates": [
+      {
+        "parts": [
+          17
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          0,
+          16,
+          15,
+          4,
+          7,
+          10,
+          9,
+          5,
+          6,
+          8,
+          3,
+          1,
+          2,
+          12,
+          14,
+          11,
+          13
+        ],
+        "D_start": 37,
+        "D_fixed": [
+          7
+        ],
+        "C_affine": [
+          [
+            17,
+            33
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            23
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            17,
+            36
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            17,
+            23
+          ],
+          [
+            17,
+            37
+          ],
+          [
+            17,
+            24
+          ],
+          [
+            17,
+            26
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            17,
+            25
+          ],
+          [
+            17,
+            38
+          ],
+          [
+            17,
+            39
+          ],
+          [
+            17,
+            31
+          ],
+          [
+            0,
+            11
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 17,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "seed_labels": [
+      [
+        187,
+        186
+      ],
+      [
+        0,
+        32,
+        30,
+        8,
+        14,
+        20,
+        18,
+        10,
+        12,
+        16,
+        6,
+        2,
+        4,
+        24,
+        28,
+        22,
+        26
+      ],
+      [
+        152,
+        13,
+        23,
+        25,
+        155,
+        130,
+        132,
+        142,
+        156,
+        143,
+        145,
+        5,
+        144,
+        157,
+        158,
+        150,
+        11
+      ],
+      [
+        7,
+        37,
+        54,
+        71,
+        88,
+        105,
+        122
+      ]
+    ],
+    "certificate": {
+      "parts": [
+        17
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        16,
+        15,
+        4,
+        7,
+        10,
+        9,
+        5,
+        6,
+        8,
+        3,
+        1,
+        2,
+        12,
+        14,
+        11,
+        13
+      ],
+      "D_start": 37,
+      "D_fixed": [
+        7
+      ],
+      "C_affine": [
+        [
+          17,
+          33
+        ],
+        [
+          0,
+          13
+        ],
+        [
+          0,
+          23
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          17,
+          36
+        ],
+        [
+          17,
+          11
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          17,
+          23
+        ],
+        [
+          17,
+          37
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          17,
+          26
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          17,
+          38
+        ],
+        [
+          17,
+          39
+        ],
+        [
+          17,
+          31
+        ],
+        [
+          0,
+          11
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 17,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "seconds": 1.8909999999996217,
+    "variables": 1003,
+    "constraints": 228,
+    "candidate_C": 57,
+    "possible_edges": 946
+  },
+  {
+    "n": 19,
+    "k": 7,
+    "D_start": 39,
+    "D_fixed": [
+      1
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 2,
+    "solver_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "seconds": 0.20300000000133878,
+    "variables": 1133,
+    "constraints": 248,
+    "candidate_C": 57,
+    "possible_edges": 1076
+  },
+  {
+    "n": 19,
+    "k": 7,
+    "D_start": 41,
+    "D_fixed": [
+      3
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 3.0309999999990396,
+    "variables": 1169,
+    "constraints": 250,
+    "candidate_C": 59,
+    "possible_edges": 1110
+  },
+  {
+    "n": 19,
+    "k": 7,
+    "D_start": 41,
+    "D_fixed": [
+      5
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [
+      {
+        "parts": [
+          2,
+          7,
+          10
+        ],
+        "m0": 2,
+        "B_step": 2,
+        "B_order": [
+          3,
+          10,
+          1,
+          6,
+          5,
+          8,
+          2,
+          12,
+          7,
+          0,
+          11,
+          4,
+          14,
+          18,
+          9,
+          15,
+          16,
+          13,
+          17
+        ],
+        "D_start": 41,
+        "D_fixed": [
+          5
+        ],
+        "C_affine": [
+          [
+            19,
+            31
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            19,
+            34
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            19,
+            24
+          ],
+          [
+            19,
+            39
+          ],
+          [
+            19,
+            42
+          ],
+          [
+            19,
+            36
+          ],
+          [
+            19,
+            21
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            19,
+            32
+          ],
+          [
+            19,
+            41
+          ],
+          [
+            0,
+            19
+          ],
+          [
+            19,
+            33
+          ],
+          [
+            19,
+            35
+          ],
+          [
+            0,
+            17
+          ],
+          [
+            0,
+            25
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "proof": {
+          "k_min": 2,
+          "n": 19,
+          "exception_count": 1,
+          "finite_residue_identity": true,
+          "affine_vertex_collisions_checked": true
+        }
+      }
+    ],
+    "iterations": 2,
+    "subtour_cuts": 3,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 3.0159999999996217,
+    "variables": 1184,
+    "constraints": 254,
+    "candidate_C": 60,
+    "possible_edges": 1124
+  },
+  {
+    "n": 19,
+    "k": 7,
+    "D_start": 41,
+    "D_fixed": [
+      7
+    ],
+    "status": "NO_VERIFIED_WITNESS",
+    "incidental_certificates": [],
+    "iterations": 1,
+    "subtour_cuts": 0,
+    "scope": "Restricted MILP discovery; no graph-negative conclusion",
+    "solver_status": 1,
+    "solver_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+    "seconds": 3.0309999999990396,
+    "variables": 1237,
+    "constraints": 254,
+    "candidate_C": 63,
+    "possible_edges": 1174
+  }
+]

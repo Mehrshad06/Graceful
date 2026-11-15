@@ -1,0 +1,6 @@
+{
+  "checks": 1212,
+  "failures": 0,
+  "scope": "Every connected core C_(2n), n=0 mod4, k=1 and arbitrary m; layer reversal gives m=1 and arbitrary k.",
+  "proof": "PROOFS_one_outer_vertex.md"
+}

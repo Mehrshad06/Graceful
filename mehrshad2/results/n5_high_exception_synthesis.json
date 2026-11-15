@@ -1,0 +1,52 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "cases": 3840,
+    "statuses": {
+      "EXHAUSTED": 3840
+    },
+    "certificates": [],
+    "elapsed": 0.09400000000096043
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "cases": 6000,
+    "statuses": {
+      "EXHAUSTED": 6000
+    },
+    "certificates": [],
+    "elapsed": 0.26599999999962165
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "cases": 3200,
+    "statuses": {
+      "EXHAUSTED": 3200
+    },
+    "certificates": [],
+    "elapsed": 0.3440000000009604
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "cases": 5000,
+    "statuses": {
+      "EXHAUSTED": 5000
+    },
+    "certificates": [],
+    "elapsed": 0.48400000000037835
+  }
+]

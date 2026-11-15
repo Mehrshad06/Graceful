@@ -1,0 +1,58 @@
+Using installed Julia and resolved project directly
+Prepared 504 exact training rows; loading Julia/PySR
+Timeout (0:01:30)!
+Thread 0x00007e6c (most recent call first):
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\module.jl", line 27 in seval
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_import.py", line 97 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\__init__.py", line 20 in <module>
+  File "<frozen importlib._bootstrap>", line 488 in _call_with_frames_removed
+  File "<frozen importlib._bootstrap_external>", line 999 in exec_module
+  File "<frozen importlib._bootstrap>", line 935 in _load_unlocked
+  File "<frozen importlib._bootstrap>", line 1331 in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 1360 in _find_and_load
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 51 in main
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 67 in <module>
+Julia/PySR ready; starting symbolic regression
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 67, in <module>
+    try:main()
+        ^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 55, in main
+    model.fit(np.array(X,dtype=float),np.array(y,dtype=float),variable_names=['n','k','i'])
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 436, in wrapped
+    return fit_method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 2958, in fit
+    self._run(
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 2545, in _run
+    plugins = jl_array([plugin.julia_plugin() for plugin in (self.plugins or [])])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_helpers.py", line 54, in jl_array
+    return jl_convert(jl.Array, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\juliacall\__init__.py", line 22, in convert
+    return _convert(T, x)
+           ^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\callback.jl", line 58, in __call__
+    return self._jl_callmethod($(pyjl_methodnum(pyjlcallback_call)), args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+juliacall.JuliaError: <exception str() failed>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 69, in <module>
+    (ROOT/'results'/'pysr_research_status.json').write_text(json.dumps(dict(status='SETUP_OR_RUN_ERROR',error=str(e),traceback=traceback.format_exc()),indent=2));raise
+                                                                                                              ^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\juliacall\__init__.py", line 41, in __str__
+    return Base.sprint(Base.showerror, e, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\any.jl", line 263, in __call__
+    return self._jl_callmethod($(pyjl_methodnum(pyjlany_call)), args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+juliacall.JuliaError: <exception str() failed>

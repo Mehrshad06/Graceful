@@ -1,0 +1,29 @@
+{
+  "checks": 252,
+  "failures": 0,
+  "scope": "single-cycle core; w>=1 proved by explicit interval partition",
+  "example_w1": [
+    [
+      24
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    [
+      18,
+      17,
+      10,
+      9,
+      8,
+      19
+    ],
+    [
+      7
+    ]
+  ]
+}

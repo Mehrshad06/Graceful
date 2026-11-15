@@ -1,0 +1,44 @@
+Prepared 504 exact training rows; loading Julia/PySR
+[juliapkg] Found dependencies: c:\me\graceful\mehrshad2\pysr_runtime\python\juliapkg\juliapkg.json
+[juliapkg] Found dependencies: c:\me\graceful\mehrshad2\pysr_runtime\python\pysr\juliapkg.json
+[juliapkg] Found dependencies: c:\me\graceful\mehrshad2\pysr_runtime\python\juliacall\juliapkg.json
+[juliapkg] Locating Julia 1.10.3 - 1.11
+[juliapkg] Querying Julia versions from https://julialang-s3.julialang.org/bin/versions.json
+[juliapkg] Using Julia 1.11.9 at C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project\pyjuliapkg\install\bin\julia.exe
+[juliapkg] Finding libjulia and bindir:
+           | using Libdl
+           | print(abspath(Libdl.dlpath("libjulia")), '\0', Sys.BINDIR)
+[juliapkg] Using shared Julia project at C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project
+[juliapkg] Updating Project.toml:
+           | [deps]
+           | PythonCall = "6099a3de-0909-46bc-b1f4-468b9a2dfc0d"
+           | OpenSSL_jll = "458c3c95-2e84-50aa-8efc-19380b2a3a95"
+           | SymbolicRegression = "8254be44-1295-4e6a-a16d-46603ac705cb"
+           | Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
+           | 
+           | [compat]
+           | PythonCall = "=0.9.36"
+           | OpenSSL_jll = "~3.0"
+           | SymbolicRegression = "~2.7.2"
+           | Serialization = "^1"
+           | 
+           | [preferences.SymbolicRegression]
+           | precompile_float64 = false
+[juliapkg] Installing packages:
+           | import Pkg
+           | Pkg.Registry.update()
+           | Pkg.add([
+           |   Pkg.PackageSpec(name="SymbolicRegression", uuid="8254be44-1295-4e6a-a16d-46603ac705cb"),
+           |   Pkg.PackageSpec(name="Serialization", uuid="9e88b42a-f829-5b0c-bbe9-9e923198166b"),
+           |   Pkg.PackageSpec(name="PythonCall", uuid="6099a3de-0909-46bc-b1f4-468b9a2dfc0d"),
+           |   Pkg.PackageSpec(name="OpenSSL_jll", uuid="458c3c95-2e84-50aa-8efc-19380b2a3a95"),
+           | ])
+           | Pkg.resolve()
+           | Pkg.precompile()
+    Updating registry at `C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\registries\General.toml`
+   Resolving package versions...
+  No Changes to `C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project\Project.toml`
+  No Changes to `C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project\Manifest.toml`
+  No Changes to `C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project\Project.toml`
+  No Changes to `C:\Me\Graceful\mehrshad2\pysr_runtime\julia_project\Manifest.toml`
+Precompiling project...

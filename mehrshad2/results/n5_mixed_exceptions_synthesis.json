@@ -1,0 +1,56 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "high_exceptions": 1,
+    "cases": 87360,
+    "statuses": {
+      "EXHAUSTED": 87360
+    },
+    "certificates": [],
+    "elapsed": 1.875
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "high_exceptions": 2,
+    "cases": 112320,
+    "statuses": {
+      "EXHAUSTED": 112320
+    },
+    "certificates": [],
+    "elapsed": 6.264999999999418
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "high_exceptions": 1,
+    "cases": 72800,
+    "statuses": {
+      "EXHAUSTED": 72800
+    },
+    "certificates": [],
+    "elapsed": 9.389999999999418
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "high_exceptions": 2,
+    "cases": 93600,
+    "statuses": {
+      "EXHAUSTED": 93600
+    },
+    "certificates": [],
+    "elapsed": 13.389999999999418
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "checks": 4320,
+  "core_types": 75,
+  "failures": 0,
+  "theorems": [
+    "Every core, 3<=n<=10, min(m,k)<=3",
+    "Every core, 3<=n<=12, min(m,k)<=2"
+  ],
+  "scope": "Finite core certificates plus unbounded outer-extension proof"
+}

@@ -1,0 +1,217 @@
+[
+  {
+    "n": 3,
+    "status": "FOUND",
+    "nodes": 9,
+    "B": [
+      9,
+      4,
+      7
+    ],
+    "independently_verified": true
+  },
+  {
+    "n": 4,
+    "status": "EXHAUSTED_FIXED_ORDER",
+    "nodes": 26,
+    "B": []
+  },
+  {
+    "n": 5,
+    "status": "EXHAUSTED_FIXED_ORDER",
+    "nodes": 57,
+    "B": []
+  },
+  {
+    "n": 6,
+    "status": "FOUND",
+    "nodes": 110,
+    "B": [
+      17,
+      16,
+      8,
+      7,
+      13,
+      18
+    ],
+    "independently_verified": true
+  },
+  {
+    "n": 7,
+    "status": "EXHAUSTED_FIXED_ORDER",
+    "nodes": 412,
+    "B": []
+  },
+  {
+    "n": 8,
+    "status": "FOUND",
+    "nodes": 988,
+    "B": [
+      23,
+      22,
+      21,
+      9,
+      16,
+      15,
+      10,
+      24
+    ],
+    "independently_verified": true
+  },
+  {
+    "n": 9,
+    "status": "FOUND",
+    "nodes": 3804,
+    "B": [
+      27,
+      26,
+      25,
+      24,
+      11,
+      14,
+      10,
+      21,
+      19
+    ],
+    "independently_verified": true
+  },
+  {
+    "n": 10,
+    "status": "EXHAUSTED_FIXED_ORDER",
+    "nodes": 13730,
+    "B": []
+  },
+  {
+    "n": 11,
+    "status": "FOUND",
+    "nodes": 47484,
+    "B": [
+      33,
+      32,
+      31,
+      30,
+      29,
+      22,
+      21,
+      13,
+      12,
+      18,
+      23
+    ],
+    "independently_verified": true
+  },
+  {
+    "n": 12,
+    "status": "UNKNOWN",
+    "nodes": 110593,
+    "B": []
+  },
+  {
+    "n": 13,
+    "status": "UNKNOWN",
+    "nodes": 97281,
+    "B": []
+  },
+  {
+    "n": 14,
+    "status": "UNKNOWN",
+    "nodes": 90113,
+    "B": []
+  },
+  {
+    "n": 15,
+    "status": "UNKNOWN",
+    "nodes": 78849,
+    "B": []
+  },
+  {
+    "n": 16,
+    "status": "UNKNOWN",
+    "nodes": 71681,
+    "B": []
+  },
+  {
+    "n": 17,
+    "status": "UNKNOWN",
+    "nodes": 66561,
+    "B": []
+  },
+  {
+    "n": 18,
+    "status": "UNKNOWN",
+    "nodes": 61441,
+    "B": []
+  },
+  {
+    "n": 19,
+    "status": "UNKNOWN",
+    "nodes": 56321,
+    "B": []
+  },
+  {
+    "n": 20,
+    "status": "UNKNOWN",
+    "nodes": 52225,
+    "B": []
+  },
+  {
+    "n": 21,
+    "status": "UNKNOWN",
+    "nodes": 50177,
+    "B": []
+  },
+  {
+    "n": 22,
+    "status": "UNKNOWN",
+    "nodes": 48129,
+    "B": []
+  },
+  {
+    "n": 23,
+    "status": "UNKNOWN",
+    "nodes": 48129,
+    "B": []
+  },
+  {
+    "n": 24,
+    "status": "UNKNOWN",
+    "nodes": 48129,
+    "B": []
+  },
+  {
+    "n": 25,
+    "status": "UNKNOWN",
+    "nodes": 36865,
+    "B": []
+  },
+  {
+    "n": 26,
+    "status": "UNKNOWN",
+    "nodes": 34817,
+    "B": []
+  },
+  {
+    "n": 27,
+    "status": "UNKNOWN",
+    "nodes": 32769,
+    "B": []
+  },
+  {
+    "n": 28,
+    "status": "UNKNOWN",
+    "nodes": 30721,
+    "B": []
+  },
+  {
+    "n": 29,
+    "status": "UNKNOWN",
+    "nodes": 27649,
+    "B": []
+  },
+  {
+    "n": 30,
+    "status": "UNKNOWN",
+    "nodes": 23553,
+    "B": []
+  }
+]

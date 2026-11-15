@@ -1,0 +1,13 @@
+{
+  "accepted": [
+    {
+      "raw": "-i + n*(k*0.49999997 + 1.4987589) + n*0.0012411894",
+      "raw_loss": 1.1458911e-12,
+      "rational_formula": "-i + k*n/2 + 3*n/2",
+      "exact_identity": true
+    }
+  ],
+  "heldout_graph_checks": 45,
+  "proof": "Exact identity with the R middle branch; PROOFS_FA_COLLECTION.md R theorem",
+  "scope": "Successful PySR control and proof pipeline, not a new all-graph classification"
+}

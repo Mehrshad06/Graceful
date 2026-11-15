@@ -1,0 +1,7 @@
+{
+  "cases": 96,
+  "certified": 25,
+  "elapsed": 63.61000000000058,
+  "full_goal_complete": false,
+  "scope": "Every positive seed certifies all m in one parity at its fixed k; bounded fixed-B failures are not graph negatives."
+}

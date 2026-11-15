@@ -1,0 +1,6 @@
+{
+  "checks": 8512,
+  "all_passed": true,
+  "theorem": "Every admissible Ala(m,G,k),t=2 passes the odd-edge cut and parity-capacity necessary test. This is not a graceful labeling or a sufficiency theorem.",
+  "proof": "PROOFS_parity_necessary_test.md"
+}

@@ -1,0 +1,6 @@
+{
+  "generator_checks": 455,
+  "all_passed": true,
+  "scope": "Every odd s>=21 has the uniform four-permutation generator (0,2). The proof is parameter-uniform; checks s=21..201 supplement it.",
+  "proof": "PROOFS_uniform_odd_splitting.md"
+}

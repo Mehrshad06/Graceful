@@ -1,0 +1,7 @@
+{
+  "cases": 128,
+  "certified": 23,
+  "elapsed": 70.03099999999904,
+  "scope": "For fixed k each seed certifies every m of one parity. UNKNOWN/EXHAUSTED concern the fixed-AP label templates only.",
+  "full_goal_complete": false
+}

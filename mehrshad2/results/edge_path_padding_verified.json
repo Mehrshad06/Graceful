@@ -1,0 +1,8 @@
+{
+  "input_cases": 40,
+  "verified_extension_certificates": 37,
+  "full_graph_checks": 111,
+  "remaining_template_cases": 3,
+  "full_goal_complete": false,
+  "proof": "PROOFS_edge_path_padding.md"
+}

@@ -1,0 +1,240 @@
+{
+  "checks": 283,
+  "failures": 0,
+  "intermediate_slope_proof": {
+    "cases": [
+      {
+        "parameter_residue": 0,
+        "parameter_step": 3,
+        "u_min": 1,
+        "parameter_min": 3,
+        "pieces": 24,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 1,
+        "parameter_step": 3,
+        "u_min": 0,
+        "parameter_min": 1,
+        "pieces": 24,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 2,
+        "parameter_step": 3,
+        "u_min": 0,
+        "parameter_min": 2,
+        "pieces": 24,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      }
+    ],
+    "rejected": [],
+    "all_residues": true
+  },
+  "periodic_control": {
+    "cases": [
+      {
+        "parameter_residue": 0,
+        "parameter_step": 5,
+        "u_min": 1,
+        "parameter_min": 5,
+        "pieces": 30,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 1,
+        "parameter_step": 5,
+        "u_min": 1,
+        "parameter_min": 6,
+        "pieces": 30,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 2,
+        "parameter_step": 5,
+        "u_min": 0,
+        "parameter_min": 2,
+        "pieces": 30,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 3,
+        "parameter_step": 5,
+        "u_min": 0,
+        "parameter_min": 3,
+        "pieces": 30,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 4,
+        "parameter_step": 5,
+        "u_min": 0,
+        "parameter_min": 4,
+        "pieces": 30,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      }
+    ],
+    "rejected": [],
+    "all_residues": true
+  },
+  "crossed_stream_control": {
+    "cases": [
+      {
+        "parameter_residue": 0,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 0,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 1,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 1,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 2,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 2,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 3,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 3,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 4,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 4,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 5,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 5,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 6,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 6,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 7,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 7,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 8,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 8,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 9,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 9,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 10,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 10,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 11,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 11,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 12,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 12,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 13,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 13,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 14,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 14,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      },
+      {
+        "parameter_residue": 15,
+        "parameter_step": 16,
+        "u_min": 0,
+        "parameter_min": 15,
+        "pieces": 38,
+        "identity": "exact signed affine endpoint cancellation",
+        "vertex_collisions": "excluded for the entire stated residue class"
+      }
+    ],
+    "rejected": [],
+    "all_residues": true
+  },
+  "corrupted_formula_rejected": true,
+  "scope": "Exact affine endpoint proof; accepted residue classes are infinite. Rejected templates do not prove graph nongracefulness."
+}

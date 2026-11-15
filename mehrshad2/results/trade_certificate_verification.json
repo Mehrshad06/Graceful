@@ -1,0 +1,18 @@
+{
+  "certificates_verified": 49,
+  "complete_core_coverage": {
+    "10": {
+      "required_partitions": 12,
+      "verified_certificates": 12,
+      "complete": true
+    },
+    "14": {
+      "required_partitions": 34,
+      "verified_certificates": 34,
+      "complete": true
+    }
+  },
+  "odd_replication_parameter_checks": 1323,
+  "search_performed": false,
+  "proof_scope": "For n=10 and n=14 every 2-regular bipartite core and all positive m,k; also odd replicated cores via proved replication lemma."
+}

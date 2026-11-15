@@ -1,0 +1,21 @@
+{
+  "python_syntax_files": 26,
+  "mixed_checks": {
+    "odd_C4": 960,
+    "heterogeneous_cores": 300
+  },
+  "outer_extension_checks": 1440,
+  "gear_template_statuses": {
+    "FOUND": 19,
+    "DIVISIBILITY_OBSTRUCTION": 6,
+    "EXHAUSTED_TEMPLATE": 3
+  },
+  "proof_documents_present": [
+    "PROOFS_mixed_replication.md",
+    "PROOFS_outer_extension.md",
+    "PROOFS_gear_route.md",
+    "RESEARCH_LOG.md"
+  ],
+  "full_objective_complete": false,
+  "remaining": "Arbitrary n, arbitrary unequal cycle sizes, and unresolved outer parity cases lack a universal formula/proof."
+}

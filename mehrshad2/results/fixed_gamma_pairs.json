@@ -1,0 +1,2529 @@
+[
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 7,
+    "beta": [],
+    "gamma": [],
+    "n": 4,
+    "parts": [
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 6,
+    "beta": [
+      2,
+      0,
+      3,
+      1
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "n": 4,
+    "parts": [
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 25,
+    "beta": [],
+    "gamma": [],
+    "n": 6,
+    "parts": [
+      2,
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 21,
+    "beta": [],
+    "gamma": [],
+    "n": 6,
+    "parts": [
+      2,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 19,
+    "beta": [],
+    "gamma": [],
+    "n": 6,
+    "parts": [
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 11,
+    "beta": [
+      0,
+      5,
+      3,
+      1,
+      4,
+      2
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "n": 6,
+    "parts": [
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 92,
+    "beta": [],
+    "gamma": [],
+    "n": 8,
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 68,
+    "beta": [],
+    "gamma": [],
+    "n": 8,
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 86,
+    "beta": [],
+    "gamma": [],
+    "n": 8,
+    "parts": [
+      2,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 37,
+    "beta": [
+      1,
+      4,
+      0,
+      6,
+      5,
+      2,
+      3,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n": 8,
+    "parts": [
+      2,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 13,
+    "beta": [
+      0,
+      6,
+      3,
+      2,
+      5,
+      1,
+      4,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n": 8,
+    "parts": [
+      3,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 26,
+    "beta": [
+      0,
+      6,
+      5,
+      3,
+      2,
+      1,
+      7,
+      4
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n": 8,
+    "parts": [
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 12,
+    "beta": [
+      0,
+      6,
+      1,
+      7,
+      4,
+      2,
+      5,
+      3
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "n": 8,
+    "parts": [
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 805,
+    "beta": [],
+    "gamma": [],
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 605,
+    "beta": [],
+    "gamma": [],
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 645,
+    "beta": [],
+    "gamma": [],
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 15,
+    "beta": [
+      0,
+      1,
+      8,
+      9,
+      2,
+      7,
+      5,
+      3,
+      6,
+      4
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 25,
+    "beta": [
+      0,
+      4,
+      9,
+      7,
+      1,
+      6,
+      3,
+      2,
+      8,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      2,
+      3,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 35,
+    "beta": [
+      0,
+      3,
+      8,
+      2,
+      5,
+      9,
+      1,
+      7,
+      6,
+      4
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      2,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 43,
+    "beta": [
+      0,
+      3,
+      8,
+      1,
+      7,
+      6,
+      4,
+      2,
+      5,
+      9
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      2,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 62,
+    "beta": [
+      0,
+      6,
+      5,
+      3,
+      2,
+      9,
+      1,
+      7,
+      4,
+      8
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      3,
+      3,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 26,
+    "beta": [
+      0,
+      6,
+      5,
+      1,
+      7,
+      2,
+      8,
+      3,
+      4,
+      9
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      3,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 25,
+    "beta": [
+      0,
+      6,
+      9,
+      1,
+      7,
+      3,
+      2,
+      8,
+      5,
+      4
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      4,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 61,
+    "beta": [
+      0,
+      6,
+      7,
+      1,
+      5,
+      2,
+      8,
+      3,
+      4,
+      9
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      5,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 72,
+    "beta": [
+      1,
+      0,
+      9,
+      8,
+      2,
+      7,
+      5,
+      3,
+      6,
+      4
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "n": 10,
+    "parts": [
+      10
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 5280,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 4572,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 4764,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3806,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3238,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      3,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 5380,
+    "beta": [],
+    "gamma": [],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 633,
+    "beta": [
+      1,
+      2,
+      9,
+      10,
+      6,
+      0,
+      3,
+      8,
+      11,
+      4,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 253,
+    "beta": [
+      1,
+      2,
+      10,
+      11,
+      0,
+      3,
+      9,
+      8,
+      6,
+      4,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 805,
+    "beta": [
+      2,
+      6,
+      9,
+      4,
+      1,
+      11,
+      3,
+      0,
+      10,
+      8,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      3,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 41,
+    "beta": [
+      0,
+      1,
+      10,
+      11,
+      3,
+      6,
+      2,
+      8,
+      7,
+      4,
+      5,
+      9
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      4,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 1687,
+    "beta": [
+      2,
+      6,
+      9,
+      4,
+      3,
+      11,
+      1,
+      0,
+      10,
+      8,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      5,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 252,
+    "beta": [
+      2,
+      6,
+      9,
+      0,
+      3,
+      8,
+      11,
+      1,
+      7,
+      4,
+      10,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      2,
+      10
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 639,
+    "beta": [
+      1,
+      7,
+      6,
+      4,
+      2,
+      10,
+      5,
+      11,
+      0,
+      3,
+      9,
+      8
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 388,
+    "beta": [
+      1,
+      0,
+      6,
+      11,
+      3,
+      10,
+      2,
+      8,
+      7,
+      4,
+      5,
+      9
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      3,
+      3,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 368,
+    "beta": [
+      1,
+      8,
+      2,
+      11,
+      0,
+      7,
+      6,
+      3,
+      9,
+      4,
+      5,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      3,
+      4,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 344,
+    "beta": [
+      0,
+      3,
+      6,
+      11,
+      5,
+      2,
+      8,
+      7,
+      1,
+      4,
+      9,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      3,
+      9
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 69,
+    "beta": [
+      0,
+      8,
+      9,
+      1,
+      2,
+      3,
+      11,
+      10,
+      6,
+      4,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      4,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 78,
+    "beta": [
+      0,
+      8,
+      9,
+      1,
+      4,
+      2,
+      11,
+      7,
+      5,
+      3,
+      6,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      4,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 386,
+    "beta": [
+      0,
+      8,
+      9,
+      3,
+      2,
+      11,
+      1,
+      7,
+      4,
+      10,
+      5,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      5,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 135,
+    "beta": [
+      0,
+      3,
+      8,
+      11,
+      2,
+      6,
+      9,
+      1,
+      7,
+      4,
+      10,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      6,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 570,
+    "beta": [
+      2,
+      0,
+      10,
+      1,
+      11,
+      9,
+      3,
+      8,
+      6,
+      4,
+      7,
+      5
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "n": 12,
+    "parts": [
+      12
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 44469,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 36189,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 37757,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 30997,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 29325,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 38181,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 29697,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 23821,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 24985,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      3,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 36117,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      4,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 38225,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      5,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 2116,
+    "beta": [
+      0,
+      6,
+      3,
+      11,
+      4,
+      13,
+      7,
+      1,
+      8,
+      9,
+      2,
+      5,
+      12,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      10
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3598,
+    "beta": [
+      2,
+      3,
+      10,
+      13,
+      0,
+      5,
+      11,
+      8,
+      7,
+      1,
+      4,
+      9,
+      6,
+      12
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3186,
+    "beta": [
+      2,
+      3,
+      10,
+      13,
+      0,
+      5,
+      11,
+      8,
+      7,
+      1,
+      4,
+      9,
+      12,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      3,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 20897,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 6584,
+    "beta": [
+      2,
+      6,
+      11,
+      0,
+      3,
+      13,
+      1,
+      12,
+      9,
+      8,
+      5,
+      4,
+      10,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      9
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "NO_PAIR_FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 52373,
+    "beta": [],
+    "gamma": [],
+    "n": 14,
+    "parts": [
+      2,
+      4,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 339,
+    "beta": [
+      0,
+      3,
+      10,
+      13,
+      1,
+      6,
+      11,
+      4,
+      5,
+      12,
+      2,
+      8,
+      9,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      4,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 6424,
+    "beta": [
+      2,
+      6,
+      1,
+      13,
+      11,
+      4,
+      3,
+      12,
+      5,
+      0,
+      10,
+      8,
+      9,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      5,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 708,
+    "beta": [
+      0,
+      3,
+      8,
+      13,
+      1,
+      9,
+      2,
+      10,
+      5,
+      12,
+      6,
+      4,
+      7,
+      11
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      6,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 713,
+    "beta": [
+      0,
+      3,
+      10,
+      13,
+      4,
+      1,
+      11,
+      9,
+      8,
+      2,
+      7,
+      5,
+      12,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      2,
+      12
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3597,
+    "beta": [
+      2,
+      8,
+      1,
+      13,
+      3,
+      9,
+      0,
+      12,
+      6,
+      5,
+      11,
+      4,
+      7,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      3,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 4447,
+    "beta": [
+      2,
+      8,
+      1,
+      13,
+      0,
+      9,
+      3,
+      12,
+      11,
+      6,
+      5,
+      4,
+      10,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      4,
+      4
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3212,
+    "beta": [
+      2,
+      8,
+      1,
+      13,
+      0,
+      9,
+      3,
+      12,
+      11,
+      5,
+      4,
+      10,
+      7,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 3621,
+    "beta": [
+      2,
+      8,
+      3,
+      13,
+      1,
+      0,
+      7,
+      12,
+      10,
+      4,
+      9,
+      5,
+      6,
+      11
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      4,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 4963,
+    "beta": [
+      2,
+      7,
+      1,
+      12,
+      3,
+      4,
+      10,
+      13,
+      0,
+      9,
+      8,
+      5,
+      11,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      5,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 1722,
+    "beta": [
+      0,
+      1,
+      6,
+      13,
+      11,
+      2,
+      3,
+      9,
+      12,
+      5,
+      8,
+      4,
+      7,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      3,
+      11
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 783,
+    "beta": [
+      0,
+      8,
+      11,
+      2,
+      5,
+      13,
+      3,
+      7,
+      10,
+      1,
+      4,
+      9,
+      12,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      4,
+      4,
+      6
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 876,
+    "beta": [
+      0,
+      9,
+      10,
+      2,
+      1,
+      13,
+      11,
+      4,
+      3,
+      12,
+      5,
+      8,
+      6,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      4,
+      5,
+      5
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 574,
+    "beta": [
+      0,
+      8,
+      11,
+      2,
+      1,
+      13,
+      9,
+      3,
+      6,
+      12,
+      5,
+      4,
+      10,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      4,
+      10
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 450,
+    "beta": [
+      0,
+      1,
+      11,
+      12,
+      2,
+      13,
+      3,
+      9,
+      4,
+      10,
+      7,
+      5,
+      8,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      5,
+      9
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 975,
+    "beta": [
+      0,
+      1,
+      10,
+      13,
+      11,
+      2,
+      5,
+      3,
+      12,
+      8,
+      6,
+      4,
+      9,
+      7
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      6,
+      8
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 93,
+    "beta": [
+      0,
+      1,
+      7,
+      13,
+      12,
+      5,
+      6,
+      2,
+      8,
+      9,
+      3,
+      4,
+      11,
+      10
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      7,
+      7
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  },
+  {
+    "status": "FOUND",
+    "trials": 1,
+    "last_timed_out": false,
+    "nodes": 334,
+    "beta": [
+      0,
+      1,
+      8,
+      13,
+      11,
+      2,
+      3,
+      9,
+      12,
+      5,
+      4,
+      10,
+      7,
+      6
+    ],
+    "gamma": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "n": 14,
+    "parts": [
+      14
+    ],
+    "scope": "gamma fixed to identity; 0.15s"
+  }
+]

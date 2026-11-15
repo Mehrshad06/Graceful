@@ -1,0 +1,140 @@
+[
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 4,
+    "k": 1,
+    "parts": [
+      2,
+      2
+    ],
+    "q": 16,
+    "nodes": 2552,
+    "seconds": 0.0008127,
+    "labels": [],
+    "threshold": 4
+  },
+  {
+    "status": "EXHAUSTED",
+    "m": 1,
+    "n": 4,
+    "k": 1,
+    "parts": [
+      2,
+      2
+    ],
+    "q": 16,
+    "nodes": 4366,
+    "seconds": 0.0013005,
+    "labels": [],
+    "threshold": 5
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 4,
+    "k": 1,
+    "parts": [
+      2,
+      2
+    ],
+    "q": 16,
+    "nodes": 490,
+    "seconds": 0.000153,
+    "labels": [
+      16,
+      0,
+      2,
+      4,
+      5,
+      15,
+      10,
+      11,
+      7,
+      6
+    ],
+    "threshold": 6,
+    "verified": true
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 4,
+    "k": 1,
+    "parts": [
+      4
+    ],
+    "q": 16,
+    "nodes": 1115,
+    "seconds": 0.0003802,
+    "labels": [
+      16,
+      0,
+      1,
+      4,
+      2,
+      13,
+      9,
+      8,
+      5,
+      3
+    ],
+    "threshold": 4,
+    "verified": true
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 6,
+    "k": 1,
+    "parts": [
+      3,
+      3
+    ],
+    "q": 24,
+    "nodes": 246355,
+    "seconds": 0.111336,
+    "labels": [
+      24,
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      19,
+      16,
+      14,
+      13,
+      9,
+      7,
+      5
+    ],
+    "threshold": 6,
+    "verified": true
+  },
+  {
+    "status": "FOUND",
+    "m": 1,
+    "n": 3,
+    "k": 1,
+    "parts": [
+      3
+    ],
+    "q": 12,
+    "nodes": 89,
+    "seconds": 3.94e-05,
+    "labels": [
+      12,
+      0,
+      1,
+      3,
+      10,
+      6,
+      4,
+      2
+    ],
+    "threshold": 3,
+    "verified": true
+  }
+]

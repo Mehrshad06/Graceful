@@ -1,0 +1,7 @@
+{
+  "core_types": 133,
+  "checks": 8246,
+  "failures": 0,
+  "theorem": "Every core for 3<=n<=14 and arbitrary positive outer sizes with min(m,k)=1",
+  "scope": "Explicit finite core tables plus exact outer extension; no arbitrary-n classification"
+}

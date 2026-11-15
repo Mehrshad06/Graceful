@@ -1,0 +1,6 @@
+{
+  "checks": 9600,
+  "failures": 0,
+  "theorem": "Every simple 2-regular bipartite core with n=4 and every positive m,k is graceful, with explicit formulas.",
+  "proof": "PROOFS_n4_all_cores.md"
+}

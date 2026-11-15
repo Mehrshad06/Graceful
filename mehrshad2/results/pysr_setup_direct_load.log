@@ -1,0 +1,41 @@
+Using installed Julia and resolved project directly
+Prepared 504 exact training rows; loading Julia/PySR
+Julia/PySR ready; starting symbolic regression
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 63, in <module>
+    try:main()
+        ^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 51, in main
+    model.fit(np.array(X,dtype=float),np.array(y,dtype=float),variable_names=['n','k','i'])
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 436, in wrapped
+    return fit_method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 2958, in fit
+    self._run(
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\sr.py", line 2545, in _run
+    plugins = jl_array([plugin.julia_plugin() for plugin in (self.plugins or [])])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\pysr\julia_helpers.py", line 54, in jl_array
+    return jl_convert(jl.Array, x)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\juliacall\__init__.py", line 22, in convert
+    return _convert(T, x)
+           ^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\callback.jl", line 58, in __call__
+    return self._jl_callmethod($(pyjl_methodnum(pyjlcallback_call)), args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+juliacall.JuliaError: <exception str() failed>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Me\Graceful\mehrshad2\pysr_research.py", line 65, in <module>
+    (ROOT/'results'/'pysr_research_status.json').write_text(json.dumps(dict(status='SETUP_OR_RUN_ERROR',error=str(e),traceback=traceback.format_exc()),indent=2));raise
+                                                                                                              ^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\python\juliacall\__init__.py", line 41, in __str__
+    return Base.sprint(Base.showerror, e, b)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Me\Graceful\mehrshad2\pysr_runtime\julia_depot\packages\PythonCall\x9Db0\src\JlWrap\any.jl", line 263, in __call__
+    return self._jl_callmethod($(pyjl_methodnum(pyjlany_call)), args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+juliacall.JuliaError: <exception str() failed>

@@ -1,0 +1,97 @@
+{
+  "rows": 578,
+  "counts": [
+    {
+      "parts": "2+3",
+      "m_mod2": 0,
+      "k_mod2": 0,
+      "status": "PROVED_FORMULA",
+      "count": 48
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 0,
+      "k_mod2": 0,
+      "status": "UNRESOLVED_BY_CURRENT_FORMULAS",
+      "count": 16
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 0,
+      "k_mod2": 1,
+      "status": "PROVED_FORMULA",
+      "count": 52
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 0,
+      "k_mod2": 1,
+      "status": "UNRESOLVED_BY_CURRENT_FORMULAS",
+      "count": 20
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 1,
+      "k_mod2": 0,
+      "status": "PROVED_FORMULA",
+      "count": 52
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 1,
+      "k_mod2": 0,
+      "status": "UNRESOLVED_BY_CURRENT_FORMULAS",
+      "count": 20
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 1,
+      "k_mod2": 1,
+      "status": "PROVED_FORMULA",
+      "count": 56
+    },
+    {
+      "parts": "2+3",
+      "m_mod2": 1,
+      "k_mod2": 1,
+      "status": "UNRESOLVED_BY_CURRENT_FORMULAS",
+      "count": 25
+    },
+    {
+      "parts": "5",
+      "m_mod2": 0,
+      "k_mod2": 0,
+      "status": "PROVED_FORMULA",
+      "count": 64
+    },
+    {
+      "parts": "5",
+      "m_mod2": 0,
+      "k_mod2": 1,
+      "status": "PROVED_FORMULA",
+      "count": 72
+    },
+    {
+      "parts": "5",
+      "m_mod2": 1,
+      "k_mod2": 0,
+      "status": "PROVED_FORMULA",
+      "count": 72
+    },
+    {
+      "parts": "5",
+      "m_mod2": 1,
+      "k_mod2": 1,
+      "status": "PROVED_FORMULA",
+      "count": 56
+    },
+    {
+      "parts": "5",
+      "m_mod2": 1,
+      "k_mod2": 1,
+      "status": "UNRESOLVED_BY_CURRENT_FORMULAS",
+      "count": 25
+    }
+  ],
+  "scope": "Coverage of current proved formulas, not a binary gracefulness classification; no negative samples."
+}

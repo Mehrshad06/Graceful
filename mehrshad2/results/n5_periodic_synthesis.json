@@ -1,0 +1,212 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "B_step": 1,
+    "trials": 180,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "B_step": 2,
+    "trials": 132,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "B_step": 2,
+    "trials": 180,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "B_step": 3,
+    "trials": 84,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "B_step": 3,
+    "trials": 132,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 3,
+    "B_step": 3,
+    "trials": 180,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "B_step": 4,
+    "trials": 36,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "B_step": 4,
+    "trials": 84,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 3,
+    "B_step": 4,
+    "trials": 132,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 4,
+    "B_step": 4,
+    "trials": 180,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "B_step": 1,
+    "trials": 150,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "B_step": 2,
+    "trials": 110,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "B_step": 2,
+    "trials": 150,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "B_step": 3,
+    "trials": 70,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "B_step": 3,
+    "trials": 110,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "B_step": 3,
+    "trials": 150,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "B_step": 4,
+    "trials": 30,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "B_step": 4,
+    "trials": 70,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "B_step": 4,
+    "trials": 110,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 4,
+    "B_step": 4,
+    "trials": 150,
+    "status": "NO_CERTIFICATE_IN_RESTRICTED_SEARCH",
+    "certificate": null
+  }
+]

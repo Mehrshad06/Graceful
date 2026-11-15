@@ -1,0 +1,6 @@
+{
+  "catalogue_rows": 15,
+  "graph_checks": 775,
+  "failures": 0,
+  "scope": "For every base cycle half-length r>=2 in an eligible seed and every partition of 7, replace it by half-lengths r times that partition. Different base cycles choose independently. m,k unchanged; n multiplied by7."
+}

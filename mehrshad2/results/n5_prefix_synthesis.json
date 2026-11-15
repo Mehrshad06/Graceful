@@ -1,0 +1,292 @@
+[
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "step": 2,
+    "trials": 1104,
+    "search_counts": {
+      "EXHAUSTED": 1104
+    },
+    "certificate": null,
+    "elapsed": 7.328000000001339
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "step": 2,
+    "trials": 34,
+    "search_counts": {
+      "EXHAUSTED": 33,
+      "FOUND": 1
+    },
+    "certificate": {
+      "parts": [
+        5
+      ],
+      "m0": 2,
+      "B_step": 2,
+      "B_order": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "D_start": 11,
+      "D_fixed": [
+        1
+      ],
+      "C_affine": [
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          10
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          6
+        ]
+      ],
+      "proof": {
+        "k_min": 2,
+        "n": 5,
+        "exception_count": 1,
+        "finite_residue_identity": true,
+        "affine_vertex_collisions_checked": true
+      }
+    },
+    "elapsed": 7.531000000000859
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "step": 3,
+    "trials": 576,
+    "search_counts": {
+      "EXHAUSTED": 576
+    },
+    "certificate": null,
+    "elapsed": 11.218000000000757
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "step": 3,
+    "trials": 768,
+    "search_counts": {
+      "EXHAUSTED": 768
+    },
+    "certificate": null,
+    "elapsed": 16.093000000000757
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 3,
+    "step": 3,
+    "trials": 960,
+    "search_counts": {
+      "EXHAUSTED": 960
+    },
+    "certificate": null,
+    "elapsed": 22.218000000000757
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 1,
+    "step": 4,
+    "trials": 576,
+    "search_counts": {
+      "EXHAUSTED": 576
+    },
+    "certificate": null,
+    "elapsed": 25.90600000000086
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 2,
+    "step": 4,
+    "trials": 864,
+    "search_counts": {
+      "EXHAUSTED": 864
+    },
+    "certificate": null,
+    "elapsed": 31.35900000000038
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 3,
+    "step": 4,
+    "trials": 1152,
+    "search_counts": {
+      "EXHAUSTED": 1152
+    },
+    "certificate": null,
+    "elapsed": 38.64000000000124
+  },
+  {
+    "parts": [
+      5
+    ],
+    "m0": 4,
+    "step": 4,
+    "trials": 1440,
+    "search_counts": {
+      "EXHAUSTED": 1440
+    },
+    "certificate": null,
+    "elapsed": 48.09300000000076
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "step": 2,
+    "trials": 920,
+    "search_counts": {
+      "EXHAUSTED": 920
+    },
+    "certificate": null,
+    "elapsed": 55.46800000000076
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "step": 2,
+    "trials": 1160,
+    "search_counts": {
+      "EXHAUSTED": 1160
+    },
+    "certificate": null,
+    "elapsed": 69.84300000000076
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "step": 3,
+    "trials": 480,
+    "search_counts": {
+      "EXHAUSTED": 480
+    },
+    "certificate": null,
+    "elapsed": 75.26500000000124
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "step": 3,
+    "trials": 640,
+    "search_counts": {
+      "EXHAUSTED": 640
+    },
+    "certificate": null,
+    "elapsed": 82.8119999999999
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "step": 3,
+    "trials": 800,
+    "search_counts": {
+      "EXHAUSTED": 800
+    },
+    "certificate": null,
+    "elapsed": 91.875
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 1,
+    "step": 4,
+    "trials": 480,
+    "search_counts": {
+      "EXHAUSTED": 480
+    },
+    "certificate": null,
+    "elapsed": 98.29700000000048
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 2,
+    "step": 4,
+    "trials": 720,
+    "search_counts": {
+      "EXHAUSTED": 720
+    },
+    "certificate": null,
+    "elapsed": 107.59300000000076
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 3,
+    "step": 4,
+    "trials": 960,
+    "search_counts": {
+      "EXHAUSTED": 960
+    },
+    "certificate": null,
+    "elapsed": 118.5
+  },
+  {
+    "parts": [
+      2,
+      3
+    ],
+    "m0": 4,
+    "step": 4,
+    "trials": 1200,
+    "search_counts": {
+      "EXHAUSTED": 1200
+    },
+    "certificate": null,
+    "elapsed": 132.59300000000076
+  }
+]

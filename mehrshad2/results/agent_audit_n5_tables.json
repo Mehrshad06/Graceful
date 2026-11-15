@@ -1,0 +1,157 @@
+{
+  "seeds": [
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 1,
+      "k": 1,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 2,
+      "k": 1,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 2,
+      "k": 2,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 3,
+      "k": 2,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 2,
+      "k": 3,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 3,
+      "k": 3,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 2,
+      "k": 4,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 3,
+      "k": 4,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 1,
+      "k": 5,
+      "g": 1,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 2,
+      "k": 6,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "m0": 3,
+      "k": 6,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        5
+      ],
+      "m0": 1,
+      "k": 3,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        5
+      ],
+      "m0": 3,
+      "k": 5,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    },
+    {
+      "parts": [
+        5
+      ],
+      "m0": 3,
+      "k": 7,
+      "g": 2,
+      "table_correct": true,
+      "extension_premise": true
+    }
+  ],
+  "all_passed": true,
+  "method": "Direct parsing of displayed Markdown, independent edge computation and AP-extension premises; no existing verification function called."
+}
