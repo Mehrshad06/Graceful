@@ -1,0 +1,1 @@
+rule=SUM_MOD_3 t=1 count_checks=1000000 independent_edge_walks=8000 all_passed

@@ -1,0 +1,10 @@
+rule=SUM_MOD_3 t=1 m=4 n=7 k=5
+A=1,2,1 D=2,2,1
+P=2,0,0;0,2,0;0,0,3
+V=7,8,8 E=24,23,23
+YES (constructive theorem)
+A:0112
+B:0011222
+C:0011222
+D:00112
+independent edge walk: PASS
