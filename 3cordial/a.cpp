@@ -151,7 +151,7 @@ void solve()
 int main()
 {
     T = 1;
-    freopen("AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.txt", "w", stdout);
+    freopen("3cordial.txt", "w", stdout);
     int test = 9;
     for(M = 1; M < test; M++)
     {
