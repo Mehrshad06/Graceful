@@ -1,0 +1,2 @@
+enumerated cores=51 checked=7344 PASS
+all cycle partitions n<=30 count=5603 total direct checks=129033 PASS

@@ -1,0 +1,10 @@
+g_n9_t1.txt classes=1 running=1 unknown=0
+g_n9_t2.txt classes=8 running=9 unknown=0
+g_n9_t3.txt classes=224 running=233 unknown=0
+g_n9_t4.txt classes=3529 running=3762 unknown=0
+g_n9_t5.txt classes=3529 running=7291 unknown=0
+g_n9_t6.txt classes=224 running=7515 unknown=0
+g_n9_t7.txt classes=8 running=7523 unknown=0
+g_n9_t8.txt classes=1 running=7524 unknown=0
+g_n9_t9.txt classes=1 running=7525 unknown=0
+strong cores=7525 full base certificates=67725 UNKNOWN=0

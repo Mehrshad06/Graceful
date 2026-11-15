@@ -1,0 +1,1 @@
+all labeled regular matrices n<=4=156 old/new criterion agreement PASS; completion PASS; budget UNKNOWN PASS; nodes=1178

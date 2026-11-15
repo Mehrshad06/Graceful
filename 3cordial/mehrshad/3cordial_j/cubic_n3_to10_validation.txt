@@ -1,0 +1,9 @@
+g_n3_t3.txt classes=1 running=1 unknown=0
+g_n4_t3.txt classes=1 running=2 unknown=0
+g_n5_t3.txt classes=2 running=4 unknown=0
+g_n6_t3.txt classes=7 running=11 unknown=0
+g_n7_t3.txt classes=16 running=27 unknown=0
+g_n8_t3.txt classes=51 running=78 unknown=0
+g_n9_t3.txt classes=224 running=302 unknown=0
+g_n10_t3.txt classes=1165 running=1467 unknown=0
+strong cores=1467 full base certificates=13203 UNKNOWN=0

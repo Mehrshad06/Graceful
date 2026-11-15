@@ -1,0 +1,4 @@
+g_n9_t3.txt classes=224 running=224 unknown=0
+g_n9_t4.txt classes=3529 running=3753 unknown=0
+g_n10_t3.txt classes=1165 running=4918 unknown=0
+strong cores=4918 full base certificates=44262 UNKNOWN=0

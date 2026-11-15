@@ -1,0 +1,10 @@
+tmod=0
+count=27/27
+tmod=1
+missing s=2 m=2 k=3
+missing s=2 m=3 k=2
+count=25/27
+tmod=2
+missing s=1 m=1 k=3
+missing s=1 m=3 k=1
+count=25/27

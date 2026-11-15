@@ -1,0 +1,2 @@
+SUM_MOD_3 independently checked certificates=2 PASS
+independent concentrated-remainder verification rows=2 complete_core_packages=2 PASS

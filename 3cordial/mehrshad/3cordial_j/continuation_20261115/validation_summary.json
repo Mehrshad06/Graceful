@@ -1,0 +1,159 @@
+{
+  "edge_rule": "SUM_MOD_3",
+  "exhaustive_labeled_crosscheck": {
+    "n_max": 4,
+    "matrices": 156,
+    "pass": true
+  },
+  "n9_t4": {
+    "cores": 3529,
+    "certificates": 31761,
+    "nodes": 107672,
+    "independent_verifier_pass": true
+  },
+  "sampled_n10_to18": {
+    "cores": 162,
+    "certificates": 1458,
+    "nodes": 3961,
+    "exhaustive": false,
+    "independent_verifier_pass": true
+  },
+  "regular_fibers": {
+    "n": 153,
+    "degrees": [
+      3,
+      15
+    ],
+    "includes_complements": true,
+    "certificates": 40,
+    "independent_verifier_pass": true
+  },
+  "old_strong_cores_rechecked": {
+    "rows": 80928,
+    "unique_matrices": 8768,
+    "pass": true
+  },
+  "n10_t4_enumeration": "interrupted without a complete output; no coverage claim",
+  "general_middle_degree_theorem": "not proved",
+  "original_reference_files": {
+    "checked": 4657,
+    "changed_or_missing": 0
+  },
+  "files": [
+    {
+      "name": "build.ps1",
+      "bytes": 337,
+      "sha256": "dcfe4dbf1e838a30689d61e70bb5155441ee421b68e83df349fcaeef2b08ca34"
+    },
+    {
+      "name": "cover_core.cpp",
+      "bytes": 2883,
+      "sha256": "908377f208d70012173c912e814ada165677352741579a238f64e288d569752e"
+    },
+    {
+      "name": "cover_core.exe",
+      "bytes": 201033,
+      "sha256": "801af2ee2cffa439180a09c3e76277009ad2f91f9b609f166615fb89eec6c3f3"
+    },
+    {
+      "name": "cover_n153.tsv",
+      "bytes": 478527,
+      "sha256": "08b68599c0942f620260e4a95f428f992995634e5d69509ff43014dc4c052f61"
+    },
+    {
+      "name": "enumerate_strong.cpp",
+      "bytes": 3819,
+      "sha256": "cf2575714eb0f764be508d1bd98a710ce8b7c70d29d1cd136d01997dc23312f3"
+    },
+    {
+      "name": "enumerate_strong.exe",
+      "bytes": 210296,
+      "sha256": "c7edc7b19537c57b0134c72e574d8c08e3586118e31221c4f095a75d10c6c292"
+    },
+    {
+      "name": "fibers_n153_t15.tsv",
+      "bytes": 478546,
+      "sha256": "5b963b44dfc2b78e1d4cb1df81318715b4c612b1c38b15d09eb820a7ade19f4e"
+    },
+    {
+      "name": "g_n9_t4_recount.txt",
+      "bytes": 321139,
+      "sha256": "af37cfbffd6aec681f791512acade2c904f35dad937603d390bc78059d964db8"
+    },
+    {
+      "name": "generate_samples.cpp",
+      "bytes": 1021,
+      "sha256": "c4d0cb5b9b06f2265dbdf81e45319e3764d95fc7c457e6b22d966089a4539b24"
+    },
+    {
+      "name": "generate_samples.exe",
+      "bytes": 147853,
+      "sha256": "cc400b38f543f282b462a6097aca64a8bea5f4ab3f56414a488481129a0b57a0"
+    },
+    {
+      "name": "n9_t4_certificates.tsv",
+      "bytes": 4595419,
+      "sha256": "28a793a70598b2c8c90862bc83f3bee206b2a4a411ca71253f1239f13f72b962"
+    },
+    {
+      "name": "PROOF_regular_fibers_fa.md",
+      "bytes": 6297,
+      "sha256": "0e975220e0ca8bd590c193e665b9c85bfee8d4a621d0eaf31d209f772a387f46"
+    },
+    {
+      "name": "PROOF_search_fa.md",
+      "bytes": 4871,
+      "sha256": "936a096dc9714989446530d9ccdf5bc7aa48aec38476b980affab757214f7286"
+    },
+    {
+      "name": "README_fa.md",
+      "bytes": 8621,
+      "sha256": "2f50d771d31688332366df6d4723452591c45b274191cc3e9739ad90f95051b4"
+    },
+    {
+      "name": "readonly_sources_check.txt",
+      "bytes": 55,
+      "sha256": "d1093a1bfe479ab7e441c2fbcec9b82d02d77730b57f48226af9b6f13e7a19c4"
+    },
+    {
+      "name": "samples_certificates.tsv",
+      "bytes": 447311,
+      "sha256": "97ee5e7c9dd1b974157f6c0fc77a84f165dd8870872817e2413511e6351be7c1"
+    },
+    {
+      "name": "samples_n10_n18.txt",
+      "bytes": 38742,
+      "sha256": "6e9b02931c3dc739b532e5da323107952eccb0a2a912918f338039bb3120f986"
+    },
+    {
+      "name": "search_core.cpp",
+      "bytes": 1280,
+      "sha256": "be2cc13ab884a31455b0a7f8c5d55dd1b44c31c579638ba44e0f0cf8737dbd58"
+    },
+    {
+      "name": "search_core.exe",
+      "bytes": 245039,
+      "sha256": "b6747ebfba25185656912b003c591008606578c1674aad8ee2be59e51be455b3"
+    },
+    {
+      "name": "search_core.hpp",
+      "bytes": 2628,
+      "sha256": "bc64b8ab4c546fd3895da341d82cc3cb8a161677dc773d3b1ccd16700b82f796"
+    },
+    {
+      "name": "test_search.cpp",
+      "bytes": 1464,
+      "sha256": "50cab42c36b221c36c1e49ba1422bb37a187b89b66c5e67b77a604b06878ef36"
+    },
+    {
+      "name": "test_search.exe",
+      "bytes": 231488,
+      "sha256": "470af0ec24ead94011aa4a40efc51af46a57e1608b1795b02edef85b72813e54"
+    },
+    {
+      "name": "test_search_results.txt",
+      "bytes": 122,
+      "sha256": "2160476bdebc6840fcbba9817d509c53b5dbe2b1473674cca9090569d5350df8"
+    }
+  ]
+}

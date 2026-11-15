@@ -1,0 +1,1 @@
+component witnesses=19 pair/base checks=6517 connecting switches=22 connected n=137 t=3 PASS

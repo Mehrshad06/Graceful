@@ -1,0 +1,2 @@
+SUM_MOD_3 independently checked certificates=1 PASS
+independent strong-core verification rows=1 unique_matrices=1 PASS

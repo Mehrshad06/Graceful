@@ -1,0 +1,1 @@
+neighbor-balanced connected core n=51 t=6 explicit certificate PASS
