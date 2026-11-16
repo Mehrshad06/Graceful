@@ -1,0 +1,12 @@
+diagonal direct graph verification n=1..300: PASS
+diagonal compressed checks n=1..100000 and 3 large cases: PASS
+all labelled regular cores n<=3, m,k<=2: 68 cases; YES=66 NO=2; independent exhaustive labels: PASS
+root 3cordial.txt: 512/512 agree; NO=17; all YES rebuilt and checked: PASS
+known parity and asymmetric NO cases: PASS
+third image q=0 n=2 V=2,3,3, E=1,7,2, balanced=0
+third image q=1 n=5 V=6,7,7, E=18,19,18, balanced=1
+third image q=2 n=8 V=10,11,11, E=47,43,46, balanced=0
+third image q=3 n=11 V=14,15,15, E=88,79,86, balanced=0
+universal construction on explicit regular cores, n<=24, m,k<=40: 5544 certificates, direct verification PASS
+unequal image lifts: 240 explicit witnesses, direct verification PASS
+ALL CHECKS PASSED

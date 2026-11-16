@@ -1,0 +1,13 @@
+n=1 grid 1<=m<=k<=120 verified; closed formula agrees
+n=2 grid 1<=m<=k<=120 verified; closed formula agrees
+n=3 grid 1<=m<=k<=120 verified; closed formula agrees
+n=4 grid 1<=m<=k<=120 verified; closed formula agrees
+n=5 grid 1<=m<=k<=120 verified; closed formula agrees
+n=6 grid 1<=m<=k<=120 verified; closed formula agrees
+n=7 grid 1<=m<=k<=120 verified; descriptive data only
+n=8 grid 1<=m<=k<=120 verified; descriptive data only
+n=9 grid 1<=m<=k<=120 verified; descriptive data only
+n=10 grid 1<=m<=k<=120 verified; descriptive data only
+n=11 grid 1<=m<=k<=120 verified; descriptive data only
+n=12 grid 1<=m<=k<=120 verified; descriptive data only
+total grid instances=87120; 1080 proven row-tail residue entries

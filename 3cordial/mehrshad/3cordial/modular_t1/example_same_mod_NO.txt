@@ -1,0 +1,1 @@
+NO m=4 n=3 k=11 t=1 edge=abs(u-v)

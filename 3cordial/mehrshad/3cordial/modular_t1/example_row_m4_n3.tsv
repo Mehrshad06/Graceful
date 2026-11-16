@@ -1,0 +1,4 @@
+m	n	threshold	k_mod3	first_k	status_for_all_k_in_this_tail
+4	3	170	0	171	YES
+4	3	170	1	172	YES
+4	3	170	2	170	NO

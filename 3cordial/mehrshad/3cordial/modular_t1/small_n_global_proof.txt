@@ -1,0 +1,97 @@
+n3 real-relaxation NO strip m%6=0 k%6=3 m>=4 k>=2m+3: PROVED
+n3 real-relaxation NO strip m%6=2 k%6=1 m>=4 k>=2m+3: PROVED
+n3 real-relaxation NO strip m%6=4 k%6=5 m>=4 k>=2m+3: PROVED
+n5 real-relaxation NO strip m%6=0 k%6=5 m>=16 k>=2m+5: PROVED
+n5 real-relaxation NO strip m%6=2 k%6=3 m>=16 k>=2m+5: PROVED
+n5 real-relaxation NO strip m%6=4 k%6=1 m>=16 k>=2m+5: PROVED
+base n=2 m%3=0 k%6=0 m0=3 k0=6 c=0
+base n=2 m%3=0 k%6=1 m0=3 k0=7 c=1
+base n=2 m%3=0 k%6=2 m0=3 k0=2 c=-4
+base n=2 m%3=0 k%6=3 m0=3 k0=3 c=-3
+base n=2 m%3=0 k%6=4 m0=3 k0=4 c=-2
+base n=2 m%3=0 k%6=5 m0=3 k0=5 c=-1
+base n=2 m%3=1 k%6=0 m0=4 k0=6 c=-2
+base n=2 m%3=1 k%6=1 m0=1 k0=1 c=-1
+base n=2 m%3=1 k%6=2 m0=1 k0=2 c=0
+base n=2 m%3=1 k%6=3 m0=1 k0=3 c=1
+base n=2 m%3=1 k%6=4 m0=4 k0=4 c=-4
+base n=2 m%3=1 k%6=5 m0=4 k0=5 c=-3
+base n=2 m%3=2 k%6=0 m0=5 k0=6 c=-4
+base n=2 m%3=2 k%6=1 m0=2 k0=1 c=-3
+base n=2 m%3=2 k%6=2 m0=2 k0=2 c=-2
+base n=2 m%3=2 k%6=3 m0=2 k0=3 c=-1
+base n=2 m%3=2 k%6=4 m0=2 k0=4 c=0
+base n=2 m%3=2 k%6=5 m0=2 k0=5 c=1
+n=2 bases=18 H=8 B=15 finite_checks=981 certified_tail_classes=21; all complement regions certified by cone inequalities and exact row theorem
+base n=3 m%3=0 k%6=1 m0=6 k0=7 c=-5
+base n=3 m%3=0 k%6=2 m0=3 k0=2 c=-4
+base n=3 m%3=0 k%6=3 m0=3 k0=3 c=-3
+base n=3 m%3=0 k%6=4 m0=3 k0=4 c=-2
+base n=3 m%3=0 k%6=5 m0=3 k0=5 c=-1
+base n=3 m%3=1 k%6=0 m0=4 k0=6 c=-2
+base n=3 m%3=1 k%6=1 m0=1 k0=1 c=-1
+base n=3 m%3=1 k%6=3 m0=7 k0=9 c=-5
+base n=3 m%3=1 k%6=4 m0=4 k0=4 c=-4
+base n=3 m%3=1 k%6=5 m0=4 k0=5 c=-3
+base n=3 m%3=2 k%6=0 m0=5 k0=6 c=-4
+base n=3 m%3=2 k%6=1 m0=5 k0=7 c=-3
+base n=3 m%3=2 k%6=2 m0=2 k0=2 c=-2
+base n=3 m%3=2 k%6=3 m0=2 k0=3 c=-1
+base n=3 m%3=2 k%6=5 m0=8 k0=11 c=-5
+n=3 bases=15 H=12 B=18 finite_checks=2656 certified_tail_classes=33; all complement regions certified by cone inequalities and exact row theorem
+base n=4 m%3=0 k%6=0 m0=3 k0=6 c=0
+base n=4 m%3=0 k%6=1 m0=9 k0=7 c=-11
+base n=4 m%3=0 k%6=2 m0=6 k0=8 c=-4
+base n=4 m%3=0 k%6=3 m0=3 k0=3 c=-3
+base n=4 m%3=0 k%6=4 m0=3 k0=4 c=-2
+base n=4 m%3=0 k%6=5 m0=3 k0=5 c=-1
+base n=4 m%3=1 k%6=0 m0=4 k0=6 c=-2
+base n=4 m%3=1 k%6=1 m0=1 k0=1 c=-1
+base n=4 m%3=1 k%6=2 m0=1 k0=2 c=0
+base n=4 m%3=1 k%6=3 m0=10 k0=9 c=-11
+base n=4 m%3=1 k%6=4 m0=4 k0=4 c=-4
+base n=4 m%3=1 k%6=5 m0=4 k0=5 c=-3
+base n=4 m%3=2 k%6=0 m0=5 k0=6 c=-4
+base n=4 m%3=2 k%6=1 m0=2 k0=1 c=-3
+base n=4 m%3=2 k%6=2 m0=2 k0=2 c=-2
+base n=4 m%3=2 k%6=3 m0=2 k0=3 c=-1
+base n=4 m%3=2 k%6=4 m0=2 k0=4 c=0
+base n=4 m%3=2 k%6=5 m0=11 k0=11 c=-11
+n=4 bases=18 H=12 B=36 finite_checks=4596 certified_tail_classes=33; all complement regions certified by cone inequalities and exact row theorem
+base n=5 m%3=0 k%6=0 m0=3 k0=6 c=0
+base n=5 m%3=0 k%6=1 m0=3 k0=1 c=-5
+base n=5 m%3=0 k%6=3 m0=3 k0=3 c=-3
+base n=5 m%3=0 k%6=4 m0=3 k0=4 c=-2
+base n=5 m%3=0 k%6=5 m0=3 k0=5 c=-1
+base n=5 m%3=1 k%6=0 m0=4 k0=6 c=-2
+base n=5 m%3=1 k%6=1 m0=4 k0=7 c=-1
+base n=5 m%3=1 k%6=2 m0=4 k0=8 c=0
+base n=5 m%3=1 k%6=3 m0=4 k0=3 c=-5
+base n=5 m%3=1 k%6=5 m0=4 k0=5 c=-3
+base n=5 m%3=2 k%6=1 m0=5 k0=7 c=-3
+base n=5 m%3=2 k%6=2 m0=2 k0=2 c=-2
+base n=5 m%3=2 k%6=3 m0=2 k0=3 c=-1
+base n=5 m%3=2 k%6=4 m0=2 k0=4 c=0
+base n=5 m%3=2 k%6=5 m0=5 k0=5 c=-5
+n=5 bases=15 H=16 B=18 finite_checks=7284 certified_tail_classes=45; all complement regions certified by cone inequalities and exact row theorem
+base n=6 m%3=0 k%6=0 m0=6 k0=6 c=-6
+base n=6 m%3=0 k%6=1 m0=6 k0=7 c=-5
+base n=6 m%3=0 k%6=2 m0=6 k0=8 c=-4
+base n=6 m%3=0 k%6=3 m0=27 k0=21 c=-33
+base n=6 m%3=0 k%6=4 m0=3 k0=4 c=-2
+base n=6 m%3=0 k%6=5 m0=3 k0=5 c=-1
+base n=6 m%3=1 k%6=0 m0=4 k0=6 c=-2
+base n=6 m%3=1 k%6=1 m0=1 k0=1 c=-1
+base n=6 m%3=1 k%6=2 m0=7 k0=8 c=-6
+base n=6 m%3=1 k%6=3 m0=4 k0=3 c=-5
+base n=6 m%3=1 k%6=4 m0=4 k0=4 c=-4
+base n=6 m%3=1 k%6=5 m0=25 k0=17 c=-33
+base n=6 m%3=2 k%6=0 m0=5 k0=6 c=-4
+base n=6 m%3=2 k%6=1 m0=26 k0=19 c=-33
+base n=6 m%3=2 k%6=2 m0=2 k0=2 c=-2
+base n=6 m%3=2 k%6=3 m0=2 k0=3 c=-1
+base n=6 m%3=2 k%6=4 m0=8 k0=10 c=-6
+base n=6 m%3=2 k%6=5 m0=5 k0=5 c=-5
+n=6 bases=18 H=28 B=102 finite_checks=32436 certified_tail_classes=81; all complement regions certified by cone inequalities and exact row theorem
+n1 nine residue bases with q=r=0: VERIFIED
+GLOBAL CLASSIFICATIONS n=1..6 CERTIFIED

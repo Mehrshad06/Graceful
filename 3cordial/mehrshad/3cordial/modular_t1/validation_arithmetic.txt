@@ -1,0 +1,4 @@
+arithmetic elimination vs reference: 12800 inputs n<=8, m,k<=40, zero differences
+row period-3 checks including huge k: 3600 passed
+n=3 formula vs exact: 45150 finite-grid cases passed (global proof is separate)
+ALL CHECKS PASSED

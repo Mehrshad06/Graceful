@@ -1,0 +1,4 @@
+#include "image_lift.hpp"
+#include <iostream>
+#include <string>
+int main(int argc,char**argv){try{if(argc!=4)throw std::runtime_error("Usage: image_lift.exe n a b; a,b>=0; n%3=0 or1");auto z=image_lift::make(std::stoll(argv[1]),std::stoll(argv[2]),std::stoll(argv[3]));auto [v,e]=image_lift::counts(z);for(auto s:{v,e})if(*std::max_element(s.begin(),s.end())-*std::min_element(s.begin(),s.end())>1)throw std::runtime_error("verification failed");std::cout<<"YES m="<<z.m<<" n="<<z.n<<" k="<<z.k<<" t=1 edge=abs(u-v)\n";for(int i=0;i<4;i++){std::cout<<"ABCD"[i]<<":";for(auto x:z.L[i])std::cout<<' '<<x;std::cout<<'\n';}std::cout<<"V:";for(auto x:v)std::cout<<' '<<x;std::cout<<"\nE:";for(auto x:e)std::cout<<' '<<x;std::cout<<'\n';return 0;}catch(std::exception&e){std::cerr<<e.what()<<'\n';return 2;}}

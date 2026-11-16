@@ -1,0 +1,17 @@
+
+Path      : C:\Me\Graceful\3cordial\a.cpp
+Unchanged : True
+
+Path      : C:\Me\Graceful\3cordial\explanation.md
+Unchanged : True
+
+Path      : C:\Me\Graceful\3cordial\3cordial.txt
+Unchanged : True
+
+Path      : C:\Me\Graceful\Cordial\3-cordial\mehrshad\bahar\mehrshad\solver.h
+Unchanged : True
+
+Path      : C:\Me\Graceful\Cordial\3-cordial\mehrshad\bahar\mehrshad\tgen\gcore.h
+Unchanged : True
+
+

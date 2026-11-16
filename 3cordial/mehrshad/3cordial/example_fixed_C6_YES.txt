@@ -1,0 +1,8 @@
+YES m=1 n=3 k=1 t=2 edge=abs(u-v) profiles=163
+A:0
+B:202
+C:210
+D:1
+V: 3 2 3
+E: 4 4 4
+VERIFIED

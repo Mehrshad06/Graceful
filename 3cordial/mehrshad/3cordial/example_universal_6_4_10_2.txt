@@ -1,0 +1,7 @@
+YES for EVERY t-regular core; edge=abs(u-v)
+A: 2 3 1
+B: 0 4 0
+C: 0 0 4
+D: 6 1 3
+V: 8 8 8
+E: 24 24 24

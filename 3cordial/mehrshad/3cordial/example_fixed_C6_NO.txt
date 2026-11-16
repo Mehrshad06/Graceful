@@ -1,0 +1,1 @@
+NO m=2 n=3 k=4 t=2 edge=abs(u-v) profiles=163
