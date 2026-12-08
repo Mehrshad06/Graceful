@@ -1,0 +1,27 @@
+{
+  "m": 1,
+  "n": 3,
+  "t": 1,
+  "k": 1,
+  "q": 9,
+  "verified": false,
+  "layers": [
+    [
+      4
+    ],
+    [
+      5,
+      7,
+      6
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      5
+    ]
+  ],
+  "failure": "D_1=B_(0,0)=5; vertex labels are not injective."
+}

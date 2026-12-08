@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(__file__).resolve().parent;s=(p/'fixed_AP_B_exact.cpp').read_text()
+p=Path(__file__).resolve().parent;s=(p/'solvers/fixed_AP_B_exact.cpp').read_text()
 s=s.replace('int gStep=1;', 'int parameter=20; vector<int> dOffsets,dPrefix,aFixed,dLabels; int gStep=1;')
 s=s.replace('bool assign(int v,int x){','bool assign(int v,int x){\n if(x<0||x>q)return false;\n if(v>=m+n && v<m+2*n && !dLabels.empty() && x>=*min_element(dLabels.begin()+dPrefix.size(),dLabels.end()) && x<=*max_element(dLabels.begin()+dPrefix.size(),dLabels.end()))return false;')
 s=s.replace('for(int a=0;a<m;a++)if(!assign(a,q-a))return;',
@@ -25,4 +25,4 @@ int main(){string line;while(getline(cin,line)){
  if(single_main((int)av.size(),av.data()))return 2;
 }return 0;}
 '''
-(p/'multi_D_batch.cpp').write_text(s,encoding='utf-8')
+(p/'solvers/multi_D_batch.cpp').write_text(s,encoding='utf-8')

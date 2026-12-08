@@ -19,5 +19,5 @@ if __name__=='__main__':
             L=[[(k+3+j)*n for j in range(m)],[seed['B'][b] for b in bo],[C[c] for c in co],[n+h+r*l for l in range(k)]]
             assert verify(m,k,parts,sum(L,[]));checks+=1
         certificates+=1
-    result=dict(input_cases=len(rows),verified_extension_certificates=certificates,full_graph_checks=checks,remaining_template_cases=sum(row['status']!='FOUND' for row in rows),full_goal_complete=False,proof='PROOFS_edge_path_padding.md')
+    result=dict(input_cases=len(rows),verified_extension_certificates=certificates,full_graph_checks=checks,remaining_template_cases=sum(row['status']!='FOUND' for row in rows),full_goal_complete=False,proof='documents/proofs/PROOFS_edge_path_padding.md')
     (ROOT/'results'/'edge_path_padding_verified.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))

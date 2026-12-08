@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "n4w": 102,
+    "t1": 120,
+    "c4": 84,
+    "amir": 240,
+    "new_c4c6": 258,
+    "new_search_witness": 2
+  },
+  "checks": 806,
+  "failures": 0,
+  "raw_counterexample_rejected": true
+}

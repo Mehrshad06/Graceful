@@ -16,6 +16,6 @@ def main():
  for parts in TABLE:
   for a in list(range(1,151))+[1000]:
    for m,k in [(a,1),(1,a)]:assert verify(m,k,parts,sum(construct(m,k,parts),[]));checks+=1
- result=dict(checks=checks,failures=0,theorem='Every n=7 simple 2-regular bipartite core, min(m,k)=1',proof='PROOFS_FA_n7_one_outer.md')
+ result=dict(checks=checks,failures=0,theorem='Every n=7 simple 2-regular bipartite core, min(m,k)=1',proof='documents/proofs/PROOFS_FA_n7_one_outer.md')
  (ROOT/'results'/'n7_one_outer_validation.json').write_text(json.dumps(result,indent=2));print(result)
 if __name__=='__main__':main()

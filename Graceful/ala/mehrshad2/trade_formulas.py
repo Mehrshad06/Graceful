@@ -44,7 +44,7 @@ def main():
  for c in certs:
   table.append('|'+str(c['n'])+'|'+'+'.join(map(str,c['parts']))+'|'+' '.join(map(str,c['B_indices']))+'|'+' '.join(map(str,c['C_indices']))+'|')
  table.extend(['','Use f(A), f(D) from R, f(b_i)=B_indices[i], and f(c_i)=R_C(C_indices[i]; n,k). R_C is the three-branch formula in REVIEW_FA.md.','',f'Validation: {len(certs)} certificates, {tests} complete independent integer graph checks. The mathematical parameter extension is proved in PROOFS_R_trades.md.'])
- (ROOT/'R_TRADE_FORMULAS.md').write_text('\n'.join(table),encoding='utf-8')
+ (ROOT/'documents/proofs/R_TRADE_FORMULAS.md').write_text('\n'.join(table),encoding='utf-8')
  print(json.dumps({'certificates':len(certs),'parameter_checks':tests,'n_counts':{n:sum(c['n']==n for c in certs) for n in [6,10,14]}},indent=2))
 if __name__=='__main__':main()
 

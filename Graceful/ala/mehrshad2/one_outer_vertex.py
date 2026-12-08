@@ -19,7 +19,7 @@ if __name__=='__main__':
             assert verify(m,1,[n],sum(L,[]));checks+=1
             assert verify(1,m,[n],sum(reverse(L),[]));checks+=1
             if n<=12 and m in [1,3]:examples.append(dict(m=m,n=n,k=1,labels=L))
-    out=dict(checks=checks,failures=0,scope='Every connected core C_(2n), n=0 mod4, k=1 and arbitrary m; layer reversal gives m=1 and arbitrary k.',proof='PROOFS_one_outer_vertex.md')
+    out=dict(checks=checks,failures=0,scope='Every connected core C_(2n), n=0 mod4, k=1 and arbitrary m; layer reversal gives m=1 and arbitrary k.',proof='documents/proofs/PROOFS_one_outer_vertex.md')
     (ROOT/'results'/'one_outer_vertex_validation.json').write_text(json.dumps(out,indent=2),encoding='utf-8')
     (ROOT/'results'/'one_outer_vertex_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8')
     print(json.dumps(out,indent=2))

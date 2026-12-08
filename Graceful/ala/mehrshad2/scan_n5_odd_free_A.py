@@ -18,7 +18,7 @@ if __name__=='__main__':
                             for order in orders:
                                 cert=dict(parts=parts,m0=m,B_step=g,B_order=order,D_offsets=[delta,delta+gap],D_fixed=[d],A_affine=[[slope,a]]);cases.append(cert)
                                 lines.append(' '.join(['1','41',','.join(map(str,parts)),'0.02','1','2',','.join(map(str,order)),f'{delta},{delta+gap}',str(d),str(slope*T+a),'20']))
-        result=subprocess.run([str(ROOT/'multi_D_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
+        result=subprocess.run([str(ROOT/'solvers/multi_D_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
         name='n5_odd_free_A_parts'+('-'.join(map(str,parts)))
         (ROOT/'results'/(name+'_raw.jsonl.gz')).write_bytes(gzip.compress(result.stdout.encode()));(ROOT/'results'/(name+'_inputs.json.gz')).write_bytes(gzip.compress(json.dumps(cases,separators=(',',':')).encode()))
         found=[];counts={}

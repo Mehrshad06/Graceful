@@ -1,0 +1,767 @@
+[
+  {
+    "old": "ala/mehrshad/2305.01582v3.pdf",
+    "new": "ala/mehrshad/presentations/2305.01582v3.pdf",
+    "sha256": "231a9e250e879938a5119d1269764b34101de743181351fe77f4507a62b835b9"
+  },
+  {
+    "old": "ala/mehrshad/ANALYSIS.md",
+    "new": "ala/mehrshad/documents/research-notes/ANALYSIS.md",
+    "sha256": "49bd41824480a484494a5816a7e096c137c62f39dd0234b9fa7770a4cbd7f64c"
+  },
+  {
+    "old": "ala/mehrshad/ANALYSIS_v1_backup.md",
+    "new": "ala/mehrshad/documents/research-notes/ANALYSIS_v1_backup.md",
+    "sha256": "9642dfc88b870d5e8e9d2d06302bb5f09686bf3de1487630879b69ffe24884c5"
+  },
+  {
+    "old": "ala/mehrshad/anneal2.cpp",
+    "new": "ala/mehrshad/solvers/anneal2.cpp",
+    "sha256": "4d3191a62dad7e3446c40e1451d26364133805f2cdb58ad0716aa2eba31ad0f2"
+  },
+  {
+    "old": "ala/mehrshad/anneal2.exe",
+    "new": "ala/mehrshad/solvers/anneal2.exe",
+    "sha256": "d63f15b8847d6819050615c259494353c59dc7710ea2de34e24847bb7cf8ea17"
+  },
+  {
+    "old": "ala/mehrshad/anneal3.exe",
+    "new": "ala/mehrshad/solvers/anneal3.exe",
+    "sha256": "87c100095cf99b8bc3ae99bbaa218f6a28d942bbeb7d92beb996b299f5562ed8"
+  },
+  {
+    "old": "ala/mehrshad/CONJECTURES.md",
+    "new": "ala/mehrshad/documents/research-notes/CONJECTURES.md",
+    "sha256": "d98078e82ebfc44d07b7dfc5698b082bf92cf3f90b9805796978d1b0ea528db1"
+  },
+  {
+    "old": "ala/mehrshad/construct_search.cpp",
+    "new": "ala/mehrshad/solvers/construct_search.cpp",
+    "sha256": "bfeb85a9c9f17e7d7b0b5a2a3338a3322706dfdab4e0c8d208247a7929a3d7bc"
+  },
+  {
+    "old": "ala/mehrshad/construct_search.exe",
+    "new": "ala/mehrshad/solvers/construct_search.exe",
+    "sha256": "c4385adb34c08e27ec9dd3e6e548b31e7144ed8ffe342e847e4227648cebba7e"
+  },
+  {
+    "old": "ala/mehrshad/crown_enum.cpp",
+    "new": "ala/mehrshad/solvers/crown_enum.cpp",
+    "sha256": "c039fa616c58b180f4eab7398b7261236b042fb9937016cad505694b270789c9"
+  },
+  {
+    "old": "ala/mehrshad/crown_enum.exe",
+    "new": "ala/mehrshad/solvers/crown_enum.exe",
+    "sha256": "db3be08bce94cc988b50a1cbf3055448740d9b6deb0d70d0a05a53deff5bada2"
+  },
+  {
+    "old": "ala/mehrshad/crown_find.cpp",
+    "new": "ala/mehrshad/solvers/crown_find.cpp",
+    "sha256": "75a6e20622510ec0023eb5a1c1fea20d930028133b9f8a20c574ada6ccd1c602"
+  },
+  {
+    "old": "ala/mehrshad/crown_sep.cpp",
+    "new": "ala/mehrshad/solvers/crown_sep.cpp",
+    "sha256": "c4d66f120cabeb8ee7d9e78695663ca3d1658028fd3fdd8bcb894152ef188e43"
+  },
+  {
+    "old": "ala/mehrshad/crown_sumset.cpp",
+    "new": "ala/mehrshad/solvers/crown_sumset.cpp",
+    "sha256": "d03a58d5f734cf67d077d9fb6811c71877ce42d941875df97b28dfdeb6974898"
+  },
+  {
+    "old": "ala/mehrshad/crown_sumset.exe",
+    "new": "ala/mehrshad/solvers/crown_sumset.exe",
+    "sha256": "fad5b54dd6ccd2042ef192e4d0738bd590253c5aac3622aa19d0b16823a6b706"
+  },
+  {
+    "old": "ala/mehrshad/crown_topblock.cpp",
+    "new": "ala/mehrshad/solvers/crown_topblock.cpp",
+    "sha256": "33bee134862fcd0c00dfd071d602ed0e4fe95091622cc847c9aee09e4543d135"
+  },
+  {
+    "old": "ala/mehrshad/crown_topblock.exe",
+    "new": "ala/mehrshad/solvers/crown_topblock.exe",
+    "sha256": "beb42cd24ae391523a888229616b794b61d8abcaa1f061b8422077f7f77c2c13"
+  },
+  {
+    "old": "ala/mehrshad/crown_wave.cpp",
+    "new": "ala/mehrshad/solvers/crown_wave.cpp",
+    "sha256": "f52e41ceb28a98ab1b50f0e01a6abe971b64b091b363204b5444ce5f5d34e899"
+  },
+  {
+    "old": "ala/mehrshad/crown_wave.exe",
+    "new": "ala/mehrshad/solvers/crown_wave.exe",
+    "sha256": "7574f369733c53abe3fff9799be041de95fde21ddb1449d6f63da4e64533337f"
+  },
+  {
+    "old": "ala/mehrshad/enumerate_all.cpp",
+    "new": "ala/mehrshad/solvers/enumerate_all.cpp",
+    "sha256": "633e371ee15b17d363f52a43a99ef194a1412aeadcb5df3e38e0f7471c075b51"
+  },
+  {
+    "old": "ala/mehrshad/enumerate_all.exe",
+    "new": "ala/mehrshad/solvers/enumerate_all.exe",
+    "sha256": "74f118937e493508b9466b480cf897d03cbbae8048b9d8c3ecb2d1ecb7f0cc76"
+  },
+  {
+    "old": "ala/mehrshad/g1.cpp",
+    "new": "ala/mehrshad/solvers/g1.cpp",
+    "sha256": "1138e0af78f50ce4b683aba394ba97c14b7aa823601b9268731c4d7559839196"
+  },
+  {
+    "old": "ala/mehrshad/g1.exe",
+    "new": "ala/mehrshad/solvers/g1.exe",
+    "sha256": "9706551f473129eb33483c869a3a56e637b93047987fb51bd217f599f9bf78af"
+  },
+  {
+    "old": "ala/mehrshad/PAPER.md",
+    "new": "ala/mehrshad/documents/research-notes/PAPER.md",
+    "sha256": "e918860f6d8eef94f72d3f792095801154f820a5ccb2f940fbdd51c93f4ff51a"
+  },
+  {
+    "old": "ala/mehrshad/README_v1_backup.md",
+    "new": "ala/mehrshad/documents/research-notes/README_v1_backup.md",
+    "sha256": "4295aa99978c36cf8f557b4401b19b463721cce171d3c40ec399897b5a3c659a"
+  },
+  {
+    "old": "ala/mehrshad/solve_block.cpp",
+    "new": "ala/mehrshad/solvers/solve_block.cpp",
+    "sha256": "59185ae8a976afa8f03c0e030c57de41c4cb7ff6ba07c588a569aa55447ac160"
+  },
+  {
+    "old": "ala/mehrshad/solve_block.exe",
+    "new": "ala/mehrshad/solvers/solve_block.exe",
+    "sha256": "c42f62d526d5f0cd424e334f460c6bf97f28008dad183642251200bbb03a273a"
+  },
+  {
+    "old": "ala/mehrshad/solve_block2.cpp",
+    "new": "ala/mehrshad/solvers/solve_block2.cpp",
+    "sha256": "68aafb8e3bd442487bc3bafddb74e2901a097f749c695c26131a2d0a6fe04f55"
+  },
+  {
+    "old": "ala/mehrshad/solve_one.cpp",
+    "new": "ala/mehrshad/solvers/solve_one.cpp",
+    "sha256": "1bead9c4b62b92907dadf2fc012e802d458f3dfd41348c0a2ebbb24f0c3de58a"
+  },
+  {
+    "old": "ala/mehrshad/solve_one.exe",
+    "new": "ala/mehrshad/solvers/solve_one.exe",
+    "sha256": "472f9ba222563da1b4217a77d54389c96479c4fae997a5787078583a08bb7be7"
+  },
+  {
+    "old": "ala/mehrshad/solve_topu.cpp",
+    "new": "ala/mehrshad/solvers/solve_topu.cpp",
+    "sha256": "2d0990b174152904af93458f9afdb8e3ec6b4b54fdce4071d620e14b3513c4ba"
+  },
+  {
+    "old": "ala/mehrshad/solve_topu.exe",
+    "new": "ala/mehrshad/solvers/solve_topu.exe",
+    "sha256": "424e1f605c4f25c6ff7b0116af2f755ddf38971cfbe5c34dd99ccd92a36e29ee"
+  },
+  {
+    "old": "ala/mehrshad/solve_vfixed.cpp",
+    "new": "ala/mehrshad/solvers/solve_vfixed.cpp",
+    "sha256": "eff15fe5ab96a93e8f4a230bab4a7bc876743e2f360ff86bb40d046316ef1669"
+  },
+  {
+    "old": "ala/mehrshad/solve_vfixed.exe",
+    "new": "ala/mehrshad/solvers/solve_vfixed.exe",
+    "sha256": "b550a2696af5e9a21be8b036f97f24e293ab664ff2f7c65ad3f6ca2ffd1bd207"
+  },
+  {
+    "old": "ala/mehrshad/wf.cpp",
+    "new": "ala/mehrshad/solvers/wf.cpp",
+    "sha256": "8d94c6d9907f32973ef05fc370dbee6012448aa98093f746f362786e3553602a"
+  },
+  {
+    "old": "ala/mehrshad/wf.exe",
+    "new": "ala/mehrshad/solvers/wf.exe",
+    "sha256": "eaddf2980dd67ba1d4821c50ce728819615893ac3fdc07e56c892b00552035f3"
+  },
+  {
+    "old": "ala/mehrshad2/alpha_exact.cpp",
+    "new": "ala/mehrshad2/solvers/alpha_exact.cpp",
+    "sha256": "64f81dfdfce847b8a95a2778267dea3f4f6120b1a090c610ac6189a13ded3d02"
+  },
+  {
+    "old": "ala/mehrshad2/alpha_exact.exe",
+    "new": "ala/mehrshad2/solvers/alpha_exact.exe",
+    "sha256": "c5bbb56171a0fff25312681844698aa8399dc5fb09cc60c17d91ac415f4d7b8b"
+  },
+  {
+    "old": "ala/mehrshad2/AP2_B_exact.cpp",
+    "new": "ala/mehrshad2/solvers/AP2_B_exact.cpp",
+    "sha256": "b51fe82ff92c103d01a7152262b547d2a799632a7cd4012e1bb7418970be6b5a"
+  },
+  {
+    "old": "ala/mehrshad2/AP2_B_exact.exe",
+    "new": "ala/mehrshad2/solvers/AP2_B_exact.exe",
+    "sha256": "4c854f605e89a96782115ee5f2bbd9cf17bd9dba0c530c20e73a028e62539b45"
+  },
+  {
+    "old": "ala/mehrshad2/AP_D_cover.cpp",
+    "new": "ala/mehrshad2/solvers/AP_D_cover.cpp",
+    "sha256": "fc2afb8151ee9c737a53457f07497998d8f77f48f6004a9aeeb4a71506d9e872"
+  },
+  {
+    "old": "ala/mehrshad2/AP_D_cover.exe",
+    "new": "ala/mehrshad2/solvers/AP_D_cover.exe",
+    "sha256": "200a0b9b0a89a2730e3db92183f57825b3d254e2975b6f10e2b475639fecc74c"
+  },
+  {
+    "old": "ala/mehrshad2/circ_8_4_labeled_graph.png",
+    "new": "ala/mehrshad2/presentations/circ_8_4_labeled_graph.png",
+    "sha256": "94a5d8be168ac91aaf3fff9c3fa1e2b7acf1e32ad2e313944e67e15ec6c9cc22"
+  },
+  {
+    "old": "ala/mehrshad2/consecutive_B_cover.cpp",
+    "new": "ala/mehrshad2/solvers/consecutive_B_cover.cpp",
+    "sha256": "e4f37ab8e11c7d99d9b8f5b634e9db0a86b78aa70a90acf8241be4052ccda299"
+  },
+  {
+    "old": "ala/mehrshad2/consecutive_B_cover.exe",
+    "new": "ala/mehrshad2/solvers/consecutive_B_cover.exe",
+    "sha256": "74fa987c5d459fedd9cc2fea6c371086f8068ea5b152ea043d20c9687429bbdb"
+  },
+  {
+    "old": "ala/mehrshad2/custom_outer_batch.cpp",
+    "new": "ala/mehrshad2/solvers/custom_outer_batch.cpp",
+    "sha256": "20f47c62505c1711c1f1576dd2e86084f725e0b69d79e18b9f49110ec35cc793"
+  },
+  {
+    "old": "ala/mehrshad2/custom_outer_batch_invalid_count.exe",
+    "new": "ala/mehrshad2/solvers/custom_outer_batch_invalid_count.exe",
+    "sha256": "a570d0069994bc1d410e92924e4298089a8f905b13c3e941bc71761e69bc8b63"
+  },
+  {
+    "old": "ala/mehrshad2/custom_outer_batch_v2.exe",
+    "new": "ala/mehrshad2/solvers/custom_outer_batch_v2.exe",
+    "sha256": "4d930ad2176cfbbb37eefcc42d8b4bcb255db8239a0193b0a8fb4bd137806a25"
+  },
+  {
+    "old": "ala/mehrshad2/DIVISIBILITY_FA.md",
+    "new": "ala/mehrshad2/documents/proofs/DIVISIBILITY_FA.md",
+    "sha256": "df53b90772f8f739a50fe218a2e1a2a2dddea9f0626db02f609710274d2f7d20"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_AP_batch.cpp",
+    "new": "ala/mehrshad2/solvers/fixed_AP_batch.cpp",
+    "sha256": "646cf6ecf34a9f02740122f1f39bda14d83fa75da2310212a00c3a8f264cdf3e"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_AP_batch.exe",
+    "new": "ala/mehrshad2/solvers/fixed_AP_batch.exe",
+    "sha256": "d3138d81877fbebd1c8fe4401f3a2a5a839dad1ddb0089a0260b0e84f80ea00f"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_AP_B_exact.cpp",
+    "new": "ala/mehrshad2/solvers/fixed_AP_B_exact.cpp",
+    "sha256": "a14a33714e545f8cf952750c2ed62629ce58f0eba812a6211530c03e74ecc2d8"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_AP_B_exact.exe",
+    "new": "ala/mehrshad2/solvers/fixed_AP_B_exact.exe",
+    "sha256": "ae06910d2be7f11255d847b88ada33b5b1c0e5d626230981cee93f607da922c0"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_B_exact.cpp",
+    "new": "ala/mehrshad2/solvers/fixed_B_exact.cpp",
+    "sha256": "8b7edeacb0e97ec1928c11d5226c3de53b52eb7526581991d349d10a875a0830"
+  },
+  {
+    "old": "ala/mehrshad2/fixed_B_exact.exe",
+    "new": "ala/mehrshad2/solvers/fixed_B_exact.exe",
+    "sha256": "9e1d1054bbbf6ad9d29ddfa340c96dc1d0db5aef04745435899756408cf26d67"
+  },
+  {
+    "old": "ala/mehrshad2/FORMULA_FA_m1_k1_n4w2.md",
+    "new": "ala/mehrshad2/documents/proofs/FORMULA_FA_m1_k1_n4w2.md",
+    "sha256": "36f97dfe7b53010c9724dab603db7830fe3cbbdb40a7185373ecf7c2d1c1e994"
+  },
+  {
+    "old": "ala/mehrshad2/free_A_fixed_B_batch.cpp",
+    "new": "ala/mehrshad2/solvers/free_A_fixed_B_batch.cpp",
+    "sha256": "7203059b4d2f231a66bb6f761f4ecad5aedafc69fab67ef4578a926b7204a1a9"
+  },
+  {
+    "old": "ala/mehrshad2/free_A_fixed_B_batch.exe",
+    "new": "ala/mehrshad2/solvers/free_A_fixed_B_batch.exe",
+    "sha256": "3db5ba1c8edd55650777dfae21a190874f495a0f8a5438011459bef8f2f1f0af"
+  },
+  {
+    "old": "ala/mehrshad2/free_A_prefix_batch.cpp",
+    "new": "ala/mehrshad2/solvers/free_A_prefix_batch.cpp",
+    "sha256": "b7bb72d0bbdc2469d11d95733473f0f839aee3121cf126a476a43335b900666c"
+  },
+  {
+    "old": "ala/mehrshad2/free_A_prefix_batch.exe",
+    "new": "ala/mehrshad2/solvers/free_A_prefix_batch.exe",
+    "sha256": "c1f78914bed271d43a54954aa218ff4478c659f85783976c9e195cfe8b33ad1e"
+  },
+  {
+    "old": "ala/mehrshad2/gear_cover.cpp",
+    "new": "ala/mehrshad2/solvers/gear_cover.cpp",
+    "sha256": "d0618ef26453bc4638ee72c99762ea13fea3409174728a0b6a483f5c5771d29d"
+  },
+  {
+    "old": "ala/mehrshad2/gear_cover.exe",
+    "new": "ala/mehrshad2/solvers/gear_cover.exe",
+    "sha256": "9a74b3dd1837a1aa6a460c8a75aeee1784910b34f189d52f86c4e4b02819f8ff"
+  },
+  {
+    "old": "ala/mehrshad2/gear_seed.cpp",
+    "new": "ala/mehrshad2/solvers/gear_seed.cpp",
+    "sha256": "9d9d03d7b72fd31d6ffd074ac686a2c1f4480383caca6b6b075abc19659d7176"
+  },
+  {
+    "old": "ala/mehrshad2/gear_seed.exe",
+    "new": "ala/mehrshad2/solvers/gear_seed.exe",
+    "sha256": "8595591b7954eda7babb50d2ec676ee2028c930f537ed18c4f99c90e69ce7594"
+  },
+  {
+    "old": "ala/mehrshad2/kaheni_example_graphs.zip",
+    "new": "ala/mehrshad2/archives/kaheni_example_graphs.zip",
+    "sha256": "ba67b59fee2a67dfbe5680fdcf4f5cf1b30ca5f62eec8a0a3ba2867b1377198a"
+  },
+  {
+    "old": "ala/mehrshad2/kaheni_presentation.html",
+    "new": "ala/mehrshad2/presentations/kaheni_presentation.html",
+    "sha256": "d9c74ed6af4231bddbd8277b300f8754d21ecff94de41a5a834c59fdb01f9006"
+  },
+  {
+    "old": "ala/mehrshad2/kaheni_presentation.pdf",
+    "new": "ala/mehrshad2/presentations/kaheni_presentation.pdf",
+    "sha256": "2940c7eb06500706740cf28d9151fac8408327b4421efb7c66ad1201c89baab0"
+  },
+  {
+    "old": "ala/mehrshad2/LIFT_CATALOGUE_7.md",
+    "new": "ala/mehrshad2/documents/proofs/LIFT_CATALOGUE_7.md",
+    "sha256": "475fd0c1770beafb092a6ea5d8b1034329cd44b29632199109dc31239860b6f8"
+  },
+  {
+    "old": "ala/mehrshad2/LIFT_CATALOGUE_9.md",
+    "new": "ala/mehrshad2/documents/proofs/LIFT_CATALOGUE_9.md",
+    "sha256": "495b2e3aa445c7b8d6cc80a07acd46b36992486743961b690d25a8dc41c0c4d0"
+  },
+  {
+    "old": "ala/mehrshad2/multi_D_batch.cpp",
+    "new": "ala/mehrshad2/solvers/multi_D_batch.cpp",
+    "sha256": "f966da66cf405fed11d2f9c9d823337cf39d04ede45378f8993a53451b85fad5"
+  },
+  {
+    "old": "ala/mehrshad2/multi_D_batch.exe",
+    "new": "ala/mehrshad2/solvers/multi_D_batch.exe",
+    "sha256": "dbbe37ac2e179a736d7abff344a8419b63889a3471517f9909978abd8026ef83"
+  },
+  {
+    "old": "ala/mehrshad2/packed_AB_prefix_batch.cpp",
+    "new": "ala/mehrshad2/solvers/packed_AB_prefix_batch.cpp",
+    "sha256": "db5e55d8e61bdcd139c0836a88072173787631785153cef4097ec124343ec785"
+  },
+  {
+    "old": "ala/mehrshad2/packed_AB_prefix_batch.exe",
+    "new": "ala/mehrshad2/solvers/packed_AB_prefix_batch.exe",
+    "sha256": "31aca06268396fc8feb6700304e07b69786a8c4d499920da5048a997c58a3f08"
+  },
+  {
+    "old": "ala/mehrshad2/pair_search.cpp",
+    "new": "ala/mehrshad2/solvers/pair_search.cpp",
+    "sha256": "a291bcd6aeb15d6ff9026ebf0052b89f2fab19e9a4dfe98989cba7afa359ce47"
+  },
+  {
+    "old": "ala/mehrshad2/pair_search.exe",
+    "new": "ala/mehrshad2/solvers/pair_search.exe",
+    "sha256": "060c395b8c8117c686974eff042ef0e09d0e971d2d419313e0b79c62b21f87c4"
+  },
+  {
+    "old": "ala/mehrshad2/periodic_AP_D_exact.cpp",
+    "new": "ala/mehrshad2/solvers/periodic_AP_D_exact.cpp",
+    "sha256": "aa1c5059c889ff6d45dc21354dda5ec41ded803f3527502c17f30c284d23b4c7"
+  },
+  {
+    "old": "ala/mehrshad2/periodic_AP_D_exact.exe",
+    "new": "ala/mehrshad2/solvers/periodic_AP_D_exact.exe",
+    "sha256": "baff6847ebef675ab84ca35c870d553969414f33efaea53db2df840efb87db1c"
+  },
+  {
+    "old": "ala/mehrshad2/prefix_AP_D_exact.cpp",
+    "new": "ala/mehrshad2/solvers/prefix_AP_D_exact.cpp",
+    "sha256": "c7611c8f1a298683a312483348115b6e667e1574415795fd2405e834e32749b3"
+  },
+  {
+    "old": "ala/mehrshad2/prefix_AP_D_exact.exe",
+    "new": "ala/mehrshad2/solvers/prefix_AP_D_exact.exe",
+    "sha256": "8f7505b2909c9da7ab97d26bb9ec48f67b8942707f1f0a7b0d8dabde60b9e63c"
+  },
+  {
+    "old": "ala/mehrshad2/prefix_batch.cpp",
+    "new": "ala/mehrshad2/solvers/prefix_batch.cpp",
+    "sha256": "98a3497b51dbb58cef0325701796e807f89a578e761409592be9a230518e568e"
+  },
+  {
+    "old": "ala/mehrshad2/prefix_batch.exe",
+    "new": "ala/mehrshad2/solvers/prefix_batch.exe",
+    "sha256": "b2f98585dc48ec1b85ef8248f954d1dbb3abc19735622ea7a99e844239f5c91f"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_affine_strip_certificate.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_affine_strip_certificate.md",
+    "sha256": "d5d84113a3adc03acc8c57ea5cd1fe92df089edd60346c8c43c5e63d3d309351"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_connected_one_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_connected_one_outer.md",
+    "sha256": "2233f194085846f2a9f244a9c8528e760c294c4f425d13c9d2041797458ac4fb"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_edge_path_padding.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_edge_path_padding.md",
+    "sha256": "ff444ef64f7e19a1a0d35cd44ec7ef07b6d47de1205a47298e94d2db1c9020f6"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_arithmetic_obstructions.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_arithmetic_obstructions.md",
+    "sha256": "c3fac8be4fac2251f0f5b2b2b2248dbc744ce4584fe0cfc06a80cb079579ee98"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_circulant_6_3_even_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_circulant_6_3_even_outer.md",
+    "sha256": "3423dc121fca9339d3bbe45d7d1770f2a243248170c24eaf437c20a2731ea62d"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_circulant_6_3_small_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_circulant_6_3_small_outer.md",
+    "sha256": "ac6b0c1a8615df8b167a0e3a0fe8ba527e0e446ac4466baaa90104c5b6348ee5"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_circulant_8_4_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_circulant_8_4_outer.md",
+    "sha256": "2f74e2e8571ddc29c834d6c3c67c5cdb9645509ae2cd46cbc894ce38b43f4f0d"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_COLLECTION.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_COLLECTION.md",
+    "sha256": "5020a746d2c16496528e1e6a96f3522f869f947ad230639daf54168e7f3201eb"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_connected_even_through34.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_connected_even_through34.md",
+    "sha256": "fb87caf720c1fbb302285757fec5e9041bfebbbd155bab839f24928f92889431"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_finite_one_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_finite_one_outer.md",
+    "sha256": "0ade9dc879302b673e97841c16904c8497a71a3b0e97ea6837e05c0835728cf5"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_kaheni_blowup.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_kaheni_blowup.md",
+    "sha256": "d57499072a1179a1a5dbec2f3340e7738e0cacc4a44ed02a3c0e3ae03f514f41"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_kaheni_odd_blocks.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_kaheni_odd_blocks.md",
+    "sha256": "bd83f2b3d4f89309a960f2e79bf6760a7cd76dea59e734fe96084c15c2e6d5cc"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_kaheni_paired_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_kaheni_paired_outer.md",
+    "sha256": "40b33a902d1b7cf08a2f17f62b2a87d81db4e32f199c2c1ab7e3c335f09cfb2d"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_moment_guidance.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_moment_guidance.md",
+    "sha256": "57d94e9c0a582768ca0215bc73f2911f538239401f7da1d50326fcbc26691c3d"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n5_k7.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n5_k7.md",
+    "sha256": "e3b04aca5353c5515a8a0b6e011938e8276d8557f5fcfb8c612d6f61f733a53e"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n5_k8.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n5_k8.md",
+    "sha256": "5b1eef34aa141c25756cd2bbb695924661ff0ebe7722acaba230fc865cdd8cb6"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n7_one_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n7_one_outer.md",
+    "sha256": "19134b04c8bc416a60f0e8026fa4c7dc190ef6a2f20ab2bbe2da64a38c87dd10"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n8_224_all_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n8_224_all_outer.md",
+    "sha256": "2d7fdaa42c0c5d2179686330b86b3fd52c6eddf04fcee66c004588e2655c0baf"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n8_connected_all_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n8_connected_all_outer.md",
+    "sha256": "d66c964e30e83001f3d830e0501880903b36d4f2e4694faed9bff9a3f5cd2114"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_n8_template_classification.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_n8_template_classification.md",
+    "sha256": "059d86ad4a28db2cbac199c69a1a9eee33a3f807dba7380d5b98983261b3530f"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_new_full_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_new_full_outer.md",
+    "sha256": "737d8307f4fdb1d1af09e7165bed26a0473459b82883297f9afb35841226cf7a"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_noncirculant_8_4_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_noncirculant_8_4_outer.md",
+    "sha256": "4ba73bd70fbf2cc8d2b8f145080ca003f0006a29c8ac21ae436eec1c63292853"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_one_outer_through14.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_one_outer_through14.md",
+    "sha256": "378f3c982f2166aaa6bb51b759c884fba2ae746a4652bf472e24cd8a9e6b0d7b"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_R_even_obstruction.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_R_even_obstruction.md",
+    "sha256": "3f3cc91effe15c5900b68da8e1698938c13e4347a5d9cd17a89545eac17b28e3"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_small_outer_catalog.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_small_outer_catalog.md",
+    "sha256": "842a787c1fde753c4b98052876abd676aab4ec46db8729267a7d0f115b9fa6a4"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_three_edge_core_trades.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_three_edge_core_trades.md",
+    "sha256": "b4d64091d70e7f7c3ceeee2e44cf9081dc1818658cdfccae0869ef0b6b24121a"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_two_outer_progress.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_two_outer_progress.md",
+    "sha256": "2ece1e641878dd826d3d4139765696b45c3e5edd38eea35e71bcbea5a8e27808"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_FA_uniform_low_set.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_FA_uniform_low_set.md",
+    "sha256": "249c7e8776bdfa75b87d7d5738fe44587667c5f3db1ff2d56465e55f80ecdbd5"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_gear_route.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_gear_route.md",
+    "sha256": "d449e2b3dbd97bc3e4682589eb8ca72e98d12f53765736923b5da8268934c471"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_hybrid_R.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_hybrid_R.md",
+    "sha256": "50c033fffaddedaed4b1fd2e3970049c10d11f825e73f745e27c1da540e181ea"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_mixed_replication.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_mixed_replication.md",
+    "sha256": "1521b95a738cbfe755eb3f4c17f2f164873507cc661d0ff75a70e184c2cca0ba"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_n3_all_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_n3_all_outer.md",
+    "sha256": "17e69b34c51a58dee7e14388cc705d74d59fb063a2eb7f01b2eeb86f0489b714"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_n4_all_cores.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_n4_all_cores.md",
+    "sha256": "7b01e2899589c7750e08b71aea66e83e7bc03b765c073ae7f5036997e7e178cd"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_n5_fixed_outer5.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_n5_fixed_outer5.md",
+    "sha256": "7b7616d94691e44c335e8453b3d8619d580bbe691aacaed5ce084f5e3e8517d9"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_n5_frontier.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_n5_frontier.md",
+    "sha256": "109d6633936b1b27ab32673b18a283c60694ba2eaebd3282442c463108cbffe9"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_n6_all_cores.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_n6_all_cores.md",
+    "sha256": "5b70ba537dbf98bfe86faafbb2d6c247886e26f66e604108c870b650687a99b6"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_odd_cycle_even_outer.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_odd_cycle_even_outer.md",
+    "sha256": "69eb4886dddbf1bdf3a556dd15b577b58afa4166164d86e2ddd02b63a919c27b"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_odd_cycle_lifts.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_odd_cycle_lifts.md",
+    "sha256": "39a90bf7011a42ffd9ed4c39a5dad2a9b127cece5ee62a1a43f13992a178a1d6"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_one_outer_vertex.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_one_outer_vertex.md",
+    "sha256": "18b2e79dbe7f6452c6641bb95c4f84865717215f2b8826c5bedf7af5ed8e7a84"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_outer_extension.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_outer_extension.md",
+    "sha256": "5f25b3d264c2c3f9f2ae6cf4b43820e24fe79fc9699b72bce1e3934375d82e62"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_parity_necessary_test.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_parity_necessary_test.md",
+    "sha256": "0d8a86cbb7f70d7fcf715b49aa159043d0941788a50709b7bcb5aaf71907f622"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_periodic_certificates.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_periodic_certificates.md",
+    "sha256": "cbc75673f9a22c3f0597b5d80fbf55a524bf49d349b28aa84308c6c5918609bd"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_relaxed_outer_extension.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_relaxed_outer_extension.md",
+    "sha256": "80d82379bedae4da34f6c785b7b6ae426cfbffd26d950ca4ded08f8a71c0a2c3"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_replication.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_replication.md",
+    "sha256": "ec27efc9f7302ebae26a0f069ef4536d5eb30667d8a3b095d5fab9d64ec0e7a1"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_R_trades.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_R_trades.md",
+    "sha256": "e6a32957fa3db702fb0cc8e85c39afe47d7c3b2f7a8c0d0b1011f515302e54bb"
+  },
+  {
+    "old": "ala/mehrshad2/PROOFS_uniform_odd_splitting.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOFS_uniform_odd_splitting.md",
+    "sha256": "ed34aa65778cdcfa83bbce212bf7e111ba4dd87d012d882f640b62e2730b0b78"
+  },
+  {
+    "old": "ala/mehrshad2/PROOF_nonalpha_block_scaling_obstruction.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOF_nonalpha_block_scaling_obstruction.md",
+    "sha256": "4166c6b5ac119ef4c4170791a8dc5b9616bb9cebee156705daa922455ee7d4c6"
+  },
+  {
+    "old": "ala/mehrshad2/PROOF_rejected_AP2.md",
+    "new": "ala/mehrshad2/documents/proofs/PROOF_rejected_AP2.md",
+    "sha256": "5e73eee46773f132043f7e3184aa07ff9f7f1517b3fc871c59efa2ce02ce6385"
+  },
+  {
+    "old": "ala/mehrshad2/PROVED_PERIODIC_FORMULAS_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/PROVED_PERIODIC_FORMULAS_FA.md",
+    "sha256": "0a165f901511098fea81475ef5182029912505ea424702d3d376c8f2b5c371e6"
+  },
+  {
+    "old": "ala/mehrshad2/PYSR_RESEARCH_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/PYSR_RESEARCH_FA.md",
+    "sha256": "0e1414d3540778086b5b7e28757b0063bc479d92d35b58118fcda219ffb96d4e"
+  },
+  {
+    "old": "ala/mehrshad2/PYSR_RESULT_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/PYSR_RESULT_FA.md",
+    "sha256": "ea3dc4b4b82d6c13540cb285dfbe9f2e192bc3f8a5ea3f0c7b56047230b3dbd4"
+  },
+  {
+    "old": "ala/mehrshad2/RESEARCH_LOG.md",
+    "new": "ala/mehrshad2/documents/research-notes/RESEARCH_LOG.md",
+    "sha256": "02b3b2d0e125e740445b7dbd349c82b3c44a2e046247764b63189b40c816398d"
+  },
+  {
+    "old": "ala/mehrshad2/RESEARCH_MAP_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/RESEARCH_MAP_FA.md",
+    "sha256": "15f2f5255456f1c3a46af47b198281604b264e315a5269fa7c21330d74b13439"
+  },
+  {
+    "old": "ala/mehrshad2/RESULT_2026_11_14_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/RESULT_2026_11_14_FA.md",
+    "sha256": "ffa5963e785c8e5d08df2bef3fd7b77e258683dbb134bd89e674106dd5ce869b"
+  },
+  {
+    "old": "ala/mehrshad2/RESULT_PERIODIC_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/RESULT_PERIODIC_FA.md",
+    "sha256": "0a10badbb858197bb2f2ad73c59abc9812a2e7d435bbe0bd47dc15ac29fbffee"
+  },
+  {
+    "old": "ala/mehrshad2/REVIEW_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/REVIEW_FA.md",
+    "sha256": "18b51b8c576715a897c180c9d24eec5ed1be6ba4a8f8a94b10bee56c5e695e53"
+  },
+  {
+    "old": "ala/mehrshad2/R_TRADE_FORMULAS.md",
+    "new": "ala/mehrshad2/documents/proofs/R_TRADE_FORMULAS.md",
+    "sha256": "22fc45e0babe75df6d3c55a86ff24cf4e67c18796d2444cc15763fd516d26fe4"
+  },
+  {
+    "old": "ala/mehrshad2/SESSION_RESULTS_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/SESSION_RESULTS_FA.md",
+    "sha256": "267d22840580ee2f67f3eda88c3755ac4412bb86c572e7d4cfba2d51f9165b2e"
+  },
+  {
+    "old": "ala/mehrshad2/STATE_FA.md",
+    "new": "ala/mehrshad2/documents/research-notes/STATE_FA.md",
+    "sha256": "db41ccb22206c21f28bb0719a53c66e58a00a2e06aa92a1928f5db866a130429"
+  },
+  {
+    "old": "ala/mehrshad2/t2_exact.cpp",
+    "new": "ala/mehrshad2/solvers/t2_exact.cpp",
+    "sha256": "b0544540daf0dfc8c0a31cca76ce908a07a6faaf6b8bf7e1ad8e68f63ea86421"
+  },
+  {
+    "old": "ala/mehrshad2/t2_exact.exe",
+    "new": "ala/mehrshad2/solvers/t2_exact.exe",
+    "sha256": "33549e8c5f8c2adc2119c2a7651828eb0d47280f5f6a51cafed05c84f27a0d9b"
+  },
+  {
+    "old": "ala/mehrshad2/three_segment_symbolic.cpp",
+    "new": "ala/mehrshad2/solvers/three_segment_symbolic.cpp",
+    "sha256": "93ac42fcc4b80f2969060ccc5a6d51fcc89b9527f3447063f0088f3b6df1bc46"
+  },
+  {
+    "old": "ala/mehrshad2/three_segment_symbolic.exe",
+    "new": "ala/mehrshad2/solvers/three_segment_symbolic.exe",
+    "sha256": "b1a318c9c26071366dbb4e3aa5869a64267d76dc0995d605a765d35379ef303b"
+  },
+  {
+    "old": "ala/mehrshad2/two_C4_AP_cover.cpp",
+    "new": "ala/mehrshad2/solvers/two_C4_AP_cover.cpp",
+    "sha256": "727b55d66d4997f50636883239e310e9a9c8deb10b8c724e5c3f2cf150a74255"
+  },
+  {
+    "old": "ala/mehrshad2/two_C4_AP_cover.exe",
+    "new": "ala/mehrshad2/solvers/two_C4_AP_cover.exe",
+    "sha256": "988fa519a9495325e6b15607bd025e0aa94476dc28d4b6424330f141aac549df"
+  },
+  {
+    "old": "ala/mehrshad2/variable_B_prefix_batch.cpp",
+    "new": "ala/mehrshad2/solvers/variable_B_prefix_batch.cpp",
+    "sha256": "1bdc241db11b7465b2b61eee628e93111ede773558b2881194c1ff5e27c56b92"
+  },
+  {
+    "old": "ala/mehrshad2/variable_B_prefix_batch.exe",
+    "new": "ala/mehrshad2/solvers/variable_B_prefix_batch.exe",
+    "sha256": "94b6670ca172ebe214b64d17dd1b09efae79a9bc9904e244accdd7393b932fb6"
+  },
+  {
+    "old": "ala/mehrshadanti/PROOFS_FA_circulants_and_nongraceful.md",
+    "new": "ala/mehrshadanti/documents/proofs/PROOFS_FA_circulants_and_nongraceful.md",
+    "sha256": "f9dd7780bf4f730325a38aad43e8232b1630d85bf7c27bb50bb3a704188afb0d"
+  },
+  {
+    "old": "ala/mehrshadanti/PROOFS_FA_kaheni_extensions_and_complete_blocks.md",
+    "new": "ala/mehrshadanti/documents/proofs/PROOFS_FA_kaheni_extensions_and_complete_blocks.md",
+    "sha256": "029f41d330891d27715aa6693a015b843a119483a33f787a402b9e7c6a39a0f4"
+  },
+  {
+    "old": "ala/mehrshadanti/PROOFS_FA_n5_C10_complete_and_connected_cycles.md",
+    "new": "ala/mehrshadanti/documents/proofs/PROOFS_FA_n5_C10_complete_and_connected_cycles.md",
+    "sha256": "8a2b7e7b7a76b91bd9381e91784bf01a702323c99d2513c578226cdd542a10d6"
+  },
+  {
+    "old": "ala/mehrshadanti/PROOFS_FA_noncirculant_blowups_and_r12.md",
+    "new": "ala/mehrshadanti/documents/proofs/PROOFS_FA_noncirculant_blowups_and_r12.md",
+    "sha256": "d9b90dbdf260bc9adde5b24097cda42c1b2a3b833e5a0b117d7b963f6c9fedde"
+  },
+  {
+    "old": "ala/mehrshadanti/PROOFS_FA_sC4_and_n8_completion.md",
+    "new": "ala/mehrshadanti/documents/proofs/PROOFS_FA_sC4_and_n8_completion.md",
+    "sha256": "503a7e2647b6752ee73ddeb828afae0128902028389c0f3a3f2ea322c4f7f8a7"
+  }
+]

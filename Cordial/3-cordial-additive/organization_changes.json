@@ -1,0 +1,52 @@
+[
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\01_documents\\README.md",
+    "before_sha256": "7c19178ce1f9b09140da7e755acefe58153af1253a737a747ab4a6e387287767",
+    "after_sha256": "ca6a9ea8dc559dab2f292005f44fe40595360a9376d94be30ef033039b7895ea"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\README_root_original.md",
+    "before_sha256": "d57865f4e2c9154f1e92b1c5118c7d2fd906fa5cf4b4f3b698b4e72882844114",
+    "after_sha256": "9aad41339c344b1d523ef88a5271a2e5548b43e5186eb6cf0d4623d7faf58020"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\vendor\\package\\contrib\\render-a11y-string\\README.md",
+    "before_sha256": "1cb95dc3d548fdd5938c5ad228f51f9c8ed8c34bb013f5a0cc3a8b23092c27c1",
+    "after_sha256": "0c25ea1f1489c293e7b14a6808e890744fad286730ac6669be7d485a88821e61"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\vendor\\package\\src\\fonts\\README.md",
+    "before_sha256": "50de475712625ba73d37ee099f87b42682ada2f7762274f85872ca341aa22439",
+    "after_sha256": "c452495d7505f334492e25fb9f2eac66fbbf0d2f661aa93c16e4f54ceed52db7"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\vendor\\package\\src\\functions\\README.md",
+    "before_sha256": "fcd522d225e96b36be824538408088e49bf8c08d1698708d608b97d5ced905ce",
+    "after_sha256": "ad930263d19e89dae6bd237e30dc1a889a910e5ee9e95aaaad7f49e5dfbcaf17"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\vendor\\package\\src\\README.md",
+    "before_sha256": "f51ab585d2aeaacb7826deed3ffcd703f7eabd97ab5af0e83d449222ddba1376",
+    "after_sha256": "373066cdce313a60d414a3cd72ad83a65a8c2ec1094ef155915d8935c42784ad"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\vendor\\README.md",
+    "before_sha256": "72920dc9f998ec9873e12313a0d1dabb46bbb8defa5b93dacaad4e77cce5662d",
+    "after_sha256": "93002be65702f5463652f2dda9066fd45cea906301a2b9fc422aa0af75b3f5d5"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\README.md",
+    "before_sha256": "10262575b7b76a6800543edccf08f222d11ceab3ed4f23846a8729304626a2c2",
+    "after_sha256": "64c9b2e5b8e0fc60c7ded274171e01b391627bf83697db0b2c6205eda545de69"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\build_report.mjs",
+    "before_sha256": "d2dc6544558546c02cdf01ecfc4ed05e0cc38d9cbcef4647913a9494cce6ec03",
+    "after_sha256": "8e279d9f70c7570be2d0a55a9bc8253aa241714b2a0ba2d8da39cd3e8304410e"
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\qa_report.py",
+    "before_sha256": "c379cefad76a8aa2acaaaeddcccd0cbbddd9d67621dbddb352d4988b7544c7f2",
+    "after_sha256": "67879bd895a7ecc31122f4cac096578c4a6544b9e829f21345cb7d11d26abe02"
+  }
+]

@@ -4,7 +4,7 @@ from general_t2 import verify
 ROOT=Path(__file__).resolve().parent
 rows=[]
 for n in range(3,24,2):
-    row=json.loads(subprocess.check_output([str(ROOT/'consecutive_B_cover.exe'),str(n),'2'],text=True))
+    row=json.loads(subprocess.check_output([str(ROOT/'solvers/consecutive_B_cover.exe'),str(n),'2'],text=True))
     if row['status']=='FOUND':
         L=[[4*n],list(range(n)),row['C'],[row['D']]]
         assert verify(1,1,[n],sum(L,[]))

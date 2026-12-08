@@ -61,5 +61,5 @@ if __name__=='__main__':
   cert=rng.choice(certs);m=rng.randrange(1,8);k=rng.randrange(1,8);s=rng.choice([3,5,7,9,15,21]);modes=[rng.randrange(min(r,s)+1) for r in cert['parts']]
   L,p=lift(construct(m,k,cert),cert['parts'],s,mode_voltages(cert['parts'],modes));checks+=1
   if len(examples)<8:examples.append({'m':m,'k':k,'s':s,'base_parts':cert['parts'],'modes':modes,'parts':p,'labels':L})
- result={'checks':checks,'failures':0,'proof':'PROOFS_odd_cycle_lifts.md','claim':'A base cycle of half-length r with net 0/1 voltage v lifts to gcd(s,v) cycles of half-length rs/gcd(s,v), and the explicit Ala labeling remains graceful.'}
+ result={'checks':checks,'failures':0,'proof':'documents/proofs/PROOFS_odd_cycle_lifts.md','claim':'A base cycle of half-length r with net 0/1 voltage v lifts to gcd(s,v) cycles of half-length rs/gcd(s,v), and the explicit Ala labeling remains graceful.'}
  (ROOT/'results'/'odd_cycle_lift_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8');(ROOT/'results'/'odd_cycle_lift_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))

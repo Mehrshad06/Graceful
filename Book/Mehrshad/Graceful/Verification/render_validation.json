@@ -1,0 +1,77 @@
+{
+  "mathErrors": [],
+  "results": [
+    {
+      "folder": ".",
+      "overflow": []
+    },
+    {
+      "folder": "00-Foundations",
+      "overflow": []
+    },
+    {
+      "folder": "01-t1-Perfect-Matching",
+      "overflow": []
+    },
+    {
+      "folder": "02-m=k=1-n=4w+2-t=2",
+      "overflow": []
+    },
+    {
+      "folder": "03-t2-Small-Cores",
+      "overflow": []
+    },
+    {
+      "folder": "04-n=5-C10-and-C4+C6",
+      "overflow": []
+    },
+    {
+      "folder": "05-n=8-All-Cores",
+      "overflow": []
+    },
+    {
+      "folder": "06-t2-Connected-Cycles",
+      "overflow": []
+    },
+    {
+      "folder": "07-t2-Small-Outer-Catalogs",
+      "overflow": []
+    },
+    {
+      "folder": "08-t2-Replication-and-R-Trades",
+      "overflow": []
+    },
+    {
+      "folder": "09-Periodic-Certificates",
+      "overflow": []
+    },
+    {
+      "folder": "10-Lifts-and-Extensions",
+      "overflow": []
+    },
+    {
+      "folder": "11-Moments-and-Template-Obstructions",
+      "overflow": []
+    },
+    {
+      "folder": "12-Higher-Degree-Circulant-Cores",
+      "overflow": []
+    },
+    {
+      "folder": "13-Noncirculant-Cores",
+      "overflow": []
+    },
+    {
+      "folder": "14-Complete-Blocks-and-Kaheni-Lifts",
+      "overflow": []
+    },
+    {
+      "folder": "15-Proved-Nongraceful-Cases",
+      "overflow": []
+    },
+    {
+      "folder": "16-Status-and-Open-Problems",
+      "overflow": []
+    }
+  ]
+}

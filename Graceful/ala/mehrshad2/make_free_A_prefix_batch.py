@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(__file__).resolve().parent;s=(p/'prefix_AP_D_exact.cpp').read_text().replace('vector<int> dFixed;', 'vector<int> aFixed; vector<int> dFixed;')
+p=Path(__file__).resolve().parent;s=(p/'solvers/prefix_AP_D_exact.cpp').read_text().replace('vector<int> dFixed;', 'vector<int> aFixed; vector<int> dFixed;')
 s=s.replace('bool assign(int v,int x){','bool assign(int v,int x){\n if(x<0||x>q)return false;')
 s=s.replace('for(int a=0;a<m;a++)if(!assign(a,q-a))return;', 'if(!aFixed.empty() && (int)aFixed.size()!=m)throw runtime_error("A size");\n for(int a=0;a<m;a++)if(!assign(a,aFixed.empty()?q-a:aFixed[a]))return;')
 s=s.replace('if(argc>9){','if(argc>9 && string(argv[9])!="-"){')
@@ -13,4 +13,4 @@ int main(){string line;while(getline(cin,line)){
  if(single_main((int)av.size(),av.data()))return 2;
 }return 0;}
 '''
-(p/'free_A_prefix_batch.cpp').write_text(s,encoding='utf-8')
+(p/'solvers/free_A_prefix_batch.cpp').write_text(s,encoding='utf-8')

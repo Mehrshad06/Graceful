@@ -1,0 +1,17 @@
+﻿edge_group,vertex_u,vertex_v,label_u,label_v,absolute_difference
+AB,a0,b0,16,0,16
+AB,a0,b1,16,1,15
+AB,a0,b2,16,2,14
+AB,a0,b3,16,3,13
+BC,b0,c0,0,12,12
+BC,b0,c1,0,4,4
+BC,b1,c1,1,4,3
+BC,b1,c2,1,7,6
+BC,b2,c2,2,7,5
+BC,b2,c3,2,13,11
+BC,b3,c3,3,13,10
+BC,b3,c0,3,12,9
+CD,c0,d0,12,5,7
+CD,c1,d0,4,5,1
+CD,c2,d0,7,5,2
+CD,c3,d0,13,5,8

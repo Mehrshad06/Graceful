@@ -1,0 +1,74 @@
+# search-and-discovery
+
+این نمایه به فایل‌های اجرایی اصلی اشاره می‌کند. برای اجرا، وارد پوشهٔ خود برنامه شوید.
+
+- [ala/mehrshad/scan.py](../../ala/mehrshad/scan.py) — 
+- [ala/mehrshad2/advance_fixed_frontier.py](../../ala/mehrshad2/advance_fixed_frontier.py) — 
+- [ala/mehrshad2/affine_lift_milp.py](../../ala/mehrshad2/affine_lift_milp.py) — Lift a finite graceful seed by matching affine interval boundaries.  This discovers arbitrary intermediate slopes and streams crossing C labels. The MILP is only a proposer; affine
+- [ala/mehrshad2/arithmetic_pair_seed_search.py](../../ala/mehrshad2/arithmetic_pair_seed_search.py) — Joint exact-cover MILP for two arithmetic core label sets. Positive seeds permit both outer sizes to grow by a proved lemma. The optimizer is a proposer; all results pass an indepe
+- [ala/mehrshad2/circulant_6_3_affine_search.py](../../ala/mehrshad2/circulant_6_3_affine_search.py) — Try exact affine lifts of verified degree-three seeds.
+- [ala/mehrshad2/circulant_6_3_fixed_search.py](../../ala/mehrshad2/circulant_6_3_fixed_search.py) — Integer search for fixed-k seeds with an arithmetic B layer.
+- [ala/mehrshad2/circulant_ap_seed_search.py](../../ala/mehrshad2/circulant_ap_seed_search.py) — Search alpha seeds with two arithmetic central layers for fixed circulants.
+- [ala/mehrshad2/continue_frontier_nov15.py](../../ala/mehrshad2/continue_frontier_nov15.py) — 
+- [ala/mehrshad2/custom_outer_scan.py](../../ala/mehrshad2/custom_outer_scan.py) — 
+- [ala/mehrshad2/diversify_symbolic_search.py](../../ala/mehrshad2/diversify_symbolic_search.py) — Different B step/outer residue, exceptional-prefix count and slope. All hits require an exact infinite-parameter certificate, not a fitted sample.
+- [ala/mehrshad2/even_n_full_outer_growth.py](../../ala/mehrshad2/even_n_full_outer_growth.py) — Test an analytically normalized family; only exact certificates count.
+- [ala/mehrshad2/exact_n8_shifted_A_search.py](../../ala/mehrshad2/exact_n8_shifted_A_search.py) — Exact search after relaxing A_0=8k+24 to A_0=8k+a. First moments prune whole label sets before integer edge exact cover.
+- [ala/mehrshad2/exact_n8_template_classification.py](../../ala/mehrshad2/exact_n8_template_classification.py) — Integer-only exhaustive classification of one all-parameter n=8 template. No floating MILP infeasibility is used as a proof.
+- [ala/mehrshad2/free_A_symbolic_search.py](../../ala/mehrshad2/free_A_symbolic_search.py) — Free outer labels as well as core topology in symbolic certificates.
+- [ala/mehrshad2/grow_odd_cycles_packed.py](../../ala/mehrshad2/grow_odd_cycles_packed.py) — 
+- [ala/mehrshad2/grow_odd_cycles_prefix.py](../../ala/mehrshad2/grow_odd_cycles_prefix.py) — Search larger odd cycles with an AP B SET, not a fixed B order. B_0=0 is justified only for these connected, B-transitive cycle cores. Every accepted infinite family requires the f
+- [ala/mehrshad2/make_AP2_B_exact.py](../../ala/mehrshad2/make_AP2_B_exact.py) — 
+- [ala/mehrshad2/make_fixed_AP_B_exact.py](../../ala/mehrshad2/make_fixed_AP_B_exact.py) — 
+- [ala/mehrshad2/make_fixed_B_exact.py](../../ala/mehrshad2/make_fixed_B_exact.py) — 
+- [ala/mehrshad2/make_periodic_AP_D_exact.py](../../ala/mehrshad2/make_periodic_AP_D_exact.py) — 
+- [ala/mehrshad2/make_prefix_AP_D_exact.py](../../ala/mehrshad2/make_prefix_AP_D_exact.py) — 
+- [ala/mehrshad2/milp_periodic_core.py](../../ala/mehrshad2/milp_periodic_core.py) — Joint core/label selection with exact verification of positive witnesses. Uses installed SciPy/HiGHS only for discovery. Floating infeasibility and time limits are never certificat
+- [ala/mehrshad2/milp_periodic_cuts.py](../../ala/mehrshad2/milp_periodic_cuts.py) — MILP core discovery with integer-checked witnesses and subtour cuts. Incidental disconnected witnesses are retained as separate formula families. Solver infeasibility is not used a
+- [ala/mehrshad2/moment_guided_even_growth.py](../../ala/mehrshad2/moment_guided_even_growth.py) — Use a proved first-moment constraint to reduce all-outer discovery.
+- [ala/mehrshad2/multistream_symbolic_search.py](../../ala/mehrshad2/multistream_symbolic_search.py) — Search parity-dependent families with genuinely different D progressions.
+- [ala/mehrshad2/n5_free_A_outer_scan.py](../../ala/mehrshad2/n5_free_A_outer_scan.py) — 
+- [ala/mehrshad2/n5_frontier_formulas.py](../../ala/mehrshad2/n5_frontier_formulas.py) — Proved n=5 coverage: both cores min(m,k)<=8. Additional infinite periodic families are tried as well. Uncovered is UNKNOWN.
+- [ala/mehrshad2/n5_outer_strip_scan.py](../../ala/mehrshad2/n5_outer_strip_scan.py) — For each fixed k, certify all m in both parity classes from AP-B seeds. No bounded failure is a nongracefulness result. The all-m implication uses the proved one-sided extension le
+- [ala/mehrshad2/n8_affine_crossing_search.py](../../ala/mehrshad2/n8_affine_crossing_search.py) — Intermediate slopes and every eventual crossing geometry for n=8.
+- [ala/mehrshad2/n8_four_squares_broad_search.py](../../ala/mehrshad2/n8_four_squares_broad_search.py) — Broaden the exceptional-prefix ansatz; accept only exact certificates. Negative solver results are search records, never graph nonexistence claims.
+- [ala/mehrshad2/n8_missing_core_search.py](../../ala/mehrshad2/n8_missing_core_search.py) — 
+- [ala/mehrshad2/n8_residue_outer_search.py](../../ala/mehrshad2/n8_residue_outer_search.py) — Search different outer residues and B spacings, exact certification last.
+- [ala/mehrshad2/n8_two_exception_search.py](../../ala/mehrshad2/n8_two_exception_search.py) — 
+- [ala/mehrshad2/n8_two_stream_search.py](../../ala/mehrshad2/n8_two_stream_search.py) — Parity-dependent all-m certificates for the remaining n=8 cores.
+- [ala/mehrshad2/odd_outer_fixed_scan.py](../../ala/mehrshad2/odd_outer_fixed_scan.py) — Larger seed m0=3; arbitrary A,C,D; only B is an AP.
+- [ala/mehrshad2/padding_search.py](../../ala/mehrshad2/padding_search.py) — Search monotone insertion gadgets in the normalized R construction. Old core edges are preserved. Four B and two C per color are inserted.
+- [ala/mehrshad2/pysr_research.py](../../ala/mehrshad2/pysr_research.py) — Local PySR discovery with residue split and exact post-fit proof gate.
+- [ala/mehrshad2/remaining_frontier_search.py](../../ala/mehrshad2/remaining_frontier_search.py) — Target the first uncovered outer size and new complete core tables.
+- [ala/mehrshad2/retry_one_outer_frontier.py](../../ala/mehrshad2/retry_one_outer_frontier.py) — 
+- [ala/mehrshad2/retry_two_outer_frontier.py](../../ala/mehrshad2/retry_two_outer_frontier.py) — 
+- [ala/mehrshad2/scan_alpha_seeds.py](../../ala/mehrshad2/scan_alpha_seeds.py) — 
+- [ala/mehrshad2/scan_AP_D.py](../../ala/mehrshad2/scan_AP_D.py) — 
+- [ala/mehrshad2/scan_consecutive_B.py](../../ala/mehrshad2/scan_consecutive_B.py) — 
+- [ala/mehrshad2/scan_gear_cover.py](../../ala/mehrshad2/scan_gear_cover.py) — 
+- [ala/mehrshad2/scan_gear_seeds.py](../../ala/mehrshad2/scan_gear_seeds.py) — 
+- [ala/mehrshad2/scan_n3_AP2_B.py](../../ala/mehrshad2/scan_n3_AP2_B.py) — 
+- [ala/mehrshad2/scan_n3_fixed_B.py](../../ala/mehrshad2/scan_n3_fixed_B.py) — 
+- [ala/mehrshad2/scan_n5_even_prefix.py](../../ala/mehrshad2/scan_n5_even_prefix.py) — Parity-guided search: three even exceptional D labels. Unlike three odd exceptions, these allow mixed C parities for odd m,k.
+- [ala/mehrshad2/scan_n5_free_A.py](../../ala/mehrshad2/scan_n5_free_A.py) — 
+- [ala/mehrshad2/scan_n5_high_exception.py](../../ala/mehrshad2/scan_n5_high_exception.py) — 
+- [ala/mehrshad2/scan_n5_mixed_exceptions.py](../../ala/mehrshad2/scan_n5_mixed_exceptions.py) — Mix low constants and high affine exceptional D vertices. This is suggested by actual fixed-B witnesses, not interpolation alone.
+- [ala/mehrshad2/scan_n5_odd_free_A.py](../../ala/mehrshad2/scan_n5_odd_free_A.py) — 
+- [ala/mehrshad2/scan_n5_odd_multi.py](../../ala/mehrshad2/scan_n5_odd_multi.py) — 
+- [ala/mehrshad2/scan_n5_periodic.py](../../ala/mehrshad2/scan_n5_periodic.py) — 
+- [ala/mehrshad2/scan_n5_prefix.py](../../ala/mehrshad2/scan_n5_prefix.py) — 
+- [ala/mehrshad2/scan_n5_prefix_batch.py](../../ala/mehrshad2/scan_n5_prefix_batch.py) — 
+- [ala/mehrshad2/scan_n5_three_exceptions.py](../../ala/mehrshad2/scan_n5_three_exceptions.py) — 
+- [ala/mehrshad2/scan_odd_cycles_prefix.py](../../ala/mehrshad2/scan_odd_cycles_prefix.py) — 
+- [ala/mehrshad2/scan_pairs.py](../../ala/mehrshad2/scan_pairs.py) — 
+- [ala/mehrshad2/scan_random_pairs.py](../../ala/mehrshad2/scan_random_pairs.py) — 
+- [ala/mehrshad2/scan_two_C6_AP.py](../../ala/mehrshad2/scan_two_C6_AP.py) — 
+- [ala/mehrshad2/scan_two_outer_frontier.py](../../ala/mehrshad2/scan_two_outer_frontier.py) — 
+- [ala/mehrshad2/search_affine_geometry.py](../../ala/mehrshad2/search_affine_geometry.py) — Allow eventual C/stream crossings even when absent in the seed.
+- [ala/mehrshad2/search_affine_lifts.py](../../ala/mehrshad2/search_affine_lifts.py) — Try several AP decompositions of successful finite seeds.
+- [ala/mehrshad2/single_stream_full_outer_search.py](../../ala/mehrshad2/single_stream_full_outer_search.py) — Search all-m/all-k certificates rather than more fixed outer sizes.
+- [ala/mehrshad2/symbolic_growth_search.py](../../ala/mehrshad2/symbolic_growth_search.py) — 
+- [ala/mehrshad2/symbolic_periodic_milp.py](../../ala/mehrshad2/symbolic_periodic_milp.py) — Direct finite-certificate synthesis: no discovery value of k is used. Mixed-integer optimization proposes data; periodic_prefix.certify and the integer graph verifier decide whethe
+- [ala/mehrshad2/uniform_low_variants_search.py](../../ala/mehrshad2/uniform_low_variants_search.py) — Keep the proved moment equation while perturbing explicit low labels.
+- [ala/mehrshad2/write_research_formula_reports.py](../../ala/mehrshad2/write_research_formula_reports.py) — Human-readable finite tables underlying the new all-parameter claims.
+- [ala/mehrshadanti/n5_complete_C10_and_2C_frontier.py](../../ala/mehrshadanti/n5_complete_C10_and_2C_frontier.py) — Complete classification of C_10 (n = 5, parts = [5]) for ALL m, k >= 1, plus [2, 3] extension to k = 8 (m >= 5) and m = 8 (k >= 5), and certified connected even cycles C_{2n} for n

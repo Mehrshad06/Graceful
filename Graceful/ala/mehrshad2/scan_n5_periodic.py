@@ -32,7 +32,7 @@ if __name__=='__main__':
             found=None;trials=0
             for delta in range(g*(n-1)+1,n*(m+3)-m+1):
                 for order in orders:
-                    result=json.loads(subprocess.check_output([str(ROOT/'periodic_AP_D_exact.exe'),str(m),str(K),','.join(map(str,parts)),'0.15','1',str(g),','.join(map(str,order)),str(delta)],text=True));trials+=1
+                    result=json.loads(subprocess.check_output([str(ROOT/'solvers/periodic_AP_D_exact.exe'),str(m),str(K),','.join(map(str,parts)),'0.15','1',str(g),','.join(map(str,order)),str(delta)],text=True));trials+=1
                     if result['status']!='FOUND':continue
                     assert verify(m,K,parts,result['labels'])
                     values=result['labels'][m+n:m+2*n];C=[[0,c] if c<delta else [n,c-n*K] for c in values]

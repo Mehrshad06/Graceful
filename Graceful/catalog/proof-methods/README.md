@@ -1,0 +1,47 @@
+# proof-methods
+
+این نمایه به فایل‌های اجرایی اصلی اشاره می‌کند. برای اجرا، وارد پوشهٔ خود برنامه شوید.
+
+- [ala/mehrshad2/additive_lift_generators.py](../../ala/mehrshad2/additive_lift_generators.py) — Uniform lift generators for every odd s>=21. The construction uses seven finite residual completions and four 7-point admissible permutations. Runtime construction performs no sear
+- [ala/mehrshad2/affine_lift_milp.py](../../ala/mehrshad2/affine_lift_milp.py) — Lift a finite graceful seed by matching affine interval boundaries.  This discovers arbitrary intermediate slopes and streams crossing C labels. The MILP is only a proposer; affine
+- [ala/mehrshad2/core_trades.py](../../ala/mehrshad2/core_trades.py) — Enumerate core 2-factors with R's fixed B,C labels and core differences. This asks which cycle partitions can use the SAME vertex-label sets. It is an ansatz classification, never 
+- [ala/mehrshad2/edge_path_padding.py](../../ala/mehrshad2/edge_path_padding.py) — Restricted normalized-R insertion: replace one edge by a 9-edge path. Adds four B vertices and two C vertices of each color. Searches witnesses, never treats failure of this partic
+- [ala/mehrshad2/elementary_trades.py](../../ala/mehrshad2/elementary_trades.py) — Enumerate 4-edge trades preserving each R core color's difference multiset. Only swaps involving two low and two high C edges are considered.
+- [ala/mehrshad2/four_edge_n8_trades.py](../../ala/mehrshad2/four_edge_n8_trades.py) — Try four-edge affine-preserving exchanges on the remaining n=8 cores.
+- [ala/mehrshad2/freeze_periodic_catalog.py](../../ala/mehrshad2/freeze_periodic_catalog.py) — Freeze only exact, successful symbolic certificates; never solver negatives.
+- [ala/mehrshad2/lift_permutations.py](../../ala/mehrshad2/lift_permutations.py) — 
+- [ala/mehrshad2/make_periodic_AP_D_exact.py](../../ala/mehrshad2/make_periodic_AP_D_exact.py) — 
+- [ala/mehrshad2/milp_periodic_core.py](../../ala/mehrshad2/milp_periodic_core.py) — Joint core/label selection with exact verification of positive witnesses. Uses installed SciPy/HiGHS only for discovery. Floating infeasibility and time limits are never certificat
+- [ala/mehrshad2/milp_periodic_cuts.py](../../ala/mehrshad2/milp_periodic_cuts.py) — MILP core discovery with integer-checked witnesses and subtour cuts. Incidental disconnected witnesses are retained as separate formula families. Solver infeasibility is not used a
+- [ala/mehrshad2/mixed_replication.py](../../ala/mehrshad2/mixed_replication.py) — Odd interleaving of possibly different cores sharing the same seed label sets.
+- [ala/mehrshad2/moment_guided_even_growth.py](../../ala/mehrshad2/moment_guided_even_growth.py) — Use a proved first-moment constraint to reduce all-outer discovery.
+- [ala/mehrshad2/moment_low_set_synthesis.py](../../ala/mehrshad2/moment_low_set_synthesis.py) — First-moment and permanent-collision constraints guide all-outer seeds.
+- [ala/mehrshad2/n8_seed_stream_lifts.py](../../ala/mehrshad2/n8_seed_stream_lifts.py) — Lift k=2,3 seeds by growing subsets of D; intermediate slopes allowed.
+- [ala/mehrshad2/odd_cycle_lifts.py](../../ala/mehrshad2/odd_cycle_lifts.py) — Odd edge-dependent lifts; unlike disjoint replication they can lengthen cycles.
+- [ala/mehrshad2/outer_extension.py](../../ala/mehrshad2/outer_extension.py) — 
+- [ala/mehrshad2/padding_colors.py](../../ala/mehrshad2/padding_colors.py) — 
+- [ala/mehrshad2/padding_search.py](../../ala/mehrshad2/padding_search.py) — Search monotone insertion gadgets in the normalized R construction. Old core edges are preserved. Four B and two C per color are inserted.
+- [ala/mehrshad2/parity_cut.py](../../ala/mehrshad2/parity_cut.py) — Ala always passes the standard odd-edge cut/capacity necessary test. This constructs only a parity cut, not a graceful labeling.
+- [ala/mehrshad2/periodic_multi.py](../../ala/mehrshad2/periodic_multi.py) — All-parameter residue-strip certificate for several D progressions. k=E+J*t, period=J*n. Vertex slopes are zero or period in t.
+- [ala/mehrshad2/periodic_prefix.py](../../ala/mehrshad2/periodic_prefix.py) — Finite all-k certificates for an exceptional D prefix plus an AP. The C slopes are zero or n. A finite numerical scan is not a certificate.
+- [ala/mehrshad2/permutation_lifts.py](../../ala/mehrshad2/permutation_lifts.py) — General odd permutation lifts and a finite seven-fold splitting catalogue.
+- [ala/mehrshad2/proved_periodic_formulas.py](../../ala/mehrshad2/proved_periodic_formulas.py) — Search-free formulas from frozen, exactly checked finite certificates.
+- [ala/mehrshad2/relaxed_outer_extension.py](../../ala/mehrshad2/relaxed_outer_extension.py) — Two-sided extension with only the actual edge orientations required.
+- [ala/mehrshad2/replication.py](../../ala/mehrshad2/replication.py) — Proved construction candidates and independent verification for replication lemmas. Formulas are documented in PROOFS_replication.md. All labels use Python integers.
+- [ala/mehrshad2/scan_n5_periodic.py](../../ala/mehrshad2/scan_n5_periodic.py) — 
+- [ala/mehrshad2/search_affine_lifts.py](../../ala/mehrshad2/search_affine_lifts.py) — Try several AP decompositions of successful finite seeds.
+- [ala/mehrshad2/symbolic_periodic_milp.py](../../ala/mehrshad2/symbolic_periodic_milp.py) — Direct finite-certificate synthesis: no discovery value of k is used. Mixed-integer optimization proposes data; periodic_prefix.certify and the integer graph verifier decide whethe
+- [ala/mehrshad2/target_trades.py](../../ala/mehrshad2/target_trades.py) — 
+- [ala/mehrshad2/three_edge_core_trades.py](../../ala/mehrshad2/three_edge_core_trades.py) — Same-slope three-edge exchanges preserve the entire m,k formula.
+- [ala/mehrshad2/trade_formulas.py](../../ala/mehrshad2/trade_formulas.py) — 
+- [ala/mehrshad2/uniform_low_core_trades.py](../../ala/mehrshad2/uniform_low_core_trades.py) — Attempt exact difference-preserving exchanges on uniform-low-set seeds.
+- [ala/mehrshad2/verify_affine_lift_controls.py](../../ala/mehrshad2/verify_affine_lift_controls.py) — Prove the synthesis method can recover different known infinite families.
+- [ala/mehrshad2/verify_edge_path_padding.py](../../ala/mehrshad2/verify_edge_path_padding.py) — 
+- [ala/mehrshad2/verify_lift_catalogues.py](../../ala/mehrshad2/verify_lift_catalogues.py) — Check finite lift catalogues directly, without any permutation search.
+- [ala/mehrshad2/verify_moment_invariants.py](../../ala/mehrshad2/verify_moment_invariants.py) — 
+- [ala/mehrshad2/verify_periodic_certificates.py](../../ala/mehrshad2/verify_periodic_certificates.py) — 
+- [ala/mehrshad2/verify_proved_periodic_catalog.py](../../ala/mehrshad2/verify_proved_periodic_catalog.py) — Independent integer checks, source-free construction, full per-core reversal.
+- [ala/mehrshad2/verify_relaxed_outer_extension.py](../../ala/mehrshad2/verify_relaxed_outer_extension.py) — 
+- [ala/mehrshad2/verify_three_edge_core_trades.py](../../ala/mehrshad2/verify_three_edge_core_trades.py) — Replay all recorded trades independently before accepting their formulas.
+- [ala/mehrshad2/verify_trade_certificates.py](../../ala/mehrshad2/verify_trade_certificates.py) — Verify the finite certificate hypotheses used for the unbounded m,k theorem. This performs no search and needs only the standard Python library.
+- [ala/mehrshadanti/kaheni_extensions_and_complete_blocks.py](../../ala/mehrshadanti/kaheni_extensions_and_complete_blocks.py) — Extensions beyond kaheni_presentation.pdf for generalized Ala graphs.  Covers: 1. Complete all-r, even-t >= 2, arbitrary-k closed-form theorem for G = r * K_{t,t} (t | m or t | k),

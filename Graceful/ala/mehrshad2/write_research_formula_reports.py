@@ -16,7 +16,7 @@ def main():
         pref=c.get('D_affine',[[0,d] for d in c.get('D_fixed',[])])
         assert len(pref)==1 and pref[0][0]==0
         lines+=['## parts='+str(c['parts'])+', k_min='+str(c['proof']['k_min']),'','```text','beta = '+str(c['B_order']),'(a_i,c_i) = '+str(c['C_affine']),'d = '+str(pref[0][1])+', delta = '+str(c['D_start']),'```','']
-    (ROOT/'PROVED_PERIODIC_FORMULAS_FA.md').write_text('\n'.join(lines),encoding='utf-8')
+    (ROOT/'documents/research-notes/PROVED_PERIODIC_FORMULAS_FA.md').write_text('\n'.join(lines),encoding='utf-8')
     fixed=json.loads((ROOT/'results'/'proved_fixed_outer_catalog.json').read_text())
     selected=[]
     for c in fixed:
@@ -38,6 +38,6 @@ def main():
         es=build_edges(m,k,p);core=sorted(abs(flat[a]-flat[b]) for a,b in es[m*5:m*5+10])
         assert sorted(ab+core+cd)==list(range(1,q+1))
         out+=['## parts='+str(p)+', m0='+str(m)+', k='+str(k)+', g='+str(c['B_step']),'','```text','A = '+str(A),'B = '+str(B),'C = '+str(C),'D = '+str(D),'AB differences   = '+str(ab),'core differences = '+str(core),'CD differences   = '+str(cd),'q0 = '+str(q),'```','']
-    (ROOT/'PROOFS_n5_frontier.md').write_text('\n'.join(out),encoding='utf-8')
+    (ROOT/'documents/proofs/PROOFS_n5_frontier.md').write_text('\n'.join(out),encoding='utf-8')
     print('Wrote',len(cs),'periodic formula rows and',len(selected),'finite proof seeds')
 if __name__=='__main__':main()

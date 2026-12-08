@@ -17,7 +17,7 @@ if __name__=='__main__':
                         for order in orders:
                             cert=dict(parts=parts,m0=m,B_step=g,B_order=order,D_start=delta,D_fixed=list(prefix));cases.append(cert)
                             lines.append(' '.join([str(m),str(K),','.join(map(str,parts)),'0.03','1',str(g),','.join(map(str,order)),str(delta),','.join(map(str,prefix))]))
-                result=subprocess.run([str(ROOT/'prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True)
+                result=subprocess.run([str(ROOT/'solvers/prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True)
                 outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
                 name=f'n5_prefix_E{E}_m{m}_parts'+('-'.join(map(str,parts)))
                 (ROOT/'results'/(name+'_raw.jsonl.gz')).write_bytes(gzip.compress(result.stdout.encode()))

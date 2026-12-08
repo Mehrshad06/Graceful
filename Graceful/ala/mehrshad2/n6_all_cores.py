@@ -28,7 +28,7 @@ if __name__=='__main__':
                 L=construct(m,k,parts);assert verify(m,k,parts,sum(L,[]));checks+=1
                 assert is_alpha(L) and max(L[0])==6*(m+k+2) and min(L[2])-max(L[1])>=2
                 if m in [1,3] and k in [1,3]:examples.append(dict(m=m,n=6,k=k,parts=parts,labels=L))
-    result=dict(checks=checks,failures=0,all_seeds_eligible_for_odd_lifts=True,theorem='For n=6 all four simple 2-regular bipartite core types and every positive m,k have explicit graceful labelings.',proof='PROOFS_n6_all_cores.md')
+    result=dict(checks=checks,failures=0,all_seeds_eligible_for_odd_lifts=True,theorem='For n=6 all four simple 2-regular bipartite core types and every positive m,k have explicit graceful labelings.',proof='documents/proofs/PROOFS_n6_all_cores.md')
     (ROOT/'results'/'n6_all_cores_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     (ROOT/'results'/'n6_all_cores_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8')
     print(json.dumps(result,indent=2))

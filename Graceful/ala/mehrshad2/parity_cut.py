@@ -23,5 +23,5 @@ if __name__=='__main__':
                     assert sum((u in S)!=(v in S) for u,v in build_edges(m,k,parts))==O
                     assert len(S)<=O and V-len(S)<=q//2+1
                     checks+=1
-    out=dict(checks=checks,all_passed=True,theorem='Every admissible Ala(m,G,k),t=2 passes the odd-edge cut and parity-capacity necessary test. This is not a graceful labeling or a sufficiency theorem.',proof='PROOFS_parity_necessary_test.md')
+    out=dict(checks=checks,all_passed=True,theorem='Every admissible Ala(m,G,k),t=2 passes the odd-edge cut and parity-capacity necessary test. This is not a graceful labeling or a sufficiency theorem.',proof='documents/proofs/PROOFS_parity_necessary_test.md')
     (ROOT/'results'/'parity_cut_validation.json').write_text(json.dumps(out,indent=2),encoding='utf-8');print(json.dumps(out,indent=2))

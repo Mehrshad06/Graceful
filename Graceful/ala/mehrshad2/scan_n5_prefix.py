@@ -14,7 +14,7 @@ if __name__=='__main__':
                 if d in [g*i for i in range(n)]:continue
                 for delta in range(max(g*(n-1)+1,d+1),n*(m+4)-m+1):
                     for order in orders:
-                        row=json.loads(subprocess.check_output([str(ROOT/'prefix_AP_D_exact.exe'),str(m),str(K),','.join(map(str,parts)),'0.1','1',str(g),','.join(map(str,order)),str(delta),str(d)],text=True));trials+=1;counts[row['status']]=counts.get(row['status'],0)+1
+                        row=json.loads(subprocess.check_output([str(ROOT/'solvers/prefix_AP_D_exact.exe'),str(m),str(K),','.join(map(str,parts)),'0.1','1',str(g),','.join(map(str,order)),str(delta),str(d)],text=True));trials+=1;counts[row['status']]=counts.get(row['status'],0)+1
                         if row['status']!='FOUND':continue
                         assert verify(m,K,parts,row['labels'])
                         values=row['labels'][m+n:m+2*n];C=[[0,c] if c<delta else [n,c-n*K] for c in values]

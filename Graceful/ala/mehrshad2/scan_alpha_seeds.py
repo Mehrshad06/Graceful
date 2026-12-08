@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parent;rows=[]
 for p in [[2,2],[4],[3,3],[3]]:
  n=sum(p);q=4*n
  for t in range(n,3*n):
-  a=json.loads(subprocess.run([str(root/'alpha_exact.exe'),'1','1',','.join(map(str,p)),'0.5',str(t)],capture_output=True,text=True,check=True,timeout=3).stdout)
+  a=json.loads(subprocess.run([str(root/'solvers/alpha_exact.exe'),'1','1',','.join(map(str,p)),'0.5',str(t)],capture_output=True,text=True,check=True,timeout=3).stdout)
   a['threshold']=t
   if a['status']=='FOUND':assert verify(1,1,p,a['labels']);a['verified']=True
   rows.append(a)

@@ -34,6 +34,6 @@ if __name__=='__main__':
                     assert verify(m,k,parts,sum(construct(m,k,cert),[]));checks+=1
             certs.append(cert)
     (ROOT/'results'/'hybrid_R_formula_certificates.json').write_text(json.dumps(certs,indent=2),encoding='utf-8')
-    result=dict(certificates=len(certs),parameter_checks=checks,all_passed=True,proof='PROOFS_hybrid_R.md',scope='Each certificate proves every m,k for its fixed core partition. No arbitrary-n existence theorem claimed.')
+    result=dict(certificates=len(certs),parameter_checks=checks,all_passed=True,proof='documents/proofs/PROOFS_hybrid_R.md',scope='Each certificate proves every m,k for its fixed core partition. No arbitrary-n existence theorem claimed.')
     (ROOT/'results'/'hybrid_R_formula_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     print(json.dumps(result,indent=2))

@@ -11,7 +11,7 @@ for g,m in [(1,1),(2,1),(2,2),(3,1),(3,2),(3,3)]:
     for k in range(1,9):
         trials=[];best=None
         for order in orders:
-            row=json.loads(subprocess.check_output([str(ROOT/'fixed_AP_B_exact.exe'),str(m),str(k),'3,3','0.2','1',str(g),','.join(map(str,order))],text=True))
+            row=json.loads(subprocess.check_output([str(ROOT/'solvers/fixed_AP_B_exact.exe'),str(m),str(k),'3,3','0.2','1',str(g),','.join(map(str,order))],text=True))
             row['step']=g;row['B_order']=order;trials.append(row)
             if row['status']=='FOUND':
                 assert verify(m,k,[3,3],row['labels']);best=row;break

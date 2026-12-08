@@ -88,7 +88,7 @@ def draw():
     values,edges=graph_data()
     draw_graph(values,edges,layout(),817,'Graceful labeling of the Ala graph',
                'n = 8   ·   t = 4   ·   m = 4   ·   k = 1',('B2','C4'),
-               ROOT/'circ_8_4_labeled_graph.png',ROOT/'results'/'circ_8_4_labeled_graph_vector.pdf')
+               ROOT/'presentations/circ_8_4_labeled_graph.png',ROOT/'results'/'circ_8_4_labeled_graph_vector.pdf')
 
 
 def draw_graph(values,edges,coords,height,title,subtitle,focus,png,pdf):

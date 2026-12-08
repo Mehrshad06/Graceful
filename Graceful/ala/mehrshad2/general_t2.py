@@ -28,7 +28,7 @@ def verify(m,k,parts,lab):
  return sorted(abs(lab[u]-lab[v]) for u,v in es)==list(range(1,q+1))
 
 def solve(m,k,parts,seconds=1,sym=1):
- r=subprocess.run([str(ROOT/'t2_exact.exe'),str(m),str(k),','.join(map(str,parts)),str(seconds),str(sym)],capture_output=True,text=True,check=True,timeout=seconds+5)
+ r=subprocess.run([str(ROOT/'solvers/t2_exact.exe'),str(m),str(k),','.join(map(str,parts)),str(seconds),str(sym)],capture_output=True,text=True,check=True,timeout=seconds+5)
  row=json.loads(r.stdout)
  if row['status']=='FOUND':
   if not verify(m,k,parts,row['labels']): raise AssertionError(row)

@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(__file__).resolve().parent;s=(p/'fixed_AP_B_exact.cpp').read_text()
+p=Path(__file__).resolve().parent;s=(p/'solvers/fixed_AP_B_exact.cpp').read_text()
 s=s.replace('bool assign(int v,int x){','bool assign(int v,int x){\n if(x<0||x>q)return false;')
 s=s.replace('for(int a=0;a<m;a++)if(!assign(a,q-a))return;','')
 s=s.replace('dfs(q,n+m);','dfs(q,n);')
@@ -12,4 +12,4 @@ int main(){string line;while(getline(cin,line)){
  if(single_main((int)av.size(),av.data()))return 2;
 }return 0;}
 '''
-(p/'free_A_fixed_B_batch.cpp').write_text(s,encoding='utf-8')
+(p/'solvers/free_A_fixed_B_batch.cpp').write_text(s,encoding='utf-8')

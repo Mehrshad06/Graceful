@@ -41,5 +41,5 @@ if __name__=='__main__':
                     else:raise AssertionError('unproved case was classified')
                     continue
                 assert verify(m,k,[n],sum(even_outer(m,n,k),[]));dispatch+=1
-    out=dict(certificates=len(certs),parameter_checks=checks,corruption_checks=negative_checks,complete_dispatch_graph_checks=dispatch,certificates_summary=reports,all_passed=True,full_goal_complete=False,proof='PROOFS_periodic_certificates.md')
+    out=dict(certificates=len(certs),parameter_checks=checks,corruption_checks=negative_checks,complete_dispatch_graph_checks=dispatch,certificates_summary=reports,all_passed=True,full_goal_complete=False,proof='documents/proofs/PROOFS_periodic_certificates.md')
     (ROOT/'results'/'periodic_certificate_verification.json').write_text(json.dumps(out,indent=2),encoding='utf-8');(ROOT/'results'/'odd_cycle_even_outer_certificates.json').write_text(json.dumps(seeds(),indent=2),encoding='utf-8');print(json.dumps(out,indent=2))

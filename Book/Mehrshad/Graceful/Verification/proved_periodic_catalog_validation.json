@@ -1,0 +1,379 @@
+{
+  "certificates": 37,
+  "checks": 23265,
+  "corruptions_rejected": 37,
+  "failures": 0,
+  "seconds": 9.015999999999622,
+  "ranges": [
+    {
+      "parts": [
+        5
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        5
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        3,
+        4
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        7
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        2,
+        5
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        7
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        3,
+        6
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        4,
+        5
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        9
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        11
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        11
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        5,
+        8
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 1,
+      "checks": 624
+    },
+    {
+      "parts": [
+        13
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        4,
+        9
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        6,
+        7
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        5,
+        10
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        15
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        15
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        3,
+        14
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        4,
+        5,
+        8
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        17
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        7,
+        10
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        17
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        3,
+        3,
+        5,
+        8
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        19
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        3,
+        16
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        2,
+        8,
+        11
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        3,
+        18
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        4,
+        17
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        5,
+        16
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        6,
+        15
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        8,
+        13
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        23
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        11,
+        14
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        12,
+        13
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        27
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    },
+    {
+      "parts": [
+        4,
+        27
+      ],
+      "m0": 2,
+      "m_step": 2,
+      "k_min": 2,
+      "checks": 624
+    }
+  ],
+  "scope": "Infinite ranges proved by exact finite identities in PROOFS_periodic_certificates.md; numerical checks are additional. No graph-negative classification."
+}

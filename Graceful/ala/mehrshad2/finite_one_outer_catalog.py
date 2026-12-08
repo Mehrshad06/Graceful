@@ -31,7 +31,7 @@ def main():
   for a in list(range(1,102))+[1000]:
    for m,k in [(a,1),(1,a)]:assert verify(m,k,parts,sum(construct(m,k,parts),[]));checks+=1
  lines+=['','## اثبات','','هر سطر، برچسب‌های متمایز در [0,4n] دارد. تفریق مستقیمِ جدول برای ۲n یال هسته و n یال CD دقیقاً [1,3n] را، بدون تکرار، می‌دهد. یال‌های A_0 به B بازهٔ [3n+1,4n] را می‌سازند. هر A_j تازه نیز [ (3+j)n+1,(4+j)n ] را می‌دهد. این بازه‌ها جدا و متوالی‌اند؛ پس همهٔ اختلاف‌های ۱ تا q=n(m+3) یک بار ظاهر می‌شوند. برچسب‌های تازه بالاتر از برچسب‌های بذرند و بزرگ‌ترینشان q است؛ تزریق و کران حفظ می‌شود.','','جدول تمام افرازهای ۷، ۸، ۹، ۱۱، ۱۲ و ۱۳ به اجزای حداقل ۲ را دارد، پس همهٔ هسته‌ها پوشش دارند. برای m=1 و هر k، چهار لایه را برعکس و شاخص‌ها را در هر مؤلفه به -i تبدیل می‌کنیم. این یکریختی اختلاف‌ها را حفظ می‌کند.','','بنابراین برای هر n در {7,8,9,11,12,13} و هر هستهٔ مجاز، min(m,k)=1 برای تمام اندازه‌های مثبت اثبات شد. جدول، دادهٔ متناهیِ بخشی از اثبات است؛ لمِ افزودن دامنهٔ نامتناهی را می‌دهد. نتیجهٔ کلی برای n دلخواه از این جدول به‌تنهایی حاصل نمی‌شود. این نتیجه از جست‌وجوی دقیق است و به PySR نسبت داده نمی‌شود.']
- (ROOT/'PROOFS_FA_finite_one_outer.md').write_text('\n'.join(lines),encoding='utf-8')
+ (ROOT/'documents/proofs/PROOFS_FA_finite_one_outer.md').write_text('\n'.join(lines),encoding='utf-8')
  out=dict(core_certificates=len(rows),checks=checks,failures=0,n_values=[7,8,9,11,12,13],scope='Complete core coverage for these n and min(m,k)=1; not an arbitrary-n theorem')
  (ROOT/'results'/'finite_one_outer_validation.json').write_text(json.dumps(out,indent=2));print(out)
 if __name__=='__main__':main()

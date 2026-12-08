@@ -33,7 +33,7 @@ def main():
   for m in list(range(1,52))+[1000]:
    L=construct(m,c['k'],c['parts']);assert verify(m,c['k'],c['parts'],sum(L,[]));assert verify(c['k'],m,c['parts'],sum(reverse_components(L,c['parts']),[]));checks+=2
  lines+=['','## اثبات','','برای m=1، همهٔ برچسب‌ها متمایز و در [0,q0] هستند و اختلاف‌های جدول طبق اتصالِ هر مؤلفه دقیقاً [1,q0] است؛ q0=n(k+3). این گواهیِ متناهی با تفریق مستقیم بررسی می‌شود. چون مجموعهٔ B دقیقاً [0,n-1] است، هر A_j تازه اختلاف‌های [q0+(j-1)n+1,q0+jn] را می‌دهد. این بازه‌ها جدا و متوالی‌اند؛ تزریق و کران هم از بالاتر بودن برچسب‌های تازه حفظ می‌شود. پس هر سطر برای تمام m، بدون نیاز به جست‌وجوی تازه، ثابت است.','','جدول برای n=7,8,9 تمام هسته‌ها و k=2,3 و برای n=11,12 تمام هسته‌ها و k=2 را دارد. سطرهای اضافی دامنهٔ مثبتِ مشخصِ خودشان را دارند؛ نبودِ سطر برای موردی دیگر، اثباتِ غیرگریسفول بودن نیست.']
- (ROOT/'PROOFS_FA_small_outer_catalog.md').write_text('\n'.join(lines),encoding='utf-8')
+ (ROOT/'documents/proofs/PROOFS_FA_small_outer_catalog.md').write_text('\n'.join(lines),encoding='utf-8')
  out=dict(certificates=len(cs),checks=checks,failures=0,scope='Exact fixed-k formulas for every m; component reversal gives symmetric ranges')
  (ROOT/'results'/'small_outer_catalog_validation.json').write_text(json.dumps(out,indent=2));print(out)
 if __name__=='__main__':main()

@@ -1,5 +1,5 @@
 from pathlib import Path
-p=Path(__file__).resolve().parent;s=(p/'t2_exact.cpp').read_text()
+p=Path(__file__).resolve().parent;s=(p/'solvers/t2_exact.cpp').read_text()
 s=s.replace('int m,n,k,V,q;', 'int gStep=1; vector<int> bOrder; int m,n,k,V,q;')
 s=s.replace('void run(){start=chrono::steady_clock::now();dfs(q,0);}',
 '''void run(){start=chrono::steady_clock::now();
@@ -17,4 +17,4 @@ s=s.replace('z.run();z.output();return 0;',
 '''if(argc>6)z.gStep=stoi(argv[6]);
 if(argc>7){istringstream os(argv[7]);while(getline(os,s,','))z.bOrder.push_back(stoi(s));}
 z.run();z.output();return 0;''')
-(p/'fixed_AP_B_exact.cpp').write_text(s,encoding='utf-8')
+(p/'solvers/fixed_AP_B_exact.cpp').write_text(s,encoding='utf-8')

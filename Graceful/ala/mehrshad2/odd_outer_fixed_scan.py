@@ -9,7 +9,7 @@ def main():
         for parts in [(5,),(2,3)]:
             for m,g in [(3,2),(1,4),(3,4),(3,3),(1,1)]:
                 lines=[' '.join(map(str,[m,k,','.join(map(str,parts)),'.06',1,g,','.join(map(str,order))])) for order in orders(parts)]
-                result=subprocess.run([str(ROOT/'free_A_fixed_B_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True)
+                result=subprocess.run([str(ROOT/'solvers/free_A_fixed_B_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True)
                 trials=[json.loads(line) for line in result.stdout.splitlines()];found=[r for r in trials if r['status']=='FOUND']
                 for r in found:assert verify(m,k,parts,r['labels'])
                 row=dict(parts=parts,m0=m,k=k,B_step=g,seed=found[0] if found else None,trials=trials);rows.append(row)

@@ -1,0 +1,22 @@
+{
+  "checks": 3872,
+  "failures": 0,
+  "proved_ranges": [
+    {
+      "parts": [
+        5
+      ],
+      "theorem": "All positive m,k with min(m,k)<=8",
+      "proof": "finite seed identities plus all-m extension and component-wise reversal"
+    },
+    {
+      "parts": [
+        2,
+        3
+      ],
+      "theorem": "All positive m,k with min(m,k)<=8",
+      "proof": "finite seed identities plus all-m extension and component-wise reversal"
+    }
+  ],
+  "scope": "Exact sufficient formulas; no claim that uncovered graphs are nongraceful."
+}

@@ -20,7 +20,7 @@ if __name__=='__main__':
                         for order in orders:
                             cert=dict(parts=parts,m0=m,B_step=2,B_order=order,D_start=delta,D_affine=prefix);cases.append(cert)
                             lines.append(' '.join([str(m),str(K),','.join(map(str,parts)),'0.03','1','2',','.join(map(str,order)),str(delta),','.join(map(str,values))]))
-            result=subprocess.run([str(ROOT/'prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
+            result=subprocess.run([str(ROOT/'solvers/prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
             name=f'n5_mixed_exceptions_high{highcount}_parts'+('-'.join(map(str,parts)))
             (ROOT/'results'/(name+'_raw.jsonl.gz')).write_bytes(gzip.compress(result.stdout.encode()));(ROOT/'results'/(name+'_inputs.json.gz')).write_bytes(gzip.compress(json.dumps(cases,separators=(',',':')).encode()))
             found=[];counts={}

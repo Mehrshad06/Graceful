@@ -37,7 +37,7 @@ def main():
     chosen=[rng.choice(cs) for _ in range(s)];m=rng.randrange(1,10);k=rng.randrange(1,10)
     L,p=mix_odd([construct(m,k,c) for c in chosen],[c['parts'] for c in chosen]);assert verify(m,k,p,sum(L,[]));counts['heterogeneous_cores']+=1
     if s==3 and trial==0:examples.append({'m':m,'k':k,'n':n*s,'parts':p,'seed_parts':[c['parts'] for c in chosen],'labels':L})
- result={'counts':counts,'failures':0,'seed':20261112,'proof':'PROOFS_mixed_replication.md','claim':'Any odd number of arbitrary half-size-10 cores, or any odd number of arbitrary half-size-14 cores, all m,k. Also odd numbers of C4 cores, all m,k.'}
+ result={'counts':counts,'failures':0,'seed':20261112,'proof':'documents/proofs/PROOFS_mixed_replication.md','claim':'Any odd number of arbitrary half-size-10 cores, or any odd number of arbitrary half-size-14 cores, all m,k. Also odd numbers of C4 cores, all m,k.'}
  (ROOT/'results'/'mixed_replication_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8');(ROOT/'results'/'mixed_replication_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))
 if __name__=='__main__':main()
 

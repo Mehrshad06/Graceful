@@ -10,7 +10,7 @@ if __name__=='__main__':
         for delta in [2*n+1,2*n-1,2*n+3]:
             for d in range(1,min(2*n,10),2):
                 for order in orders:
-                    args=[str(ROOT/'prefix_AP_D_exact.exe'),'2',str(K),str(n),'0.05','1','2',','.join(map(str,order)),str(delta),str(d)]
+                    args=[str(ROOT/'solvers/prefix_AP_D_exact.exe'),'2',str(K),str(n),'0.05','1','2',','.join(map(str,order)),str(delta),str(d)]
                     row=json.loads(subprocess.check_output(args,text=True));trials.append(dict(D_start=delta,D_fixed=[d],B_order=order,result=row))
                     if row['status']!='FOUND':continue
                     assert verify(m,K,[n],row['labels']);vals=row['labels'][m+n:m+2*n]

@@ -1,0 +1,25 @@
+{
+  "mathErrors": [],
+  "results": [
+    {
+      "folder": ".",
+      "overflow": []
+    },
+    {
+      "folder": "17-m=k=1-n=4w-t=2",
+      "overflow": []
+    },
+    {
+      "folder": "18-k=m+1-t=2-General-Core",
+      "overflow": []
+    },
+    {
+      "folder": "18-k=m+1-t=2-General-Core/C4+C6-Consecutive-All-m",
+      "overflow": []
+    },
+    {
+      "folder": "19-Amir-Odd-Complete-Blocks",
+      "overflow": []
+    }
+  ]
+}

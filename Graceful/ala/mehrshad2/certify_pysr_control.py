@@ -54,5 +54,5 @@ C_i = n*k/2 + 3*n/2 - i = n*(k+3)/2-i.
 
 دادهٔ آموزش: results/pysr_training_R_low.csv؛ خروجی خام: results/pysr_research_status.json؛ گواهی دقیق: results/pysr_exact_control_certificate.json؛ همهٔ فرمول‌های مسیر پارتو در results/pysr_runs ذخیره‌اند.
 '''
- (ROOT/'PYSR_RESULT_FA.md').write_text(text,encoding='utf-8');print('Exact rational reconstruction accepted;',checks,'held-out graphs passed')
+ (ROOT/'documents/research-notes/PYSR_RESULT_FA.md').write_text(text,encoding='utf-8');print('Exact rational reconstruction accepted;',checks,'held-out graphs passed')
 if __name__=='__main__':main()

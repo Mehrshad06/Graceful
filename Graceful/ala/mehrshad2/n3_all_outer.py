@@ -19,7 +19,7 @@ if __name__=='__main__':
         for k in range(1,121):
             L=construct(m,k);assert verify(m,k,[3],sum(L,[]));checks+=1
             if m in [1,2,3,4] and k in [1,3]:examples.append(dict(m=m,n=3,k=k,labels=L))
-    result=dict(checks=checks,failures=0,theorem='For n=3 the only simple 2-regular bipartite core is C6. Ala(m,C6,k) is graceful for all positive m,k by explicit parity formulas.',proof='PROOFS_n3_all_outer.md')
+    result=dict(checks=checks,failures=0,theorem='For n=3 the only simple 2-regular bipartite core is C6. Ala(m,C6,k) is graceful for all positive m,k by explicit parity formulas.',proof='documents/proofs/PROOFS_n3_all_outer.md')
     (ROOT/'results'/'n3_all_outer_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     (ROOT/'results'/'n3_all_outer_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8')
     print(json.dumps(result,indent=2))

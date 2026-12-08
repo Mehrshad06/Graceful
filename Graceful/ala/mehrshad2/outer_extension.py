@@ -19,5 +19,5 @@ if __name__=='__main__':
   seed=S(1,n,2)
   for a,b in product(range(12),repeat=2):
    L=extend(seed,1,2,a,b);assert verify(1+a,2+2*b,[n],sum(L,[]));checks+=1
- result={'checks':checks,'failures':0,'seed_family':'S, n=4..40 divisible by4, m0=1,k0=2','extension':'g=1,h=2,a,b=0..11','proof':'PROOFS_outer_extension.md'}
+ result={'checks':checks,'failures':0,'seed_family':'S, n=4..40 divisible by4, m0=1,k0=2','extension':'g=1,h=2,a,b=0..11','proof':'documents/proofs/PROOFS_outer_extension.md'}
  (ROOT/'results'/'outer_extension_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print(json.dumps(result,indent=2))

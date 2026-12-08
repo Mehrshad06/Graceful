@@ -1,0 +1,11 @@
+Source: user-supplied message from Amir Rahmani, 2026-12-07.
+The original message states n=pt with p odd and m=th.
+Original formulas, preserved without correction:
+D[i]= t( n+m+i) ;  1<= i <= k
+C[j,s]= jt+s
+B[j,l]= nm + t( pl + (p+1)/2 + pi(j))
+A[u,r]=nm+t( p+1)/2 - unt - r
+pi(j)=2j mod p
+The message states that C covers 0,...,n-1 and each core component is K_(t,t).
+The ranges of j,l,s,u,r were not explicitly supplied in the message.
+The corrected D formula and explicit index conventions are in report.pdf.

@@ -12,7 +12,7 @@ from circulant_8_4_outer import construct as circ8
 from draw_kaheni_examples import draw_examples, worked_examples, OUTPUT as GRAPH_OUTPUT
 
 root = Path(__file__).parent
-source = (root / 'kaheni_presentation.html').read_text(encoding='utf-8')
+source = (root / 'presentations/kaheni_presentation.html').read_text(encoding='utf-8')
 css = re.search(r'<style>(.*?)</style>', source, re.S)[1]
 body = source.split('</style>', 1)[1].split('</html>', 1)[0]
 
@@ -182,4 +182,4 @@ with fitz.open(stream=buffer.getvalue(), filetype='pdf') as pdf:
             graph_page.show_pdf_page(graph_page.rect,illustration,0)
             graph_pages.append([1,f'شکل کامل نمونهٔ {number}',len(pdf)])
     pdf.set_toc([[1,'قضیه‌ها و مثال‌های عددی',1]]+graph_pages)
-    pdf.save(root / 'kaheni_presentation.pdf',garbage=4,deflate=True)
+    pdf.save(root / 'presentations/kaheni_presentation.pdf',garbage=4,deflate=True)

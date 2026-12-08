@@ -10,7 +10,7 @@ if __name__=='__main__':
         for parts in [(5,),(2,3)]:
             for m in [1,2]:
                 lines=[' '.join([str(m),str(k),','.join(map(str,parts)),'0.1','1','2',','.join(map(str,order))]) for order in orders(parts)]
-                output=subprocess.run([str(ROOT/'free_A_fixed_B_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True).stdout
+                output=subprocess.run([str(ROOT/'solvers/free_A_fixed_B_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True).stdout
                 trials=[json.loads(x) for x in output.splitlines()];assert len(trials)==len(lines)
                 found=[x for x in trials if x['status']=='FOUND']
                 for x in found:assert verify(m,k,parts,x['labels'])

@@ -19,7 +19,7 @@ if __name__=='__main__':
             for k in range(1,81):
                 L=construct(m,k,parts);assert verify(m,k,parts,sum(L,[]));checks+=1
                 if m in [1,3] and k in [1,3]:examples.append(dict(m=m,n=4,k=k,parts=parts,labels=L))
-    result=dict(checks=checks,failures=0,theorem='Every simple 2-regular bipartite core with n=4 and every positive m,k is graceful, with explicit formulas.',proof='PROOFS_n4_all_cores.md')
+    result=dict(checks=checks,failures=0,theorem='Every simple 2-regular bipartite core with n=4 and every positive m,k is graceful, with explicit formulas.',proof='documents/proofs/PROOFS_n4_all_cores.md')
     (ROOT/'results'/'n4_all_cores_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     (ROOT/'results'/'n4_all_cores_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8')
     print(json.dumps(result,indent=2))

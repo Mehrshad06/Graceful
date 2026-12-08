@@ -1,0 +1,381 @@
+{
+  "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful",
+  "research_code": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\new-results-2026-12-08",
+  "reports": 5,
+  "pages": 22,
+  "scope": {
+    "n4w_single_cycle": "PROVED",
+    "amir_corrected_odd_complete_blocks": "PROVED",
+    "C4_plus_C6_consecutive_all_m": "PROVED",
+    "arbitrary_2_regular_consecutive_all_n": "NOT_PROVED"
+  },
+  "cpp_checks": {
+    "n4w_checks": 2003,
+    "t1_consecutive_checks": 8000,
+    "amir_corrected_checks": 4804,
+    "c4_consecutive_checks": 4000,
+    "new_c4c6_checks": 2006,
+    "negative_tests": 5,
+    "failures": 0,
+    "scope": "Finite independent full-edge checks; unbounded claims are proved separately in reports."
+  },
+  "python_checks": {
+    "counts": {
+      "n4w": 102,
+      "t1": 120,
+      "c4": 84,
+      "amir": 240,
+      "new_c4c6": 258,
+      "new_search_witness": 2
+    },
+    "checks": 806,
+    "failures": 0,
+    "raw_counterexample_rejected": true
+  },
+  "copied_files": [
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\report.html",
+      "sha256": "b90b544fe8091e88b03dacb99a57d2f661fe2ee483a9c3b095d7178c113ef7b8"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\report.md",
+      "sha256": "206dd0fc7010ab61987fa8aa8e4c9e45c7665bb896e3580e25b6af2399698bf4"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\report.pdf",
+      "sha256": "b2d8f4536a5f4ab755a48b90e43fda5ba170690ba056fb215557357371a69e62"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\code\\constructions.cpp",
+      "sha256": "aaaa80efb5e86b7f48e1199e34449a47e91adbda74ed2f4afaada503287bc166"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\code\\constructions.exe",
+      "sha256": "680f34585622cab035931053d18e1502cec556b940b4dfeb49d631d469ec914a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\code\\independent_check.py",
+      "sha256": "7bdfa8b1e397952af1a51d2352c6345938e7479a1ed826bf426d1f5d1a04ade4"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\code\\README.md",
+      "sha256": "22b7ad366e2354f9f37c7cb04f74747f906bb82d6e26918b2c863026a94849be"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\amir_raw_counterexample.json",
+      "sha256": "7a0b5b6618ee76959e2c5ed33e17f4420fe22fbafa4f1fe4fbbf410e52d91b09"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\construction_validation.json",
+      "sha256": "0bf6140cea0074333936bae1b175f829aa64949a203a230355cd5435b108edbc"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\examples.json",
+      "sha256": "e1460e93e7f60f3c4b8193880c409e864a9ff1d08412195c8fc4e254e32741b1"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\example_edges.csv",
+      "sha256": "b8fb62e67cfed66371c18d6b53ae40f6cc650637d4fa0e86e7c0fae590c2fc50"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n5_m11_fullrange.json",
+      "sha256": "1f06fbfd2ce911b8038ec082cc0720a2bd864578a4aac714054cf7ce50ee7bae"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n5_m9.json",
+      "sha256": "8f542ea038c6371df94ee768b31d3e13c9751a5941f0422367d7f3481fb93e35"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n5_m9_focused.json",
+      "sha256": "5a73f25b539dc7c3c4301e918bb695cfea54f6bc759cb0ff943dcb189237d993"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n5_m9_fullrange.json",
+      "sha256": "83bb196ced0515a31bf3ba68e972dc2d3155ce84b65e17ae792e50e31262fe4a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n7_m4.json",
+      "sha256": "76d4ebe58c6b640b052c584de74ce3020ce29875545fec6889b51a37649439ba"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\heuristic_n7_m4_fullrange.json",
+      "sha256": "202899d1f431c895f846cb7225283b0b81275949911ad7616d6fd85687766dbf"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\independent_python_validation.json",
+      "sha256": "9d733398e01067b5141c05443beb94d06c784648f86c67bec4a9ad5229b2357a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\t2_existing_coverage.json",
+      "sha256": "fd4f53caa75a8cf01407ed67d577ecf359a2487136f2c1302e9f2d711cfdfa7a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\17-m=k=1-n=4w-t=2\\results\\t2_new_searches.json",
+      "sha256": "4751971e1c1b85d42f82044ef6645c26077d1a14e81f653a8c2e6e973837f48c"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\report.html",
+      "sha256": "bdfbb77a56108f2493773b1b3f95b5d5141a5d0be280cb756b1070184e969380"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\report.md",
+      "sha256": "440a10d9e5657c8b620f161d0c005007158a131e80d890dbb853491ca6be6124"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\report.pdf",
+      "sha256": "34400837bba53dc44e5ba887cda63b4ba506e47cba81591881ee2cc76c10cbab"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\report.html",
+      "sha256": "2c104020e290620463d84bfad4c99080b575a4b859faf5bf6aaba2439ba6f8ab"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\report.md",
+      "sha256": "8ebc08502949775c40f8ae06c84c06c3e1c3c7210064da537348fd448a7fb368"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\report.pdf",
+      "sha256": "62dfbda7f4ed9fa80c94c741b70c02d599930f091f2725816b3a501ed9c44da6"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\constructions.cpp",
+      "sha256": "aaaa80efb5e86b7f48e1199e34449a47e91adbda74ed2f4afaada503287bc166"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\constructions.exe",
+      "sha256": "680f34585622cab035931053d18e1502cec556b940b4dfeb49d631d469ec914a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\coverage.py",
+      "sha256": "9bfc1a0bfa9294767823dcc0948db15da4a39ffbc0eb26e762fadfe2aaa1af76"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\independent_check.py",
+      "sha256": "7bdfa8b1e397952af1a51d2352c6345938e7479a1ed826bf426d1f5d1a04ade4"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\README.md",
+      "sha256": "22b7ad366e2354f9f37c7cb04f74747f906bb82d6e26918b2c863026a94849be"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\search_t2.cpp",
+      "sha256": "ef3896f2a89745a473ff9deebdad858804d37d673ec472ec1fb7025d8a73f2ad"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\code\\search_t2.exe",
+      "sha256": "36932716154f19a2049ddc9ea4fe8d6b50b4db4be28c005dc12050daeffe6830"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\amir_raw_counterexample.json",
+      "sha256": "7a0b5b6618ee76959e2c5ed33e17f4420fe22fbafa4f1fe4fbbf410e52d91b09"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\construction_validation.json",
+      "sha256": "0bf6140cea0074333936bae1b175f829aa64949a203a230355cd5435b108edbc"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\examples.json",
+      "sha256": "e1460e93e7f60f3c4b8193880c409e864a9ff1d08412195c8fc4e254e32741b1"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n5_m11_fullrange.json",
+      "sha256": "1f06fbfd2ce911b8038ec082cc0720a2bd864578a4aac714054cf7ce50ee7bae"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n5_m9.json",
+      "sha256": "8f542ea038c6371df94ee768b31d3e13c9751a5941f0422367d7f3481fb93e35"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n5_m9_focused.json",
+      "sha256": "5a73f25b539dc7c3c4301e918bb695cfea54f6bc759cb0ff943dcb189237d993"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n5_m9_fullrange.json",
+      "sha256": "83bb196ced0515a31bf3ba68e972dc2d3155ce84b65e17ae792e50e31262fe4a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n7_m4.json",
+      "sha256": "76d4ebe58c6b640b052c584de74ce3020ce29875545fec6889b51a37649439ba"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\heuristic_n7_m4_fullrange.json",
+      "sha256": "202899d1f431c895f846cb7225283b0b81275949911ad7616d6fd85687766dbf"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\independent_python_validation.json",
+      "sha256": "9d733398e01067b5141c05443beb94d06c784648f86c67bec4a9ad5229b2357a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\t2_existing_coverage.json",
+      "sha256": "fd4f53caa75a8cf01407ed67d577ecf359a2487136f2c1302e9f2d711cfdfa7a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\results\\t2_new_searches.json",
+      "sha256": "4751971e1c1b85d42f82044ef6645c26077d1a14e81f653a8c2e6e973837f48c"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\constructions.cpp",
+      "sha256": "aaaa80efb5e86b7f48e1199e34449a47e91adbda74ed2f4afaada503287bc166"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\constructions.exe",
+      "sha256": "680f34585622cab035931053d18e1502cec556b940b4dfeb49d631d469ec914a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\coverage.py",
+      "sha256": "9bfc1a0bfa9294767823dcc0948db15da4a39ffbc0eb26e762fadfe2aaa1af76"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\independent_check.py",
+      "sha256": "7bdfa8b1e397952af1a51d2352c6345938e7479a1ed826bf426d1f5d1a04ade4"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\README.md",
+      "sha256": "22b7ad366e2354f9f37c7cb04f74747f906bb82d6e26918b2c863026a94849be"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\search_t2.cpp",
+      "sha256": "ef3896f2a89745a473ff9deebdad858804d37d673ec472ec1fb7025d8a73f2ad"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\code\\search_t2.exe",
+      "sha256": "36932716154f19a2049ddc9ea4fe8d6b50b4db4be28c005dc12050daeffe6830"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\amir_raw_counterexample.json",
+      "sha256": "7a0b5b6618ee76959e2c5ed33e17f4420fe22fbafa4f1fe4fbbf410e52d91b09"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\construction_validation.json",
+      "sha256": "0bf6140cea0074333936bae1b175f829aa64949a203a230355cd5435b108edbc"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\examples.json",
+      "sha256": "e1460e93e7f60f3c4b8193880c409e864a9ff1d08412195c8fc4e254e32741b1"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\example_edges.csv",
+      "sha256": "25b127b6d8949de3f93133d971551d0ff1c086365f52e10532392a847ed86017"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n5_m11_fullrange.json",
+      "sha256": "1f06fbfd2ce911b8038ec082cc0720a2bd864578a4aac714054cf7ce50ee7bae"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n5_m9.json",
+      "sha256": "8f542ea038c6371df94ee768b31d3e13c9751a5941f0422367d7f3481fb93e35"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n5_m9_focused.json",
+      "sha256": "5a73f25b539dc7c3c4301e918bb695cfea54f6bc759cb0ff943dcb189237d993"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n5_m9_fullrange.json",
+      "sha256": "83bb196ced0515a31bf3ba68e972dc2d3155ce84b65e17ae792e50e31262fe4a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n7_m4.json",
+      "sha256": "76d4ebe58c6b640b052c584de74ce3020ce29875545fec6889b51a37649439ba"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\heuristic_n7_m4_fullrange.json",
+      "sha256": "202899d1f431c895f846cb7225283b0b81275949911ad7616d6fd85687766dbf"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\independent_python_validation.json",
+      "sha256": "9d733398e01067b5141c05443beb94d06c784648f86c67bec4a9ad5229b2357a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\t2_existing_coverage.json",
+      "sha256": "fd4f53caa75a8cf01407ed67d577ecf359a2487136f2c1302e9f2d711cfdfa7a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\18-k=m+1-t=2-General-Core\\C4+C6-Consecutive-All-m\\results\\t2_new_searches.json",
+      "sha256": "4751971e1c1b85d42f82044ef6645c26077d1a14e81f653a8c2e6e973837f48c"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\amir_original.txt",
+      "sha256": "2d1aa2ec0a822079698807ddd96d8100f5d2beb167f3e44d83b71a4ee695a2cc"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.html",
+      "sha256": "05db887cb9b7f0d19474cfbf9e57d5cfa59c0a05c2cdf423292dcf8a636022aa"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.md",
+      "sha256": "04f30bfb8996a8fe5d79e839e257b99ef61688ec3cae43e760ad866fa76b09b5"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.pdf",
+      "sha256": "1c02cb89e8c45867d157d8ed83a93092e9f211b3c0ee36230091fc185ecb5c5a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\code\\constructions.cpp",
+      "sha256": "aaaa80efb5e86b7f48e1199e34449a47e91adbda74ed2f4afaada503287bc166"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\code\\constructions.exe",
+      "sha256": "680f34585622cab035931053d18e1502cec556b940b4dfeb49d631d469ec914a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\code\\independent_check.py",
+      "sha256": "7bdfa8b1e397952af1a51d2352c6345938e7479a1ed826bf426d1f5d1a04ade4"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\code\\README.md",
+      "sha256": "22b7ad366e2354f9f37c7cb04f74747f906bb82d6e26918b2c863026a94849be"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\amir_raw_counterexample.json",
+      "sha256": "7a0b5b6618ee76959e2c5ed33e17f4420fe22fbafa4f1fe4fbbf410e52d91b09"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\construction_validation.json",
+      "sha256": "0bf6140cea0074333936bae1b175f829aa64949a203a230355cd5435b108edbc"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\examples.json",
+      "sha256": "e1460e93e7f60f3c4b8193880c409e864a9ff1d08412195c8fc4e254e32741b1"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\example_edges.csv",
+      "sha256": "5e8da418c21d7c5347fce09ec6adf6ac516ef4a1dca32d9417520777237bfccf"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n5_m11_fullrange.json",
+      "sha256": "1f06fbfd2ce911b8038ec082cc0720a2bd864578a4aac714054cf7ce50ee7bae"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n5_m9.json",
+      "sha256": "8f542ea038c6371df94ee768b31d3e13c9751a5941f0422367d7f3481fb93e35"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n5_m9_focused.json",
+      "sha256": "5a73f25b539dc7c3c4301e918bb695cfea54f6bc759cb0ff943dcb189237d993"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n5_m9_fullrange.json",
+      "sha256": "83bb196ced0515a31bf3ba68e972dc2d3155ce84b65e17ae792e50e31262fe4a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n7_m4.json",
+      "sha256": "76d4ebe58c6b640b052c584de74ce3020ce29875545fec6889b51a37649439ba"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\heuristic_n7_m4_fullrange.json",
+      "sha256": "202899d1f431c895f846cb7225283b0b81275949911ad7616d6fd85687766dbf"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\independent_python_validation.json",
+      "sha256": "9d733398e01067b5141c05443beb94d06c784648f86c67bec4a9ad5229b2357a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\t2_existing_coverage.json",
+      "sha256": "fd4f53caa75a8cf01407ed67d577ecf359a2487136f2c1302e9f2d711cfdfa7a"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\results\\t2_new_searches.json",
+      "sha256": "4751971e1c1b85d42f82044ef6645c26077d1a14e81f653a8c2e6e973837f48c"
+    }
+  ]
+}

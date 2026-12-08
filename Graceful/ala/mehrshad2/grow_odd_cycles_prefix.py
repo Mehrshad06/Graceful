@@ -16,7 +16,7 @@ if __name__=='__main__':
             for d in sorted(set([1,3,5,n-2])):
                 cases.append(dict(D_start=delta,D_fixed=[d]))
                 lines.append(' '.join(['2',str(K),str(n),'0.4','1','2',','.join(map(str,range(n))),str(delta),str(d)]))
-        output=subprocess.run([str(ROOT/'variable_B_prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True).stdout
+        output=subprocess.run([str(ROOT/'solvers/variable_B_prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True).stdout
         trials=[json.loads(x) for x in output.splitlines()];assert len(trials)==len(cases);certs=[]
         for case,row in zip(cases,trials):
             if row['status']!='FOUND':continue

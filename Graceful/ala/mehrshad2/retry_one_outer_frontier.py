@@ -10,7 +10,7 @@ def main():
   for _ in range(2):o=list(range(n));rng.shuffle(o);orders.append(o)
   for order in orders:
    line=' '.join(map(str,[1,1,','.join(map(str,parts)),'2',1,1,','.join(map(str,order))]))+'\n'
-   raw=subprocess.run([str(ROOT/'fixed_AP_batch.exe')],input=line,text=True,capture_output=True,check=True).stdout;s=json.loads(raw);trials.append(s)
+   raw=subprocess.run([str(ROOT/'solvers/fixed_AP_batch.exe')],input=line,text=True,capture_output=True,check=True).stdout;s=json.loads(raw);trials.append(s)
    if s['status']=='FOUND':assert verify(1,1,parts,s['labels']);rows[idx]=s;break
   print(n,parts,rows[idx]['status'],flush=True)
   (ROOT/'results'/'remaining_frontier_one_outer_completed.json').write_text(json.dumps(rows,indent=2))

@@ -24,7 +24,7 @@ if __name__=='__main__':
             assert verify(m,1,[n],sum(L,[]));checks+=1
             assert verify(1,m,[n],sum(reverse(L),[]));checks+=1
             if n<=10 and m in [1,3]:examples.append(dict(m=m,n=n,k=1,labels=L))
-    result=dict(checks=checks,failures=0,theorem='For every n>=3, m>=1, Ala(m,C_(2n),1) is graceful by explicit formulas. Layer reversal gives Ala(1,C_(2n),k) for every k>=1.',proof='PROOFS_connected_one_outer.md',discovery='Exact symbolic interval identities, not fitted regression; three_segment_symbolic.cpp')
+    result=dict(checks=checks,failures=0,theorem='For every n>=3, m>=1, Ala(m,C_(2n),1) is graceful by explicit formulas. Layer reversal gives Ala(1,C_(2n),k) for every k>=1.',proof='documents/proofs/PROOFS_connected_one_outer.md',discovery='Exact symbolic interval identities, not fitted regression; three_segment_symbolic.cpp')
     (ROOT/'results'/'connected_one_outer_validation.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
     (ROOT/'results'/'connected_one_outer_examples.json').write_text(json.dumps(examples,indent=2),encoding='utf-8')
     print(json.dumps(result,indent=2))

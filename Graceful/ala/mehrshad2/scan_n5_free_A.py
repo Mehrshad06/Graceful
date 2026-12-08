@@ -21,7 +21,7 @@ if __name__=='__main__':
                                 for order in orders:
                                     cert=dict(parts=parts,m0=m,B_step=g,B_order=order,D_start=delta,D_fixed=prefix,A_affine=A);cases.append(cert)
                                     lines.append(' '.join([str(m),str(K),','.join(map(str,parts)),'0.03','1',str(g),','.join(map(str,order)),str(delta),','.join(map(str,prefix)) or '-',','.join(map(str,vals))]))
-                result=subprocess.run([str(ROOT/'free_A_prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
+                result=subprocess.run([str(ROOT/'solvers/free_A_prefix_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
                 name=f'n5_free_A_E{E}_m{m}_parts'+('-'.join(map(str,parts)))
                 (ROOT/'results'/(name+'_raw.jsonl.gz')).write_bytes(gzip.compress(result.stdout.encode()));(ROOT/'results'/(name+'_inputs.json.gz')).write_bytes(gzip.compress(json.dumps(cases,separators=(',',':')).encode()))
                 found=[];counts={}

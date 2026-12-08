@@ -133,6 +133,6 @@ if __name__=='__main__':
         result=comp(comp(inv(four[0]),four[1]),comp(inv(four[2]),four[3]))
         target=list(range(s));target[0],target[2]=target[2],target[0]
         assert result==tuple(target);checks+=1
-    summary=dict(generator_checks=checks,all_passed=True,scope='Every odd s>=21 has the uniform four-permutation generator (0,2). The proof is parameter-uniform; checks s=21..201 supplement it.',proof='PROOFS_uniform_odd_splitting.md')
+    summary=dict(generator_checks=checks,all_passed=True,scope='Every odd s>=21 has the uniform four-permutation generator (0,2). The proof is parameter-uniform; checks s=21..201 supplement it.',proof='documents/proofs/PROOFS_uniform_odd_splitting.md')
     (ROOT/'results'/'uniform_odd_generator_validation.json').write_text(json.dumps(summary,indent=2),encoding='utf-8')
     print(json.dumps(summary,indent=2));print('residuals',cert['residuals'])

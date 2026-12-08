@@ -23,7 +23,7 @@ if __name__=='__main__':
  rows=[]
  for n in range(3,10):
   for parts in partitions(n):
-   a=json.loads(subprocess.run([str(ROOT/'gear_cover.exe'),','.join(map(str,parts)),'0.5'],capture_output=True,text=True,check=True,timeout=3).stdout);a.update(n=n,parts=parts)
+   a=json.loads(subprocess.run([str(ROOT/'solvers/gear_cover.exe'),','.join(map(str,parts)),'0.5'],capture_output=True,text=True,check=True,timeout=3).stdout);a.update(n=n,parts=parts)
    if a['status']=='FOUND':
     pp,B,C=canonical(a['triples'],n);assert tuple(pp)==parts
     for k in [1,2,7,21]:assert verify(1,k,parts,[n]+B+C+[(3+j)*n for j in range(1,k+1)])

@@ -17,7 +17,7 @@ if __name__=='__main__':
                         for order in orders:
                             cert=dict(parts=parts,m0=m,B_step=g,B_order=order,D_offsets=[delta,delta+gap],D_fixed=prefix);cases.append(cert)
                             lines.append(' '.join(['1',str(k),','.join(map(str,parts)),'0.02','1','2',','.join(map(str,order)),f'{delta},{delta+gap}',','.join(map(str,prefix)),'-','20']))
-            result=subprocess.run([str(ROOT/'multi_D_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
+            result=subprocess.run([str(ROOT/'solvers/multi_D_batch.exe')],input='\n'.join(lines)+'\n',capture_output=True,text=True,check=True);outputs=result.stdout.splitlines();assert len(outputs)==len(cases)
             name=f'n5_three_exceptions_even{even}_parts'+('-'.join(map(str,parts)))
             (ROOT/'results'/(name+'_raw.jsonl.gz')).write_bytes(gzip.compress(result.stdout.encode()));(ROOT/'results'/(name+'_inputs.json.gz')).write_bytes(gzip.compress(json.dumps(cases,separators=(',',':')).encode()))
             found=[];counts={}

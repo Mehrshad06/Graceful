@@ -87,7 +87,7 @@
 
 ## ۴. پوشه‌ی `mehrshad/` — تحلیلِ کاملِ گراف تاجی (کارِ قبلیِ من)
 
-اسناد: `README.md`، **`ANALYSIS.md`** (فارسی+انگلیسی، کامل)، `PAPER.md` (مقاله به سبک کاهنی)، `CONJECTURES.md` (درصد برقراری حدس‌ها روی 310 جواب)، نسخه‌های قدیمی `*_v1_backup.md`.
+اسناد: `README.md`، **`../../documents/research-notes/ANALYSIS.md`** (فارسی+انگلیسی، کامل)، `../../documents/research-notes/PAPER.md` (مقاله به سبک کاهنی)، `../../documents/research-notes/CONJECTURES.md` (درصد برقراری حدس‌ها روی 310 جواب)، نسخه‌های قدیمی `*_v1_backup.md`.
 
 ### نتایج قطعی
 | n | N=n+1 | q=n²+n | تعداد برچسب (کانونی) | وضعیت |
@@ -111,7 +111,7 @@
 - **حدس قدیمی «گریسفول ⟺ n ≢ 2 mod 4» رد شد** (n=9). **حدس جدید:** فقط `n ∈ {3,4,5,7,8}`؛ برآورد first-moment با داده‌ها می‌خواند.
 
 ### برنامه‌ها (C++)
-`crown_wave.cpp` (حل‌کننده‌ی اصلی wavefront، `--countall`, `--split` برای موازی‌سازی)، `crown_enum.cpp` (شمارنده‌ی مستقل)، `crown_sumset.cpp`، `crown_topblock.cpp`، `crown_sep.cpp`، `crown_find.cpp`، `enumerate_all.cpp`، `solve_one.cpp`، `solve_block(2).cpp`، `solve_topu.cpp`، `solve_vfixed.cpp`، `construct_search.cpp`، `anneal2.cpp` (WalkSAT)، `wf.cpp`، `g1.cpp`. پایتون: `verify_all.py` (وریفایر مستقل)، `analyse.py`، `conjectures.py`، `mine.py`، `scan.py`.
+`../../solvers/crown_wave.cpp` (حل‌کننده‌ی اصلی wavefront، `--countall`, `--split` برای موازی‌سازی)، `../../solvers/crown_enum.cpp` (شمارنده‌ی مستقل)، `../../solvers/crown_sumset.cpp`، `../../solvers/crown_topblock.cpp`، `../../solvers/crown_sep.cpp`، `../../solvers/crown_find.cpp`، `../../solvers/enumerate_all.cpp`، `../../solvers/solve_one.cpp`، `solve_block(2).cpp`، `../../solvers/solve_topu.cpp`، `../../solvers/solve_vfixed.cpp`، `../../solvers/construct_search.cpp`، `../../solvers/anneal2.cpp` (WalkSAT)، `../../solvers/wf.cpp`، `../../solvers/g1.cpp`. پایتون: `verify_all.py` (وریفایر مستقل)، `analyse.py`، `conjectures.py`، `mine.py`، `scan.py`.
 داده: `out/2..8.txt` (همه‌ی جواب‌ها)، `found/n7.txt`, `found/n8.json`، `results.json`، `logs/n9_exhaustive_26workers.log`، `r9_*.txt`، `sep_scan.txt`، `topblock_scan.txt`.
 
 ---
