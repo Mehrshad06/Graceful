@@ -1,0 +1,514 @@
+[
+  {
+    "n": 7,
+    "t": 3,
+    "m": 1,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 1,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 1,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 1,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 2,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 2,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 2,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 2,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 3,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 3,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 3,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 3,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 4,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 4,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 4,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 3,
+    "m": 4,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 1,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 1,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 1,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 1,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 2,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 2,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 2,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 2,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 3,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 3,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 3,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 3,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 4,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 4,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 4,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 4,
+    "m": 4,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 1,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 1,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 1,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 1,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 2,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 2,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 2,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 2,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 3,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 3,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 3,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 3,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 4,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 4,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 4,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 5,
+    "m": 4,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 1,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 1,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 1,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 1,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 2,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 2,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 2,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 2,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 3,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 3,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 3,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 3,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 4,
+    "k": 2,
+    "C_step": 1,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 4,
+    "k": 2,
+    "C_step": 2,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 4,
+    "k": 2,
+    "C_step": 3,
+    "layers": null
+  },
+  {
+    "n": 7,
+    "t": 6,
+    "m": 4,
+    "k": 2,
+    "C_step": 4,
+    "layers": null
+  }
+]

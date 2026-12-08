@@ -1,0 +1,21 @@
+{
+  "files_copied": 29453,
+  "bytes_copied": 2537206900,
+  "path_files_updated": 55,
+  "book_documents": 106,
+  "sha256_verified": 29453,
+  "runtime_copy_errors": [],
+  "source_untouched": false,
+  "source_files": 29453,
+  "origin": "https://github.com/Mehrshad06/Graceful.git",
+  "checks": {
+    "graceful_extensions": "3514 positive, 11 negative, 5 parity passed",
+    "crown": "all passed",
+    "additive_legacy": "300 passed",
+    "additive_certificates": "67725 passed",
+    "differential": "all validate.exe checks passed"
+  },
+  "source_removed": true,
+  "migration_mode": "complete transfer",
+  "final_integrity": "7385 scientific and companion files checked; no missing or changed files"
+}

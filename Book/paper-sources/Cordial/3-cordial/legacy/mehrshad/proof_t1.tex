@@ -1,0 +1,205 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{enumitem}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{remark}{Remark}
+
+\newcommand{\Ala}{\mathrm{Ala}}
+\newcommand{\Zt}{\{0,1,2\}}
+
+\title{A parity obstruction to $3$-equitable labelings of the Ala graph
+with a perfect-matching core}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Setup and definitions}
+
+For colors in $\Zt$ and a map $f:V(G)\to\Zt$, the induced edge label is
+\[
+  f^{*}(uv)=|f(u)-f(v)|\in\Zt .
+\]
+Let $v_f(i)$ and $e_f(i)$ denote the number of vertices, resp.\ edges, receiving
+label $i$. The labeling $f$ is \emph{$3$-equitable} if
+\[
+  |v_f(i)-v_f(j)|\le 1 \quad\text{and}\quad |e_f(i)-e_f(j)|\le 1
+  \qquad\text{for all } i,j\in\Zt .
+\]
+
+We consider the Ala graph $\Ala(m,G,k)$ with a \emph{perfect-matching core}
+($t=1$). It has four independent vertex sets
+\[
+  A=\{a_1,\dots,a_m\},\;\; B=\{b_1,\dots,b_n\},\;\;
+  C=\{c_1,\dots,c_n\},\;\; D=\{d_1,\dots,d_k\},
+\]
+and edges: $A$ is complete to $B$ ($mn$ edges), $D$ is complete to $C$ ($kn$
+edges), and the core is the perfect matching $b_ic_i$ ($n$ edges). Hence
+\[
+  N:=|V|=m+2n+k,\qquad E:=|E|=n(m+k+1).
+\]
+
+Throughout write $S_i=f^{-1}(i)$ for the color classes, so $v_f(i)=|S_i|$.
+
+\section{Two elementary reductions}
+
+\begin{lemma}[Exact thirds]\label{lem:thirds}
+If $3\mid N$ then every $3$-equitable $f$ has $v_f(0)=v_f(1)=v_f(2)=N/3$.
+If $3\mid E$ then $e_f(0)=e_f(1)=e_f(2)=E/3$.
+\end{lemma}
+
+\begin{proof}
+Three integers that sum to a multiple of $3$ and are pairwise within $1$ must all
+be equal. Apply this to $(v_f(0),v_f(1),v_f(2))$ (sum $N$) and to
+$(e_f(0),e_f(1),e_f(2))$ (sum $E$).
+\end{proof}
+
+\begin{lemma}[Parity of the middle edge class]\label{lem:e1}
+Let $D_1=\sum_{v\in S_1}\deg(v)$ be the total degree of the color-$1$ vertices.
+Then
+\[
+  e_f(1)\equiv D_1 \pmod 2 .
+\]
+Consequently, if \emph{all} vertices of $G$ have odd degree then
+$e_f(1)\equiv v_f(1)\pmod 2$, and if all vertices have even degree then
+$e_f(1)$ is even.
+\end{lemma}
+
+\begin{proof}
+An edge has label $1$ iff exactly one endpoint lies in $S_1$ (its other endpoint
+being in $S_0$ or $S_2$); an edge has label $0$ with both endpoints in $S_1$ iff
+it lies inside $S_1$. Counting the edges incident to $S_1$ by summing degrees,
+each label-$1$ edge is counted once and each edge inside $S_1$ is counted twice:
+\[
+  D_1 \;=\; e_f(1) \;+\; 2\,\bigl|E(S_1)\bigr|,
+\]
+where $E(S_1)$ is the set of edges with both endpoints in $S_1$. Hence
+$e_f(1)\equiv D_1\pmod2$. If all degrees are odd then
+$D_1\equiv|S_1|=v_f(1)\pmod2$; if all degrees are even then $D_1\equiv0$.
+\end{proof}
+
+\section{Degrees of the matching-core Ala graph}
+
+In $\Ala(m,G,k)$ with $t=1$ the degrees are
+\[
+  \deg(a)=n\ (a\in A),\quad \deg(b)=m+1\ (b\in B),\quad
+  \deg(c)=k+1\ (c\in C),\quad \deg(d)=n\ (d\in D).
+\]
+
+\begin{corollary}\label{cor:degpar}
+All degrees have the same parity in exactly two situations:
+\begin{itemize}[nosep]
+  \item \textbf{All odd:} $n$ odd and $m,k$ even;
+  \item \textbf{All even:} $n$ even and $m,k$ odd.
+\end{itemize}
+\end{corollary}
+
+\begin{proof}
+$\deg(a)=\deg(d)=n$, so we need $n$ of one parity, and
+$m+1\equiv k+1\equiv n\pmod2$, i.e.\ $m\equiv k\equiv n+1\pmod2$.
+\end{proof}
+
+\section{The impossibility theorem}
+
+\begin{theorem}[Parity obstruction, $t=1$]\label{thm:main}
+Suppose $3\mid N$ and $3\mid E$, and all vertices of $\Ala(m,G,k)$ ($t=1$) have
+the same degree parity. Put $V_1=N/3$ and $\varepsilon=E/3$. If
+\[
+  \text{(all odd)}\quad \varepsilon\not\equiv V_1 \pmod 2,
+  \qquad\text{or}\qquad
+  \text{(all even)}\quad \varepsilon\ \text{is odd},
+\]
+then $\Ala(m,G,k)$ admits \emph{no} $3$-equitable labeling.
+\end{theorem}
+
+\begin{proof}
+Assume a $3$-equitable $f$ exists. By Lemma~\ref{lem:thirds},
+$v_f(1)=V_1$ and $e_f(1)=\varepsilon$. By Lemma~\ref{lem:e1}, in the all-odd case
+$\varepsilon=e_f(1)\equiv v_f(1)=V_1\pmod2$, contradicting
+$\varepsilon\not\equiv V_1$; in the all-even case $\varepsilon=e_f(1)$ is even,
+contradicting $\varepsilon$ odd.
+\end{proof}
+
+\section{The main $3$-equitable-free family}
+
+We now show Theorem~\ref{thm:main} covers a concrete infinite family, which
+(computationally) coincides with \emph{all} non-$3$-equitable matching-core Ala
+graphs having $n\ge 7$.
+
+\begin{theorem}\label{thm:family}
+Let $m,k$ be even and $n$ odd, with either
+\[
+  n\equiv 3 \pmod 6 \ \text{and}\ m+k\equiv 0 \pmod 6,
+  \qquad\text{or}\qquad
+  n\equiv 5 \pmod 6 \ \text{and}\ m+k\equiv 2 \pmod 6 .
+\]
+Then $\Ala(m,\text{matching},k)$ is not $3$-equitable.
+\end{theorem}
+
+\begin{proof}
+Since $m,k$ are even and $n$ is odd, all degrees are odd
+(Corollary~\ref{cor:degpar}). We check the arithmetic hypotheses of
+Theorem~\ref{thm:main}.
+
+\emph{Divisibility.} $N=(m+k)+2n\equiv (n+3)+2n=3(n+1)\equiv0\pmod3$ in both
+cases (as $m+k\equiv n+3\pmod6$). For $E=n(m+k+1)$: if $n\equiv3\pmod6$ then
+$3\mid n$; if $n\equiv5\pmod6$ then $m+k\equiv2\pmod6$ gives $3\mid(m+k+1)$.
+Either way $3\mid E$.
+
+\emph{Parities of $V_1=N/3$ and $\varepsilon=E/3$.}
+\begin{itemize}[nosep]
+\item If $n\equiv3\pmod6$, write $n=6t+3$ and $m+k=6s$. Then
+  \[
+    \varepsilon=\tfrac{n}{3}(m+k+1)=(2t+1)(6s+1)\ \text{(odd}\times\text{odd)}=\text{odd},
+  \]
+  \[
+    V_1=\tfrac{(m+k)+2n}{3}=\tfrac{6s+12t+6}{3}=2s+4t+2=\text{even}.
+  \]
+\item If $n\equiv5\pmod6$, write $n=6t+5$ and $m+k=6s+2$. Then
+  \[
+    \varepsilon=n\cdot\tfrac{m+k+1}{3}=(6t+5)(2s+1)=\text{odd},
+  \]
+  \[
+    V_1=\tfrac{6s+2+12t+10}{3}=2s+4t+4=\text{even}.
+  \]
+\end{itemize}
+In both cases $\varepsilon$ is odd and $V_1$ is even, so
+$\varepsilon\not\equiv V_1\pmod2$. By Theorem~\ref{thm:main} (all-odd case),
+no $3$-equitable labeling exists.
+\end{proof}
+
+\begin{remark}[The all-even branch is vacuous for $t=1$]
+The all-even branch of Theorem~\ref{thm:main} is a valid criterion, but for the
+matching core it produces \emph{no} instances: an exhaustive check finds no
+$(m,n,k)$ with $n$ even, $m,k$ odd, $3\mid N$, $3\mid E$ and $E/3$ odd. (It may
+still be useful for $t\ge2$; see the last remark.) Consequently every
+non-$3$-equitable case explained by Theorem~\ref{thm:main} for $t=1$ is of the
+all-odd type described in Theorem~\ref{thm:family}.
+\end{remark}
+
+\begin{remark}[Scope / status]
+Exhaustive computation confirms that for \emph{every} $n\ge 7$ the parity
+obstruction of Theorem~\ref{thm:main} holds \emph{if and only if} the graph is
+non-$3$-equitable; thus Theorem~\ref{thm:family} captures the whole
+$n\ge7$ obstruction. It also captures all non-$3$-equitable cases with $n=5$ and
+the all-odd cases with $n=3$. For $n\in\{3,4,6\}$ there remain finitely-typed
+extra non-$3$-equitable families (periodic in $k$ with period $6$) whose minimum
+edge imbalance is exactly $2$ but whose obstruction is \emph{not} of pure parity
+type (the degrees are of mixed parity, so $e_f(1)$ is free modulo $2$); a
+closed-form proof for these is still open.
+\end{remark}
+
+\begin{remark}[Toward $t\ge 2$]
+Lemmas~\ref{lem:thirds} and \ref{lem:e1} are graph-general. For a $t$-regular
+core the degrees are $n,\,m+t,\,k+t,\,n$, so ``all degrees odd/even'' becomes a
+condition on $n$ and $m+t,k+t$; Theorem~\ref{thm:main} then yields an
+impossibility criterion for general $t$ as well.
+\end{remark}
+
+\end{document}

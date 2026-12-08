@@ -1,2 +1,5 @@
-
-mehrshad2/pysr_runtime/
+# Local scientific runtimes and generated caches
+**/pysr_runtime/
+**/__pycache__/
+**/*.pyc
+**/.venv/

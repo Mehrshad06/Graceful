@@ -1,0 +1,39 @@
+{
+  "checks": 105,
+  "failures": 0,
+  "negative_tests_rejected": 2,
+  "counts_by_family": {
+    "r12_circulants": 38,
+    "noncirculant_12_3_trade": 7,
+    "twisted_odd_covers": 29,
+    "kaa_blowups": 31
+  },
+  "circ_12_3_shared_nbr_sig": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "traded_12_3_shared_nbr_sig": [
+    1,
+    0,
+    1,
+    2,
+    1,
+    0,
+    1,
+    1,
+    1,
+    2,
+    2,
+    2
+  ]
+}

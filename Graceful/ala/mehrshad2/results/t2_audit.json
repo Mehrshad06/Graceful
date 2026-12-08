@@ -1,0 +1,1833 @@
+{
+  "bounds": {
+    "R_S": {
+      "n": [
+        3,
+        100
+      ],
+      "m": [
+        1,
+        12
+      ],
+      "k": [
+        1,
+        24
+      ]
+    },
+    "random_seed": 20261112
+  },
+  "counts": {
+    "S": 5400,
+    "R": 6912,
+    "random_large": 200,
+    "extended_certificates": 160,
+    "old_classified_witnesses": 60
+  },
+  "failures": [],
+  "certificates": [
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_1.txt",
+      "n": 10,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          40
+        ],
+        [
+          9,
+          2,
+          3,
+          1,
+          6,
+          8,
+          5,
+          7,
+          0,
+          4
+        ],
+        [
+          33,
+          25,
+          29,
+          12,
+          14,
+          13,
+          30,
+          35,
+          19,
+          21
+        ],
+        [
+          15
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_2.txt",
+      "n": 10,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          50
+        ],
+        [
+          9,
+          1,
+          2,
+          7,
+          4,
+          5,
+          8,
+          3,
+          6,
+          0
+        ],
+        [
+          15,
+          23,
+          19,
+          41,
+          44,
+          40,
+          18,
+          34,
+          22,
+          38
+        ],
+        [
+          43,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_3.txt",
+      "n": 10,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          60
+        ],
+        [
+          1,
+          4,
+          0,
+          9,
+          3,
+          2,
+          6,
+          5,
+          8,
+          7
+        ],
+        [
+          44,
+          24,
+          15,
+          49,
+          45,
+          47,
+          52,
+          53,
+          46,
+          40
+        ],
+        [
+          28,
+          54,
+          18
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_4.txt",
+      "n": 10,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          70
+        ],
+        [
+          4,
+          8,
+          5,
+          3,
+          7,
+          0,
+          2,
+          6,
+          1,
+          9
+        ],
+        [
+          18,
+          58,
+          61,
+          63,
+          55,
+          46,
+          59,
+          57,
+          22,
+          16
+        ],
+        [
+          35,
+          28,
+          14,
+          21
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_5.txt",
+      "n": 10,
+      "k": 5,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          80
+        ],
+        [
+          4,
+          9,
+          1,
+          3,
+          2,
+          7,
+          6,
+          8,
+          5,
+          0
+        ],
+        [
+          64,
+          15,
+          71,
+          56,
+          10,
+          70,
+          72,
+          75,
+          57,
+          59
+        ],
+        [
+          14,
+          54,
+          24,
+          34,
+          44
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\10_2_6.txt",
+      "n": 10,
+      "k": 6,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          90
+        ],
+        [
+          4,
+          5,
+          9,
+          3,
+          0,
+          8,
+          7,
+          6,
+          1,
+          2
+        ],
+        [
+          78,
+          82,
+          66,
+          67,
+          70,
+          79,
+          73,
+          75,
+          81,
+          74
+        ],
+        [
+          59,
+          39,
+          69,
+          19,
+          49,
+          29
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_1.txt",
+      "n": 3,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          12
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          7,
+          4,
+          9
+        ],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_2.txt",
+      "n": 3,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          15
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          7,
+          12,
+          10
+        ],
+        [
+          3,
+          9
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_3.txt",
+      "n": 3,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          18
+        ],
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          8,
+          15,
+          13
+        ],
+        [
+          17,
+          16,
+          3
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_4.txt",
+      "n": 3,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          21
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          14,
+          19,
+          8
+        ],
+        [
+          4,
+          17,
+          3,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_5.txt",
+      "n": 3,
+      "k": 5,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\3_2_6.txt",
+      "n": 3,
+      "k": 6,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_1.txt",
+      "n": 4,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          16
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          6,
+          5,
+          11,
+          14
+        ],
+        [
+          13
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_2.txt",
+      "n": 4,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          20
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          13,
+          10,
+          15,
+          17
+        ],
+        [
+          19,
+          18
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_3.txt",
+      "n": 4,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          24
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          14,
+          18,
+          21,
+          9
+        ],
+        [
+          5,
+          6,
+          19
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_4.txt",
+      "n": 4,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          28
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          21,
+          23,
+          25,
+          19
+        ],
+        [
+          27,
+          10,
+          9,
+          26
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_5.txt",
+      "n": 4,
+      "k": 5,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          32
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          15,
+          25,
+          30,
+          22
+        ],
+        [
+          4,
+          31,
+          18,
+          5,
+          17
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\4_2_6.txt",
+      "n": 4,
+      "k": 6,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          36
+        ],
+        [
+          0,
+          3,
+          1,
+          2
+        ],
+        [
+          30,
+          29,
+          4,
+          33
+        ],
+        [
+          22,
+          14,
+          16,
+          8,
+          24,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_1.txt",
+      "n": 5,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          20
+        ],
+        [
+          1,
+          4,
+          2,
+          3,
+          0
+        ],
+        [
+          14,
+          12,
+          6,
+          8,
+          15
+        ],
+        [
+          5
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_2.txt",
+      "n": 5,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          25
+        ],
+        [
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        [
+          14,
+          21,
+          7,
+          15,
+          6
+        ],
+        [
+          24,
+          22
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_3.txt",
+      "n": 5,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          30
+        ],
+        [
+          2,
+          1,
+          0,
+          4,
+          3
+        ],
+        [
+          12,
+          21,
+          18,
+          8,
+          28
+        ],
+        [
+          5,
+          7,
+          6
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_4.txt",
+      "n": 5,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          35
+        ],
+        [
+          0,
+          2,
+          1,
+          4,
+          3
+        ],
+        [
+          19,
+          20,
+          23,
+          31,
+          32
+        ],
+        [
+          6,
+          24,
+          8,
+          29
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_5.txt",
+      "n": 5,
+      "k": 5,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          40
+        ],
+        [
+          2,
+          1,
+          3,
+          0,
+          4
+        ],
+        [
+          37,
+          32,
+          35,
+          11,
+          26
+        ],
+        [
+          39,
+          12,
+          8,
+          20,
+          16
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\5_2_6.txt",
+      "n": 5,
+      "k": 6,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_1.txt",
+      "n": 6,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          24
+        ],
+        [
+          3,
+          5,
+          1,
+          2,
+          0,
+          4
+        ],
+        [
+          10,
+          7,
+          6,
+          19,
+          13,
+          14
+        ],
+        [
+          22
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_2.txt",
+      "n": 6,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          30
+        ],
+        [
+          5,
+          4,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          25,
+          23,
+          21,
+          16,
+          17,
+          24
+        ],
+        [
+          15,
+          28
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_3.txt",
+      "n": 6,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          36
+        ],
+        [
+          5,
+          4,
+          3,
+          0,
+          1,
+          2
+        ],
+        [
+          15,
+          33,
+          18,
+          30,
+          12,
+          27
+        ],
+        [
+          10,
+          9,
+          11
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_4.txt",
+      "n": 6,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          42
+        ],
+        [
+          3,
+          1,
+          4,
+          2,
+          0,
+          5
+        ],
+        [
+          19,
+          37,
+          36,
+          35,
+          17,
+          18
+        ],
+        [
+          13,
+          7,
+          16,
+          10
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_5.txt",
+      "n": 6,
+      "k": 5,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          48
+        ],
+        [
+          2,
+          4,
+          1,
+          3,
+          0,
+          5
+        ],
+        [
+          42,
+          22,
+          43,
+          20,
+          41,
+          21
+        ],
+        [
+          10,
+          13,
+          47,
+          7,
+          44
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\6_2_6.txt",
+      "n": 6,
+      "k": 6,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          54
+        ],
+        [
+          5,
+          1,
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          50,
+          42,
+          40,
+          44,
+          48,
+          46
+        ],
+        [
+          52,
+          39,
+          26,
+          14,
+          27,
+          15
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_1.txt",
+      "n": 7,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          28
+        ],
+        [
+          5,
+          0,
+          1,
+          3,
+          6,
+          4,
+          2
+        ],
+        [
+          12,
+          9,
+          21,
+          20,
+          18,
+          22,
+          10
+        ],
+        [
+          23
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_2.txt",
+      "n": 7,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          35
+        ],
+        [
+          4,
+          2,
+          3,
+          5,
+          1,
+          6,
+          0
+        ],
+        [
+          18,
+          21,
+          25,
+          30,
+          29,
+          22,
+          26
+        ],
+        [
+          33,
+          31
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_3.txt",
+      "n": 7,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          42
+        ],
+        [
+          4,
+          5,
+          1,
+          2,
+          3,
+          6,
+          0
+        ],
+        [
+          23,
+          18,
+          25,
+          34,
+          28,
+          37,
+          35
+        ],
+        [
+          40,
+          27,
+          7
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_4.txt",
+      "n": 7,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          49
+        ],
+        [
+          3,
+          2,
+          1,
+          0,
+          4,
+          5,
+          6
+        ],
+        [
+          43,
+          41,
+          24,
+          42,
+          33,
+          32,
+          37
+        ],
+        [
+          7,
+          45,
+          23,
+          48
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_5.txt",
+      "n": 7,
+      "k": 5,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\7_2_6.txt",
+      "n": 7,
+      "k": 6,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_1.txt",
+      "n": 8,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          32
+        ],
+        [
+          5,
+          7,
+          4,
+          6,
+          2,
+          0,
+          3,
+          1
+        ],
+        [
+          13,
+          26,
+          14,
+          22,
+          8,
+          24,
+          23,
+          12
+        ],
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_2.txt",
+      "n": 8,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          40
+        ],
+        [
+          2,
+          5,
+          4,
+          7,
+          0,
+          3,
+          1,
+          6
+        ],
+        [
+          24,
+          32,
+          30,
+          36,
+          31,
+          17,
+          22,
+          29
+        ],
+        [
+          37,
+          20
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_3.txt",
+      "n": 8,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          48
+        ],
+        [
+          0,
+          2,
+          5,
+          4,
+          7,
+          3,
+          1,
+          6
+        ],
+        [
+          31,
+          12,
+          18,
+          37,
+          42,
+          43,
+          40,
+          27
+        ],
+        [
+          20,
+          13,
+          46
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_4.txt",
+      "n": 8,
+      "k": 4,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          56
+        ],
+        [
+          7,
+          6,
+          5,
+          3,
+          4,
+          0,
+          1,
+          2
+        ],
+        [
+          43,
+          41,
+          51,
+          45,
+          47,
+          37,
+          39,
+          49
+        ],
+        [
+          53,
+          19,
+          52,
+          20
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_5.txt",
+      "n": 8,
+      "k": 5,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          64
+        ],
+        [
+          1,
+          4,
+          3,
+          2,
+          7,
+          5,
+          6,
+          0
+        ],
+        [
+          49,
+          54,
+          8,
+          58,
+          53,
+          59,
+          48,
+          47
+        ],
+        [
+          46,
+          14,
+          38,
+          22,
+          30
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\8_2_6.txt",
+      "n": 8,
+      "k": 6,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          72
+        ],
+        [
+          4,
+          5,
+          7,
+          3,
+          1,
+          2,
+          6,
+          0
+        ],
+        [
+          64,
+          66,
+          52,
+          57,
+          59,
+          54,
+          61,
+          63
+        ],
+        [
+          23,
+          15,
+          31,
+          47,
+          55,
+          39
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_1.txt",
+      "n": 9,
+      "k": 1,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          36
+        ],
+        [
+          4,
+          6,
+          8,
+          3,
+          5,
+          1,
+          7,
+          0,
+          2
+        ],
+        [
+          15,
+          13,
+          31,
+          30,
+          21,
+          25,
+          22,
+          26,
+          10
+        ],
+        [
+          27
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_2.txt",
+      "n": 9,
+      "k": 2,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          45
+        ],
+        [
+          3,
+          0,
+          6,
+          1,
+          2,
+          5,
+          7,
+          8,
+          4
+        ],
+        [
+          20,
+          32,
+          9,
+          19,
+          37,
+          17,
+          38,
+          35,
+          29
+        ],
+        [
+          43,
+          39
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_3.txt",
+      "n": 9,
+      "k": 3,
+      "status": "VERIFIED_EXT",
+      "labels": [
+        [
+          54
+        ],
+        [
+          1,
+          3,
+          5,
+          7,
+          2,
+          6,
+          8,
+          4,
+          0
+        ],
+        [
+          40,
+          9,
+          22,
+          49,
+          45,
+          47,
+          19,
+          38,
+          36
+        ],
+        [
+          24,
+          12,
+          18
+        ]
+      ]
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_4.txt",
+      "n": 9,
+      "k": 4,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_5.txt",
+      "n": 9,
+      "k": 5,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    },
+    {
+      "path": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\sa_ext\\9_2_6.txt",
+      "n": 9,
+      "k": 6,
+      "status": "UNKNOWN",
+      "reason": "no witness in heuristic output"
+    }
+  ],
+  "classified": [
+    {
+      "m": 1,
+      "n": 3,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_3_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 3,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_3_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 3,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_3_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 3,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_3_2_4.txt"
+    },
+    {
+      "m": 1,
+      "n": 4,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_4_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 4,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_4_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 4,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_4_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 4,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_4_2_4.txt"
+    },
+    {
+      "m": 1,
+      "n": 5,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_5_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 5,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_5_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 5,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_5_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 5,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_5_2_4.txt"
+    },
+    {
+      "m": 1,
+      "n": 6,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_6_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 6,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_6_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 6,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_6_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 6,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_6_2_4.txt"
+    },
+    {
+      "m": 1,
+      "n": 7,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_7_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 7,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_7_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 7,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_7_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 7,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_7_2_4.txt"
+    },
+    {
+      "m": 1,
+      "n": 8,
+      "k": 1,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_8_2_1.txt"
+    },
+    {
+      "m": 1,
+      "n": 8,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_8_2_2.txt"
+    },
+    {
+      "m": 1,
+      "n": 8,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_8_2_3.txt"
+    },
+    {
+      "m": 1,
+      "n": 8,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\1_8_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 3,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_3_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 3,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_3_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 3,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_3_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 4,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_4_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 4,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_4_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 4,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_4_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 5,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_5_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 5,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_5_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 5,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_5_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 6,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_6_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 6,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_6_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 6,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_6_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 7,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_7_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 7,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_7_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 7,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_7_2_4.txt"
+    },
+    {
+      "m": 2,
+      "n": 8,
+      "k": 2,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_8_2_2.txt"
+    },
+    {
+      "m": 2,
+      "n": 8,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_8_2_3.txt"
+    },
+    {
+      "m": 2,
+      "n": 8,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\2_8_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_3_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_3_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 4,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_4_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 4,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_4_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_5_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_5_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 6,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_6_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 6,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_6_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 7,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_7_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 7,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_7_2_4.txt"
+    },
+    {
+      "m": 3,
+      "n": 8,
+      "k": 3,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_8_2_3.txt"
+    },
+    {
+      "m": 3,
+      "n": 8,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\3_8_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 3,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_3_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 4,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_4_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 5,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_5_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 6,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_6_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 7,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_7_2_4.txt"
+    },
+    {
+      "m": 4,
+      "n": 8,
+      "k": 4,
+      "status": "VERIFIED_GRACEFUL",
+      "source": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\mehrshad\\Graceful_Ala\\tgen\\cls\\4_8_2_4.txt"
+    }
+  ],
+  "note": "Finite validation is not a proof for unbounded parameters. UNKNOWN is never non-graceful."
+}

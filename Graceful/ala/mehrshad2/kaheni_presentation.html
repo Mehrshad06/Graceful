@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<title>برچسب‌گذاری گریسفول اعلاگراف</title>
+<style>
+  @page { size: A4; margin: 20mm 21mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #172533; font: 12pt/1.60 Tahoma, sans-serif; }
+  header { border-bottom: 2px solid #285168; padding-bottom: 12px; }
+  h1 { margin: 0; font-size: 24pt; line-height: 1.5; }
+  header p { margin: 5px 0 0; color: #40596a; }
+  h2 { font-size: 15pt; margin: 17px 0 3px; color: #234f67; }
+  p { margin: 5px 0 8px; orphans: 3; widows: 3; }
+  .math { direction: ltr; text-align: center; font: 14pt/1.55 Cambria, serif;
+          margin: 9px 0; padding: 8px; background: #edf3f6; border: 1px solid #cddce3; }
+  .ltr { direction: ltr; unicode-bidi: isolate; font-family: Cambria, serif; }
+  footer { margin-top: 20px; border-top: 1px solid #cddce3; padding-top: 8px; font-size: 10pt; }
+  .page { break-before: page; }
+</style>
+<header>
+  <h1>برچسب‌گذاری گریسفول اعلاگراف</h1>
+  <p>گسترش ساخت کاهنی به هسته‌ای از دوبخشی‌های کاملِ مجزا</p>
+</header>
+<h2>قضیهٔ ۱ · تکثیر برچسب‌گذاری</h2>
+<p>هسته را اجتماع <span class="ltr">r ≥ 2</span> نسخهٔ <span class="ltr">K<sub>t,t</sub></span> بگیرید. اگر <span class="ltr">n = tr</span>، <span class="ltr">m = tu</span> و <span class="ltr">k = tv</span> باشند، فرد بودن <span class="ltr">r</span> یا زوج بودن دست‌کم یکی از <span class="ltr">u, v</span> برای گریسفول بودن گراف کافی است.</p>
+<h2>اثبات و فرمول</h2>
+<p>از یک برچسب‌گذاری گریسفولِ جداشده برای هستهٔ تطابق روی <span class="ltr">r</span> رأس در هر بخش شروع می‌کنیم. یعنی برچسب‌های <span class="ltr">B ∪ D</span> همگی کوچک‌تر از برچسب‌های <span class="ltr">A ∪ C</span> هستند. برای اندازهٔ بیرونی زوج از قضیهٔ ۳٫۱ کاهنی و برای <span class="ltr">r</span> فرد از ساخت جداشدهٔ حالت فرد استفاده می‌کنیم.</p>
+<p>هر رأس را به <span class="ltr">t</span> نسخه و هر یال را به <span class="ltr">t²</span> یال تبدیل می‌کنیم. اگر <span class="ltr">x</span> در بخش پایین و <span class="ltr">y</span> در بخش بالا باشد، برچسب نسخه‌ها از این فرمول به دست می‌آید.</p>
+<div class="math">F(x,i) = t² f(x) + i &emsp; F(y,j) = t² f(y) − tj<br>0 ≤ i,j &lt; t</div>
+<p>هر یال قدیمی با اختلاف <span class="ltr">d</span>، اختلاف‌های <span class="ltr">t²d − tj − i</span> را می‌دهد. چون <span class="ltr">tj + i</span> همهٔ اعداد ۰ تا <span class="ltr">t² − 1</span> را یک بار می‌گیرد، این یال دقیقاً بازهٔ زیر را می‌سازد.</p>
+<div class="math">[t²(d − 1) + 1, t²d]</div>
+<p>این بازه‌ها بدون تکرار از ۱ تا تعداد یال‌های جدید را می‌پوشانند. برچسب نسخه‌های هر رأس متمایز است و بازه‌های مربوط به رأس‌های قدیمی مختلف از هم جدا هستند. رأس‌های با برچسب ۰ و بیشترین برچسب نیز دو سر بازهٔ مجاز جدید را تعیین می‌کنند.</p>
+<h2>مثال</h2>
+<p>برای <span class="ltr">t = 3, n = 6, m = 6, k = 3</span>، هسته دو نسخهٔ <span class="ltr">K<sub>3,3</sub></span> دارد و اختلاف یال‌ها دقیقاً اعداد ۱ تا ۷۲ هستند.</p>
+<footer>منبع ساخت بذرِ زوج: Alaeiyan &amp; Kaheni، <span dir="ltr">Graceful Ala Graphs with Perfect Matching Cores</span>، قضیهٔ ۳٫۱.</footer>
+<!-- PAGE -->
+<header class="page">
+  <h1>دو فرمول با شرط ساده‌تر</h1>
+  <p>در هر دو قضیه هسته اجتماع <span class="ltr">r</span> نسخهٔ جدا از <span class="ltr">K<sub>t,t</sub></span> است و <span class="ltr">n = tr</span>.</p>
+</header>
+<h2>قضیهٔ ۲ · تعداد مؤلفه‌ها فرد باشد</h2>
+<p>اگر <span class="ltr">r = 2h+1 ≥ 3</span> باشد، کافی است یکی از <span class="ltr">m, k</span> مضرب <span class="ltr">t</span> باشد. اندازهٔ دیگر دلخواه است.</p>
+<p><b>اثبات.</b> با جابه‌جایی دو سر، فرض کنید <span class="ltr">t | m</span>. در مؤلفهٔ <span class="ltr">i</span> از رابطه‌های زیر استفاده کنید. تابع <span class="ltr">ψ(i)</span> برای i زوج برابر <span class="ltr">i/2</span> و برای i فرد برابر <span class="ltr">(i+r)/2</span> است.</p>
+<div class="math">X = kn + 1 + th + n(t−1)<br>B(i,j) = t(rj + ψ(i)), &nbsp; C(i,ρ) = X + ti + ρ<br>D(l) = X−1−nl, &nbsp; A(tp+e) = (k+t+t(p+1))n−e</div>
+<p>اختلاف‌های CD از ۱ تا <span class="ltr">kn</span> هستند. چون <span class="ltr">i−ψ(i)</span> بازهٔ <span class="ltr">[−h,h]</span> را می‌پوشاند، اختلاف‌های هسته دقیقاً <span class="ltr">[kn+1,(k+t)n]</span> هستند. هر دستهٔ tتایی از A بازهٔ بعدی به طول tn را می‌دهد. برچسب‌ها در چهار لایه به ترتیب B، D، C و A بالا می‌روند و در هر لایه متمایزند.</p>
+<p>برای هر جفت ثابت از شماره‌های j و ρ، می‌توان مقصد را از مؤلفهٔ i به مؤلفهٔ بعد برد. در اختلاف‌ها، فقط جملهٔ <span class="ltr">i−ψ(i)</span> عوض می‌شود. مجموعهٔ مقادیرش ثابت می‌ماند، چون همه یک واحد زیاد می‌شوند و مقدار انتهایی به ابتدای بازه برمی‌گردد.</p>
+<h2>قضیهٔ ۳ · اندازهٔ بیرونی دیگر زوج باشد</h2>
+<p>برای هر <span class="ltr">r ≥ 2</span>، حتی r زوج، کافی است یکی از اندازه‌های بیرونی مضرب t و اندازهٔ دیگر زوج باشد.</p>
+<p><b>اثبات.</b> فرض کنید <span class="ltr">t | m</span> و k زوج است. فرمول A همان قضیهٔ ۲ است و سه لایهٔ دیگر چنین‌اند.</p>
+<div class="math">X = kn + 1 + n(t−1)<br>B(i,j) = t(rj+i), &nbsp; C(i,ρ) = X+2ti+ρ<br>D(2l+e) = X−1−te−2nl, &nbsp; e ∈ {0,1}</div>
+<p>با تغییر i و e، عبارت <span class="ltr">2i+e</span> همهٔ اعداد ۰ تا <span class="ltr">2r−1</span> را می‌گیرد. بنابراین CD دقیقاً <span class="ltr">[1,kn]</span> را می‌سازد. در هسته، <span class="ltr">i−rj</span> تمام اعداد <span class="ltr">−r(t−1)</span> تا <span class="ltr">r−1</span> را یک بار می‌گیرد. پس هسته بازهٔ بعدی تا <span class="ltr">(k+t)n</span> را پر می‌کند و AB بقیه را می‌سازد. بازه‌های رأس‌ها به ترتیب B، D، C و A جدا هستند.</p>
+<footer>اندیس‌ها از صفر شروع می‌شوند. i شمارهٔ مؤلفه است. j و ρ شمارهٔ رأس در هر بخشِ مؤلفه‌اند. در فرمول A، <span class="ltr">0 ≤ p &lt; m/t</span> و <span class="ltr">0 ≤ e &lt; t</span>.</footer>
+<!-- PAGE -->
+<header class="page">
+  <h1>هستهٔ دوری با درجهٔ ۳</h1>
+  <p>در این هسته، هر رأس <span class="ltr">b<sub>i</sub></span> به سه رأس متوالی لایهٔ C وصل است.</p>
+</header>
+<h2>قضیهٔ ۴ · هستهٔ دوری با n=6</h2>
+<p>اگر <span class="ltr">n=6</span> و <span class="ltr">t=3</span> باشد، کافی است یک اندازهٔ بیرونی مضرب ۳ و دیگری زوج باشد.</p>
+<p><b>اثبات.</b> با تقارن، m را مضرب ۳ و k را زوج فرض کنید. برای <span class="ltr">X=6k+12</span> فرمول چنین است.</p>
+<div class="math">B = 3 × (2,4,3,5,1,0)<br>C = X + 2 × (0,1,5,2,4,3)<br>D(2l+e) = X−1−e−12l, &nbsp; e=0,1<br>A(3p+e) = 6(k+6+3p)−e, &nbsp; e=0,1,2</div>
+<p>اختلاف‌های CD از ۱ تا 6k هستند. کم کردن X از ۱۸ اختلاف هسته، دقیقاً اعداد ۱۱− تا ۶ را می‌دهد. بنابراین هسته بازهٔ بعدی تا <span class="ltr">6k+18</span> را می‌پوشاند. هر سه رأس A، ۱۸ عدد متوالی بعدی را می‌سازند. ترتیب برچسب لایه‌ها از پایین به بالا B، D، C و A است و بزرگ‌ترین برچسب تعداد یال‌هاست.</p>
+<h2>قضیهٔ ۵ · گسترش هسته با ضریب فرد</h2>
+<p>برای هر s فرد مثبت، با همان m و k، هسته‌ای متصل با <span class="ltr">n=6s</span> و <span class="ltr">t=3</span> به دست می‌آید که اعلاگرافش گریسفول است.</p>
+<p><b>اثبات.</b> از هر رأس B و C، تعداد s نسخه بسازید. در هر یال هسته، نسخه‌های هم‌نام را وصل کنید. فقط برای یال <span class="ltr">b<sub>0</sub>c<sub>0</sub></span>، شمارهٔ مقصد را یک واحد پیمانهٔ s جلو ببرید. چون حذف این یال از هستهٔ بذر اتصال آن را حفظ می‌کند، این جابه‌جایی همهٔ نسخه‌ها را به هم وصل می‌کند. با <span class="ltr">s=2h+1</span> برچسب‌ها چنین‌اند.</p>
+<div class="math">F(A)=sf(A), &nbsp; F(D)=sf(D)+h<br>F(b,a)=sf(b)+ψ(a), &nbsp; F(c,a)=sf(c)+a−h</div>
+<p>تابع ψ همان تابع قضیهٔ ۲ با جایگزینی r با s است. برای هر یال قدیمی با اختلاف d، هر دو نوع تطابق دقیقاً بازهٔ <span class="ltr">[s(d−1)+1,sd]</span> را می‌دهند. این بازه‌ها تمام اختلاف‌های لازم را می‌پوشانند. برچسب‌های نسخه‌های یک رأس متمایزند و ترتیب چهار لایه نیز حفظ می‌شود.</p>
+</html>

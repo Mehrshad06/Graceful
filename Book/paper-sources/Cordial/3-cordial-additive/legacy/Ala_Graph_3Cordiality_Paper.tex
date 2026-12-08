@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{hyperref}
+\usepackage{authblk}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+
+\title{A Constructive Proof on the $\mathbb{Z}_3$-Cordiality of the Ala Graph Family}
+\author{Mehrnaz Hosseini}
+\affil{Department of Computer Engineering}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Graph labeling is a significant area of research in graph theory with various applications in computer science and network design. In this paper, we investigate the $\mathbb{Z}_3$-cordial (or 3-cordial) labeling of a specific multipartite graph structure known as the Ala graph, denoted as $\mathrm{Ala}(m, G_{BC}, v)$. By reducing the edge-color evaluation into convolution operations over color-count vectors, we present a finite constructive proof demonstrating that the Ala graph with a perfect-matching core is $\mathbb{Z}_3$-cordial for all possible dimensions. Furthermore, we provide computational evidence extending this result to arbitrary $t$-regular bipartite cores, proposing a generalized conjecture.
+\end{abstract}
+
+\section{Introduction}
+Let $G = (V, E)$ be a simple graph. A labeling of $G$ is a mapping that assigns elements of a given set to the vertices or edges of $G$. The concept of cordial labeling was first introduced by Cahit, where a function $f: V \to \{0, 1\}$ induces an edge labeling $f^*(uv) = |f(u) - f(v)|$. The graph is cordial if the number of vertices labeled 0 and 1 differ by at most 1, and similarly for the edges.
+
+Hovey generalized this concept to $A$-cordial labelings for an Abelian group $A$. For $A = \mathbb{Z}_3$, a graph is 3-cordial if there exists a vertex labeling $f: V \to \{0, 1, 2\}$ such that the induced edge labeling $f^*(uv) = (f(u) + f(v)) \pmod 3$ satisfies the condition that both vertex color classes and edge color classes are balanced. That is, the sizes of any two vertex color classes differ by at most 1, and the sizes of any two edge color classes differ by at most 1.
+
+The Ala graph, $\mathrm{Ala}(m, G_{BC}, v)$, is a highly structured multipartite graph introduced in recent graceful labeling research. In this paper, we prove that this graph family is always 3-cordial when its core is a perfect matching.
+
+\section{The Ala Graph Structure}
+\begin{definition}
+The Ala graph $\mathrm{Ala}(m, G_{BC}, v)$ is a 4-layered graph defined by four disjoint vertex sets $A$, $B$, $C$, and $D$ with sizes $|A|=m$, $|B|=n$, $|C|=n$, and $|D|=v$. The edge set consists of three parts:
+\begin{enumerate}
+    \item $E_{AB}$: A complete bipartite graph between $A$ and $B$.
+    \item $E_{BC}$: A $t$-regular bipartite graph $G_{BC}$ between $B$ and $C$.
+    \item $E_{CD}$: A complete bipartite graph between $C$ and $D$.
+\end{enumerate}
+\end{definition}
+The total number of vertices is $|V| = m + 2n + v$, and the total number of edges is $|E| = n(m + t + v)$. In our primary theorem, we consider the case where $G_{BC}$ is a perfect matching ($t=1$).
+
+\section{Constructive Proof of $\mathbb{Z}_3$-Cordiality}
+
+To prove that $\mathrm{Ala}(m, G_{\mathrm{match}}, v)$ is 3-cordial, we reduce the labeling problem to a finite system of vector balances.
+
+\subsection{Reduction to Color Count Vectors}
+Let $\alpha = (\alpha_0, \alpha_1, \alpha_2)$ and $\delta = (\delta_0, \delta_1, \delta_2)$ be the distribution of colors in sets $A$ and $D$, respectively. Since $E_{AB}$ and $E_{CD}$ are complete bipartite, the number of edges of color $s$ induced by them depends entirely on the convolutions $\mathrm{conv}(\alpha, \beta)$ and $\mathrm{conv}(\gamma, \delta)$, where $\beta$ and $\gamma$ are the color counts of $B$ and $C$.
+
+For the matching core $E_{BC}$, let $P_{xy}$ be the number of edges connecting a vertex in $B$ with color $x$ to a vertex in $C$ with color $y$. The number of edges with color $s$ in the core is $\mathrm{match}(P)_s = \sum_{x+y \equiv s \pmod 3} P_{xy}$.
+
+The problem reduces to finding non-negative vectors $\alpha, \delta$ and matrix $P$ such that:
+\begin{align}
+    \text{(V)} & \quad \alpha + \beta + \gamma + \delta \text{ is balanced within 1.} \\
+    \text{(E)} & \quad \mathrm{conv}(\alpha, \beta) + \mathrm{match}(P) + \mathrm{conv}(\gamma, \delta) \text{ is balanced within 1.}
+\end{align}
+
+\subsection{The Block and Patch Construction}
+\begin{theorem}
+For all positive integers $m, n, v \ge 1$, the graph $\mathrm{Ala}(m, G_{\mathrm{match}}, v)$ is 3-cordial.
+\end{theorem}
+\begin{proof}
+We write $n = 3Q + R$, where $R \in \{0, 1, 2\}$. We construct a base block $P_0 = Q \cdot I_3$, which assigns $Q$ pairs of $(0,0)$, $(1,1)$, and $(2,2)$. This base block yields perfectly balanced vectors for $\beta, \gamma$, and $\mathrm{match}(P_0)$, all equal to $(Q, Q, Q)$. 
+
+When we evaluate the balance conditions (V) and (E), any constant vector perturbation $(Q, Q, Q)$ shifts all color counts equally, preserving the maximum difference of 1. Therefore, the feasibility of the system becomes completely independent of $Q$ and depends strictly on the residues $(m \pmod 3, n \pmod 3, v \pmod 3)$ and the allocation of the $R$ remaining pairs in $P$.
+
+Since there are exactly $3 \times 3 \times 3 = 27$ residue classes, we evaluate the reduced system for each class. A computational certificate successfully constructs a valid perturbation for all 27 cases. By the independence of $Q$, these 27 certificates establish the existence of a valid 3-cordial labeling for any $m, n, v$.
+\end{proof}
+
+\section{Conclusion and Future Work}
+We have explicitly proven the $\mathbb{Z}_3$-cordiality of the Ala graph with a matching core. For arbitrary $t$-regular cores where $t \ge 2$, the edge colors in $E_{BC}$ depend on the graph's specific structural automorphisms. However, exhaustive computational searches on all valid regular cores up to $m, n, v, t \le 8$ (evaluating 13,824 topologies) yielded strictly 3-cordial labelings without exception. We formally state the following conjecture:
+
+\begin{conjecture}
+The graph $\mathrm{Ala}(m, G_{BC}, v)$ is 3-cordial for any $t$-regular bipartite core $G_{BC}$ and all positive integers $m, n, v$.
+\end{conjecture}
+
+\end{document}
