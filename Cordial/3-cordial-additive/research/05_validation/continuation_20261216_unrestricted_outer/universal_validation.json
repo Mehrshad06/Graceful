@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "all_labeled_regular_small_cores_n_le_5": 4477,
+  "arbitrary_regular_test_cores": 618,
+  "full_outer_walks": 43767,
+  "parameter_residue_combinations": 162,
+  "seed": 20261216,
+  "n_max": 121
+}

@@ -1,0 +1,782 @@
+[
+  {
+    "index": 0,
+    "n": 11,
+    "m": 36,
+    "sample_hits": 8,
+    "vertex_counts": [
+      4,
+      3,
+      4
+    ],
+    "edge_counts": [
+      12,
+      12,
+      12
+    ],
+    "exact_good_fixed_sizes": 778,
+    "exact_total_fixed_sizes": 11550,
+    "exact_probability": 0.06735930735930735
+  },
+  {
+    "index": 1,
+    "n": 11,
+    "m": 24,
+    "sample_hits": 8,
+    "vertex_counts": [
+      4,
+      4,
+      3
+    ],
+    "edge_counts": [
+      8,
+      8,
+      8
+    ],
+    "exact_good_fixed_sizes": 780,
+    "exact_total_fixed_sizes": 11550,
+    "exact_probability": 0.06753246753246753
+  },
+  {
+    "index": 2,
+    "n": 11,
+    "m": 33,
+    "sample_hits": 8,
+    "vertex_counts": [
+      4,
+      4,
+      3
+    ],
+    "edge_counts": [
+      11,
+      11,
+      11
+    ],
+    "exact_good_fixed_sizes": 804,
+    "exact_total_fixed_sizes": 11550,
+    "exact_probability": 0.06961038961038961
+  },
+  {
+    "index": 3,
+    "n": 11,
+    "m": 36,
+    "sample_hits": 9,
+    "vertex_counts": [
+      4,
+      3,
+      4
+    ],
+    "edge_counts": [
+      12,
+      12,
+      12
+    ],
+    "exact_good_fixed_sizes": 660,
+    "exact_total_fixed_sizes": 11550,
+    "exact_probability": 0.05714285714285714
+  },
+  {
+    "index": 4,
+    "n": 11,
+    "m": 27,
+    "sample_hits": 9,
+    "vertex_counts": [
+      4,
+      4,
+      3
+    ],
+    "edge_counts": [
+      9,
+      9,
+      9
+    ],
+    "exact_good_fixed_sizes": 740,
+    "exact_total_fixed_sizes": 11550,
+    "exact_probability": 0.06406926406926407
+  },
+  {
+    "index": 5,
+    "n": 12,
+    "m": 27,
+    "sample_hits": 5,
+    "vertex_counts": [
+      4,
+      4,
+      4
+    ],
+    "edge_counts": [
+      9,
+      9,
+      9
+    ],
+    "exact_good_fixed_sizes": 2142,
+    "exact_total_fixed_sizes": 34650,
+    "exact_probability": 0.06181818181818182
+  },
+  {
+    "index": 6,
+    "n": 12,
+    "m": 42,
+    "sample_hits": 5,
+    "vertex_counts": [
+      4,
+      4,
+      4
+    ],
+    "edge_counts": [
+      14,
+      14,
+      14
+    ],
+    "exact_good_fixed_sizes": 1800,
+    "exact_total_fixed_sizes": 34650,
+    "exact_probability": 0.05194805194805195
+  },
+  {
+    "index": 7,
+    "n": 12,
+    "m": 36,
+    "sample_hits": 6,
+    "vertex_counts": [
+      4,
+      4,
+      4
+    ],
+    "edge_counts": [
+      12,
+      12,
+      12
+    ],
+    "exact_good_fixed_sizes": 1746,
+    "exact_total_fixed_sizes": 34650,
+    "exact_probability": 0.05038961038961039
+  },
+  {
+    "index": 8,
+    "n": 12,
+    "m": 33,
+    "sample_hits": 6,
+    "vertex_counts": [
+      4,
+      4,
+      4
+    ],
+    "edge_counts": [
+      11,
+      11,
+      11
+    ],
+    "exact_good_fixed_sizes": 1428,
+    "exact_total_fixed_sizes": 34650,
+    "exact_probability": 0.041212121212121214
+  },
+  {
+    "index": 9,
+    "n": 12,
+    "m": 33,
+    "sample_hits": 7,
+    "vertex_counts": [
+      4,
+      4,
+      4
+    ],
+    "edge_counts": [
+      11,
+      11,
+      11
+    ],
+    "exact_good_fixed_sizes": 1680,
+    "exact_total_fixed_sizes": 34650,
+    "exact_probability": 0.048484848484848485
+  },
+  {
+    "index": 10,
+    "n": 14,
+    "m": 51,
+    "sample_hits": 2,
+    "vertex_counts": [
+      5,
+      5,
+      4
+    ],
+    "edge_counts": [
+      17,
+      17,
+      17
+    ],
+    "exact_good_fixed_sizes": 8652,
+    "exact_total_fixed_sizes": 252252,
+    "exact_probability": 0.034299034299034296
+  },
+  {
+    "index": 11,
+    "n": 14,
+    "m": 51,
+    "sample_hits": 4,
+    "vertex_counts": [
+      5,
+      4,
+      5
+    ],
+    "edge_counts": [
+      17,
+      17,
+      17
+    ],
+    "exact_good_fixed_sizes": 8058,
+    "exact_total_fixed_sizes": 252252,
+    "exact_probability": 0.03194424622996052
+  },
+  {
+    "index": 12,
+    "n": 14,
+    "m": 39,
+    "sample_hits": 4,
+    "vertex_counts": [
+      5,
+      5,
+      4
+    ],
+    "edge_counts": [
+      13,
+      13,
+      13
+    ],
+    "exact_good_fixed_sizes": 8552,
+    "exact_total_fixed_sizes": 252252,
+    "exact_probability": 0.03390260533117676
+  },
+  {
+    "index": 13,
+    "n": 14,
+    "m": 36,
+    "sample_hits": 5,
+    "vertex_counts": [
+      5,
+      5,
+      4
+    ],
+    "edge_counts": [
+      12,
+      12,
+      12
+    ],
+    "exact_good_fixed_sizes": 11170,
+    "exact_total_fixed_sizes": 252252,
+    "exact_probability": 0.04428111570968714
+  },
+  {
+    "index": 14,
+    "n": 14,
+    "m": 57,
+    "sample_hits": 5,
+    "vertex_counts": [
+      5,
+      4,
+      5
+    ],
+    "edge_counts": [
+      19,
+      19,
+      19
+    ],
+    "exact_good_fixed_sizes": 11652,
+    "exact_total_fixed_sizes": 252252,
+    "exact_probability": 0.046191903334760476
+  },
+  {
+    "index": 15,
+    "n": 15,
+    "m": 63,
+    "sample_hits": 3,
+    "vertex_counts": [
+      5,
+      5,
+      5
+    ],
+    "edge_counts": [
+      21,
+      21,
+      21
+    ],
+    "exact_good_fixed_sizes": 23070,
+    "exact_total_fixed_sizes": 756756,
+    "exact_probability": 0.03048538762824477
+  },
+  {
+    "index": 16,
+    "n": 15,
+    "m": 42,
+    "sample_hits": 3,
+    "vertex_counts": [
+      5,
+      5,
+      5
+    ],
+    "edge_counts": [
+      14,
+      14,
+      14
+    ],
+    "exact_good_fixed_sizes": 28488,
+    "exact_total_fixed_sizes": 756756,
+    "exact_probability": 0.03764489478775193
+  },
+  {
+    "index": 17,
+    "n": 15,
+    "m": 48,
+    "sample_hits": 4,
+    "vertex_counts": [
+      5,
+      5,
+      5
+    ],
+    "edge_counts": [
+      16,
+      16,
+      16
+    ],
+    "exact_good_fixed_sizes": 31992,
+    "exact_total_fixed_sizes": 756756,
+    "exact_probability": 0.04227518513232799
+  },
+  {
+    "index": 18,
+    "n": 15,
+    "m": 75,
+    "sample_hits": 4,
+    "vertex_counts": [
+      5,
+      5,
+      5
+    ],
+    "edge_counts": [
+      25,
+      25,
+      25
+    ],
+    "exact_good_fixed_sizes": 36594,
+    "exact_total_fixed_sizes": 756756,
+    "exact_probability": 0.04835640549926264
+  },
+  {
+    "index": 19,
+    "n": 15,
+    "m": 48,
+    "sample_hits": 4,
+    "vertex_counts": [
+      5,
+      5,
+      5
+    ],
+    "edge_counts": [
+      16,
+      16,
+      16
+    ],
+    "exact_good_fixed_sizes": 27210,
+    "exact_total_fixed_sizes": 756756,
+    "exact_probability": 0.03595610738467881
+  },
+  {
+    "index": 20,
+    "n": 17,
+    "m": 69,
+    "sample_hits": 1,
+    "vertex_counts": [
+      6,
+      6,
+      5
+    ],
+    "edge_counts": [
+      23,
+      23,
+      23
+    ]
+  },
+  {
+    "index": 21,
+    "n": 17,
+    "m": 90,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      5,
+      6
+    ],
+    "edge_counts": [
+      30,
+      30,
+      30
+    ]
+  },
+  {
+    "index": 22,
+    "n": 17,
+    "m": 60,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      5
+    ],
+    "edge_counts": [
+      20,
+      20,
+      20
+    ]
+  },
+  {
+    "index": 23,
+    "n": 17,
+    "m": 60,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      5
+    ],
+    "edge_counts": [
+      20,
+      20,
+      20
+    ]
+  },
+  {
+    "index": 24,
+    "n": 17,
+    "m": 57,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      5
+    ],
+    "edge_counts": [
+      19,
+      19,
+      19
+    ]
+  },
+  {
+    "index": 25,
+    "n": 18,
+    "m": 117,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      6
+    ],
+    "edge_counts": [
+      39,
+      39,
+      39
+    ]
+  },
+  {
+    "index": 26,
+    "n": 18,
+    "m": 24,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      6
+    ],
+    "edge_counts": [
+      8,
+      8,
+      8
+    ]
+  },
+  {
+    "index": 27,
+    "n": 18,
+    "m": 39,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      6
+    ],
+    "edge_counts": [
+      13,
+      13,
+      13
+    ]
+  },
+  {
+    "index": 28,
+    "n": 18,
+    "m": 66,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      6
+    ],
+    "edge_counts": [
+      22,
+      22,
+      22
+    ]
+  },
+  {
+    "index": 29,
+    "n": 18,
+    "m": 96,
+    "sample_hits": 2,
+    "vertex_counts": [
+      6,
+      6,
+      6
+    ],
+    "edge_counts": [
+      32,
+      32,
+      32
+    ]
+  },
+  {
+    "index": 30,
+    "n": 21,
+    "m": 141,
+    "sample_hits": 1,
+    "vertex_counts": [
+      7,
+      7,
+      7
+    ],
+    "edge_counts": [
+      47,
+      47,
+      47
+    ]
+  },
+  {
+    "index": 31,
+    "n": 21,
+    "m": 93,
+    "sample_hits": 1,
+    "vertex_counts": [
+      7,
+      7,
+      7
+    ],
+    "edge_counts": [
+      31,
+      31,
+      31
+    ]
+  },
+  {
+    "index": 32,
+    "n": 21,
+    "m": 87,
+    "sample_hits": 1,
+    "vertex_counts": [
+      7,
+      7,
+      7
+    ],
+    "edge_counts": [
+      29,
+      29,
+      29
+    ]
+  },
+  {
+    "index": 33,
+    "n": 21,
+    "m": 60,
+    "sample_hits": 1,
+    "vertex_counts": [
+      7,
+      7,
+      7
+    ],
+    "edge_counts": [
+      20,
+      20,
+      20
+    ]
+  },
+  {
+    "index": 34,
+    "n": 21,
+    "m": 156,
+    "sample_hits": 1,
+    "vertex_counts": [
+      7,
+      7,
+      7
+    ],
+    "edge_counts": [
+      52,
+      52,
+      52
+    ]
+  },
+  {
+    "index": 35,
+    "n": 24,
+    "m": 132,
+    "sample_hits": 0,
+    "vertex_counts": [
+      8,
+      8,
+      8
+    ],
+    "edge_counts": [
+      44,
+      44,
+      44
+    ]
+  },
+  {
+    "index": 36,
+    "n": 24,
+    "m": 144,
+    "sample_hits": 0,
+    "vertex_counts": [
+      8,
+      8,
+      8
+    ],
+    "edge_counts": [
+      48,
+      48,
+      48
+    ]
+  },
+  {
+    "index": 37,
+    "n": 24,
+    "m": 120,
+    "sample_hits": 0,
+    "vertex_counts": [
+      8,
+      8,
+      8
+    ],
+    "edge_counts": [
+      40,
+      40,
+      40
+    ]
+  },
+  {
+    "index": 38,
+    "n": 24,
+    "m": 126,
+    "sample_hits": 0,
+    "vertex_counts": [
+      8,
+      8,
+      8
+    ],
+    "edge_counts": [
+      42,
+      42,
+      42
+    ]
+  },
+  {
+    "index": 39,
+    "n": 24,
+    "m": 72,
+    "sample_hits": 0,
+    "vertex_counts": [
+      8,
+      8,
+      8
+    ],
+    "edge_counts": [
+      24,
+      24,
+      24
+    ]
+  },
+  {
+    "index": 40,
+    "n": 30,
+    "m": 312,
+    "sample_hits": 0,
+    "vertex_counts": [
+      10,
+      10,
+      10
+    ],
+    "edge_counts": [
+      104,
+      104,
+      104
+    ]
+  },
+  {
+    "index": 41,
+    "n": 30,
+    "m": 138,
+    "sample_hits": 0,
+    "vertex_counts": [
+      10,
+      10,
+      10
+    ],
+    "edge_counts": [
+      46,
+      46,
+      46
+    ]
+  },
+  {
+    "index": 42,
+    "n": 30,
+    "m": 318,
+    "sample_hits": 0,
+    "vertex_counts": [
+      10,
+      10,
+      10
+    ],
+    "edge_counts": [
+      106,
+      106,
+      106
+    ]
+  },
+  {
+    "index": 43,
+    "n": 30,
+    "m": 288,
+    "sample_hits": 0,
+    "vertex_counts": [
+      10,
+      10,
+      10
+    ],
+    "edge_counts": [
+      96,
+      96,
+      96
+    ]
+  },
+  {
+    "index": 44,
+    "n": 30,
+    "m": 318,
+    "sample_hits": 0,
+    "vertex_counts": [
+      10,
+      10,
+      10
+    ],
+    "edge_counts": [
+      106,
+      106,
+      106
+    ]
+  }
+]

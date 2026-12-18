@@ -1,0 +1,76 @@
+
+=== PAGE 1 ===
+Editor evaluation
+Manuscript: Cordial Labelings of the Ala Graph
+by Mehdi Alaeiyan and Kiana Kermanshahian
+Manuscript ID: PONE-D-26-55505
+Recommendation: Rejection
+After examining the manuscript, I cannot recommend considering it for publication. Beyond
+the limited mathematical interest of the graph family under consideration, there are substantial
+deficiencies in the mathematical arguments supporting the main theorem. My main reasons for
+recommending rejection are the following.
+1. Lack of mathematical motivation and relevance of the graph family .
+The manuscript investigates cordial labelings of a highly particular family of graphs, the
+so-called Ala graphs, introduced by one of the authors in a previous publication in 2025.
+The authors provide no convincing mathematical justification for studying this specific con-
+struction. In particular, they do not establish meaningful connections with classical problems
+in graph labeling, demonstrate its relevance to other established graph families, or identify
+any broader theoretical implications. The impression is that an artificially constructed graph
+family is being considered simply to investigate another graph-theoretical property, rather
+than to address a genuinely motivated mathematical problem.
+2. Limited originality and mathematical depth of the results.
+The mathematical contribution of the manuscript is extremely modest. The computation of
+the order, size, degree sequence and Eulerian characterization follows immediately from the
+definition of the graph. Moreover, the first non-cordial family in Theorem 3.3 is a direct con-
+sequence of Cahit’s classical obstruction for Eulerian graphs. The remaining analysis relies
+predominantly on elementary counting arguments and distinctions according to the parity of
+the parameters. The manuscript introduces neither a substantial new theoretical technique
+nor a general result that could be applied beyond the particular construction considered.
+Furthermore, Examples 3.4 and 3.5 are essentially direct substitutions into the claimed clas-
+sification and do not constitute independent mathematical contributions.
+3. F undamental gaps in the proof of the main theorem.
+The proof of Theorem 3.3 relies heavily on Lemma 3.1 and Remark 3.2, which describe pre-
+scribed same-neighbor and opposite-neighbor profiles. However, the authors do not establish
+that these profiles can actually be realized through a consistent vertex labeling of an arbitrary
+fixed regular bipartite graph G. Regularity alone does not guarantee such realizability, since
+different vertices may share neighbors whose labels cannot be chosen independently.
+For instance, in Case I.1.1, taking n = t = 5, the proposed construction requires assigning a
+particular profile to  n − 1
+4
+
++ t − 12 = 3
+vertices labeled 0 in B, although there are only ( n − 1)/2 = 2 such vertices.
+Consequently, the proposed construction is impossible even for some elementary admissible
+parameter choices. This is a fundamental mathematical gap, rather than a minor omission
+in the presentation. The main classification cannot be considered established.
+4. Mathematical inconsistencies and insufficient rigor.
+1
+
+=== PAGE 2 ===
+The manuscript contains several explicit mathematical inconsistencies that further undermine
+confidence in the claimed results. For example:
+ In Case I.2.B, where n ≡ 2 (mod 4), the authors repeatedly prescribe groups consisting
+of n/4 vertices, even though this quantity is not an integer.
+ In Case II.B.2.2, the authors claim that ∆G = −1. However, since t is even, |E(G)| = nt
+is even, and necessarily
+∆G = 2E1(G) − nt ≡ 0 (mod 2) .
+Thus, the claimed edge imbalance is mathematically impossible.
+ In Case II.B.2.4, the assertion that the complete bipartite blocks always produce an
+imbalance of exactly ±2 is unjustified and does not hold for arbitrary balanced vertex
+labelings.
+ The manuscript also contains two substantially duplicated conclusion sections (Sec-
+tions 4 and 5), numerous sign inconsistencies and repetitive arguments.
+Taken together, these deficiencies indicate an insufficient level of mathematical rigor and an
+inadequate verification of the proposed results.
+Final recommendation
+In view of the insufficient motivation for studying this particular graph family, the limited
+originality and mathematical depth of the contribution, the fundamental gaps in the proof of
+the main theorem, and the numerous mathematical inconsistencies throughout the manuscript,
+I cannot recommend this article for publication, and thus, suggest its direct rejection before
+send it to reviewers.
+Addressing these deficiencies would require a substantial reconsideration of both the mathe-
+matical objectives and the theoretical development of the paper. In particular, the mathematical
+soundness of the main results has not been established, independently of any assessment of their
+novelty or significance.
+Therefore, I recommend rejection.
+2

@@ -1,0 +1,11 @@
+{
+  "catalog_certificates_checked": 1218,
+  "new_certificates_checked": 467,
+  "new_core_types": 302,
+  "all_core_types_n2_through21": 791,
+  "whole_graphs_checked": 20281,
+  "direct_formula_cpp_comparisons": 8406,
+  "corrupt_certificates_rejected": 467,
+  "failures": 0,
+  "scope": "Exact checks of finite arrays and explicit complete graphs. Infinite m,k follow from the report proofs."
+}

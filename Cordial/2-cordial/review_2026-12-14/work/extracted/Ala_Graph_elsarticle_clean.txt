@@ -1,0 +1,1865 @@
+
+=== PAGE 1 ===
+Cordial Labeling of the Ala Graph
+Mehdi Alaeiyan a, Kiana Kermanshahian a
+a School of Mathematics and Computer Science, Iran University of Science and Technology, Narmak, Tehran 16846-13114,
+Iran
+Abstract
+In this paper, we investigate the structural properties and cordial labelings of a composite four-partite graph,
+denoted by the Ala graph Ala(m, G, k). The Ala graph consists of four disjoint vertex sets A, B, C, D with
+sizes m, n, n, k, respectively, where complete bipartite graphs Km,n and Kn,k are established between (A, B)
+and (C, D), and a t-regular graph G connects B and C. We provide a complete, case-by-case classiﬁcation
+of the cordiality of Ala(m, G, k) across all parameter conﬁgurations. We prove that Ala(m, G, k) admits a
+cordial labeling in almost all parameter conﬁgurations, except for two explicit non-cordial families: (1) when
+t is odd, n ≡ 2 (mod 4) , and both m and k are odd; and (2) when t ≡ 0 (mod 4) and all three parameters
+m, n, k are odd.
+Keywords: Ala graph, cordial labeling, graph theory, Eulerian graphs, four-partite graphs, complete
+bipartite graphs
+Mathematics Subject Classiﬁcation: 05C78.
+1. Introduction
+1.1. Motivation: Why Balanced Labelings Matter
+Graph labelings that satisfy a global balance condition — as cordial labelings do, on both vertices and
+edges — are primarily of combinatorial and structural interest: they measure how “symmetrically divisible” a
+graph is into two classes, and the existence or non-existence of such a labeling is itself a nontrivial structural5
+invariant of the graph, in the same spirit as chromatic number or graph genus [ 3, 4]. This is the sense in
+which we study cordiality of Ala(m, G, k ) in this paper: as a structural classiﬁcation problem, not as an
+applied one.
+Beyond this combinatorial motivation, the graph-labeling literature has repeatedly pointed to
+balanced/cordial-type labelings as a natural model for several problems in computer science where a10
+resource, a signal, or a load must be split as evenly as possible across a network’s nodes and connections.
+Four such application areas are worth noting, each of which maps naturally onto the layered structure of
+Ala(m, G, k ), whose two “access” layers A and D are joined to two “core” layers B and C by complete
+bipartite links, with B and C themselves interconnected by an arbitrary t-regular graph G.
+I. Network topology design and traﬃc balancing. This layered access–aggregation–core pattern15
+mirrors the topologies used in communication and data-center networks, so a cordial labeling of Ala(m, G, k )
+corresponds to a partition of both nodes and links into two balanced traﬃc classes across every layer of such
+a topology [ 2, 3, 8]; indeed, Yeh’s survey of distance-constrained graph labelings traces this line of work
+directly back to the frequency/code assignment problem in computer networks [ 8].
+Role of the Ala graph : A and D play the part of the edge/access layers (e.g., end-user devices or edge20
+routers), each connected only to its adjacent aggregation layer; B and C play the part of the aggregation
+layer, the point where traﬃc from many access nodes converges; and G, the t-regular connector between
+B and C, plays the part of the core/backbone links that carry aggregated traﬃc across the network. A
+cordial labeling then assigns each access node, aggregation node, and link — in every one of these three
+Email addresses: alaeiyan@iust.ac.ir (Mehdi Alaeiyan), K_kermanshahian@mathdep.iust.ac.ir (Kiana Kermanshahian)
+Preprint submitted to Elsevier September 14, 2026
+
+=== PAGE 2 ===
+layers simultaneously — to one of two traﬃc classes (e.g., two ISPs, two VLANs, or two priority queues) so25
+that neither class dominates by more than one node or one link at any layer.
+II. Load balancing in parallel and distributed computing. Reading A and D as source and sink
+processes and B, C as two banks of intermediary processors linked by the interconnection pattern G, a cordial
+labeling models an assignment of two task types to nodes and communication edges that stays balanced to
+within one across the whole system — a property directly relevant to scheduling and load distribution across30
+processor arrays [ 2, 3]. This kind of balance requirement generalizes naturally from graphs to hypergraphs,
+where recent work on cordial labeling of hypertrees models multi-way (rather than pairwise) load-sharing
+among several processors or resources at once [ 7].
+Role of the Ala graph : A represents the source stage (e.g., m job-submission processes), D the sink
+stage (e.g., k result-collection processes), and B, C together represent two banks of n worker processors35
+each, with G modeling whatever ﬁxed interconnection pattern (ring, hypercube, Clos-like network, etc.) links
+the two banks. A cordial labeling then assigns two task types (e.g., "compute-heavy" vs. "I/O-heavy") to
+every processor and every communication channel between source, workers, and sink, so that the system-wide
+split between the two task types never diﬀers by more than one node or one channel — precisely the balance
+a scheduler wants to avoid bottlenecking one class of resource.40
+III. VLSI and circuit partitioning. Two-way partitioning of components and nets between two chips
+or layers requires an even split of both elements and their connections; the complete bipartite blocks Km,nand
+Kn,k of the Ala graph reproduce the fully connected component–net incidence structure that arises in such
+partitioning subproblems [ 3, 9].
+Role of the Ala graph : A (respectively D) represents a set of circuit components that must each be45
+wired to every net or pin in B (respectively C) — this is exactly what the complete bipartite block Km,n
+(respectively Kn,k) encodes. B and C themselves represent the shared routing layer where nets from the
+two component groups can also interconnect through G. A cordial labeling then corresponds to a two-way
+partition (e.g., "chip 1" vs. "chip 2", or "metal layer 1" vs. "metal layer 2") of both components and nets that
+keeps the two partitions as evenly sized as possible — reducing cross-partition wiring congestion.50
+IV. Binary coding schemes. The requirement that vertex and edge counts diﬀer by at most one under
+a {0,1} labeling is combinatorially close to the balance condition used in DC -balanced line codes, where
+transmitted bit sequences are kept close to an equal number of 0s and 1s to control signal bias [ 3, 9].
+Role of the Ala graph : here the graph itself is best read as an abstract encoding of a transmission struc-
+ture rather than a physical network: each vertex of Ala (m, G, k) stands for one bit-position in a structured55
+stream (e.g., A and D for header/trailer bit-ﬁelds, B and C for payload bit-ﬁelds), and each edge stands for
+a constraint linking two bit-positions that must be jointly accounted for in the running disparity of the code.
+A cordial {0, 1}-labeling of the vertices is then a bit-assignment across all these ﬁelds that keeps the overall
+0/1 count — and the induced edge-label count, which tracks transitions between ﬁelds — balanced to within
+one, the same balance DC -balanced line codes enforce to prevent baseline wander in the transmitted signal.60
+We note these as motivating context rather than as established engineering techniques: to our knowledge,
+cordial labeling is not itself a deployed method in commercial network, VLSI, or cryptographic design; its
+value lies in the mathematical insight it gives into how balance and symmetry constraints interact with a
+graph’s structure, which is a prerequisite for any such application to be developed rigorously. We note,
+however, that cordial-type labelings have very recently begun to be used as an analytic (rather than design)65
+tool outside pure combinatorics — for instance, to quantify structural balance in brain connectivity networks
+[10] — which suggests the framework may ﬁnd further such analytic uses in computer science before it ﬁnds
+design uses.
+2. Deﬁnition and Structural Properties of the Ala Graph
+The Ala Graph, denoted Ala(m, G, k ), was recently introduced by Alaeiyan [ 1]. It is a composite four-70
+partite graph deﬁned over four mutually disjoint vertex sets: A with m vertices, B with n vertices, C with n
+vertices, and D with k vertices. The edge set E(Γ) has three components: a complete bipartite graph Km,n
+between A and B; a complete bipartite graph Kn,k between C and D; and a t-regular bipartite graph G
+between B and C, i.e. every vertex of B has exactly t neighbors in C and vice versa.
+2
+
+=== PAGE 3 ===
+2.1. Order, Size, and Degree Distribution75
+Order: |V | = m + 2 n + k.
+Size: |E| = |EAB| + |EBC | + |ECD | = mn + nt + nk = n(m + k + t).
+Degree distribution: deg(v) = n for v ∈ A; deg(v) = m + t for v ∈ B; deg(v) = k + t for v ∈ C;
+deg(v) = n for v ∈ D.
+2.2. Eulerian Property and Cahit Theorem80
+Proposition 2.1. A connected graph is Eulerian iﬀ every vertex has even degree [ 5]. Hence Ala(m, G, k )
+is Eulerian iﬀ n is even and m, k, t share the same parity (all even or all odd).[ 1]
+Proposition 2.2. (Cahit, 1987 [ 2]). If Γ is an Eulerian graph with q edges such that q ≡ 2 ( mod 4),
+then Γ is not cordial.
+3. Cordiality Analysis of the Ala Graph85
+For a complete bipartite graph between sets X, Y with ( x0, x1) and ( y0, y1) vertices labeled 0, 1 respec-
+tively:
+E0 = x0y0 + x1y1, E1 = x0y1 + x1y0. (1)
+Lemma 3.1 (Same/Opposite-Neighbor Construction for G). Let β1, β0 (β1 + β0 = n) be the
+numbers of vertices of B labeled 1 and 0, and γ1, γ0 (γ1 + γ0 = n) the analogous counts for C. Since90
+G is t-regular between B and C, each vertex v ∈ B has exactly t neighbors in C. Call a neighbor u of
+v a same-neighbor if f (u) = f (v) (the edge uv then receives label 0) and an opposite-neighbor if
+f (u) ̸= f (v) (the edge receives label 1). Write
+a = ⌈ t2 ⌉, b = ⌊ t2 ⌋, a + b = t, a − b = 1 if t is odd, a − b = 0 if t is even.
+We build G explicitly by assigning to every vertex of B one of the two admissible neighbor proﬁles95
+(a same, b opposite) or (b same, a opposite),
+and choosing how many vertices of B (respectively C) receive each proﬁle so that the resulting bipartite
+adjacency between the label classes is realizable — i.e. so that the total number of same-labeled pairs counted
+from the B-side equals the total counted from the C-side. Because each proﬁle changes E1(G) − E0(G) by
+±(a − b) per vertex reassigned, this device lets us tune E1(G) − E0(G) to any value of the correct parity, in100
+particular to exactly cancel, or reduce to ±1, the imbalance [(EAB + ECD )1 − (EAB + ECD )0] inherited
+from the two complete bipartite parts. When t is even ( a = b = t2 ), a symmetric three-proﬁle reﬁnement
+is used instead (Remark 3.2), since a t2 − t2 split alone cannot move the balance by an odd amount.
+Remark 3.2 (Three-proﬁle construction, even t). When t is even, in addition to the balanced
+proﬁle ( t2 same, t2 opposite), we also use the two unbalanced proﬁles ( t2 + 1 opposite, t2 − 1 same) and ( t2 + 1105
+same, t2 − 1 opposite). Assigning n1 vertices of B the ﬁrst unbalanced proﬁle and n0 vertices the second
+(with the remaining vertices balanced) changes E1(G) − E0(G) by 2(n1 − n0); choosing n1 = n0 keeps
+G’s own edges perfectly balanced, while choosing n1 − n0 = ±1 shifts the balance by ±2, exactly matching
+the imbalance produced by odd m, k in the complete bipartite parts.
+Throughout, write ∆K = [( EAB + ECD )1 − (EAB + ECD )0] for the bipartite-part imbalance and110
+∆G = ( EBC )1 − (EBC )0 for the imbalance contributed by G; the total edge imbalance is ∆K + ∆ G, and
+cordiality of the edge condition requires |∆K + ∆ G| ≤ 1.
+Main Theorem (Cordiality Classiﬁcation of the Ala Graph)
+Let Ala(m, G, k ) be the composite four-partite graph with parts A, B, C, D of sizes m, n, n, k respectively,
+where G is a t-regular bipartite graph between B and C. Then Ala(m, G, k ) admits a cordial labeling for115
+all values of the parameters m, n, k, t , except in exactly the following two cases:
+I. First non-cordial family:
+t is odd , n ≡ 2 ( mod 4), and both m, k are odd .
+In this case Ala(m, G, k ) is Eulerian with size q ≡ 2 ( mod 4), so by Cahit’ s criterion (Proposition 2.2)
+it is not cordial.
+II. Second non-cordial family:120
+t ≡ 0 ( mod 4) and m, n, k are all odd .
+3
+
+=== PAGE 4 ===
+In this case the complete bipartite parts Km,n and Kn,k each carry a residual edge imbalance of ±2, while
+every vertex of B (and C) contributes only multiples of 4 to the imbalance across G — so this residual can
+never be corrected down to {0, ±1}.
+Equivalently: Ala(m, G, k ) is cordial ⇐ ⇒ NOT[(t odd, n ≡ 2 ( mod 4), m and k both odd) OR
+(t ≡ 0 ( mod 4) and m, n, k all odd)].125
+Proof of Main Theorem
+We split t = 2 s and t = 2s + 1.
+Case I. t Odd
+Here a = (t+1)2 , b = (t−1)2 .
+I.1. n Odd130
+I.1.1. m, k even. Labels (ones, zeros): A( m2 , m2 ), B( (n+1)2 , (n−1)2 ), C( (n−1)2 , (n+1)2 ), D( k2 , k2 ).
+Vertex balance = 0.
+|
+ m
+2 + n + 12 + n − 12 + k2 1 −  m2 + n − 12 + n + 12 + k2 0 |= 0
+∆K = 0.( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+1
+−
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+0
+|= 0
+Construction of G: in B, ⌊ (n+1)4 ⌋ + b of the 1-labeled vertices are given proﬁle (b same, a opposite)
+and the rest proﬁle (a same, b opposite); symmetrically ⌊ (n−1)4 ⌋ + b of the 0-labeled vertices get (a same, b135
+opposite) and the rest (b same, a opposite).
+I.1.1.A. If the number of 1-labeled vertices used in the ﬁrst group is even:
+[ t2  ×  n + 14 +  t2  +  t2  ×  n + 14 −  t2  +  t2  ×  n − 14  +  t2  +  t2  ×  n − 14  −  t − 22 ]1
+−[
+ t
+2
+
+×
+ n + 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n + 1
+4 −
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
++
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
+−
+ t − 2
+2
+
+]
+0
+
+= 1
+∆G = 1 (i.e. E1 exceeds E0 by 1), so |∆K + ∆G|= 1. Cordial.
+I.1.1.B. If it is odd:
+[ t2  ×  n + 14  +  t2  +  t2  ×  n + 14  −  t − 22  +  t2  ×  n − 14 +  t2  +  t2  ×  n − 14 −  t2 ]1
+−[
+ t
+2
+
+×
+ n + 1
+4
+
++
+ t
+2
+
++
+ t
+2
+
+×
+ n + 1
+4
+
+−
+ t − 2
+2
+
++
+ t
+2
+
+×
+ n − 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4 −
+ t
+2
+
+]
+0
+
+= 1
+∆G = 1 (i.e. E0 exceeds E1 by 1), so |∆K + ∆G|= 1. Cordial.140
+I.1.2. m even, k odd. Labels: A( m2 , m2 ), B( (n+1)2 , (n−1)2 ), C( (n−1)2 , (n+1)2 ), D( k−12 , k+12 ).
+Vertex balance = 1.
+|
+ m
+2 + n + 12 + n − 12 + k − 12 1 −  m2 + n − 12 + n + 12 + k + 12 0 |= 1
+∆K = −1 (i.e. E0 exceeds E1 by 1 in the bipartite parts).
+|[
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
+]
+1
+−
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
+0
+|= 1
+Construction of G :
+I.1.2.A. If the number of 1-labeled vertices used in the ﬁrst group is even:145
+4
+
+=== PAGE 5 ===
+In B, (n+1)4 + b of the 1-labeled vertices are given proﬁle (b same, a opposite) and the rest proﬁle (a same,
+b opposite); symmetrically
+⌊
+(n−1)
+4
+⌋
++ b of the 0-labeled vertices get (a same, b opposite) and the rest (b same,
+a opposite).
+[ t2  ×  n + 14 +  t2  +  t2  ×  n + 14 −  t2  +  t2  ×  n − 14  +  t2  +  t2  ×  n − 14  −  t − 22 ]1
+−[
+ t
+2
+
+×
+ n + 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n + 1
+4 −
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
++
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
+−
+ t − 2
+2
+
+]
+0
+
+= 1
+∆G = 1 (i.e. E1 exceeds E0 by 1), so |∆K + ∆G|= |−1 + 1|= 0. Cordial.
+I.1.2.B. If it is odd:150
+Swap the roles of B and C so B again has an even count of 1’s, under labels B( (n+1)2 , (n−1)2 ), C ( (n−1)2 , (n+1)2 ).
+∆K = 1 (i.e. E1 exceeds E0 by 1 in the bipartite parts).
+|[
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
+]
+1
+−
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
+0
+|= 1
+Construction of G :
+In B, (n−1)4 + b of the 1-labeled vertices are given proﬁle (a same, b opposite) and the rest proﬁle (b same,
+a opposite); symmetrically
+⌊
+(n+1)
+4
+⌋
++ b of the 0-labeled vertices get (b same, a opposite) and the rest (a same,155
+b opposite).
+[ t2  ×  n − 14 +  t2  +  t2  ×  n − 14 −  t2  +  t2  ×  n + 14  −  t − 22  +  t2  ×  n + 14  +  t2 ]1
+− [
+ t
+2
+
+×
+ n − 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4 −
+ t
+2
+
++
+ t
+2
+
+× (
+ n + 1
+4
+
+−
+ t − 2
+2
+
+) +
+ t
+2
+
+× (
+ n + 1
+4
+
++
+ t
+2
+
+)]
+0
+
+= 1
+∆G = −1 (i.e. E0 exceeds E1 by 1), so |∆K + ∆G|= |1 − 1|= 0. Cordial.
+I.1.3. m odd, k even. Symmetric to Case (2) with the roles of m, k interchanged. Cordial.
+I.1.4. m, k odd. Labels: A( (m+1)2 , (m−1)2 ), B ( (n+1)2 , (n−1)2 ), C ( (n−1)2 , (n+1)2 ), D ( (k−1)2 , (k+1)2 ).
+Vertex balance = 0.160
+|
+ m + 1
+2 + n + 12 + n − 12 + k − 12 1 −  m − 12 + n − 12 + n + 12 + k + 12 0 |= 0
+∆K = −2. (i.e. E0 exceeds E1 by 2 in the bipartite parts).
+|[
+ m + 1
+2
+  n − 1
+2
+
++
+ m − 1
+2
+  n + 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
+]
+1
+−
+ m + 1
+2
+  n + 1
+2
+
++
+ m − 1
+2
+  n − 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
+0
+|= 2
+Construction of G :
+I.1.4.A. If the number of 1-labeled vertices used in the ﬁrst group is even:
+In B, (n+1)4 + b of the 1-labeled vertices are given proﬁle (b same, a opposite) and the rest proﬁle (a same,
+b opposite); symmetrically
+⌊
+(n−1)
+4
+⌋
++ b of the 0-labeled vertices get (a same, b opposite) and the rest (b same,165
+a opposite).
+[ t2  ×  n + 14 +  t2  +  t2  ×  n + 14 −  t2  +  t2  ×  n − 14  +  t2  +  t2  ×  n − 14  −  t − 22 ]1
+−[
+ t
+2
+
+×
+ n + 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n + 1
+4 −
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
++
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4
+
+−
+ t − 2
+2
+
+]
+0
+
+= 1
+5
+
+=== PAGE 6 ===
+∆G = 1 (i.e. E1 exceeds E0 by 1), so |∆K + ∆G|= |−2 + 1|= 1. Cordial.
+I.1.4.B. If it is odd : Swap the roles of A and D, under labels A( (m−1)2 , (m+1)2 ), D ( (k+1)2 , (k−1)2 ).
+Vertex balance = 0.
+|
+ m − 1
+2 + n − 12 + n + 12 + k + 12 1 −  m + 12 + n + 12 + n − 12 + k − 12 0 |= 0
+∆K = 2 (i.e. E1 exceeds E0 by 2 in the bipartite parts).170
+|[
+ m + 1
+2
+  n + 1
+2
+
++
+ m − 1
+2
+  n − 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
+]
+1
+−
+ m + 1
+2
+  n − 1
+2
+
++
+ m − 1
+2
+  n + 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
+0
+|= 2
+Construction of G :
+In B, ⌊ (n+1)4 ⌋ + b of the 1-labeled vertices are given proﬁle (b same, a opposite) and the rest proﬁle (a
+same, b opposite); symmetrically (n−1)4 + b of the 0-labeled vertices get (a same, b opposite) and the rest (b
+same, a opposite).
+[ t2  ×  n + 14  +  t2  +  t2  ×  n + 14  −  t − 22  +  t2  ×  n − 14 +  t2  +  t2  ×  n − 14 −  t2 ]1
+−[
+ t
+2
+
+×
+ n + 1
+4
+
++
+ t
+2
+
++
+ t
+2
+
+×
+ n + 1
+4
+
+−
+ t − 2
+2
+
++
+ t
+2
+
+×
+ n − 1
+4 +
+ t
+2
+
++
+ t
+2
+
+×
+ n − 1
+4 −
+ t
+2
+
+]
+0
+
+= 1
+∆G = −1 (i.e. E0 exceeds E1 by 1), so |∆K + ∆G|= |2 − 1|= 1. Cordial.175
+I.2. n Even
+We split n = 4 s and n = 4 s + 2 .
+I.2.A. n = 4s
+I.2.A.1. m, k even. Labels split evenly: A( m2 , m2 ), B ( n2 , n2 ), C ( n2 , n2 ), D ( k2 , k2 ).
+Vertex balance = 0.180
+|
+ m
+2 + n2 + n2 + k2 1 −  m2 + n2 + n2 + k2 0 |= 0
+∆K = 0.( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|[
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k
+2
+
++
+ n
+2
+  k
+2
+
+]
+1
+−
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k
+2
+
++
+ n
+2
+  k
+2
+
+0
+|= 0
+Construction of G: half of B’s 0-labeled vertices ( n4 ) and half of its 1-labeled vertices ( n4 ) are given proﬁle
+(a opposite, b same), and the remaining n4 vertices of B are given proﬁle (a same, b opposite). This yields
+ t
+2
+
+× n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  −  t2  × n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  = 0
+∆G = 0 . Cordial.
+I.2.A.2. m even, k odd. Labels: A( m2 , m2 ), B ( n2 , n2 ), C ( n2 , n2 ), D ( (k−1)2 , (k+1)2 ).185
+Vertex balance = 1.
+|
+ m
+2 + n2 + n2 + k − 12 1 −  m2 + n2 + n2 + k + 12 0 |= 1
+∆K = 0.( the position of 0/1 vertices inside the complete bipartite parts does not matter here.)
+|
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k + 1
+2
+
++
+ n
+2
+  k − 1
+2
+
+1
+−
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k − 1
+2
+
++
+ n
+2
+  k + 1
+2
+
+0
+|= 0
+Construction of G: half of B’s 0-labeled vertices ( n4 ) and half of its 1-labeled vertices ( n4 ) are given proﬁle
+(a opposite, b same), and the remaining n4 vertices of B are given proﬁle (a same, b opposite). This yields
+6
+
+=== PAGE 7 ===
+ t
+2
+
+× n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  −  t2  × n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  = 0
+∆G = 0 . Cordial.190
+I.2.A.3. m odd, k even. Symmetric to Case (A.2) with the roles of m, k interchanged. Cordial.
+I.2.A.4. m, k odd. Labels: A( (m+1)2 , (m−1)2 ), B ( n2 , n2 ), C ( n2 , n2 ), D ( (k−1)2 , (k+1)2 ).
+Vertex balance = 0.
+|
+ m + 1
+2 + n2 + n2 + k − 12 1 −  m − 12 + n2 + n2 + k + 12 0 |= 0
+∆K = 0 .( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|
+ m + 1
+2
+  n
+2
+
++
+ m − 1
+2
+  n
+2
+
++
+ n
+2
+  k + 1
+2
+
++
+ n
+2
+  k − 1
+2
+
+1
+−
+ m + 1
+2
+  n
+2
+
++
+ m − 1
+2
+  n
+2
+
++
+ n
+2
+  k + 1
+2
+
++
+ n
+2
+  k − 1
+2
+
+0
+|= 0
+Construction of G: half of B’s 0-labeled vertices ( n4 ) and half of its 1-labeled vertices ( n4 ) are given proﬁle195
+(a opposite, b same), and the remaining n4 vertices of B are given proﬁle (a same, b opposite). This yields
+ t
+2
+
+× n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  −  t2  × n4 +  t2  × n4 +  t2  × n4 +  t2  × n4  = 0
+∆G = 0 . Cordial.
+I.2.B. n = 4s + 2.
+I.2.B.1. m, k even. Labels: A( m2 , m2 ), B ( n2 − 1, n2 + 1) , C ( n2 , n2 ), D ( k2 + 1 , k2 − 1).
+Vertex balance = 0.200
+|
+ m
+2 + n − 22 + n2 + k + 22 1 −  m2 + n + 22 + n2 + k − 22 0 |= 0
+∆K = 0.( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|[
+ m
+2
+  n + 2
+2
+
++
+ m
+2
+  n − 2
+2
+
++
+ n
+2
+  k − 2
+2
+
++
+ n
+2
+  k + 2
+2
+
+]
+1
+−
+ m
+2
+  n − 2
+2
+
++
+ m
+2
+  n + 2
+2
+
++
+ n
+2
+  k + 2
+2
+
++
+ n
+2
+  k − 2
+2
+
+0
+|= 0
+Construction of G: half of B’s 0-labeled vertices ( n4 ) and half of its 1-labeled vertices ( n4 ) are given proﬁle
+(a same, b opposite), and the remaining n4 vertices of B are given proﬁle (a opposite, b same). This yields
+( t2  × n − 24 +  t2  × n − 24 +  t2  × n + 24 +  t2  × n + 24 )
+− (
+ t
+2
+
+× n − 24 +  t2  × n − 24 +  t2  × n + 24 +  t2  × n + 24  |= 0
+∆G = 0 . Cordial.
+I.2.B.2. m even, k odd. Labels: A( m2 , m2 ), B ( n2 − 1, n2 + 1) , C ( n2 , n2 ), D ( (k+1)2 , (k−1)2 ).205
+Vertex balance = 1.
+|
+ m
+2 + n − 22 + n2 + k + 12 1 −  m2 + n + 22 + n2 + k − 12 0 |= 1
+∆K = 0.( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|[
+ m
+2
+  n + 2
+2
+
++
+ m
+2
+  n − 2
+2
+
++
+ n
+2
+  k − 2
+2
+
++
+ n
+2
+  k + 2
+2
+
+]
+1
+−
+ m
+2
+  n − 2
+2
+
++
+ m
+2
+  n + 2
+2
+
++
+ n
+2
+  k + 2
+2
+
++
+ n
+2
+  k − 2
+2
+
+0
+|= 0
+Construction of G: half of B’s 0-labeled vertices ( n4 ) and half of its 1-labeled vertices ( n4 ) are given proﬁle
+(a same, b opposite), and the remaining n4 vertices of B are given proﬁle (a opposite, b same). This yields
+7
+
+=== PAGE 8 ===
+( t2  × n − 24 +  t2  × n − 24 +  t2  × n + 24 +  t2  × n + 24 )
+− (
+ t
+2
+
+× n − 24 +  t2  × n − 24 +  t2  × n + 24 +  t2  × n + 24  |= 0
+∆G = 0 . Cordial.210
+I.2.B.3. m odd, k even. Symmetric to Case (B.2) with the roles of m, k interchanged. Cordial.
+I.2.B.4. m, k odd — NON-CORDIAL F AMIL Y I.
+Here deg(v) = n (even) for v ∈ A, D , and deg(v) = m + t, k + t (odd + odd = even) for v ∈ B, C :
+every vertex has even degree, so Ala(m, G, k ) is Eulerian. The edge count is
+|E|= n(m + k + t) = (4 s + 2)
+
+2z + 2z
+′
++ 1
+
+≡ 2 ( mod 4)
+By Cahit’s Proposition (Proposition 2.2 ), an Eulerian graph with q ≡ 2 ( mod 4) edges is not215
+cordial. Since no relabeling changes the parity of |E| or the Eulerian property, no construction of G —
+regardless of same/opposite-neighbor proﬁle — can rebalance the edges here: Ala(m, G, k) is
+NOT cordial.
+Case II. t Even
+Here a = b = t2 , so the balanced neighbor proﬁle alone (Remark 3.2’s ﬁrst proﬁle) can never shift ∆G220
+by an odd amount; the two unbalanced proﬁles of Remark 3.2 are used whenever an odd shift is required.
+II.A. t ≡ 2 (mod 4 ), i.e. t = 4r + 2
+II.A.1. n Odd
+II.A.1.1. m, k even. Labels (ones, zeros): A( m2 + 1, m2 − 1), B( (n−1)2 , (n+1)2 ), C( (n−1)2 , (n+1)2 ),
+D( k2 , k2 ).225
+Vertex balance = 0.
+|
+ m + 2
+2 + n − 12 + n − 12 + k2 1 −  m − 22 + n + 12 + n + 12 + k2 0 |= 0
+∆K = 2. (i.e. E1 exceeds E0 by 2 in the bipartite parts).
+|[
+ m + 2
+2
+  n + 1
+2
+
++
+ m − 2
+2
+  n − 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+]
+1
+−
+ m + 2
+2
+  n − 1
+2
+
++
+ m − 2
+2
+  n + 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+0
+|= 2
+Construction of G:
+II.A.1.1.A. If the number of 1-labeled vertices used in the ﬁrst group is even:
+In B, (n−1)4 − 1 of the 1-labeled vertices are given proﬁle ( ⌊ t−12 ⌋ same, ⌈ t+12 ⌉ opposite) and the rest proﬁle230
+(a same, a opposite); symmetrically ⌊ (n+1)4 ⌋ of the 0-labeled vertices get ( ⌈ t+12 ⌉ same, ⌊ t−12 ⌋ opposite) and
+the rest (a same, a opposite).
+ t + 12  ×  n − 14 − 1 + t2 ×  n − 14 + 1 +  t − 12  ×  n + 14  + t2 ×  n + 14 
+−
+ t − 1
+2
+
+×
+ n − 1
+4 − 1
+
++ t2 ×  n − 14 + 1 +  t + 12  ×  n + 14  + t2 ×  n + 14  = 2
+∆G = 2 (i.e. E0 exceeds E1 by 2), so |∆K + ∆G| = 2 − 2 = 0 . Cordial.
+II.A.1.1.B. If it is odd:
+In B,
+⌊
+(n−1)
+4
+⌋
+of the 1-labeled vertices are given proﬁle (
+⌊ t−1
+2
+⌋
+same,
+⌈ t+1
+2
+⌉
+opposite) and the rest proﬁle235
+(a same, a opposite); symmetrically (n+1)4 of the 0-labeled vertices get ( ⌈ t+12 ⌉ same, ⌊ t−12 ⌋ opposite) and the
+rest (a same, a opposite).
+ t + 12  ×  n − 14   + t2 ×  n − 14  + t2 ×  n + 14  +  t − 12  ×  n + 14 
+−
+ t − 1
+2
+
+×
+ n − 1
+4
+ 
++ t2 ×  n − 14  + t2 ×  n + 14  +  t + 12  ×  n + 14  = 2
+8
+
+=== PAGE 9 ===
+∆G = 2 (i.e. E0 exceeds E1 by 2), so |∆K + ∆G| = 2 − 2 = 0 . Cordial.
+II.A.1.2. m even, k odd. Labels (ones, zeros): A( m2 , m2 ), B( (n−1)2 , (n+1)2 ), C( (n+1)2 , (n−1)2 ),
+D( k+12 , k−12 ).240
+Vertex balance = 1.
+|
+ m
+2 + n − 12 + n + 12 + k + 12 1 −  m2 + n + 12 + n − 12 + k − 12 0 |= 1
+∆K = 1. (i.e. E0 exceeds E1 by 1 in the bipartite parts).
+|[
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
+]
+1
+−
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
+0
+|= 1
+Construction of G:
+II.A.1.2.A. If the number of 1-labeled vertices used in the ﬁrst group is even:
+In B, (n−1)4 − 1 of the 1-labeled vertices are given proﬁle ( ⌊ t−12 ⌋ same, ⌈ t+12 ⌉ opposite) and the rest proﬁle245
+(a same, a opposite); symmetrically ⌊ (n+1)4 ⌋ of the 0-labeled vertices get ( ⌈ t+12 ⌉ same, ⌊ t−12 ⌋ opposite) and
+the rest (a same, a opposite).
+ t − 12  ×  n − 14 − 1 + t2 ×  n − 14 + 1 +  t + 12  ×  n + 14  + t2 ×  n + 14 
+−
+ t + 1
+2
+
+×
+ n − 1
+4 − 1
+
++ t2 ×  n − 14 + 1 +  t − 12  ×  n + 14  + t2 ×  n + 14  = 2
+∆G = 2 (i.e. E1 exceeds E0 by 2), so |∆K + ∆G| = −1 + 2 = 1 . Cordial.
+II.A.1.2.B. If it is odd:
+In B,
+⌊
+(n−1)
+4
+⌋
+of the 1-labeled vertices are given proﬁle (
+⌈ t+1
+2
+⌉
+same,
+⌊ t−1
+2
+⌋
+opposite) and the rest proﬁle250
+(a same, a opposite); symmetrically (n+1)4 of the 0-labeled vertices get ( ⌊ t−12 ⌋ same, ⌈ t+12 ⌉ opposite) and the
+rest (a same, a opposite).
+ t − 12  ×  n − 14   + t2 ×  n − 14  +  t + 12  ×  n + 14  + t2 ×  n + 14 
+−
+ t + 1
+2
+
+×
+ n − 1
+4
+ 
++ t2 ×  n − 14  +  t − 12  ×  n + 14  + t2 ×  n + 14  = 2
+∆G = 2 (i.e. E1 exceeds E0 by 2), so |∆K + ∆G| = −1 + 2 = 1 . Cordial.
+II.A.1.3. m odd, k even. Symmetric to Case (I.2) with the roles of m, k interchanged. Cordial.
+II.A.1.4. m, k odd. Labels (ones, zeros): A( m−12 , m+12 ), B( (n−1)2 , (n+1)2 ), C( (n+1)2 , (n−1)2 ),255
+D( k+12 , k−12 ).
+Vertex balance = 0.
+|
+ m − 1
+2 + n − 12 + n + 12 + k + 12 1 −  m + 12 + n + 12 + n − 12 + k − 12 0 |= 0
+∆K = 2. (i.e. E0 exceeds E1 by 2 in the bipartite parts).
+|[
+ m − 1
+2
+  n + 1
+2
+
++
+ m + 1
+2
+  n − 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
+]
+1
+−
+ m − 1
+2
+  n − 1
+2
+
++
+ m + 1
+2
+  n + 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
+0
+|= 2
+Construction of G:
+II.A.1.4.A. If the number of 1-labeled vertices used in the ﬁrst group is even:260
+9
+
+=== PAGE 10 ===
+In B, (n−1)4 − 1 of the 1-labeled vertices are given proﬁle ( ⌈ t+12 ⌉ same, ⌊ t−12 ⌋ opposite) and the rest proﬁle
+(a same, a opposite); symmetrically ⌊ (n+1)4 ⌋ of the 0-labeled vertices get ( ⌊ t−12 ⌋ same, ⌈ t+12 ⌉ opposite) and
+the rest (a same, a opposite).
+ t − 12  ×  n − 14 − 1 + t2 ×  n − 14 + 1 +  t + 12  ×  n + 14  + t2 ×  n + 14 
+−
+ t + 1
+2
+
+×
+ n − 1
+4 − 1
+
++ t2 ×  n − 14 + 1 +  t − 12  ×  n + 14  + t2 ×  n + 14  = 2
+∆G = 2 (i.e. E1 exceeds E0 by 2), so |∆K + ∆G| = −2 + 2 = 0 . Cordial.
+II.A.1.4.B. If it is odd:265
+In B,
+⌊
+(n−1)
+4
+⌋
+of the 1-labeled vertices are given proﬁle (
+⌈ t+1
+2
+⌉
+same,
+⌊ t−1
+2
+⌋
+opposite) and the rest proﬁle
+(a same, a opposite); symmetrically (n+1)4 of the 0-labeled vertices get ( ⌊ t−12 ⌋ same, ⌈ t+12 ⌉ opposite) and the
+rest (a same, a opposite).
+ t − 12  ×  n − 14   + t2 ×  n − 14  +  t + 12  ×  n + 14  + t2 ×  n + 14 
+−
+ t + 1
+2
+
+×
+ n − 1
+4
+ 
++ t2 ×  n − 14  +  t − 12  ×  n + 14  + t2 ×  n + 14  = 2
+∆G = 2 (i.e. E1 exceeds E0 by 2), so |∆K + ∆G| = −2 + 2 = 0 . Cordial.
+II.A.2. n Even270
+II.A.2.1. m, k even. Labels: A( m2 , m2 ), B( n2 , n2 ), C( n2 , n2 ), D( k2 , k2 ).
+Vertex balance = 0.
+|
+ m
+2 + n2 + n2 + k2 1 −  m2 + n2 + n2 + k2 0 |= 0
+∆K = 0. ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+ m2   n2  +  m2   n2  +  n2   k2  +  n2   k2 1 −  m2   n2  +  m2   n2  +  n2   k2  +  n2   k2 0 = 0
+Construction of G: Using the three-proﬁle construction of Remark 3.2 with n1 = n0 (balanced) on all
+of B, ∆G = 0. Cordial.275
+II.A.2.2. m even, k odd. Labels: A( m2 , m2 ), B( n2 , n2 ), C ( n2 , n2 ) , D ( (k+1)2 , (k−1)2 ).
+Vertex balance = 1.
+ m2 + n2 + n2 + k + 12 1 −  m2 + n2 + n2 + k − 12 0 = 1
+∆K = 0. ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k − 1
+2
+
++
+ n
+2
+  k + 1
+2
+
+1
+−
+ m
+2
+  n
+2
+
++
+ m
+2
+  n
+2
+
++
+ n
+2
+  k + 1
+2
+
++
+ n
+2
+  k − 1
+2
+
+0
+|= 0
+With n1 = n0, ∆G = 0. Cordial.
+II.A.2.3. m odd, k even. Symmetric to Case (II.2) with the roles of m, k interchanged. Cordial.280
+II.A.2.4. m, k odd.
+Labels: A( m−12 , m+12 ), B( n2 , n2 ), C ( n2 , n2 ) , D ( k+12 , k−12 ).
+Vertex balance = 0.
+|
+ m − 1
+2 + n2 + n2 + k + 12 1 −  m + 12 + n2 + n2 + k − 12 0 |= 0
+10
+
+=== PAGE 11 ===
+∆K = 0. ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|
+ m − 1
+2
+  n
+2
+
++
+ m + 1
+2
+  n
+2
+
++
+ n
+2
+  k − 1
+2
+
++
+ n
+2
+  k + 1
+2
+
+1
+−
+ m − 1
+2
+  n
+2
+
++
+ m + 1
+2
+  n
+2
+
++
+ n
+2
+  k + 1
+2
+
++
+ n
+2
+  k − 1
+2
+
+0
+|= 0
+∆G = 0. with the balanced split. Cordial.285
+In every even- n case, each vertex of B falls into one of the three proﬁles of Remark 3.2, and cordiality
+only requires the number of vertices using the “+1 opposite” proﬁle to equal the number using the “+1 same”
+proﬁle, i.e. n1 − n0 = 0 , which is always achievable since |B| = n is even.
+II.B. t ≡ 0 (mod 4 ), i.e. t = 4r
+II.B.1. n even. By the same three-proﬁle construction as in Section 3.3.1 with n even, every combination290
+of m, k parity gives ∆K = 0 or an imbalance absorbed by choosing n1 − n0 ∈ { 0, ±1} appropriately, so
+all four subcases ( m, k ) even/even, even/odd, odd/even, odd/odd are Cordial.
+II.B.2. n odd.
+II.B.2.1. m, k even. Labels: A( m2 , m2 ), B( n−12 , n+12 ), C( n+12 , n−12 ), D( k2 , k2 ).
+Vertex balance = 0.295
+|
+ m
+2 + n − 12 + n + 12 + k2 1 −  m2 + n + 12 + n − 12 + k2 0 |= 0
+∆K = 0. ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+|[
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+]
+1
+−
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n − 1
+2
+  k
+2
+
++
+ n + 1
+2
+  k
+2
+
+0
+|= 0
+With the balanced t2 − t2 proﬁle on all of B and n1 − n0 = 0 , ∆G = 0. Cordial.
+II.B.2.2. m even, k odd. Labels: A( m2 , m2 ), B( n−12 , n+12 ), C( n+12 , n−12 ), D( k+12 , k−12 ).
+Vertex balance = 1.
+|
+ m
+2 + n − 12 + n + 12 + k + 12 1 −  m2 + n + 12 + n − 12 + k − 12 0 |= 1
+∆K = 1. (i.e. E0 exceeds E1 by 1 in the bipartite parts).300
+|[
+ m
+2
+  n + 1
+2
+
++
+ m
+2
+  n − 1
+2
+
++
+ n + 1
+2
+  k − 1
+2
+
++
+ n − 1
+2
+  k + 1
+2
+
+]
+1
+−
+ m
+2
+  n − 1
+2
+
++
+ m
+2
+  n + 1
+2
+
++
+ n + 1
+2
+  k + 1
+2
+
++
+ n − 1
+2
+  k − 1
+2
+
+0
+|= 1
+Here not every vertex of B can use the balanced proﬁle, because C does not have enough 0-labeled vertices
+to match; one vertex is placed in the “+1 opposite” proﬁle and one in the “+1 same” proﬁle to correct the
+count, giving ∆G = −1, so ∆K + ∆G = 1 − 1 = 0 . Cordial.
+II.B.2.3. m odd, k even. Symmetric to Case (II.2) with the roles of m, k interchanged. Cordial.
+II.B.2.4. m, k odd — NON-CORDIAL F AMIL Y II. Because |A| = m and |D| = k are both odd,305
+no split of A (or D) into 0/1-labeled vertices can be perfectly even, so the complete bipartite parts always
+carry a residual imbalance
+∆K = [( EAB + ECD )1 − (EAB + ECD )0]
+= ±2.
+To cancel this, edges of G must compensate. But every vertex of B has exactly t = 4 r neighbors in C;
+ﬂipping the label of a single vertex of C changes the same/opposite status of exactly 4r of the
+11
+
+=== PAGE 12 ===
+G-edges incident to it , i.e. it changes ∆G by a multiple of 4. More generally, whatever same/opposite-310
+neighbor proﬁle is assigned to the vertices of B using Lemma 3.1 / Remark 3.2, the achievable values of ∆G
+are always multiples of 4 when t ≡ 0 ( mod 4) and n is odd, since the t2 − t2 split is unavailable as an odd
+corrector ( t2 is itself even) and the only adjustable unit is a whole vertex’s 4r edges. Hence
+∆K + ∆ G = ±2 ± 4r
+≡ 2 ( mod 4)
+̸= 0 , and in f act |∆K + ∆ G|
+≥ 2.
+No same/opposite-neighbor assignment in G can bring the total edge imbalance down to {0, 1}.
+Ala(m, G, k) is NOT cordial in this case.315
+3.1. Classiﬁcation Summary
+Table 1: Classiﬁcation summary for the cordiality of the Ala graph.
+t n parity m, k parity Cordiality Reason
+Odd Odd any Cordial Balanced labeling + Lemma 3.1
+construction
+Odd n = 4s any Cordial Balanced labeling + Lemma 3.1
+construction
+Odd n = 4s + 2 not both odd Cordial Balanced labeling + Lemma 3.1
+construction
+Odd n = 4s + 2 both odd NOT cordial Eulerian, |E|≡ 2 (mod 4) (Cahit)
+t ≡ 2 (mod 4) any any Cordial Remark 3.2 three-proﬁle construc-
+tion
+t ≡ 0 (mod 4) even any Cordial Remark 3.2 three-proﬁle construc-
+tion
+t ≡ 0 (mod 4) odd not both odd Cordial Remark 3.2 three-proﬁle construc-
+tion
+t ≡ 0 (mod 4) odd both odd NOT cordial Modular obstruction, ∆K + ∆G ≡
+2 (mod 4)
+This completes the proof of the Main Theorem. ■
+3.2. Worked Examples
+Example ( m = k = 1, t = n − 1).
+Take A = {a}, D = {d} (so m = k = 1 ), and let G be the (n − 1)-regular bipartite graph320
+between B and C obtained as the complement, inside Kn,n, of a perfect matching (i.e. every vertex of B
+is joined to all but one vertex of C). By the degree formulas of Section 2.1, deg(v) = n for v ∈ A,
+deg(v) = m + t = 1 + ( n − 1) = n for v ∈ B, deg(v) = k + t = 1 + ( n − 1) = n for v ∈ C,
+and deg(v) = n for v ∈ D; hence every vertex of Ala(1, G, 1) has degree exactly n, so this Ala graph is
+n-regular in this case. Since m = k = 1 are both odd, this conﬁguration always falls into the “both m, k325
+odd” row of the classiﬁcation, so its cordiality is governed entirely by the parity of t = n − 1 and, through
+it, by n (mod 4).
+Case n even ( t = n − 1 odd). By Section 3.2 (odd t), Ala(1, G, 1) is cordial for all even n except
+when n ≡ 2 ( mod 4), which is precisely Non-Cordial Family I ( t odd, n ≡ 2 ( mod 4), m, k both odd):
+here Ala(1, G, 1) is Eulerian with |E| = n(1 + 1 + ( n − 1)) = n(n + 1) ≡ 2 ( mod 4), so it fails Cahit’ s330
+criterion (Proposition 2.2).
+Case n odd ( t = n − 1 even). By Section 3.3 (even t), the relevant sub-case depends on t (mod 4):
+• If n ≡ 3 ( mod 4), then t = n − 1 ≡ 2 ( mod 4), which is always cordial (Remark 3.2’ s three-proﬁle
+construction handles any parity of m, k ).
+12
+
+=== PAGE 13 ===
+• If n ≡ 1 (mod 4), then t = n − 1 ≡ 0 (mod 4), and since m = k = 1 are both odd, this is precisely335
+Non-Cordial Family II: the residual imbalance ∆K = ±2 from the odd complete-bipartite parts can
+only be corrected by G-edges in multiples of 4 (ﬂipping one vertex of C changes ∆G by ±t = ±4r),
+so ∆K + ∆ G ≡ 2 ( mod 4) ̸= 0 , and no labeling can bring the edge imbalance below 2.
+Conclusion. Combining the four residues of n modulo 4:
+Ala(1, G, 1) with t = n − 1 is cordial ⇔ n ≡ 0 or 3 ( mod 4),340
+Ala(1, G, 1) with t = n − 1 is NOT cordial ⇔ n ≡ 1 or 2 ( mod 4).
+As a check on the smallest case, n = 1 gives t = 0 , so Ala(1, G, 1) degenerates to two disjoint copies
+of K2 (4 vertices, 2 edges): a direct case-by-case check of all 24 labelings conﬁrms no labeling simultaneously
+satisﬁes |vf (0) − vf (1)| ≤ 1 and |ef (0) − ef (1)| ≤ 1, consistent with n = 1 ≡ 1 ( mod 4) falling in
+the non-cordial range. Likewise n = 2 ( t = 1) is non-cordial (Family I), while n = 3 ( t = 2) and345
+n = 4 ( t = 3) are both cordial, matching the pattern above.
+Example ( m = k = 1, t = n).
+A structural remark ﬁrst: since G is a t-regular bipartite graph between B and C with | B |=| C |= n,
+every vertex of B can have at most n neighbors in C; hence t ≤ n always holds, and t = n is the maximum
+possible value of t. When t = n, every vertex of B must be adjacent to all n vertices of C (and vice versa),350
+so in this case
+G = Kn,n,
+that is, the graph G in this case is exactly the complete bipartite graph between B and C
+— not an arbitrary t-regular subgraph, but the densest one possible. Consequently, the whole Ala (m, G, k)
+here is just Km,n followed by Kn,n followed by Kn,k, all chained together.
+By the degree formulas of Section 2.1:355
+deg(v) = n for v ∈ A, deg(v) = m + t = m + n for v ∈ B,deg(v) = k + t = k + n for v ∈ C, deg(v) = n for v ∈ D.
+Since t = n, the parity of t always equals the parity of n (both are even together or both odd together);
+unlike Example 3.5 (where t = n − 1, so t and n always had opposite parity), here only two main cases
+remain:
+Case n odd (so t = n odd). By the ﬁrst row of Table 3.4 (" t odd, n odd, any parity of m, k→ Cordial"),
+Ala (m, G, k) is cordial for every parity of m, k.360
+Case n even (so t = n even). Here we must look at t (mod 4), i.e. n (mod 4), via Section 3.3:
+• If n ≡ 2 ( mod 4): then t ≡ 2 ( mod 4), and by Table 3.4 (" t ≡ 2 ( mod 4), any n, any m, k → Cordial"),
+Ala (m, G, k) is cordial for every parity of m, k.
+• If n ≡ 0 ( mod 4): then t ≡ 0 ( mod 4), and — crucially — n ≡ 0 ( mod 4) means n is even, so by
+Table 3.4 (" t ≡ 0 ( mod 4), even n, any m, k → Cordial"), Ala (m, G, k) is cordial for every parity of365
+m, k.
+Conclusion. Both non-cordial families identiﬁed in this paper require a parity mismatch that t = n
+can never produce: the First Non-Cordial Family needs t odd together with n ≡ 2 ( mod 4) (i.e. n even)
+— impossible when t = n, since that would force t to be even too. The Second Non-Cordial Family needs
+t ≡ 0 ( mod 4) together with n odd — also impossible when t = n, since t ≡ 0 ( mod 4) forces n ≡ 0 ( mod 4),370
+i.e. n even. Hence
+Ala (m, , K n,n, k) with t = n is cordial for every m, n, k
+≥ 1, regardless of parity.
+As a check on a small case: m = k = 1 , n = 4 gives t = 4 ≡ 0 ( mod 4); even though m, k are both
+odd, n = 4 is even, so Ala (1, K4,4, 1) is cordial — consistent with the argument above (and in contrast to
+Example 3.5’ s n = 4 , t = n − 1 = 3 case, which was also cordial but for a diﬀerent reason). Likewise
+m = k = 1, n = 6 (so t = 6 ≡ 2 ( mod 4)) and n = 5 (so t = 5, odd) are both cordial, matching the pattern375
+that t = n never falls into either non-cordial family.
+13
+
+=== PAGE 14 ===
+4. Conclusion
+We derived the basic invariants of Ala(m, G, k ) (|V | = m + 2 n + k, |E| = n(m + k + t)), established
+necessary and suﬃcient conditions for Eulerianity, and exhaustively analyzed cordiality across all parameter
+cases.380
+Our ﬁndings conﬁrm that Ala(m, G, k ) is cordial for almost all values of m, n, k, t , except for precisely
+two non-cordial families:
+• First Non-Cordial F amily: t odd, n ≡ 2 ( mod 4), and both m, k odd — the graph is Eulerian
+with |E| ≡ 2 ( mod 4), violating Cahit’s criterion.
+• Second Non-Cordial F amily: t ≡ 0 ( mod 4) and all of m, n, k odd — the residual imbalance ±2385
+from the odd complete-bipartite parts can only be corrected by G in multiples of 4 (since every vertex
+of B has exactly t neighbors in C, and t is itself a multiple of 4), so no vertex-level same/opposite split
+can create an odd correction, and the imbalance can never reach {0, ±1}.
+References
+[1] M. Alaeiyan, Characteristics and Eigenvalues of the Newly Deﬁned Ala Graph , Physica Scripta, 100(5)390
+(2025), 055201. doi:10.1088/1402-4896/adc3d2.
+[2] I. Cahit, Cordial Graphs: A Weaker Version of Graceful and Harmonious Graphs, Ars Combinatoria, 23
+(1987), 201–207.
+[3] J. A. Gallian, A Dynamic Survey of Graph Labeling, The Electronic Journal of Combinatorics , Dynamic
+Survey DS6 (2022). doi:10.37236/27.395
+[4] J. A. Gallian, Graph Labeling, in: CRC Handbook of Combinatorial Designs, 2nd ed., CRC Press, 2006,
+pp. 684–700.
+[5] D. B. West, Introduction to Graph Theory , 2nd ed., Prentice Hall, Upper Saddle River, NJ, 2001.
+[6] J. A. Bondy and U. S. R. Murty, Graph Theory , Graduate Texts in Mathematics, Vol. 244, Springer,
+Berlin, 2008. doi:10.1007/978-1-84628-970-5.400
+[7] S. Cichacz, A. Górlich, Z. Tuza, Cordial Labeling of Hypertrees, Discrete Mathematics , 313(22) (2013),
+2518–2524. doi:10.1016/j.disc.2013.07.025.
+[8] R. K. Yeh, A Survey on Labeling Graphs with a Condition at Distance Two, Discrete Mathematics ,
+306(12) (2006), 1217–1231. doi:10.1016/j.disc.2005.11.029.
+[9] A. Parthiban, V. Sharma, A Comprehensive Survey on Prime Cordial and Divisor Cordial La-405
+beling of Graphs, Journal of Physics: Conference Series , 1531 (2020), 012074. doi:10.1088/1742-
+6596/1531/1/012074.
+[10] S. Soundar Rajan, J. Baskar Babujee, Exploring Cordial Labeling Techniques in Brain Connectivity
+Network, Techniques–Sciences–Méthodes, 9(11) (2025), 20–31. doi:10.48550/arXiv.2511.05606.
+14

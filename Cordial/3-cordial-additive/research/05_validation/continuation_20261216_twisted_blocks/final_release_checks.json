@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "project_20261218_twisted_blocks",
+      "canonical_hash_match": true,
+      "published_rebuild_html_identical": true
+    },
+    {
+      "name": "appendix_20261218_twisted_blocks",
+      "canonical_hash_match": true,
+      "published_rebuild_html_identical": true
+    }
+  ],
+  "proof_registry_links": 23,
+  "published_cli_inputs": [
+    "n11_t4",
+    "n11_t5",
+    "n11_t6",
+    "n11_t7",
+    "n23_t4",
+    "n23_t5",
+    "n23_t18",
+    "n23_t19"
+  ],
+  "saved_base_lift_and_cli_walks": 54,
+  "positive_all_outer_certificates": 4,
+  "independent_base_checks": 36,
+  "fallback_to_previous_methods": "PASS",
+  "invalid_certificate_rejected": true,
+  "old_pages_pixel_identical": 123,
+  "changed_old_pages": [
+    "project:1",
+    "project:2",
+    "project:26"
+  ],
+  "visual_review": "All pages rendered. New pages, cover and TOC visually inspected; page 26 checked. Old pages compared with the same PyMuPDF renderer. No blank pages or equation overflow.",
+  "scope": "Signed-forest triplet-block criterion and the explicit n=11+6h family. Universal positivity for every regular core and every small outer base remains unproved."
+}

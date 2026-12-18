@@ -1,0 +1,2 @@
+Validated records 183411
+{"patterns": 183412, "certified": 183411, "exception": 1, "bounds": [14, 24, 18, 32], "status": "PASS"}

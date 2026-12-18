@@ -1,0 +1,1 @@
+Historical helpers require the original workspace layout at C:/Users/User/Documents/Codex/2026-12-08/c-me-graceful-3cordial-mehrshad-3. The independent published renderer is research/06_reports/continuation_20261216_unrestricted_outer/source/build_project.mjs. Computational code is research/02_code/continuation_20261216_unrestricted_outer.

@@ -1,0 +1,17 @@
+{
+  "all_core_types_n2_through19": 489,
+  "new_template_core_types": 487,
+  "fixed_core_certificates": 751,
+  "known_prior_exceptions": [
+    [
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "all_required_template_modes_present": true,
+  "unbounded_consecutive_outer_orders": "All m>=3, k=m+1; additionally other domains in reports",
+  "failure_count": 0
+}

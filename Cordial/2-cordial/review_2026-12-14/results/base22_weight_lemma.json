@@ -1,0 +1,21 @@
+{
+  "candidate_lemma": false,
+  "r": 6,
+  "t": 3,
+  "weights": [
+    0,
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "tested": 317,
+  "status": "Counterexample to a proposed sufficient numerical lemma, not to the Ala graph theorem."
+}

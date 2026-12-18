@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "seed": 20261212,
+  "constructed_cores": 479,
+  "largest_n": 10000,
+  "full_ala_direct_checks": 7047,
+  "invalid_inputs_rejected": 3,
+  "root_cases": {
+    "ordinary": 478,
+    "one_zero_pair_triangle": 1
+  },
+  "seconds": 2.2658525000001646,
+  "tests_are_not_the_all_n_proof": true
+}

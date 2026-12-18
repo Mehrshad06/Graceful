@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "zero_sum_gadget_identities": 29,
+  "packing_table_instances": 1201,
+  "all_n_argument": "affine formulas and parity proof in PROOF_t3_all_n_fa.md"
+}

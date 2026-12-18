@@ -1,0 +1,359 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>پیوست ضرایب و اختلاف‌ها؛ n=18</title><style>
+@page{size:A4;margin:22mm 20mm 22mm}*{box-sizing:border-box}body{font-family:Tahoma,Arial,sans-serif;font-size:11pt;line-height:1.95;color:#111;margin:0;direction:rtl;text-align:justify}p{margin:0 0 3.5mm;orphans:3;widows:3}h1,h2,h3,h4{font-weight:700;line-height:1.7;break-after:avoid;text-align:right}h2{font-size:16pt;margin:10mm 0 5mm}h3{font-size:13pt;margin:7mm 0 3mm}h4{font-size:11.5pt;margin:5mm 0 2mm}code,pre{font-family:Consolas,'Courier New',monospace;font-size:9pt}code{unicode-bidi:isolate;overflow-wrap:anywhere}pre{direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin:4mm 0;padding:4mm;background:#f7f7f7;border:1px solid #ddd;break-inside:avoid}table{border-collapse:collapse;width:100%;font-size:9pt;line-height:1.8;margin:5mm 0;table-layout:fixed}td,th{padding:2.5mm;border:1px solid #bbb;overflow-wrap:anywhere}tr{break-inside:avoid}th{background:#f1f1f1}ul{padding-right:7mm}li{margin:2mm 0;overflow-wrap:anywhere}hr{border:0;border-top:1px solid #ccc;margin:8mm 0}math{font-family:'Cambria Math',serif;font-size:1.12em}math[display=block]{margin:4mm 0}.inline-math{display:inline;unicode-bidi:isolate}.display{display:inline-block;width:100%;vertical-align:top;text-align:center;margin:2.5mm 0;break-inside:avoid;direction:ltr}.display math{max-width:100%;margin:0 auto}figure{text-align:center;margin:5mm 0;break-inside:avoid}figure svg{width:100%;max-height:115mm}.cover{height:248mm;break-after:page;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:flex-start;padding-top:3mm}.cover img{width:39mm;height:auto;margin:0 0 4mm}.cover h1{font-size:19pt;line-height:2;text-align:center;margin:18mm 0 10mm}.cover p{font-size:13pt;margin:3mm 0;text-align:center}.cover .faculty{font-size:15pt;font-weight:bold}.cover .season{margin-top:auto;margin-bottom:8mm}.cover .subtitle{font-size:12pt;margin-bottom:4mm}.source-note{font-size:9pt;color:#444} .toc{break-after:page}a{color:inherit;text-decoration:none}@media screen{body{max-width:175mm;margin:15mm auto}}
+body{line-height:1.85}p{margin-bottom:3mm}h2{margin-top:8mm}h3{margin-top:6mm}html{direction:ltr}body{direction:rtl}@media print{html,body{width:auto;max-width:none;margin:0!important;padding:0!important}}main{width:100%;min-width:0}.pagebreak{break-before:page}.coefficient-card{break-inside:avoid;margin:4mm 0;border-bottom:1px solid #ddd;padding-bottom:2mm}.coefficient-card h4{font-size:10pt;margin:2mm 0;direction:ltr;text-align:left}.coefficient-card pre{font-size:8.5pt;line-height:1.6;background:white;border:0;padding:0;margin:0;white-space:pre-wrap}h1{font-size:18pt}p,h1,h2,h3,h4,li{overflow-wrap:anywhere}</style></head><body><h1>پیوست ضرایب و اختلاف‌ها؛ n=18</h1><main><h3 dir="auto">روش خواندن جدول</h3>
+<p dir="auto">در هر سطر، parts نیم‌طول مؤلفه‌های دوری را مشخص می‌کند. دو آرایهٔ beta و eta، به‌ترتیب همان <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\beta_i</annotation></semantics></math></span></span> و <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>η</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\eta_i</annotation></semantics></math></span></span> در فرمول اصلی‌اند. آرایه‌ها مؤلفه‌به‌مؤلفه نوشته شده‌اند. دو فهرست U0 و U1 از فرمول زیر به دست آمده‌اند:</p>
+<span class="display" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>η</mi><mi>i</mi></msub><mo>−</mo><msub><mi>β</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"></mspace><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>η</mi><mrow><mo stretchy="false">(</mo><mi>i</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mi>r</mi></mrow></msub><mo>−</mo><msub><mi>β</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">U_0=(\eta_i-\beta_i),\qquad U_1=(\eta_{(i+1)\bmod r}-\beta_i).</annotation></semantics></math></span></span>
+<p dir="auto">اندیس در هر مؤلفه جداگانه گرفته می‌شود. پس این دو فهرست، اختلاف‌های تک‌تک <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">2n</annotation></semantics></math></span></span> یال هسته‌اند. برچسب نهایی رأس C پس از انتقالِ نوشته‌شده در فرمول اصلی تعیین می‌شود؛ به همین دلیل وجود صفر در U، فقط در شاخهٔ <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">k=4s</annotation></semantics></math></span></span>، اشکالی ندارد. برای سطر زوج، اجتماع Uها برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[1,2n]</annotation></semantics></math></span></span> است؛ برای شاخهٔ فرد <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=4s+2</annotation></semantics></math></span></span> برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">]</mo><mo>⊔</mo><mo stretchy="false">{</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">[1,2n-1]\sqcup\{2n+1\}</annotation></semantics></math></span></span>؛ و برای شاخهٔ فرد <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">k=4s</annotation></semantics></math></span></span> برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">{</mo><mn>0</mn><mo stretchy="false">}</mo><mo>⊔</mo><mo stretchy="false">[</mo><mn>2</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">\{0\}\sqcup[2,2n]</annotation></semantics></math></span></span> است. هر عدد دقیقاً یک بار ظاهر می‌شود. چاپ Uها این شرط را با خود اعداد در دسترس خواننده قرار می‌دهد.</p>
+<h3 dir="auto">جدول‌های n=18</h3>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+2+2+2+2 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+eta  = [34, 36, 22, 24, 32, 18, 14, 38, 12, 10, 20, 16, 28, 30, 44, 26, 42, 40]
+U0   = [34, 35, 20, 21, 28, 13, 8, 31, 4, 1, 10, 5, 16, 17, 30, 11, 26, 23]
+U1   = [36, 33, 22, 19, 14, 27, 32, 7, 2, 3, 6, 9, 18, 15, 12, 29, 24, 25]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+2+2+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 13, 4, 6, 5, 7, 8, 9, 10, 11, 14, 15, 16, 17, 0, 1, 3, 12]
+eta  = [26, 24, 18, 38, 28, 14, 12, 10, 40, 16, 32, 30, 44, 42, 20, 36, 34, 22]
+U0   = [24, 11, 14, 32, 23, 7, 4, 1, 30, 5, 18, 15, 28, 25, 20, 35, 31, 10]
+U1   = [22, 13, 34, 12, 9, 21, 2, 3, 6, 29, 16, 17, 26, 27, 36, 33, 19, 8]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+2+3+3 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 14, 5, 7, 8, 9, 10, 11, 12, 16, 15, 17, 0, 1, 3, 2, 13, 6]
+eta  = [22, 38, 28, 14, 12, 10, 40, 16, 26, 44, 30, 42, 20, 36, 34, 18, 24, 32]
+U0   = [18, 24, 23, 7, 4, 1, 30, 5, 14, 28, 15, 25, 20, 35, 31, 16, 11, 26]
+U1   = [34, 8, 9, 21, 2, 3, 6, 29, 32, 10, 27, 13, 36, 33, 17, 22, 19, 12]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+2+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 5, 12, 7, 13, 8, 9, 14, 16, 15, 17, 0, 1, 3, 10, 11, 2]
+eta  = [14, 38, 24, 26, 22, 30, 12, 10, 44, 40, 28, 42, 20, 36, 34, 32, 16, 18]
+U0   = [10, 32, 19, 14, 15, 17, 4, 1, 30, 24, 13, 25, 20, 35, 31, 22, 5, 16]
+U1   = [34, 8, 21, 12, 23, 9, 2, 3, 26, 28, 27, 11, 36, 33, 29, 6, 7, 18]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+3+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 6, 5, 7, 8, 9, 12, 14, 15, 17, 10, 11, 13, 0, 1, 3, 16, 4]
+eta  = [14, 26, 28, 24, 12, 10, 44, 40, 42, 30, 20, 16, 22, 18, 36, 34, 32, 38]
+U0   = [12, 20, 23, 17, 4, 1, 32, 26, 27, 13, 10, 5, 9, 18, 35, 31, 16, 34]
+U1   = [24, 8, 19, 21, 2, 3, 28, 30, 15, 25, 6, 11, 7, 36, 33, 29, 22, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+4+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 7, 4, 6, 8, 9, 14, 16, 15, 17, 0, 1, 3, 13, 5, 12, 10, 11]
+eta  = [14, 18, 24, 38, 12, 10, 44, 40, 42, 30, 22, 36, 34, 32, 28, 26, 20, 16]
+U0   = [12, 11, 20, 32, 4, 1, 30, 24, 27, 13, 22, 35, 31, 19, 23, 14, 10, 5]
+U1   = [16, 7, 34, 18, 2, 3, 26, 28, 15, 25, 36, 33, 29, 9, 21, 8, 6, 17]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+2+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 12, 13, 14, 16, 15, 17, 0, 1, 3, 10, 11, 5, 7, 2]
+eta  = [24, 38, 12, 10, 20, 22, 44, 40, 30, 42, 14, 36, 34, 32, 16, 28, 26, 18]
+U0   = [20, 32, 4, 1, 8, 9, 30, 24, 15, 25, 14, 35, 31, 22, 5, 23, 19, 16]
+U1   = [34, 18, 2, 3, 10, 7, 26, 28, 27, 13, 36, 33, 29, 6, 17, 21, 11, 12]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+3+3+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 14, 8, 9, 10, 11, 12, 16, 2, 5, 6, 13, 15, 17, 0, 1, 3, 7]
+eta  = [22, 38, 12, 10, 20, 16, 44, 42, 18, 24, 26, 40, 30, 28, 14, 36, 34, 32]
+U0   = [18, 24, 4, 1, 10, 5, 32, 26, 16, 19, 20, 27, 15, 11, 14, 35, 31, 25]
+U1   = [34, 8, 2, 3, 6, 9, 30, 28, 22, 21, 12, 17, 13, 23, 36, 33, 29, 7]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+3+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 14, 8, 9, 10, 11, 12, 16, 2, 5, 6, 0, 1, 3, 17, 15, 13, 7]
+eta  = [22, 38, 12, 10, 20, 16, 44, 42, 18, 24, 26, 14, 36, 34, 32, 28, 40, 30]
+U0   = [18, 24, 4, 1, 10, 5, 32, 26, 16, 19, 20, 14, 35, 31, 15, 13, 27, 23]
+U1   = [34, 8, 2, 3, 6, 9, 30, 28, 22, 21, 12, 36, 33, 29, 11, 25, 17, 7]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+4+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 5, 13, 8, 9, 10, 11, 12, 14, 16, 17, 0, 1, 3, 15, 2, 7]
+eta  = [20, 38, 28, 26, 12, 10, 30, 16, 42, 22, 40, 44, 18, 36, 34, 32, 24, 14]
+U0   = [16, 32, 23, 13, 4, 1, 20, 5, 30, 8, 24, 27, 18, 35, 31, 17, 22, 7]
+U1   = [34, 14, 21, 15, 2, 3, 6, 19, 10, 26, 28, 25, 36, 33, 29, 9, 12, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+5+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 7, 8, 9, 14, 16, 15, 17, 0, 1, 3, 13, 12, 4, 6, 10, 11, 5]
+eta  = [14, 18, 12, 10, 44, 40, 30, 42, 20, 36, 34, 32, 22, 26, 38, 24, 16, 28]
+U0   = [12, 11, 4, 1, 30, 24, 15, 25, 20, 35, 31, 19, 10, 22, 32, 14, 5, 23]
+U1   = [16, 7, 2, 3, 26, 28, 27, 13, 36, 33, 29, 9, 8, 34, 18, 6, 17, 21]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+2+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 12, 13, 14, 16, 0, 1, 3, 17, 15, 5, 7, 6, 4, 2]
+eta  = [12, 10, 20, 16, 30, 24, 44, 40, 22, 36, 34, 32, 42, 28, 26, 14, 38, 18]
+U0   = [4, 1, 10, 5, 18, 11, 30, 24, 22, 35, 31, 15, 27, 23, 19, 8, 34, 16]
+U1   = [2, 3, 6, 9, 12, 17, 26, 28, 36, 33, 29, 25, 13, 21, 7, 32, 14, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+3+3+3+3 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 5, 8, 9, 12, 15, 0, 1, 3, 4, 13, 6, 7, 11, 10, 14, 17, 16]
+eta  = [24, 14, 12, 10, 30, 22, 32, 36, 34, 20, 38, 26, 18, 28, 16, 42, 44, 40]
+U0   = [22, 9, 4, 1, 18, 7, 32, 35, 31, 16, 25, 20, 11, 17, 6, 28, 27, 24]
+U1   = [12, 19, 2, 3, 10, 15, 36, 33, 29, 34, 13, 14, 21, 5, 8, 30, 23, 26]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+3+3+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 5, 6, 7, 8, 9, 4, 15, 12, 13, 17, 14, 0, 1, 3, 16, 10, 11]
+eta  = [26, 24, 18, 14, 12, 10, 22, 38, 40, 28, 30, 44, 20, 36, 34, 32, 42, 16]
+U0   = [24, 19, 12, 7, 4, 1, 18, 23, 28, 15, 13, 30, 20, 35, 31, 16, 32, 5]
+U1   = [22, 21, 8, 11, 2, 3, 34, 25, 10, 17, 27, 14, 36, 33, 29, 26, 6, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+3+4+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 14, 16, 2, 6, 4, 5, 7, 17, 15, 0, 1, 3, 12, 13]
+eta  = [12, 10, 18, 16, 40, 44, 14, 20, 38, 26, 24, 30, 42, 22, 36, 34, 32, 28]
+U0   = [4, 1, 8, 5, 26, 28, 12, 14, 34, 21, 17, 13, 27, 22, 35, 31, 20, 15]
+U1   = [2, 3, 6, 7, 30, 24, 18, 32, 10, 19, 23, 25, 11, 36, 33, 29, 16, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+3+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 14, 16, 2, 6, 4, 0, 1, 3, 12, 7, 5, 13, 17, 15]
+eta  = [12, 10, 20, 16, 40, 44, 18, 14, 38, 22, 36, 34, 32, 30, 24, 26, 28, 42]
+U0   = [4, 1, 10, 5, 26, 28, 16, 8, 34, 22, 35, 31, 20, 23, 19, 13, 11, 27]
+U1   = [2, 3, 6, 9, 30, 24, 12, 32, 14, 36, 33, 29, 18, 17, 21, 15, 25, 7]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+4+4+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 15, 17, 0, 1, 3, 12, 2, 6, 4, 7, 5, 10, 11, 13]
+eta  = [12, 10, 44, 40, 42, 24, 22, 36, 34, 32, 20, 14, 38, 18, 28, 26, 16, 30]
+U0   = [4, 1, 30, 24, 27, 7, 22, 35, 31, 20, 18, 8, 34, 11, 23, 16, 5, 17]
+U1   = [2, 3, 26, 28, 9, 25, 36, 33, 29, 10, 12, 32, 14, 13, 21, 6, 19, 15]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+4+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 14, 16, 10, 11, 13, 12, 0, 1, 3, 17, 15, 5, 7, 2]
+eta  = [14, 38, 12, 10, 44, 40, 24, 16, 20, 30, 22, 36, 34, 32, 42, 28, 26, 18]
+U0   = [10, 32, 4, 1, 30, 24, 14, 5, 7, 18, 22, 35, 31, 15, 27, 23, 19, 16]
+U1   = [34, 8, 2, 3, 26, 28, 6, 9, 17, 12, 36, 33, 29, 25, 13, 21, 11, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+5+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 15, 17, 0, 1, 3, 12, 13, 2, 10, 11, 5, 7, 4, 6]
+eta  = [12, 10, 44, 40, 30, 42, 22, 36, 34, 32, 24, 20, 18, 16, 28, 26, 14, 38]
+U0   = [4, 1, 30, 24, 15, 25, 22, 35, 31, 20, 11, 18, 8, 5, 23, 19, 10, 32]
+U1   = [2, 3, 26, 28, 27, 13, 36, 33, 29, 12, 9, 16, 6, 17, 21, 7, 34, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+6+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 14, 16, 0, 1, 3, 10, 11, 2, 5, 7, 12, 13, 15, 17]
+eta  = [24, 38, 12, 10, 44, 40, 14, 36, 34, 32, 16, 18, 28, 26, 20, 22, 30, 42]
+U0   = [20, 32, 4, 1, 30, 24, 14, 35, 31, 22, 5, 16, 23, 19, 8, 9, 15, 25]
+U1   = [34, 18, 2, 3, 26, 28, 36, 33, 29, 6, 7, 12, 21, 13, 10, 17, 27, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+2+12 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 14, 16, 0, 1, 3, 12, 2, 7, 5, 13, 17, 15, 4, 6]
+eta  = [12, 10, 20, 16, 44, 40, 14, 36, 34, 32, 24, 18, 26, 28, 30, 42, 22, 38]
+U0   = [4, 1, 10, 5, 30, 24, 14, 35, 31, 20, 22, 11, 21, 15, 13, 27, 18, 32]
+U1   = [2, 3, 6, 9, 26, 28, 36, 33, 29, 12, 16, 19, 23, 17, 25, 7, 34, 8]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+3+3+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 2, 6, 5, 4, 15, 7, 13, 16, 17, 0, 1, 3, 14, 12]
+eta  = [12, 10, 20, 16, 24, 14, 26, 18, 38, 22, 30, 40, 42, 28, 36, 34, 32, 44]
+U0   = [4, 1, 10, 5, 22, 8, 21, 14, 23, 15, 17, 24, 25, 28, 35, 31, 18, 32]
+U1   = [2, 3, 6, 9, 12, 20, 19, 34, 7, 11, 27, 26, 13, 36, 33, 29, 30, 16]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+3+4+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 2, 4, 6, 10, 11, 13, 0, 1, 3, 12, 5, 15, 17, 7]
+eta  = [12, 10, 40, 44, 14, 18, 38, 28, 16, 20, 22, 36, 34, 32, 24, 26, 42, 30]
+U0   = [4, 1, 26, 28, 12, 14, 32, 18, 5, 7, 22, 35, 31, 20, 19, 11, 25, 23]
+U1   = [2, 3, 30, 24, 16, 34, 8, 6, 9, 15, 36, 33, 29, 10, 21, 27, 13, 17]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+3+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 2, 5, 6, 7, 17, 12, 0, 1, 3, 15, 10, 11, 13, 4]
+eta  = [12, 10, 40, 44, 14, 24, 26, 22, 30, 28, 18, 36, 34, 32, 42, 16, 20, 38]
+U0   = [4, 1, 26, 28, 12, 19, 20, 15, 13, 16, 18, 35, 31, 17, 32, 5, 7, 34]
+U1   = [2, 3, 30, 24, 22, 21, 8, 23, 11, 10, 36, 33, 29, 27, 6, 9, 25, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+4+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 2, 4, 6, 0, 1, 3, 12, 5, 7, 15, 17, 10, 11, 13]
+eta  = [12, 10, 44, 40, 14, 18, 38, 22, 36, 34, 32, 26, 24, 30, 42, 28, 16, 20]
+U0   = [4, 1, 30, 24, 12, 14, 32, 22, 35, 31, 20, 21, 17, 15, 25, 18, 5, 7]
+U1   = [2, 3, 26, 28, 16, 34, 8, 36, 33, 29, 10, 19, 23, 27, 11, 6, 9, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+5+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 2, 6, 4, 0, 1, 3, 10, 11, 5, 7, 12, 15, 17, 13]
+eta  = [12, 10, 40, 44, 18, 14, 38, 20, 36, 34, 32, 16, 26, 24, 30, 22, 42, 28]
+U0   = [4, 1, 26, 28, 16, 8, 34, 20, 35, 31, 22, 5, 21, 17, 18, 7, 25, 15]
+U1   = [2, 3, 30, 24, 12, 32, 14, 36, 33, 29, 6, 9, 19, 23, 10, 27, 11, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+3+11 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 12, 16, 4, 14, 6, 0, 1, 3, 17, 7, 5, 15, 13, 11, 10, 2]
+eta  = [12, 10, 44, 42, 14, 38, 28, 18, 36, 34, 32, 30, 24, 26, 40, 20, 16, 22]
+U0   = [4, 1, 32, 26, 10, 24, 22, 18, 35, 31, 15, 23, 19, 11, 27, 9, 6, 20]
+U1   = [2, 3, 30, 28, 34, 14, 8, 36, 33, 29, 13, 17, 21, 25, 7, 5, 12, 16]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+4+4+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 2, 4, 6, 7, 12, 14, 16, 17, 0, 1, 3, 15, 5, 13]
+eta  = [12, 10, 30, 16, 20, 18, 38, 14, 42, 24, 40, 44, 22, 36, 34, 32, 26, 28]
+U0   = [4, 1, 20, 5, 18, 14, 32, 7, 30, 10, 24, 27, 22, 35, 31, 17, 21, 15]
+U1   = [2, 3, 6, 19, 16, 34, 8, 13, 12, 26, 28, 25, 36, 33, 29, 11, 23, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+4+5+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 7, 8, 9, 14, 16, 15, 17, 0, 1, 3, 13, 12, 4, 6, 10, 11, 5]
+eta  = [14, 18, 12, 10, 44, 42, 40, 30, 20, 36, 34, 32, 22, 26, 38, 24, 16, 28]
+U0   = [12, 11, 4, 1, 30, 26, 25, 13, 20, 35, 31, 19, 10, 22, 32, 14, 5, 23]
+U1   = [16, 7, 2, 3, 28, 24, 15, 27, 36, 33, 29, 9, 8, 34, 18, 6, 17, 21]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+4+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 12, 14, 16, 17, 0, 1, 3, 10, 11, 13, 15, 5, 7, 2]
+eta  = [24, 38, 12, 10, 42, 22, 40, 44, 14, 36, 34, 32, 16, 20, 30, 28, 26, 18]
+U0   = [20, 32, 4, 1, 30, 8, 24, 27, 14, 35, 31, 22, 5, 7, 15, 23, 19, 16]
+U1   = [34, 18, 2, 3, 10, 26, 28, 25, 36, 33, 29, 6, 9, 17, 13, 21, 11, 12]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+5+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 14, 16, 2, 6, 4, 11, 10, 0, 1, 3, 12, 15, 17, 13, 5, 7]
+eta  = [12, 10, 44, 40, 24, 14, 38, 20, 16, 18, 36, 34, 32, 22, 42, 30, 28, 26]
+U0   = [4, 1, 30, 24, 22, 8, 34, 9, 6, 18, 35, 31, 20, 7, 25, 17, 23, 19]
+U1   = [2, 3, 26, 28, 12, 32, 16, 5, 14, 36, 33, 29, 10, 27, 13, 15, 21, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+6+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 5, 7, 10, 11, 13, 15, 0, 1, 3, 12, 17, 16, 14, 2]
+eta  = [22, 38, 12, 10, 28, 26, 18, 16, 20, 30, 14, 36, 34, 32, 42, 44, 40, 24]
+U0   = [18, 32, 4, 1, 23, 19, 8, 5, 7, 15, 14, 35, 31, 20, 25, 28, 26, 22]
+U1   = [34, 16, 2, 3, 21, 11, 6, 9, 17, 13, 36, 33, 29, 30, 27, 24, 10, 12]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+7+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 0, 1, 3, 12, 17, 16, 14, 2, 7, 5, 15, 13, 6, 4]
+eta  = [12, 10, 20, 16, 22, 36, 34, 32, 42, 44, 40, 18, 14, 26, 28, 30, 24, 38]
+U0   = [4, 1, 10, 5, 22, 35, 31, 20, 25, 28, 26, 16, 7, 21, 13, 17, 18, 34]
+U1   = [2, 3, 6, 9, 36, 33, 29, 30, 27, 24, 8, 12, 19, 23, 15, 11, 32, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+2+14 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 8, 9, 0, 1, 3, 14, 16, 17, 12, 10, 11, 13, 15, 5, 7, 2]
+eta  = [14, 38, 12, 10, 22, 36, 34, 32, 40, 44, 42, 24, 16, 20, 30, 28, 26, 18]
+U0   = [10, 32, 4, 1, 22, 35, 31, 18, 24, 27, 30, 14, 5, 7, 15, 23, 19, 16]
+U1   = [34, 8, 2, 3, 36, 33, 29, 26, 28, 25, 12, 6, 9, 17, 13, 21, 11, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+3+3+3+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 0, 1, 3, 2, 5, 6, 4, 15, 13, 7, 11, 10, 12, 14, 16, 17]
+eta  = [12, 10, 32, 36, 34, 14, 24, 26, 22, 38, 30, 20, 18, 16, 42, 28, 40, 44]
+U0   = [4, 1, 32, 35, 31, 12, 19, 20, 18, 23, 17, 13, 7, 6, 30, 14, 24, 27]
+U1   = [2, 3, 36, 33, 29, 22, 21, 8, 34, 15, 9, 11, 5, 10, 16, 26, 28, 25]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+3+3+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 6, 5, 4, 10, 11, 12, 14, 15, 0, 1, 3, 17, 16, 13, 7]
+eta  = [12, 10, 24, 14, 26, 20, 38, 16, 22, 44, 28, 18, 36, 34, 32, 42, 40, 30]
+U0   = [4, 1, 22, 8, 21, 16, 28, 5, 10, 30, 13, 18, 35, 31, 15, 26, 27, 23]
+U1   = [2, 3, 12, 20, 19, 34, 6, 9, 32, 14, 7, 36, 33, 29, 25, 24, 17, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+3+4+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 4, 6, 10, 11, 13, 0, 1, 3, 12, 5, 7, 17, 14, 16, 15]
+eta  = [12, 10, 14, 18, 38, 28, 16, 20, 22, 36, 34, 32, 26, 24, 30, 44, 42, 40]
+U0   = [4, 1, 12, 14, 32, 18, 5, 7, 22, 35, 31, 20, 21, 17, 13, 30, 26, 25]
+U1   = [2, 3, 16, 34, 8, 6, 9, 15, 36, 33, 29, 10, 19, 23, 27, 28, 24, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+3+5+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 4, 13, 6, 11, 10, 0, 1, 3, 17, 7, 5, 14, 16, 12, 15]
+eta  = [12, 10, 22, 20, 38, 18, 28, 16, 14, 36, 34, 32, 30, 26, 24, 40, 44, 42]
+U0   = [4, 1, 20, 16, 25, 12, 17, 6, 14, 35, 31, 15, 23, 21, 10, 24, 32, 27]
+U1   = [2, 3, 18, 34, 9, 22, 5, 8, 36, 33, 29, 13, 7, 19, 26, 28, 30, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+3+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 6, 5, 15, 17, 16, 0, 1, 3, 14, 7, 13, 11, 10, 12, 4]
+eta  = [12, 10, 24, 18, 26, 40, 28, 44, 14, 36, 34, 32, 22, 30, 20, 16, 42, 38]
+U0   = [4, 1, 22, 12, 21, 25, 11, 28, 14, 35, 31, 18, 15, 17, 9, 6, 30, 34]
+U1   = [2, 3, 16, 20, 19, 13, 27, 24, 36, 33, 29, 8, 23, 7, 5, 32, 26, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+4+4+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 4, 6, 0, 1, 3, 12, 7, 13, 10, 11, 5, 17, 14, 16, 15]
+eta  = [12, 10, 14, 18, 38, 22, 36, 34, 32, 20, 30, 28, 16, 26, 24, 44, 42, 40]
+U0   = [4, 1, 12, 14, 32, 22, 35, 31, 20, 13, 17, 18, 5, 21, 7, 30, 26, 25]
+U1   = [2, 3, 16, 34, 8, 36, 33, 29, 10, 23, 15, 6, 9, 19, 27, 28, 24, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+4+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 13, 5, 7, 17, 15, 0, 1, 3, 6, 2, 14, 12, 16, 4]
+eta  = [12, 10, 28, 16, 20, 26, 24, 30, 42, 14, 36, 34, 32, 18, 22, 44, 40, 38]
+U0   = [4, 1, 18, 5, 7, 21, 17, 13, 27, 14, 35, 31, 26, 16, 8, 32, 24, 34]
+U1   = [2, 3, 6, 9, 15, 19, 23, 25, 11, 36, 33, 29, 12, 20, 30, 28, 22, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+5+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 6, 4, 0, 1, 3, 10, 11, 5, 7, 12, 15, 16, 14, 17, 13]
+eta  = [12, 10, 18, 14, 38, 20, 36, 34, 32, 16, 26, 24, 30, 22, 40, 42, 44, 28]
+U0   = [4, 1, 16, 8, 34, 20, 35, 31, 22, 5, 21, 17, 18, 7, 24, 28, 27, 15]
+U1   = [2, 3, 12, 32, 14, 36, 33, 29, 6, 9, 19, 23, 10, 25, 26, 30, 11, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+6+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 4, 6, 5, 7, 10, 11, 13, 15, 0, 1, 3, 14, 16, 17, 12]
+eta  = [12, 10, 14, 18, 38, 26, 24, 30, 16, 20, 28, 22, 36, 34, 32, 40, 44, 42]
+U0   = [4, 1, 12, 14, 32, 21, 17, 20, 5, 7, 13, 22, 35, 31, 18, 24, 27, 30]
+U1   = [2, 3, 16, 34, 8, 19, 23, 6, 9, 15, 11, 36, 33, 29, 26, 28, 25, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+3+13 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 10, 11, 13, 0, 1, 3, 17, 16, 12, 7, 5, 15, 14, 4, 6, 2]
+eta  = [12, 10, 40, 16, 20, 22, 36, 34, 32, 42, 44, 30, 24, 26, 28, 38, 14, 18]
+U0   = [4, 1, 30, 5, 7, 22, 35, 31, 15, 26, 32, 23, 19, 11, 14, 34, 8, 16]
+U1   = [2, 3, 6, 9, 27, 36, 33, 29, 25, 28, 18, 17, 21, 13, 24, 10, 12, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+4+4+4+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 0, 1, 3, 12, 2, 6, 4, 7, 5, 10, 11, 13, 14, 17, 15, 16]
+eta  = [12, 10, 22, 36, 34, 32, 20, 14, 38, 18, 28, 26, 16, 30, 42, 44, 24, 40]
+U0   = [4, 1, 22, 35, 31, 20, 18, 8, 34, 11, 23, 16, 5, 17, 28, 27, 9, 24]
+U1   = [2, 3, 36, 33, 29, 10, 12, 32, 14, 13, 21, 6, 19, 15, 30, 7, 25, 26]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+4+4+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 5, 7, 10, 11, 14, 17, 15, 16, 0, 1, 3, 12, 2, 13, 6, 4]
+eta  = [12, 10, 28, 26, 18, 16, 42, 44, 30, 40, 14, 36, 34, 32, 24, 20, 22, 38]
+U0   = [4, 1, 23, 19, 8, 5, 28, 27, 15, 24, 14, 35, 31, 20, 22, 7, 16, 34]
+U1   = [2, 3, 21, 11, 6, 17, 30, 13, 25, 26, 36, 33, 29, 12, 18, 9, 32, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+4+5+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 12, 14, 16, 17, 0, 1, 3, 10, 11, 2, 7, 5, 15, 13, 6, 4]
+eta  = [12, 10, 42, 22, 40, 44, 20, 36, 34, 32, 16, 18, 14, 26, 28, 30, 24, 38]
+U0   = [4, 1, 30, 8, 24, 27, 20, 35, 31, 22, 5, 16, 7, 21, 13, 17, 18, 34]
+U1   = [2, 3, 10, 26, 28, 25, 36, 33, 29, 6, 9, 12, 19, 23, 15, 11, 32, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+4+6+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 13, 6, 4, 0, 1, 3, 15, 10, 11, 5, 7, 12, 17, 16, 14]
+eta  = [12, 10, 14, 24, 22, 38, 18, 36, 34, 32, 30, 16, 28, 26, 20, 42, 44, 40]
+U0   = [4, 1, 12, 11, 16, 34, 18, 35, 31, 17, 20, 5, 23, 19, 8, 25, 28, 26]
+U1   = [2, 3, 22, 9, 32, 10, 36, 33, 29, 15, 6, 7, 21, 13, 30, 27, 24, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+4+12 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 5, 7, 11, 10, 0, 1, 3, 12, 17, 16, 14, 15, 13, 2, 6, 4]
+eta  = [12, 10, 28, 26, 20, 16, 14, 36, 34, 32, 42, 44, 40, 22, 30, 24, 18, 38]
+U0   = [4, 1, 23, 19, 9, 6, 14, 35, 31, 20, 25, 28, 26, 7, 17, 22, 12, 34]
+U1   = [2, 3, 21, 13, 5, 18, 36, 33, 29, 30, 27, 24, 8, 15, 11, 16, 32, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+5+5+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 2, 6, 4, 11, 10, 13, 15, 16, 14, 17, 0, 1, 3, 12, 5, 7]
+eta  = [12, 10, 20, 14, 38, 18, 16, 30, 24, 40, 42, 44, 22, 36, 34, 32, 28, 26]
+U0   = [4, 1, 18, 8, 34, 7, 6, 17, 9, 24, 28, 27, 22, 35, 31, 20, 23, 19]
+U1   = [2, 3, 12, 32, 14, 5, 10, 11, 25, 26, 30, 13, 36, 33, 29, 16, 21, 15]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+5+11 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 5, 7, 10, 11, 13, 0, 1, 3, 15, 16, 14, 17, 12, 2, 6, 4]
+eta  = [12, 10, 28, 26, 18, 16, 20, 14, 36, 34, 32, 40, 42, 44, 30, 24, 22, 38]
+U0   = [4, 1, 23, 19, 8, 5, 7, 14, 35, 31, 17, 24, 28, 27, 18, 22, 16, 34]
+U1   = [2, 3, 21, 11, 6, 9, 15, 36, 33, 29, 25, 26, 30, 13, 12, 20, 32, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+6+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 5, 7, 10, 11, 13, 15, 0, 1, 3, 14, 16, 17, 12, 2, 6, 4]
+eta  = [12, 10, 28, 26, 18, 16, 20, 30, 14, 36, 34, 32, 40, 44, 42, 24, 22, 38]
+U0   = [4, 1, 23, 19, 8, 5, 7, 15, 14, 35, 31, 18, 24, 27, 30, 22, 16, 34]
+U1   = [2, 3, 21, 11, 6, 9, 17, 13, 36, 33, 29, 26, 28, 25, 12, 20, 32, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+7+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 0, 1, 3, 12, 17, 16, 14, 2, 4, 6, 10, 11, 13, 15, 5, 7]
+eta  = [12, 10, 22, 36, 34, 32, 42, 44, 40, 18, 14, 38, 24, 16, 20, 30, 28, 26]
+U0   = [4, 1, 22, 35, 31, 20, 25, 28, 26, 16, 10, 32, 14, 5, 7, 15, 23, 19]
+U1   = [2, 3, 36, 33, 29, 30, 27, 24, 8, 12, 34, 18, 6, 9, 17, 13, 21, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+8+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 0, 1, 3, 10, 11, 12, 6, 4, 2, 15, 16, 14, 17, 13, 5, 7]
+eta  = [12, 10, 14, 36, 34, 32, 16, 20, 24, 38, 18, 22, 40, 42, 44, 30, 28, 26]
+U0   = [4, 1, 14, 35, 31, 22, 5, 8, 18, 34, 16, 7, 24, 28, 27, 17, 23, 19]
+U1   = [2, 3, 36, 33, 29, 6, 9, 12, 32, 10, 20, 25, 26, 30, 13, 15, 21, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=2+16 — زوج؛ k زوج</h4><pre dir="ltr">beta = [8, 9, 0, 1, 3, 12, 17, 16, 14, 10, 11, 13, 15, 5, 7, 2, 6, 4]
+eta  = [12, 10, 14, 36, 34, 32, 42, 44, 40, 22, 16, 20, 30, 28, 26, 18, 24, 38]
+U0   = [4, 1, 14, 35, 31, 20, 25, 28, 26, 12, 5, 7, 15, 23, 19, 16, 18, 34]
+U1   = [2, 3, 36, 33, 29, 30, 27, 24, 8, 6, 9, 17, 13, 21, 11, 22, 32, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+3+3+3+3 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 12, 3, 1, 15, 13, 2, 11, 4, 5, 10, 6, 7, 9, 8, 14, 17, 16]
+eta  = [30, 24, 22, 26, 36, 44, 38, 20, 18, 28, 16, 14, 40, 12, 10, 42, 34, 32]
+U0   = [30, 12, 19, 25, 21, 31, 36, 9, 14, 23, 6, 8, 33, 3, 2, 28, 17, 16]
+U1   = [24, 10, 27, 35, 29, 13, 18, 7, 34, 11, 4, 22, 5, 1, 32, 20, 15, 26]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+3+3+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 16, 17, 1, 15, 14, 2, 3, 13, 4, 6, 12, 5, 11, 10, 8, 9, 7]
+eta  = [34, 32, 42, 28, 36, 44, 24, 22, 26, 40, 16, 30, 38, 20, 18, 14, 10, 12]
+U0   = [34, 16, 25, 27, 21, 30, 22, 19, 13, 36, 10, 18, 33, 9, 8, 6, 1, 5]
+U1   = [32, 26, 17, 35, 29, 14, 20, 23, 11, 12, 24, 28, 15, 7, 4, 2, 3, 31]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+3+4+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 16, 13, 2, 4, 6, 14, 15, 17, 1, 12, 5, 3, 7, 9, 8, 10, 11]
+eta  = [28, 32, 42, 16, 24, 40, 44, 26, 38, 34, 36, 30, 22, 20, 12, 10, 14, 18]
+U0   = [28, 16, 29, 14, 20, 34, 30, 11, 21, 33, 24, 25, 19, 13, 3, 2, 4, 7]
+U1   = [32, 26, 15, 22, 36, 10, 12, 23, 27, 35, 18, 17, 31, 5, 1, 6, 8, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+3+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 2, 1, 3, 12, 15, 14, 16, 17, 4, 6, 11, 10, 8, 9, 7, 5, 13]
+eta  = [36, 34, 22, 32, 28, 30, 44, 42, 40, 26, 16, 20, 18, 14, 10, 12, 38, 24]
+U0   = [36, 32, 21, 29, 16, 15, 30, 26, 23, 22, 10, 9, 8, 6, 1, 5, 33, 11]
+U1   = [34, 20, 35, 25, 18, 17, 28, 24, 27, 12, 14, 7, 4, 2, 3, 31, 19, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+4+4+4 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 2, 1, 4, 16, 17, 3, 15, 14, 13, 5, 6, 12, 11, 7, 9, 8, 10]
+eta  = [36, 22, 34, 38, 30, 40, 28, 32, 42, 44, 18, 16, 24, 20, 26, 12, 10, 14]
+U0   = [36, 20, 33, 34, 14, 23, 25, 17, 28, 31, 13, 10, 12, 9, 19, 3, 2, 4]
+U1   = [22, 32, 35, 26, 24, 21, 29, 27, 30, 15, 11, 18, 8, 7, 5, 1, 6, 16]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+4+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 2, 5, 14, 17, 16, 1, 15, 12, 3, 4, 6, 11, 10, 8, 9, 7, 13]
+eta  = [22, 34, 38, 42, 44, 40, 32, 36, 30, 28, 24, 16, 20, 18, 14, 10, 12, 26]
+U0   = [22, 32, 33, 28, 27, 24, 31, 21, 18, 25, 20, 10, 9, 8, 6, 1, 5, 13]
+U1   = [34, 36, 17, 30, 23, 26, 35, 15, 16, 29, 12, 14, 7, 4, 2, 3, 19, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+5+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 13, 15, 16, 17, 7, 9, 8, 10, 11, 0, 2, 12, 5, 3, 1, 14]
+eta  = [24, 16, 28, 42, 44, 40, 20, 12, 10, 14, 18, 30, 34, 38, 26, 22, 36, 32]
+U0   = [20, 10, 15, 27, 28, 23, 13, 3, 2, 4, 7, 30, 32, 26, 21, 19, 35, 18]
+U1   = [12, 22, 11, 29, 24, 25, 5, 1, 6, 8, 9, 34, 36, 14, 17, 33, 31, 16]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+6+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 12, 13, 1, 2, 3, 4, 6, 16, 15, 17, 14, 5, 11, 10, 8, 9, 7]
+eta  = [24, 30, 26, 34, 36, 22, 40, 16, 38, 32, 44, 42, 28, 20, 18, 14, 10, 12]
+U0   = [24, 18, 13, 33, 34, 19, 36, 10, 22, 17, 27, 28, 23, 9, 8, 6, 1, 5]
+U1   = [30, 14, 11, 35, 20, 31, 12, 32, 16, 29, 25, 26, 15, 7, 4, 2, 3, 21]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+3+12 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 1, 3, 14, 15, 16, 2, 7, 9, 8, 10, 11, 6, 4, 13, 5, 12, 17]
+eta  = [34, 30, 36, 42, 32, 40, 38, 22, 12, 10, 14, 18, 20, 16, 26, 24, 28, 44]
+U0   = [34, 29, 33, 28, 17, 24, 36, 15, 3, 2, 4, 7, 14, 12, 13, 19, 16, 27]
+U1   = [30, 35, 31, 18, 25, 26, 20, 5, 1, 6, 8, 9, 10, 22, 11, 23, 32, 21]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+4+4+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [14, 17, 16, 0, 3, 15, 12, 1, 2, 5, 13, 4, 6, 11, 10, 8, 9, 7]
+eta  = [38, 44, 42, 28, 32, 34, 30, 24, 36, 22, 26, 40, 16, 20, 18, 14, 10, 12]
+U0   = [24, 27, 26, 28, 29, 19, 18, 23, 34, 17, 13, 36, 10, 9, 8, 6, 1, 5]
+U1   = [30, 25, 22, 32, 31, 15, 16, 35, 20, 21, 11, 12, 14, 7, 4, 2, 3, 33]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+4+5+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 13, 0, 5, 3, 1, 7, 9, 8, 10, 11, 2, 17, 15, 16, 14, 12]
+eta  = [24, 16, 28, 32, 34, 22, 36, 20, 12, 10, 14, 18, 26, 38, 40, 42, 44, 30]
+U0   = [20, 10, 15, 32, 29, 19, 35, 13, 3, 2, 4, 7, 24, 21, 25, 26, 30, 18]
+U1   = [12, 22, 11, 34, 17, 33, 31, 5, 1, 6, 8, 9, 36, 23, 27, 28, 16, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+4+11 — زوج؛ k زوج</h4><pre dir="ltr">beta = [1, 2, 13, 0, 5, 17, 15, 3, 7, 9, 8, 10, 11, 6, 4, 16, 12, 14]
+eta  = [26, 36, 24, 32, 28, 38, 44, 34, 22, 12, 10, 14, 18, 20, 16, 40, 42, 30]
+U0   = [25, 34, 11, 32, 23, 21, 29, 31, 15, 3, 2, 4, 7, 14, 12, 24, 30, 16]
+U1   = [35, 22, 13, 28, 33, 27, 17, 19, 5, 1, 6, 8, 9, 10, 36, 26, 18, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+5+5+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 5, 13, 0, 16, 12, 17, 6, 1, 15, 4, 14, 3, 7, 9, 8, 10, 11]
+eta  = [28, 22, 24, 16, 30, 40, 44, 42, 34, 36, 38, 26, 32, 20, 12, 10, 14, 18]
+U0   = [26, 17, 11, 16, 14, 28, 27, 36, 33, 21, 34, 12, 29, 13, 3, 2, 4, 7]
+U1   = [20, 19, 15, 30, 24, 32, 25, 10, 35, 23, 22, 18, 31, 5, 1, 6, 8, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+5+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [4, 6, 13, 7, 9, 8, 10, 11, 0, 16, 14, 2, 15, 17, 12, 5, 3, 1]
+eta  = [24, 16, 28, 20, 12, 10, 14, 18, 32, 34, 40, 30, 38, 44, 42, 26, 22, 36]
+U0   = [20, 10, 15, 13, 3, 2, 4, 7, 32, 18, 26, 28, 23, 27, 30, 21, 19, 35]
+U1   = [12, 22, 11, 5, 1, 6, 8, 9, 34, 24, 16, 36, 29, 25, 14, 17, 33, 31]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+6+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 13, 5, 1, 16, 17, 14, 15, 12, 0, 3, 7, 9, 8, 10, 11, 6, 4]
+eta  = [38, 24, 26, 28, 36, 40, 42, 32, 44, 30, 34, 22, 12, 10, 14, 18, 20, 16]
+U0   = [36, 11, 21, 27, 20, 23, 28, 17, 32, 30, 31, 15, 3, 2, 4, 7, 14, 12]
+U1   = [22, 13, 33, 35, 24, 25, 18, 29, 16, 34, 19, 5, 1, 6, 8, 9, 10, 26]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+7+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [2, 5, 13, 4, 6, 11, 10, 8, 9, 7, 0, 3, 12, 15, 1, 17, 16, 14]
+eta  = [24, 38, 26, 22, 16, 20, 18, 14, 10, 12, 34, 30, 28, 44, 32, 36, 40, 42]
+U0   = [22, 33, 13, 18, 10, 9, 8, 6, 1, 5, 34, 27, 16, 29, 31, 19, 24, 28]
+U1   = [36, 21, 11, 12, 14, 7, 4, 2, 3, 15, 30, 25, 32, 17, 35, 23, 26, 20]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=3+15 — زوج؛ k زوج</h4><pre dir="ltr">beta = [1, 14, 15, 0, 12, 3, 13, 5, 17, 16, 4, 6, 11, 10, 8, 9, 7, 2]
+eta  = [32, 36, 44, 34, 28, 30, 26, 24, 38, 42, 40, 16, 20, 18, 14, 10, 12, 22]
+U0   = [31, 22, 29, 34, 16, 27, 13, 19, 21, 26, 36, 10, 9, 8, 6, 1, 5, 20]
+U1   = [35, 30, 17, 28, 18, 23, 11, 33, 25, 24, 12, 14, 7, 4, 2, 3, 15, 32]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+4+4+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 15, 17, 16, 1, 14, 2, 3, 4, 6, 12, 13, 5, 11, 10, 8, 9, 7]
+eta  = [34, 32, 44, 40, 22, 36, 30, 28, 24, 16, 42, 26, 38, 20, 18, 14, 10, 12]
+U0   = [34, 17, 27, 24, 21, 22, 28, 25, 20, 10, 30, 13, 33, 9, 8, 6, 1, 5]
+U1   = [32, 29, 23, 18, 35, 16, 26, 19, 12, 36, 14, 11, 15, 7, 4, 2, 3, 31]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+4+5+5 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 12, 17, 14, 2, 5, 13, 6, 1, 15, 4, 16, 3, 7, 9, 8, 10, 11]
+eta  = [26, 30, 44, 42, 16, 22, 24, 28, 34, 36, 38, 40, 32, 20, 12, 10, 14, 18]
+U0   = [26, 18, 27, 28, 14, 17, 11, 22, 33, 21, 34, 24, 29, 13, 3, 2, 4, 7]
+U1   = [30, 32, 25, 12, 20, 19, 15, 10, 35, 23, 36, 16, 31, 5, 1, 6, 8, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+4+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 12, 3, 1, 14, 15, 17, 16, 2, 13, 5, 7, 9, 8, 10, 11, 6, 4]
+eta  = [32, 30, 28, 36, 42, 34, 44, 40, 38, 24, 26, 22, 12, 10, 14, 18, 20, 16]
+U0   = [32, 18, 25, 35, 28, 19, 27, 24, 36, 11, 21, 15, 3, 2, 4, 7, 14, 12]
+U1   = [30, 16, 33, 31, 20, 29, 23, 26, 22, 13, 17, 5, 1, 6, 8, 9, 10, 34]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+5+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 5, 3, 1, 7, 9, 8, 10, 11, 2, 17, 15, 16, 14, 12, 6, 4, 13]
+eta  = [32, 34, 22, 36, 20, 12, 10, 14, 18, 24, 38, 40, 42, 44, 30, 26, 16, 28]
+U0   = [32, 29, 19, 35, 13, 3, 2, 4, 7, 22, 21, 25, 26, 30, 18, 20, 12, 15]
+U1   = [34, 17, 33, 31, 5, 1, 6, 8, 9, 36, 23, 27, 28, 16, 14, 10, 24, 11]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+6+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 2, 3, 1, 5, 17, 14, 16, 15, 12, 4, 6, 11, 10, 8, 9, 7, 13]
+eta  = [36, 34, 22, 32, 28, 38, 44, 42, 40, 30, 26, 16, 20, 18, 14, 10, 12, 24]
+U0   = [36, 32, 19, 31, 23, 21, 30, 26, 25, 18, 22, 10, 9, 8, 6, 1, 5, 11]
+U1   = [34, 20, 29, 35, 33, 27, 28, 24, 15, 16, 12, 14, 7, 4, 2, 3, 17, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+7+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 2, 1, 13, 3, 5, 12, 15, 17, 16, 14, 4, 6, 11, 10, 8, 9, 7]
+eta  = [24, 32, 36, 26, 34, 22, 28, 30, 44, 38, 42, 40, 16, 20, 18, 14, 10, 12]
+U0   = [24, 30, 35, 13, 31, 17, 16, 15, 27, 22, 28, 36, 10, 9, 8, 6, 1, 5]
+U1   = [32, 34, 25, 11, 19, 23, 18, 29, 21, 26, 20, 12, 14, 7, 4, 2, 3, 33]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=4+14 — زوج؛ k زوج</h4><pre dir="ltr">beta = [14, 15, 17, 16, 0, 12, 3, 13, 4, 6, 11, 10, 8, 9, 7, 5, 2, 1]
+eta  = [42, 34, 44, 40, 32, 30, 28, 24, 26, 16, 20, 18, 14, 10, 12, 22, 38, 36]
+U0   = [28, 19, 27, 24, 32, 18, 25, 11, 22, 10, 9, 8, 6, 1, 5, 17, 36, 35]
+U1   = [20, 29, 23, 26, 30, 16, 21, 13, 12, 14, 7, 4, 2, 3, 15, 33, 34, 31]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=5+5+8 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 5, 3, 1, 14, 7, 9, 8, 10, 11, 2, 12, 16, 17, 15, 6, 4, 13]
+eta  = [30, 34, 22, 36, 32, 20, 12, 10, 14, 18, 28, 26, 44, 38, 40, 42, 16, 24]
+U0   = [30, 29, 19, 35, 18, 13, 3, 2, 4, 7, 26, 14, 28, 21, 25, 36, 12, 11]
+U1   = [34, 17, 33, 31, 16, 5, 1, 6, 8, 9, 24, 32, 22, 23, 27, 10, 20, 15]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=5+6+7 — زوج؛ k زوج</h4><pre dir="ltr">beta = [7, 9, 8, 10, 11, 0, 1, 3, 5, 12, 13, 2, 16, 14, 15, 17, 6, 4]
+eta  = [20, 12, 10, 14, 18, 24, 32, 36, 22, 26, 28, 30, 38, 34, 44, 42, 40, 16]
+U0   = [13, 3, 2, 4, 7, 24, 31, 33, 17, 14, 15, 28, 22, 20, 29, 25, 34, 12]
+U1   = [5, 1, 6, 8, 9, 32, 35, 19, 21, 16, 11, 36, 18, 30, 27, 23, 10, 26]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=5+13 — زوج؛ k زوج</h4><pre dir="ltr">beta = [7, 9, 8, 10, 11, 0, 1, 3, 13, 6, 4, 2, 5, 15, 17, 16, 14, 12]
+eta  = [20, 12, 10, 14, 18, 26, 32, 36, 24, 28, 16, 38, 22, 34, 42, 40, 44, 30]
+U0   = [13, 3, 2, 4, 7, 26, 31, 33, 11, 22, 12, 36, 17, 19, 25, 24, 30, 18]
+U1   = [5, 1, 6, 8, 9, 32, 35, 21, 15, 10, 34, 20, 29, 27, 23, 28, 16, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=6+6+6 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 14, 17, 15, 1, 3, 2, 16, 6, 4, 13, 12, 5, 11, 10, 8, 9, 7]
+eta  = [22, 30, 42, 44, 32, 36, 38, 34, 40, 16, 24, 26, 28, 20, 18, 14, 10, 12]
+U0   = [22, 16, 25, 29, 31, 33, 36, 18, 34, 12, 11, 14, 23, 9, 8, 6, 1, 5]
+U1   = [30, 28, 27, 17, 35, 19, 32, 24, 10, 20, 13, 26, 15, 7, 4, 2, 3, 21]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=6+12 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 12, 3, 13, 2, 1, 4, 6, 11, 10, 8, 9, 7, 5, 17, 15, 14, 16]
+eta  = [32, 30, 28, 26, 24, 36, 40, 16, 20, 18, 14, 10, 12, 22, 38, 44, 34, 42]
+U0   = [32, 18, 25, 13, 22, 35, 36, 10, 9, 8, 6, 1, 5, 17, 21, 29, 20, 26]
+U1   = [30, 16, 23, 11, 34, 31, 12, 14, 7, 4, 2, 3, 15, 33, 27, 19, 28, 24]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=7+11 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 16, 14, 1, 15, 12, 3, 2, 7, 9, 8, 10, 11, 6, 4, 17, 5, 13]
+eta  = [30, 34, 42, 36, 32, 44, 28, 26, 22, 12, 10, 14, 18, 20, 16, 40, 38, 24]
+U0   = [30, 18, 28, 35, 17, 32, 25, 24, 15, 3, 2, 4, 7, 14, 12, 23, 33, 11]
+U1   = [34, 26, 22, 31, 29, 16, 27, 20, 5, 1, 6, 8, 9, 10, 36, 21, 19, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=8+10 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 3, 13, 2, 1, 14, 15, 12, 4, 6, 11, 10, 8, 9, 7, 5, 16, 17]
+eta  = [28, 30, 24, 26, 36, 32, 34, 44, 40, 16, 20, 18, 14, 10, 12, 22, 38, 42]
+U0   = [28, 27, 11, 24, 35, 18, 19, 32, 36, 10, 9, 8, 6, 1, 5, 17, 22, 25]
+U1   = [30, 21, 13, 34, 31, 20, 29, 16, 12, 14, 7, 4, 2, 3, 15, 33, 26, 23]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=9+9 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 14, 15, 16, 17, 2, 12, 3, 1, 4, 6, 11, 10, 8, 9, 7, 5, 13]
+eta  = [32, 34, 44, 42, 40, 38, 30, 28, 36, 26, 16, 20, 18, 14, 10, 12, 22, 24]
+U0   = [32, 20, 29, 26, 23, 36, 18, 25, 35, 22, 10, 9, 8, 6, 1, 5, 17, 11]
+U1   = [34, 30, 27, 24, 21, 28, 16, 33, 31, 12, 14, 7, 4, 2, 3, 15, 19, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=18; parts=18 — زوج؛ k زوج</h4><pre dir="ltr">beta = [0, 14, 15, 16, 17, 4, 6, 11, 10, 8, 9, 7, 5, 13, 2, 12, 3, 1]
+eta  = [32, 34, 44, 42, 38, 40, 16, 20, 18, 14, 10, 12, 22, 24, 26, 30, 28, 36]
+U0   = [32, 20, 29, 26, 21, 36, 10, 9, 8, 6, 1, 5, 17, 11, 24, 18, 25, 35]
+U1   = [34, 30, 27, 22, 23, 12, 14, 7, 4, 2, 3, 15, 19, 13, 28, 16, 33, 31]</pre></article></main></body></html>

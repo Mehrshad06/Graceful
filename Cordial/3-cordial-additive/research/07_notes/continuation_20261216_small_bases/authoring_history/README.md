@@ -1,0 +1,1 @@
+Workspace authoring helpers depend on the original layout at C:/Users/User/Documents/Codex/2026-12-08/c-me-graceful-3cordial-mehrshad-3. Use research/06_reports/continuation_20261216_small_bases/source/build_project.mjs for the independent published renderer.

@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "local_block_identities": 126,
+  "regular_block_cores": 231,
+  "cores_with_nonempty_defects": 220,
+  "full_independent_witness_walks": 2530,
+  "complement_walks_included": 219,
+  "max_n": 36,
+  "n11_degrees": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "residue_combinations_checked": 72,
+  "failed_hypotheses_not_negative_graphs": true,
+  "seed": 2026121605
+}

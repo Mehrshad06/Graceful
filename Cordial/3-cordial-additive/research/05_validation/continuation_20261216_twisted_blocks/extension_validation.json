@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "extension_parameters_checked": 13,
+  "cores": 52,
+  "independent_full_witness_walks": 468,
+  "max_n": 83,
+  "infinite_proof": "block diagonal extension keeps W and the forest and adds 2U per middle side, 2tU core edges"
+}

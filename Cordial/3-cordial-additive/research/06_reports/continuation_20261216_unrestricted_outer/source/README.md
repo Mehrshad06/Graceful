@@ -1,0 +1,1 @@
+Run node build_project.mjs. ALA_REPORT_OUTPUT selects output; CODEX_NODE_MODULES selects marked/playwright dependencies after a runtime update. All report inputs resolve to published research paths; HTML embeds fonts and logo. Historical workspace helpers are in the dated notes/authoring_history folder.

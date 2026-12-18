@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "algebraic_cases_all_phase_pairs": 64260,
+  "n_max": 120,
+  "counterexample": {
+    "n": 5,
+    "t": 1,
+    "complement_t": 4,
+    "m": 1,
+    "k": 1,
+    "A": "2",
+    "B": "20011",
+    "C": "21010",
+    "D": "2",
+    "V": [
+      4,
+      4,
+      4
+    ],
+    "E_original": [
+      5,
+      5,
+      5
+    ],
+    "E_complement_same_labels": [
+      11,
+      8,
+      11
+    ]
+  },
+  "remainder2_balanced_completion_table_rows": 14,
+  "remainder2_missing_outer_base_classes": [
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      0
+    ]
+  ],
+  "completion_table_regenerated_exhaustively": true
+}

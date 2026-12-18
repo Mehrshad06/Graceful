@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "all_nonempty_offset_sets_n_le_10": 2036,
+  "large_random_cores": 162,
+  "independent_core_n_max": 1001,
+  "complete_outer_walks": 18432,
+  "residue_combinations": 81,
+  "count_updates_independently_checked": 816,
+  "seed": 2026121603
+}

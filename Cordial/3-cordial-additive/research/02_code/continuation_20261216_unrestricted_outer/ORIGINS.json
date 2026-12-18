@@ -1,0 +1,41 @@
+[
+  {
+    "name": "core_completion.py",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261215_general_degree\\core_completion.py",
+    "sha256": "40f4800d736a419f8300d666b9244f859feda72bddd1e2f47abe8ff5a9af86c5"
+  },
+  {
+    "name": "finish_core.py",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261215_general_degree\\finish_core.py",
+    "sha256": "107e0f5e8f416be62d07d62859930fd45526bd0afae95cc1616997a2660e29d1"
+  },
+  {
+    "name": "exact_ala.py",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261215_general_degree\\exact_ala.py",
+    "sha256": "ab91b075e23858c06a2b64db72ae5dfa3cacd1ac777827cad1a9cc37a89cb674"
+  },
+  {
+    "name": "continuation_20261115/search_core.hpp",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\search_core.hpp",
+    "sha256": "bc64b8ab4c546fd3895da341d82cc3cb8a161677dc773d3b1ccd16700b82f796",
+    "purpose": "native criterion accelerator build dependency"
+  },
+  {
+    "name": "sum_core_package.hpp",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_core_package.hpp",
+    "sha256": "7f58552dfb69800187b12d88c529c418156b84c62718f1bce82d3f6a47f95c35",
+    "purpose": "native criterion accelerator build dependency"
+  },
+  {
+    "name": "sum_balanced_core.hpp",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_balanced_core.hpp",
+    "sha256": "6d7b68bf6350ae52a5a6e37b51d7c984a8d759115dadea236fd4019ef2159b5d",
+    "purpose": "native criterion accelerator build dependency"
+  },
+  {
+    "name": "sum_family.hpp",
+    "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_family.hpp",
+    "sha256": "6ed97e47a85a47ef476e7ac94085fb8bdd3deebb78a2d5841e28b4ff9ae045aa",
+    "purpose": "native criterion accelerator build dependency"
+  }
+]

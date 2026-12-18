@@ -1,0 +1,71 @@
+{
+  "certificates": 751,
+  "by_n": {
+    "2": {
+      "FOUND": 1
+    },
+    "3": {
+      "FOUND": 0
+    },
+    "4": {
+      "FOUND": 2
+    },
+    "5": {
+      "FOUND": 4
+    },
+    "6": {
+      "FOUND": 3,
+      "EXHAUSTED_TEMPLATE": 1
+    },
+    "7": {
+      "FOUND": 8
+    },
+    "8": {
+      "FOUND": 7
+    },
+    "9": {
+      "FOUND": 16
+    },
+    "10": {
+      "FOUND": 12
+    },
+    "11": {
+      "FOUND": 28
+    },
+    "12": {
+      "FOUND": 21
+    },
+    "13": {
+      "FOUND": 48
+    },
+    "14": {
+      "FOUND": 34
+    },
+    "15": {
+      "FOUND": 82
+    },
+    "16": {
+      "FOUND": 55
+    },
+    "17": {
+      "FOUND": 132
+    },
+    "18": {
+      "FOUND": 88
+    },
+    "19": {
+      "FOUND": 210
+    }
+  },
+  "uncovered": [
+    {
+      "n": 6,
+      "mode": 2,
+      "parts": [
+        3,
+        3
+      ],
+      "status": "EXHAUSTED_TEMPLATE"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "files": [
+    "circulant_all_degrees.py",
+    "quartic_family.py",
+    "solve_core.py",
+    "validate_circulant.py",
+    "validate_periodic.py",
+    "validate_probes.py"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-09",
+  "enumerator": "nauty/Traces 2.9.3 genbg",
+  "commands": [
+    "genbg -d4 -D4 10 10 g_n10_t4.g6",
+    "genbg -d5 -D5 10 10 g_n10_t5.g6"
+  ],
+  "enumeration_counts": {
+    "n10_t4": 121790,
+    "n10_t5": 601055,
+    "n10_t6_complement": 121790
+  },
+  "universal_formula_direct_walks": 26775,
+  "exact_solver_bruteforce_comparisons": 68,
+  "sample_first_budget": 1000000,
+  "sample_initial_unknown_count": 1,
+  "sample_final_budget": 100000000,
+  "sample_final_unknown_count": 0,
+  "sample_max_nodes": 1594475,
+  "no_ala_negative_proved": true
+}

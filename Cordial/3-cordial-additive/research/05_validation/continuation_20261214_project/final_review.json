@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "project_20261214",
+      "same_html_after_published_path_rebuild": true,
+      "canonical_pdf_hash_match": true,
+      "pages": 27
+    },
+    {
+      "name": "appendix_20261214",
+      "same_html_after_published_path_rebuild": true,
+      "canonical_pdf_hash_match": true,
+      "pages": 45
+    }
+  ],
+  "published_complement_constructor": "PASS",
+  "old_versions_archived": true,
+  "all_t_unrestricted_claimed": false
+}

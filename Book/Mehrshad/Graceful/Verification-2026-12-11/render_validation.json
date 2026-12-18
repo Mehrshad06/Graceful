@@ -1,0 +1,29 @@
+{
+  "mathErrors": [],
+  "results": [
+    {
+      "folder": ".",
+      "overflow": []
+    },
+    {
+      "folder": "20-Even-Core-Templates",
+      "overflow": []
+    },
+    {
+      "folder": "21-Odd-Core-Two-Stream-Formulas",
+      "overflow": []
+    },
+    {
+      "folder": "22-Mixed-Core-Interleaving",
+      "overflow": []
+    },
+    {
+      "folder": "23-Even-Degree-Blowups",
+      "overflow": []
+    },
+    {
+      "folder": "24-Research-Status",
+      "overflow": []
+    }
+  ]
+}

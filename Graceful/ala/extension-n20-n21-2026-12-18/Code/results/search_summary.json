@@ -1,0 +1,11 @@
+{
+  "target_core_types": {
+    "20": 137,
+    "21": 165
+  },
+  "wanted_certificates": 467,
+  "found_certificates": 467,
+  "missing": [],
+  "attempts": 584,
+  "failures": 0
+}

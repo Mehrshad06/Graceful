@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "vertex_counts": [
+    11,
+    11,
+    12
+  ],
+  "edge_counts": [
+    42,
+    42,
+    42
+  ],
+  "all_core_and_outer_edges_walked": true
+}

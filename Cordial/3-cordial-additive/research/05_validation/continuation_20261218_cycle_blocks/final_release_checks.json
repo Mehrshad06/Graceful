@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "project_20261218_cycle_blocks",
+      "canonical_hash_match": true,
+      "published_rebuild_html_identical": true
+    },
+    {
+      "name": "appendix_20261218_cycle_blocks",
+      "canonical_hash_match": true,
+      "published_rebuild_html_identical": true
+    }
+  ],
+  "proof_registry_links": 25,
+  "positive_certificates": 5,
+  "independent_base_checks": 45,
+  "base_lift_and_cli_walks": 59,
+  "published_cli_inputs": [
+    "n11_t4_cycle",
+    "n11_t5_cycle",
+    "n11_t6_cycle",
+    "n11_t7_cycle",
+    "n23_t4_cycle",
+    "n23_t5_cycle",
+    "n23_t18_cycle",
+    "n23_t19_cycle",
+    "n12_t4_reordered_positive"
+  ],
+  "unchanged_old_main_HTML_sections": 43,
+  "changed_old_main_sections": [
+    1,
+    2,
+    26
+  ],
+  "unchanged_old_appendix_page_images": 88,
+  "visual_review": "All pages rendered. New pages, changed cover/TOC/result map reviewed. Forty-three old main HTML sections unchanged; old appendix page images identical. Main rasterization has minor glyph differences; content HTML preserved. No empty pages or equation overflow.",
+  "scope": "Uniform-sign cactus cycles of length divisible by six, not every regular core."
+}

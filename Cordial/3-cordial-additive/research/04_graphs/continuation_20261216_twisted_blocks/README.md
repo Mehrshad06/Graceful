@@ -1,0 +1,1 @@
+These are positive examples under a proved structural criterion. n11 degrees 4,5,6,7 and n23 degrees 4,5,18,19 are members of the explicit n=11+6h family. Their supplied triple partitions are checked from the actual matrix. This does not certify all regular cores of those degrees.

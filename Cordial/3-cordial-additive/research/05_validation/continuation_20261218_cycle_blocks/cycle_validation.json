@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "cycle_target_identities": 1508,
+  "all_C6_gain_assignments": 729,
+  "regular_cores_with_nonempty_cycles": 124,
+  "independent_full_witness_walks": 1036,
+  "max_n": 59,
+  "max_direct_lemma_cycle_length": 600,
+  "cactus_shared_vertex_and_non_cactus_checks": "PASS",
+  "new_examples_rejected_by_forest_criterion": 108,
+  "seed": 2026121803
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "n": 11,
+    "graph_pairs": 5524,
+    "verified_witnesses": 11048,
+    "gzip_file": "subcubic11.witnesses.txt.gz",
+    "uncompressed_sha256": "37dd49c3d00a31314f60394b0a96b93acc95e993613d85152132d980bc6048ca",
+    "gzip_sha256": "81dae3e674163d591976484bb9af1191924d70d11d7dfb44cd579a78659e8409"
+  },
+  {
+    "n": 12,
+    "graph_pairs": 19430,
+    "verified_witnesses": 38860,
+    "gzip_file": "subcubic12.witnesses.txt.gz",
+    "uncompressed_sha256": "604d057be7dbb1f9bd2be64b7e5b8cc6c61c072ea3ce8697df5a7e2f41d572fb",
+    "gzip_sha256": "12829f9842a50637bd96af2adc537eb907a521c119b8cbe9bbf88dfa24aeac44"
+  },
+  {
+    "n": 13,
+    "graph_pairs": 69322,
+    "verified_witnesses": 138644,
+    "gzip_file": "subcubic13.witnesses.txt.gz",
+    "uncompressed_sha256": "9607bf457ac1d98d1eb96be7094fa96f7c51a45a6cc7c1398ab6113ddf7b1f21",
+    "gzip_sha256": "9c167d63bcf8501b24b847242999088ea0714a9c9d7ae0ba6d463cb10009048c"
+  },
+  {
+    "n": 14,
+    "graph_pairs": 262044,
+    "verified_witnesses": 524088,
+    "gzip_file": "subcubic14.witnesses.txt.gz",
+    "uncompressed_sha256": "554e356c6ceddaf1c51498a110db16c0bd7fc3359789ff7d53d1683aa7c25231",
+    "gzip_sha256": "282e6d08848d260c771c17d93d5fad625602c4274678e32893becc5cfec9b815"
+  }
+]

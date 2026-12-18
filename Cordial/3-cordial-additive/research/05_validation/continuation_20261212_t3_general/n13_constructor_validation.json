@@ -1,0 +1,152 @@
+{
+  "status": "PASS",
+  "input": "work\\continuation_20261211_t3\\g_n13_t3.g6",
+  "source_sha256": "5aa4c341f729388be6266f58d6c14fae2d4ec2b78430230208c3e7fff1fd8c77",
+  "cores_constructed_and_independently_checked": 481309,
+  "root_cases": {
+    "ordinary": 481309
+  },
+  "seconds": 64.46478920000004,
+  "method": "matching + cycle coloring + root cancellation; no vertex-label search",
+  "examples": {
+    "ordinary": {
+      "graph6": "Y?????????????w?[?Co?U??U??B_?AW?Ca??U??DG??`O?GC_?A`???",
+      "adjacency": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          1,
+          11
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        [
+          2,
+          3,
+          12
+        ],
+        [
+          4,
+          7,
+          10
+        ],
+        [
+          4,
+          9,
+          12
+        ],
+        [
+          5,
+          6,
+          8
+        ],
+        [
+          5,
+          7,
+          9
+        ],
+        [
+          5,
+          8,
+          11
+        ],
+        [
+          6,
+          8,
+          10
+        ],
+        [
+          6,
+          9,
+          12
+        ],
+        [
+          7,
+          10,
+          11
+        ]
+      ],
+      "witness": {
+        "n": 13,
+        "t": 3,
+        "B": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          2,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0,
+          0
+        ],
+        "C": [
+          2,
+          2,
+          0,
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          2,
+          0,
+          0,
+          1
+        ],
+        "matching_C_to_B": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          10,
+          8,
+          9,
+          6,
+          12,
+          2,
+          11
+        ],
+        "cycles_B": [
+          [
+            0,
+            2,
+            1,
+            3,
+            6,
+            4
+          ],
+          [
+            5,
+            12,
+            9,
+            8,
+            11,
+            7,
+            10
+          ]
+        ],
+        "root_case": "ordinary"
+      }
+    }
+  }
+}

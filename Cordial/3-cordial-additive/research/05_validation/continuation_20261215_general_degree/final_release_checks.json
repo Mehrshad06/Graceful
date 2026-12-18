@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "project_20261215_general",
+      "canonical_and_dated_hashes_match": true,
+      "rebuilt_html_identical": true
+    },
+    {
+      "name": "appendix_20261215_general",
+      "canonical_and_dated_hashes_match": true,
+      "rebuilt_html_identical": true
+    }
+  ],
+  "published_python_syntax_files": 12,
+  "proof_registry_links": 16,
+  "independent_saved_certificates": 8,
+  "published_cli_PG13": "PASS exact expected counts",
+  "small_n_profile_additional_walks": 18,
+  "previously_reviewed_pages_pixel_identical": 78,
+  "changed_old_pages_reviewed": [
+    "project:1",
+    "project:2",
+    "project:26"
+  ],
+  "visual_review": "All pages rendered. All new and changed pages reviewed; unchanged earlier pages hash-compared. No overflow, clipping, blank or orphan-only pages."
+}

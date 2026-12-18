@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "selftest": "PASS all_labeled_simple_graphs_N_le_5=1099",
+  "rejection_tests": [
+    {
+      "case": "missing",
+      "exit": 2,
+      "reason": "missing witness"
+    },
+    {
+      "case": "unbalanced",
+      "exit": 2,
+      "reason": "witness imbalance"
+    },
+    {
+      "case": "extra",
+      "exit": 2,
+      "reason": "extra witness bytes"
+    },
+    {
+      "case": "out_of_range",
+      "exit": 2,
+      "reason": "witness exceeds graph order"
+    },
+    {
+      "case": "disconnected",
+      "exit": 2,
+      "reason": "input graph is not connected"
+    }
+  ]
+}

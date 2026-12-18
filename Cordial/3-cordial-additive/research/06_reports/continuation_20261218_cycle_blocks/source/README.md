@@ -1,0 +1,1 @@
+Run node build_project.mjs. ALA_REPORT_OUTPUT selects destination; ALA_RENDERER_MODULES can override the pinned marked/playwright-core directory shared from the preceding twisted_blocks report source/tooling. All source inputs are published absolute paths. HTML embeds fonts and logo. Python math code is standard library; PDF QA uses PyMuPDF, Pillow, pypdf.

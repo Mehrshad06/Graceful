@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "python_syntax_files": [
+    "check_release.py",
+    "circulant_all_degrees.py",
+    "prepare_report.py",
+    "qa_release.py",
+    "quartic_family.py",
+    "solve_core.py",
+    "validate_circulant.py",
+    "validate_periodic.py",
+    "validate_probes.py"
+  ],
+  "additional_witness_walks": 45,
+  "fixed_B_positive_certificates_checked": 3,
+  "scope": "all-cyclic theorem and explicit periodic family, not every regular core"
+}

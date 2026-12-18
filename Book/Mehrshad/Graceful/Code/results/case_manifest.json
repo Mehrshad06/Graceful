@@ -1,0 +1,9009 @@
+[
+  {
+    "n": 2,
+    "parts": [
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=2/parts=2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 18,
+    "all_differences_checked": true
+  },
+  {
+    "n": 3,
+    "parts": [
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=3/parts=3",
+    "certificates": [],
+    "prior_base_formula": true,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 27,
+    "all_differences_checked": true
+  },
+  {
+    "n": 4,
+    "parts": [
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=4/parts=2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 36,
+    "all_differences_checked": true
+  },
+  {
+    "n": 4,
+    "parts": [
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=4/parts=4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 36,
+    "all_differences_checked": true
+  },
+  {
+    "n": 5,
+    "parts": [
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=5/parts=2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 45,
+    "all_differences_checked": true
+  },
+  {
+    "n": 5,
+    "parts": [
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=5/parts=5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 45,
+    "all_differences_checked": true
+  },
+  {
+    "n": 6,
+    "parts": [
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=6/parts=2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 54,
+    "all_differences_checked": true
+  },
+  {
+    "n": 6,
+    "parts": [
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=6/parts=2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 54,
+    "all_differences_checked": true
+  },
+  {
+    "n": 6,
+    "parts": [
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=6/parts=3+3",
+    "certificates": [],
+    "prior_base_formula": true,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 54,
+    "all_differences_checked": true
+  },
+  {
+    "n": 6,
+    "parts": [
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=6/parts=6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 54,
+    "all_differences_checked": true
+  },
+  {
+    "n": 7,
+    "parts": [
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=7/parts=2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 63,
+    "all_differences_checked": true
+  },
+  {
+    "n": 7,
+    "parts": [
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=7/parts=2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 63,
+    "all_differences_checked": true
+  },
+  {
+    "n": 7,
+    "parts": [
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=7/parts=3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 63,
+    "all_differences_checked": true
+  },
+  {
+    "n": 7,
+    "parts": [
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=7/parts=7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 63,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 8,
+    "parts": [
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=8/parts=8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 72,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 9,
+    "parts": [
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=9/parts=9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 81,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      2,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=2+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 10,
+    "parts": [
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=10/parts=10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 90,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      2,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=2+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 11,
+    "parts": [
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=11/parts=11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 99,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      2,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+2+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      2,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=2+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=3+3+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      3,
+      3,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=3+3+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      3,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=3+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      3,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=3+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 12,
+    "parts": [
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=12/parts=12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 108,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      2,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+2+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      2,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=2+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=3+3+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      3,
+      3,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=3+3+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      3,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=3+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      3,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=3+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      3,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=3+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 13,
+    "parts": [
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=13/parts=13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 117,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      2,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+2+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      2,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+2+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+3+3+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      3,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+3+3+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+3+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      3,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+3+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      2,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=2+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+3+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+3+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      3,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+3+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      4,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+4+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      3,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=3+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      4,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=4+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      4,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=4+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      4,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=4+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      5,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=5+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      6,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=6+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      7,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=7+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 14,
+    "parts": [
+      14
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=14/parts=14",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 126,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      2,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+2+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      2,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+2+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+3+3+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      3,
+      3,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+3+3+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      3,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+3+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      3,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+3+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      3,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+3+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      2,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=2+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+3+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      3,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+3+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      3,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+3+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      3,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+3+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      4,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+4+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      4,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+4+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      3,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=3+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      4,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=4+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      4,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=4+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      4,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=4+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      5,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=5+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      5,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=5+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      6,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=6+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      7,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=7+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 15,
+    "parts": [
+      15
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=15/parts=15",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 135,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+2+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      2,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+2+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+3+3+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+3+3+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+3+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      3,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+3+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      2,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+2+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+3+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+3+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      3,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+3+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      4,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+4+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      3,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+3+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      4,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+4+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      4,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+4+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      4,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+4+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      5,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+5+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      6,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+6+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      7,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+7+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      2,
+      14
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=2+14",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+3+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      3,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+3+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      3,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+3+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      3,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+3+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      3,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+3+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      4,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+4+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      4,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+4+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      5,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+5+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      6,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+6+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      3,
+      13
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=3+13",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=4+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      4,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=4+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      4,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=4+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      4,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=4+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      4,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=4+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      5,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=5+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      5,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=5+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      6,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=6+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      7,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=7+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      8,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=8+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 16,
+    "parts": [
+      16
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=16/parts=16",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 144,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+2+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      2,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+2+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+3+3+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+3+3+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+3+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      3,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+3+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      3,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+3+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      2,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+2+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+3+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+3+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      3,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+3+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      3,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+3+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      4,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+4+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      4,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+4+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      3,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+3+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      4,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+4+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      4,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+4+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      4,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+4+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      5,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+5+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      5,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+5+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      6,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+6+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      7,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+7+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      2,
+      15
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=2+15",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      3,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+3+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      4,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+4+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      4,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+4+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      4,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+4+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      5,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+5+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      6,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+6+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      7,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+7+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      3,
+      14
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=3+14",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      4,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=4+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      4,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=4+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      4,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=4+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      4,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=4+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      4,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=4+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      5,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=5+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      5,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=5+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      5,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=5+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      6,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=6+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      7,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=7+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      8,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=8+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 17,
+    "parts": [
+      17
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=17/parts=17",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 153,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+2+2+2+2",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+2+2+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+2+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+2+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+2+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+2+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+3+3+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+3+3+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+3+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+3+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      2,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+2+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+3+3+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+3+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+3+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+4+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      3,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+3+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      4,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+4+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      4,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+4+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      4,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+4+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      5,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+5+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      6,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+6+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      7,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+7+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      2,
+      14
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+2+14",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+3+3+3+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+3+3+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      3,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+3+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      3,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+3+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      3,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+3+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      4,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+4+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      4,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+4+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      5,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+5+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+6+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      3,
+      13
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+3+13",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      4,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+4+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      4,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+4+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      4,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+4+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      4,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+4+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      4,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+4+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      5,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+5+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      5,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+5+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      6,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+6+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      7,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+7+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      8,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+8+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      2,
+      16
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=2+16",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+3+3+3+3",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+3+3+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      3,
+      4,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+3+4+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      3,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+3+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+4+4+4",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      4,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+4+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      5,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+5+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      3,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+3+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      4,
+      4,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+4+4+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+4+5+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      4,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+4+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      5,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+5+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      5,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+5+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      6,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+6+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      7,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+7+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      3,
+      15
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=3+15",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      4,
+      4,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+4+4+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      4,
+      5,
+      5
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+4+5+5",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      4,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+4+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      5,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+5+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      6,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+6+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      7,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+7+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      4,
+      14
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=4+14",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      5,
+      5,
+      8
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=5+5+8",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      5,
+      6,
+      7
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=5+6+7",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      5,
+      13
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=5+13",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      6,
+      6,
+      6
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=6+6+6",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      6,
+      12
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=6+12",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      7,
+      11
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=7+11",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      8,
+      10
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=8+10",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      9,
+      9
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=9+9",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 18,
+    "parts": [
+      18
+    ],
+    "folder": "20-Even-Core-Templates/Cases/n=18/parts=18",
+    "certificates": [
+      2
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 162,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+2+2+2+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+2+2+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+2+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+2+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+2+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      2,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+2+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+3+3+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+3+3+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+3+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+3+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      3,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+3+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      2,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+2+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+3+3+3+3",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      3,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+3+3+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+3+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      3,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+3+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+4+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      4,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+4+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      3,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+3+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      4,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+4+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      4,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+4+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      4,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+4+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      5,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+5+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      5,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+5+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      6,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+6+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      7,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+7+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      2,
+      15
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+2+15",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      3,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+3+3+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+3+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      3,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+3+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      3,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+3+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      4,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+4+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      4,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+4+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      4,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+4+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      5,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+5+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      6,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+6+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      7,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+7+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      3,
+      14
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+3+14",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      4,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+4+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      4,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+4+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      4,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+4+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      4,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+4+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      4,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+4+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      5,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+5+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      5,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+5+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      5,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+5+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      6,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+6+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      7,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+7+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      8,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+8+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      2,
+      17
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=2+17",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+3+3+3+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      3,
+      3,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+3+3+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      3,
+      4,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+3+4+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      3,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+3+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      3,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+3+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      4,
+      4,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+4+4+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      4,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+4+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      5,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+5+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      3,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+3+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      4,
+      4,
+      4,
+      4
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+4+4+4+4",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      4,
+      4,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+4+4+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+4+5+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      4,
+      6,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+4+6+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      4,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+4+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      5,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+5+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      5,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+5+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      6,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+6+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      7,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+7+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      8,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+8+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      3,
+      16
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=3+16",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      4,
+      4,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+4+4+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      4,
+      5,
+      6
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+4+5+6",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      4,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+4+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      5,
+      5,
+      5
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+5+5+5",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      5,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+5+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      6,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+6+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      7,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+7+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      4,
+      15
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=4+15",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      5,
+      5,
+      9
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=5+5+9",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      5,
+      6,
+      8
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=5+6+8",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      5,
+      7,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=5+7+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      5,
+      14
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=5+14",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      6,
+      6,
+      7
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=6+6+7",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      6,
+      13
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=6+13",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      7,
+      12
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=7+12",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      8,
+      11
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=8+11",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      9,
+      10
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=9+10",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  },
+  {
+    "n": 19,
+    "parts": [
+      19
+    ],
+    "folder": "21-Odd-Core-Two-Stream-Formulas/Cases/n=19/parts=19",
+    "certificates": [
+      0,
+      1
+    ],
+    "prior_base_formula": false,
+    "example_m": 3,
+    "example_k": 4,
+    "example_edges": 171,
+    "all_differences_checked": true
+  }
+]

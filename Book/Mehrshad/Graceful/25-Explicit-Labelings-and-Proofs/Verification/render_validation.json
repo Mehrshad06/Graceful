@@ -1,0 +1,2575 @@
+{
+  "mathErrors": [],
+  "results": [
+    {
+      "folder": ".",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "01-Cycle-n4w",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "02-Disjoint-C4",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "03-Odd-Complete-Blocks",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "04-Even-Core-Formulas",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "05-Odd-Core-Formulas",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "06-Mixed-Cores",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "07-Even-Degree-Expansion",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=2",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=4",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=5",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=6",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=7",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=8",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=9",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=10",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=11",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=12",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=13",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=14",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=15",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=16",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=17",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=18",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Appendices/n=19",
+      "pdf": true,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=2/parts=2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=3/parts=3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=4/parts=2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=4/parts=4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=5/parts=2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=5/parts=5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=6/parts=2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=6/parts=2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=6/parts=3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=6/parts=6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=7/parts=2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=7/parts=2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=7/parts=3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=7/parts=7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=8/parts=8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=9/parts=9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=2+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=10/parts=10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=2+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=11/parts=11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+2+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=2+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=12/parts=12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+2+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=2+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=13/parts=13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+2+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+2+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=2+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=3+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=14/parts=14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+2+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+2+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=2+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=3+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=4+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=4+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=4+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=5+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=5+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=6+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=7+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=15/parts=15",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+2+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+2+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+2+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+3+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=2+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=3+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=4+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=4+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=4+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=4+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=4+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=5+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=5+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=6+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=7+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=8+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=16/parts=16",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+2+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+2+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+2+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+3+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+4+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+4+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+4+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+5+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+5+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+6+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+7+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=2+15",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+3+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=3+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=4+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=4+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=4+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=4+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=4+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=5+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=5+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=5+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=6+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=7+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=8+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=17/parts=17",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+2+2+2+2",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+2+2+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+2+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+2+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+2+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+2+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+2+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+3+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+2+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+3+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+4+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+4+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+4+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+4+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+4+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+5+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+5+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+6+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+7+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+8+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=2+16",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+3+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+4+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+4+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+4+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+5+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+5+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+6+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+7+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=3+15",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=4+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=5+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=5+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=5+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=6+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=6+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=7+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=8+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=9+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=18/parts=18",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+2+2+2+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+2+2+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+2+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+2+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+2+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+2+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+2+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+3+3+3+3",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+3+3+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+3+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+3+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+3+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+4+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+4+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+4+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+5+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+5+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+6+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+7+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+2+15",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+3+3+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+3+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+3+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+3+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+4+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+4+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+4+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+3+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+4+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+4+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+4+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+4+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+4+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+5+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+5+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+5+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+6+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+7+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+8+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=2+17",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+3+3+3+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+3+3+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+3+4+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+3+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+3+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+4+4+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+4+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+5+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+3+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+4+4+4+4",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+4+4+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+4+5+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+4+6+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+4+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+5+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+5+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+6+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+7+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+8+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=3+16",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+4+4+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+4+5+6",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+4+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+5+5+5",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+5+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+6+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+7+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=4+15",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=5+5+9",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=5+6+8",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=5+7+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=5+14",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=6+6+7",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=6+13",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=7+12",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=8+11",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=9+10",
+      "pdf": false,
+      "overflow": []
+    },
+    {
+      "folder": "Cases/n=19/parts=19",
+      "pdf": false,
+      "overflow": []
+    }
+  ]
+}

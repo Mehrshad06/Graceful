@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-11",
+  "domain": "finite simple connected undirected graphs",
+  "generator": "nauty 2.9.3 geng -c N output.g6",
+  "counts": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 6,
+    "5": 21,
+    "6": 112,
+    "7": 853,
+    "8": 11117,
+    "9": 261080,
+    "10": 11716571
+  },
+  "total": 11989764,
+  "general_conjecture_proved": false,
+  "data": {
+    "connected_n1.g6": {
+      "sha256": "615ab9209f0fa4d15b4e5610d67be134bc461229d1e2f74bd3b0fe1d5412159b",
+      "bytes": 3,
+      "gzip_sha256": "741822bff55bf04f0ca327354e382f53e181c8acee93425d4354d4211947572e",
+      "gzip_bytes": 23
+    },
+    "connected_n1.labels16le.bin": {
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7",
+      "bytes": 2,
+      "gzip_sha256": "6f1e6334c4235ee5792979b08238892fea25ff33fa7951550dc89a562181fc18",
+      "gzip_bytes": 22
+    },
+    "connected_n2.g6": {
+      "sha256": "b7c338bc33048dffa8587edc859c08d14fa31727e1e51be7d4e22c832625265a",
+      "bytes": 4,
+      "gzip_sha256": "faf2e4db311d6114fead9fe18460a559fc60c1a23864066ef276d06dad6f8351",
+      "gzip_bytes": 24
+    },
+    "connected_n2.labels16le.bin": {
+      "sha256": "9b4fb24edd6d1d8830e272398263cdbf026b97392cc35387b991dc0248a628f9",
+      "bytes": 2,
+      "gzip_sha256": "37183228ea925f3e4d2483634f8d44cc1b155c55975e3432fdcbea439c0e0b37",
+      "gzip_bytes": 22
+    },
+    "connected_n3.g6": {
+      "sha256": "0f36612720ca06fdaa80eb07deb245c1f802ba631394819bb332495d98fac98d",
+      "bytes": 8,
+      "gzip_sha256": "c3368cc27930db8e70d4dd9c8be4857bf661dcf20c64f30b806ce3c3cfcf733a",
+      "gzip_bytes": 28
+    },
+    "connected_n3.labels16le.bin": {
+      "sha256": "36c460199cfd70a7178a6eb7f7398ed6e145fb98560555e6baa64f013288031a",
+      "bytes": 4,
+      "gzip_sha256": "40913e7dfc6f2e75344b78f380ac943332f49b5755f365a974f278966ef6c849",
+      "gzip_bytes": 24
+    },
+    "connected_n4.g6": {
+      "sha256": "da28e551847770e5ebda034e8ee564b80e8d809456db7ba91ebfd2d335360260",
+      "bytes": 24,
+      "gzip_sha256": "b9242c873808046dfa2b763d4eb1b27f235e09026bcb1f54ace7150a6793bcb2",
+      "gzip_bytes": 38
+    },
+    "connected_n4.labels16le.bin": {
+      "sha256": "194cdf04ab46c227f0ebd9cc1d73f688eeaa6673ec1f76e196cfe73e9b723b96",
+      "bytes": 12,
+      "gzip_sha256": "4a5782eb58fdafc7a7f71da17273848bf23f39d7e4290b06c45b8147bf5f790b",
+      "gzip_bytes": 32
+    },
+    "connected_n5.g6": {
+      "sha256": "a6c4b56baaf8ef4ec3c9b3dea1a0766f1842fd9f520ef31fc44dc6cfc2cbd960",
+      "bytes": 105,
+      "gzip_sha256": "fd40901e5a6a940a072f694f586591e056223bccaff06dc7576ca1a5d3285e88",
+      "gzip_bytes": 76
+    },
+    "connected_n5.labels16le.bin": {
+      "sha256": "09489c79dbce3f0a1d3a1ed15942b18ea2b38180ba7b300dd8d9a7d20e438bec",
+      "bytes": 42,
+      "gzip_sha256": "e4f7366dba4cccbcbe807a0cab1f1019cc81be0147a436be07fc2d97f0e2097b",
+      "gzip_bytes": 54
+    },
+    "connected_n6.g6": {
+      "sha256": "f55c45886160f12fead744a5d794a3806f3024febad50ec75981953bcc5ec2b4",
+      "bytes": 672,
+      "gzip_sha256": "483fd38e804ab1237ac3e265d303507f34d14e073d5a5da84332a0924df6a43b",
+      "gzip_bytes": 256
+    },
+    "connected_n6.labels16le.bin": {
+      "sha256": "786fcada846a974d09d552a09c23657c9c76fa3f796360c16c51bf2246f065eb",
+      "bytes": 224,
+      "gzip_sha256": "61d60fe1d9cc763009401c5b329601cf1c57b37c21cee044fa6fced3bf1225ae",
+      "gzip_bytes": 175
+    },
+    "connected_n7.g6": {
+      "sha256": "8ebeae54d6d4fec76029de1085eb2d200e0a32972523ce9333f33854382b6c40",
+      "bytes": 5971,
+      "gzip_sha256": "b63a0d331a95544e26b0577c65168bad1f00c05e82be8b4abdae0b245c944cef",
+      "gzip_bytes": 1842
+    },
+    "connected_n7.labels16le.bin": {
+      "sha256": "f99a8837b438ee7aab4f5ef116e6bcc59610bf158bc97d9762d3e3e3009a9f58",
+      "bytes": 1706,
+      "gzip_sha256": "ab9975ab8b6abbe0cafb651ff7da967b12f510218f3fcbc9cfab6190be40bdaa",
+      "gzip_bytes": 1029
+    },
+    "connected_n8.g6": {
+      "sha256": "87278a6a2bc60854963739ce45113ef9a53d8a94fdef3f3bddff5c95daaa5a87",
+      "bytes": 88936,
+      "gzip_sha256": "c568abb8db40489794d8d70c1c3aee7e7d2290716ae32f7b6521ed64157d5951",
+      "gzip_bytes": 26579
+    },
+    "connected_n8.labels16le.bin": {
+      "sha256": "76534825b618c64e9f681a5ebc42c699429b9e17f916322aa1c6b925cd4fd109",
+      "bytes": 22234,
+      "gzip_sha256": "48baf0127333f014b221e3b9c8ad4fb39e2a0dddfce03b1b7db8143ee020bbbd",
+      "gzip_bytes": 13094
+    },
+    "connected_n9.g6": {
+      "sha256": "fcc1d0520f6b07d5517c38d886b7bd0ba80d518b080360ca37b1cb1af37964c4",
+      "bytes": 2349720,
+      "gzip_sha256": "cfed14154d5e75e322b43efbca1de2250eb840c0e4ba20396685b1fa8fc26292",
+      "gzip_bytes": 623955
+    },
+    "connected_n9.labels16le.bin": {
+      "sha256": "f547544d7e61595b8ccbc91b06b2ca0e239c89c80e9a99e4d8c732afcf4d93a7",
+      "bytes": 522160,
+      "gzip_sha256": "ed82583dc99a70a5c1cfc5ed104aced2549afe2967b4e4a2340aa201e8b190d7",
+      "gzip_bytes": 275129
+    },
+    "connected_n10.g6": {
+      "sha256": "f3c5166ddce89d4ab324b32c5ea16fa7e127b84dcb095fa6a6e4d2706a1f7252",
+      "bytes": 128882281,
+      "gzip_sha256": "ff4ef8978d9323ab0744859dd60d5c2f78b4fe4f8da9a02fb09a88fcdac8fd0b",
+      "gzip_bytes": 29147321
+    },
+    "connected_n10.labels16le.bin": {
+      "sha256": "50d9311d46755558bca318fb1f255286edbce67328c900935f9942973e3fc4e5",
+      "bytes": 23433142,
+      "gzip_sha256": "4c28bfaaff4cf1f12df76e81f0ce7b194479c2ab95bd4c667966a60be595755a",
+      "gzip_bytes": 11905023
+    }
+  },
+  "tools": {
+    "geng.exe": {
+      "sha256": "f692a15cc956e602fd509625138a872b33b2d7acfea9e977737bee17253f8601",
+      "bytes": 301331
+    },
+    "genbg.exe": {
+      "sha256": "067b4fb34a151f4ce04d11cebd69cc6fc4e5ac39ac300d9bfb4d3f748a9e03f7",
+      "bytes": 280069
+    },
+    "nauty2_9_3.tar.gz": {
+      "sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+      "bytes": 5496724
+    },
+    "COPYRIGHT": {
+      "sha256": "e7e1cb03b4962e46e38084f24ef134dd7582a7f9e19e9cd81145ed6c71bea51c",
+      "bytes": 2234
+    }
+  }
+}

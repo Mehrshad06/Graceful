@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "project_20261216",
+      "canonical_matches": true,
+      "rebuilt_html_identical": true
+    },
+    {
+      "name": "appendix_20261216",
+      "canonical_matches": true,
+      "rebuilt_html_identical": true
+    }
+  ],
+  "published_python_syntax_files": 10,
+  "proof_registry_links": 18,
+  "all_outer_certificates": 94,
+  "independent_base_checks": 846,
+  "tampered_certificates_rejected": 3,
+  "extra_saved_large_outer_witnesses": 5,
+  "published_CLI": "PASS",
+  "old_pages_pixel_identical": 98,
+  "changed_old_pages": [
+    "project:1",
+    "project:2",
+    "project:26"
+  ],
+  "visual_review": "All pages rendered; changed/new pages inspected; identical old pages compared to previously reviewed images. No overflow, clipping or blank pages."
+}

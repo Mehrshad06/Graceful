@@ -1,0 +1,1 @@
+Run node build_project.mjs. ALA_REPORT_OUTPUT selects output; CODEX_NODE_MODULES selects marked/playwright dependencies. All inputs resolve to published research paths; HTML embeds fonts and logo. New proofs complete all cyclic cores and the explicit periodic quartic family; arbitrary regular cores remain unresolved for all small outer sizes.

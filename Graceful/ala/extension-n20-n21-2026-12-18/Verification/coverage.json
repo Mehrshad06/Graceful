@@ -1,0 +1,24 @@
+{
+  "new_core_types": 302,
+  "by_n": {
+    "20": 137,
+    "21": 165
+  },
+  "new_certificates": 467,
+  "previous_core_types": 489,
+  "total_core_types": 791,
+  "total_certificates": 1218,
+  "prior_base_core_types": [
+    [
+      3
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "missing_required_modes": [],
+  "common_proved_domain": "Every simple bipartite 2-regular core with 2<=n<=21, k=m+1 and m>=3",
+  "catalog_sha256": "33de7efa7a05278c5307d0a1e1da8ce1c3cb93ecd447858f1d59002e453e5f41",
+  "claim_type": "Extension of the previously proved templates using new finite, exactly verified core arrays; no new general formula for arbitrary n is claimed."
+}

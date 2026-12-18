@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-12",
+  "theorem": "all finite simple cubic bipartite cores, n>=3; all positive outer sizes",
+  "proof": "proofs/PROOF_t3_all_n_fa.md",
+  "files": {
+    "README.md": {
+      "sha256": "a5b5d8bef7474a870fd75e474603f8861dbbf1c6d9084aee908a5a85fe4d2a08",
+      "bytes": 4338
+    },
+    "certificates/example_n14_labels.json": {
+      "sha256": "1687526dc8490ee5a971ce187063009fbf89e92cdb2dafe735ff8dafae302795",
+      "bytes": 413
+    },
+    "certificates/example_one_zero_pair_triangle_core.json": {
+      "sha256": "6c00606eae5639beaca129d638747b2996ef87943532134b3a8454c60574c7eb",
+      "bytes": 468
+    },
+    "certificates/example_one_zero_two_directions_core.json": {
+      "sha256": "c24cf9bcaa6b1f0d8ff2e9ce972d2e1b2f413979926756e8920d6684b5d65836",
+      "bytes": 469
+    },
+    "certificates/example_ordinary_core.json": {
+      "sha256": "780447201199dfdf6579a1c48f2fc7224438599973abf80050027eca542be24b",
+      "bytes": 468
+    },
+    "code/ala_constructor.py": {
+      "sha256": "52038037eb08488faebd25f4c1199c0eac6924b88f4bacf6a690625014823b16",
+      "bytes": 1372
+    },
+    "code/audit_graph6.py": {
+      "sha256": "f6eb4e1ec1fad3fb19f48073c565da7917a70c1fe6d54583fa2c7c5a9c497448",
+      "bytes": 1802
+    },
+    "code/check_proof_identities.py": {
+      "sha256": "cd2236795b707320e4681471f8cd516bb39b182d07c6861c5ef48ddd2c263792",
+      "bytes": 2484
+    },
+    "code/check_vector_lemma.py": {
+      "sha256": "9dc300d4534b68a7dc3221ad5a9a1d09b245fe857c2245789670f226d73b5152",
+      "bytes": 2333
+    },
+    "code/cubic_constructor.py": {
+      "sha256": "1cba9a48a70d45afe9c8f5147363b0b612673de05320472c861473d5f5e09d7f",
+      "bytes": 8358
+    },
+    "code/outer_tails.json": {
+      "sha256": "723c01083b72f8118d49fa17a7728d853d7d49a2d071ba3e518e98dcf137a6f6",
+      "bytes": 1929
+    },
+    "code/reproduce_checks.py": {
+      "sha256": "5ad1769f45a9224c41aa857df90050943822ec5c8b1fc70ce6dd65ed9997c8bc",
+      "bytes": 950
+    },
+    "code/test_constructor.py": {
+      "sha256": "3be67d372cd56b1024d69adb116d96281b47687ad27396cdb58c54fdfd11665f",
+      "bytes": 2785
+    },
+    "code/verify_ala.py": {
+      "sha256": "70d6f675f8d2b96356fa80a6ed560a31e8e1e529d0347c9e3a6cd82380eedaf9",
+      "bytes": 1349
+    },
+    "code/verify_cubic.py": {
+      "sha256": "a1cd394a4684110c9de0e80d6cbffa0e76a8797996483fe912fe6296af236df3",
+      "bytes": 1218
+    },
+    "graphs/example_n14_input.json": {
+      "sha256": "816ca0fec4c7e8f9f86270a070ed1a6ea93ab0bf21f1891cc7aa109d6c7dee82",
+      "bytes": 654
+    },
+    "graphs/example_one_zero_pair_triangle.json": {
+      "sha256": "4e974160521b0fa714f7a37d1043cb2a6e60a6a76d21d9c5fd37acd6ad618378",
+      "bytes": 422
+    },
+    "graphs/example_one_zero_two_directions.json": {
+      "sha256": "482634719ae0c61e7054d5b617a30775cf7ea7cebbbddf2d44425b2b8784f773",
+      "bytes": 422
+    },
+    "graphs/example_ordinary.json": {
+      "sha256": "5ef704784881b021c130ae5cc23dbd88dfbc7468f13526a692a265485b7da669",
+      "bytes": 422
+    },
+    "graphs/g_n9_t3.g6.gz": {
+      "sha256": "1d75ee082b495edbec1525123e4e639661c66d136066e4f9b3436674d0e1d313",
+      "bytes": 1314
+    },
+    "notes/context_brief_fa.md": {
+      "sha256": "20734823aee6d6ba1cc2a0efaaaa85e6cc7bbaa848141ac7d7a657bd58e938ff",
+      "bytes": 5005
+    },
+    "notes/sources_checked.md": {
+      "sha256": "6cb20906b6e898c6067fb7ae51a7e61dd77ebca42ca6897ec02e605de0d4107b",
+      "bytes": 2315
+    },
+    "proofs/main_fa.md": {
+      "sha256": "da3e2a44440994660eb190d3a3f66b1aa5b01db63d7beaad056404acbaa9de20",
+      "bytes": 9084
+    },
+    "proofs/PROOF_t3_all_n_fa.md": {
+      "sha256": "ff7392cf3a62b32e122567c7808b877d3388f6a5ebdaf9502975af230c3da29a",
+      "bytes": 25401
+    },
+    "reports/t3_all_n_20261212.html": {
+      "sha256": "d314d084b0ad98effed64ca2bf3175fd487dc3ad92561bfd58ccb2826a27a543",
+      "bytes": 1521498
+    },
+    "reports/t3_all_n_20261212.pdf": {
+      "sha256": "57dd88afd54793817b31e51e1f167480a6b24845717460ac2a24ba020a35470e",
+      "bytes": 130356
+    },
+    "reports/t3_all_n_proof_20261212.html": {
+      "sha256": "a0be281af68f4e4971efdc8e2802cf68acf206ba6a1d3e8d95b2be64c62285e8",
+      "bytes": 1750800
+    },
+    "reports/t3_all_n_proof_20261212.pdf": {
+      "sha256": "8b735f4d75618a3361341ae4cc3ed342c857b121cdd8639875bc70ea5460f831",
+      "bytes": 290596
+    },
+    "validation/constructor_validation.json": {
+      "sha256": "c59cdfa4604973217c372add54913897153286fe680fa2d40a3ee91390276ed1",
+      "bytes": 321
+    },
+    "validation/n12_constructor_validation.json": {
+      "sha256": "5ec16c22a55362affaff9335bffa4a8bcb0c52365caf4c1582c9eb9ee1a23229",
+      "bytes": 4264
+    },
+    "validation/n13_constructor_validation.json": {
+      "sha256": "30c91eac74c362dfeb2be9280b56e23cb3496659b25d821b7fa41ccad9da0345",
+      "bytes": 2433
+    },
+    "validation/n9_constructor_validation.json": {
+      "sha256": "cd1b1eb9deebd3780dd29288236b8e06a1c48f1d083292f90ae7934e5649c8c7",
+      "bytes": 4941
+    },
+    "validation/proof_identities_validation.json": {
+      "sha256": "e4343bea80c73d55b294fc86ca2a5003368c2c2bc5b82c7de4008311ead8965b",
+      "bytes": 178
+    },
+    "validation/vector_validation.json": {
+      "sha256": "d94cd39bdd8b7d7689ba31035558f12f48e22fbf5a85787d74a7ba55fca5231d",
+      "bytes": 386
+    }
+  }
+}

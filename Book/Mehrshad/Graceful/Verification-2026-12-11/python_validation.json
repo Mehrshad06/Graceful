@@ -1,0 +1,8 @@
+{
+  "certificates_checked": 751,
+  "full_graphs_checked": 1559,
+  "mixed_graphs_checked": 72,
+  "negative_tests_rejected": 752,
+  "failures": 0,
+  "scope": "Independent edge construction and exact integer checks; infinite ranges follow from the report proofs."
+}

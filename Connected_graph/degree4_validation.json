@@ -1,0 +1,10 @@
+[
+  {
+    "n": 11,
+    "graph_pairs": 739335,
+    "verified_witnesses": 1478670,
+    "gzip_file": "degree4_n11.witnesses.txt.gz",
+    "uncompressed_sha256": "04da9461a7e59aad0263a3ba66bec4e0390bfd0489414a3a8aa47883209d0c85",
+    "gzip_sha256": "65f17718c7502dd8f10c8016da4932a895161283fffcf7333a69348371831ede"
+  }
+]

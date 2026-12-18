@@ -1,0 +1,1945 @@
+[
+  {
+    "probe": "profile_probe",
+    "profile_search": {
+      "status": "FIXED_B_OBSTRUCTION",
+      "n": 7,
+      "t": 4,
+      "beta": [
+        3,
+        2,
+        2
+      ],
+      "profiles": [
+        {
+          "h": [
+            0,
+            2,
+            2
+          ],
+          "count": 1
+        },
+        {
+          "h": [
+            2,
+            0,
+            2
+          ],
+          "count": 3
+        },
+        {
+          "h": [
+            2,
+            2,
+            0
+          ],
+          "count": 3
+        }
+      ],
+      "checked": 48,
+      "not_a_negative_graph": true
+    },
+    "input": {
+      "adjacency": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6,
+          1,
+          2
+        ],
+        [
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          4,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ],
+      "fixed_B": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ]
+    },
+    "fixed_B_check": {
+      "status": "NO_FIXED_B_COMPLETION",
+      "m": 1,
+      "k": 1,
+      "tested_C": 2187,
+      "not_a_negative_graph": true
+    },
+    "positive_all_outer_certificate": {
+      "status": "ALL_OUTER_CERTIFIED",
+      "scope": "this finite core; every positive outer size if all nine seeds present",
+      "input": {
+        "adjacency": [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ]
+        ]
+      },
+      "n": 7,
+      "t": 4,
+      "core_search": {
+        "nodes": 1571,
+        "status": "YES",
+        "B": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          2,
+          2
+        ],
+        "C": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      "seeds": [
+        {
+          "m": 1,
+          "k": 1,
+          "witness": {
+            "m": 1,
+            "n": 7,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              2,
+              1,
+              0
+            ],
+            "D": [
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              5,
+              5,
+              6
+            ],
+            "edges": [
+              14,
+              14,
+              14
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 2,
+          "witness": {
+            "m": 1,
+            "n": 7,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              5,
+              6
+            ],
+            "edges": [
+              16,
+              16,
+              17
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 3,
+          "witness": {
+            "m": 1,
+            "n": 7,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              1,
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              6
+            ],
+            "edges": [
+              18,
+              19,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 1,
+          "witness": {
+            "m": 2,
+            "n": 7,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              5,
+              6
+            ],
+            "edges": [
+              16,
+              16,
+              17
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 2,
+          "witness": {
+            "m": 2,
+            "n": 7,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              1,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              6
+            ],
+            "edges": [
+              18,
+              19,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 3,
+          "witness": {
+            "m": 2,
+            "n": 7,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              0,
+              1,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              6,
+              6
+            ],
+            "edges": [
+              21,
+              21,
+              21
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 1,
+          "witness": {
+            "m": 3,
+            "n": 7,
+            "k": 1,
+            "t": 4,
+            "A": [
+              1,
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              6
+            ],
+            "edges": [
+              18,
+              19,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 2,
+          "witness": {
+            "m": 3,
+            "n": 7,
+            "k": 2,
+            "t": 4,
+            "A": [
+              1,
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              0,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              6,
+              6
+            ],
+            "edges": [
+              21,
+              21,
+              21
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 3,
+          "witness": {
+            "m": 3,
+            "n": 7,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              0,
+              0,
+              1,
+              0,
+              1,
+              2,
+              2
+            ],
+            "C": [
+              0,
+              0,
+              1,
+              2,
+              1,
+              0,
+              2
+            ],
+            "D": [
+              0,
+              1,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              6,
+              7
+            ],
+            "edges": [
+              23,
+              23,
+              24
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        }
+      ],
+      "exact_attempts": [],
+      "missing_bases": []
+    }
+  },
+  {
+    "probe": "profile_probe_odd",
+    "profile_search": {
+      "status": "FIXED_B_OBSTRUCTION",
+      "n": 8,
+      "t": 4,
+      "beta": [
+        2,
+        3,
+        3
+      ],
+      "profiles": [
+        {
+          "h": [
+            1,
+            1,
+            2
+          ],
+          "count": 6
+        },
+        {
+          "h": [
+            1,
+            3,
+            0
+          ],
+          "count": 2
+        }
+      ],
+      "checked": 88,
+      "not_a_negative_graph": true
+    },
+    "input": {
+      "adjacency": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          6,
+          7,
+          0,
+          1
+        ],
+        [
+          6,
+          7,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          0,
+          1
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "fixed_B": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "fixed_B_check": {
+      "status": "NO_FIXED_B_COMPLETION",
+      "m": 1,
+      "k": 1,
+      "tested_C": 6561,
+      "not_a_negative_graph": true
+    },
+    "positive_all_outer_certificate": {
+      "status": "ALL_OUTER_CERTIFIED",
+      "scope": "this finite core; every positive outer size if all nine seeds present",
+      "input": {
+        "adjacency": [
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            6,
+            7,
+            0,
+            1
+          ],
+          [
+            6,
+            7,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      },
+      "n": 8,
+      "t": 4,
+      "core_search": {
+        "nodes": 606,
+        "status": "YES",
+        "B": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2
+        ],
+        "C": [
+          2,
+          2,
+          0,
+          1,
+          2,
+          1,
+          0,
+          1
+        ]
+      },
+      "seeds": [
+        {
+          "m": 1,
+          "k": 1,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              6
+            ],
+            "edges": [
+              16,
+              16,
+              16
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 2,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              2,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              7
+            ],
+            "edges": [
+              19,
+              18,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 3,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              1,
+              2,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 1,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              7
+            ],
+            "edges": [
+              19,
+              18,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 2,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 3,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              0,
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              7
+            ],
+            "edges": [
+              24,
+              24,
+              24
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 1,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 2,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              0,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              7
+            ],
+            "edges": [
+              24,
+              24,
+              24
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 3,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              2,
+              0,
+              0,
+              1,
+              1,
+              0,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              1,
+              0,
+              2,
+              0
+            ],
+            "D": [
+              0,
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              8
+            ],
+            "edges": [
+              27,
+              26,
+              27
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        }
+      ],
+      "exact_attempts": [],
+      "missing_bases": []
+    }
+  },
+  {
+    "probe": "profile_probe_mod2",
+    "profile_search": {
+      "status": "FIXED_B_OBSTRUCTION",
+      "n": 8,
+      "t": 4,
+      "beta": [
+        2,
+        3,
+        3
+      ],
+      "profiles": [
+        {
+          "h": [
+            0,
+            3,
+            1
+          ],
+          "count": 4
+        },
+        {
+          "h": [
+            2,
+            0,
+            2
+          ],
+          "count": 4
+        }
+      ],
+      "checked": 149,
+      "not_a_negative_graph": true
+    },
+    "input": {
+      "adjacency": [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "fixed_B": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    "fixed_B_check": {
+      "status": "NO_FIXED_B_COMPLETION",
+      "m": 1,
+      "k": 1,
+      "tested_C": 6561,
+      "not_a_negative_graph": true
+    },
+    "positive_all_outer_certificate": {
+      "status": "ALL_OUTER_CERTIFIED",
+      "scope": "this finite core; every positive outer size if all nine seeds present",
+      "input": {
+        "adjacency": [
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ],
+          [
+            0,
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      },
+      "n": 8,
+      "t": 4,
+      "core_search": {
+        "nodes": 10314,
+        "status": "YES",
+        "B": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          2,
+          2,
+          2
+        ],
+        "C": [
+          2,
+          2,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2
+        ]
+      },
+      "seeds": [
+        {
+          "m": 1,
+          "k": 1,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              6
+            ],
+            "edges": [
+              16,
+              16,
+              16
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 2,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              2,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              7
+            ],
+            "edges": [
+              19,
+              18,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 1,
+          "k": 3,
+          "witness": {
+            "m": 1,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              1,
+              2,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 1,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              6,
+              7
+            ],
+            "edges": [
+              19,
+              18,
+              19
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 2,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 2,
+          "k": 3,
+          "witness": {
+            "m": 2,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              0,
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              7
+            ],
+            "edges": [
+              24,
+              24,
+              24
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 1,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 1,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              6,
+              7,
+              7
+            ],
+            "edges": [
+              21,
+              21,
+              22
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 2,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 2,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              0,
+              1
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              7
+            ],
+            "edges": [
+              24,
+              24,
+              24
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        },
+        {
+          "m": 3,
+          "k": 3,
+          "witness": {
+            "m": 3,
+            "n": 8,
+            "k": 3,
+            "t": 4,
+            "A": [
+              2,
+              2,
+              2
+            ],
+            "B": [
+              2,
+              0,
+              2,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            "C": [
+              1,
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1
+            ],
+            "D": [
+              0,
+              1,
+              2
+            ]
+          },
+          "verification": {
+            "status": "PASS",
+            "vertices": [
+              7,
+              7,
+              8
+            ],
+            "edges": [
+              27,
+              26,
+              27
+            ]
+          },
+          "method": "CONCENTRATED_CORE"
+        }
+      ],
+      "exact_attempts": [],
+      "missing_bases": []
+    }
+  }
+]

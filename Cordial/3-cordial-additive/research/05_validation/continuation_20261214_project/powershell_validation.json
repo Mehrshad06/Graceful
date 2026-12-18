@@ -1,0 +1,32 @@
+[
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\build.ps1",
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\build.ps1",
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\build.ps1",
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\build_nauty.ps1",
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\build.ps1",
+    "status": "PASS",
+    "errors": []
+  },
+  {
+    "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\tools\\build_nauty.ps1",
+    "status": "PASS",
+    "errors": []
+  }
+]

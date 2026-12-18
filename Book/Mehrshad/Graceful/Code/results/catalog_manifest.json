@@ -1,0 +1,169 @@
+{
+  "certificates": 751,
+  "different_core_types": 487,
+  "catalog_sha256": "d3a6c53010fa7d241b05df5bcd19c8c71b09e11d01d597e2532a83c8d38df361",
+  "coverage": [
+    {
+      "n": 2,
+      "core_types": 1,
+      "certificate_core_types": 1,
+      "certificates": 1,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 3,
+      "core_types": 1,
+      "certificate_core_types": 0,
+      "certificates": 0,
+      "missing_template_modes": [],
+      "known_prior_exceptions": [
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "core_types": 2,
+      "certificate_core_types": 2,
+      "certificates": 2,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 5,
+      "core_types": 2,
+      "certificate_core_types": 2,
+      "certificates": 4,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 6,
+      "core_types": 4,
+      "certificate_core_types": 3,
+      "certificates": 3,
+      "missing_template_modes": [
+        {
+          "parts": [
+            3,
+            3
+          ],
+          "mode": 2
+        }
+      ],
+      "known_prior_exceptions": [
+        [
+          3,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "core_types": 4,
+      "certificate_core_types": 4,
+      "certificates": 8,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 8,
+      "core_types": 7,
+      "certificate_core_types": 7,
+      "certificates": 7,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 9,
+      "core_types": 8,
+      "certificate_core_types": 8,
+      "certificates": 16,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 10,
+      "core_types": 12,
+      "certificate_core_types": 12,
+      "certificates": 12,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 11,
+      "core_types": 14,
+      "certificate_core_types": 14,
+      "certificates": 28,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 12,
+      "core_types": 21,
+      "certificate_core_types": 21,
+      "certificates": 21,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 13,
+      "core_types": 24,
+      "certificate_core_types": 24,
+      "certificates": 48,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 14,
+      "core_types": 34,
+      "certificate_core_types": 34,
+      "certificates": 34,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 15,
+      "core_types": 41,
+      "certificate_core_types": 41,
+      "certificates": 82,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 16,
+      "core_types": 55,
+      "certificate_core_types": 55,
+      "certificates": 55,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 17,
+      "core_types": 66,
+      "certificate_core_types": 66,
+      "certificates": 132,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 18,
+      "core_types": 88,
+      "certificate_core_types": 88,
+      "certificates": 88,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    },
+    {
+      "n": 19,
+      "core_types": 105,
+      "certificate_core_types": 105,
+      "certificates": 210,
+      "missing_template_modes": [],
+      "known_prior_exceptions": []
+    }
+  ],
+  "status": "Every stored certificate independently checked as an exact finite identity; unbounded outer orders follow from the common algebraic proofs."
+}

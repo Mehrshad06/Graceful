@@ -1,0 +1,240 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "research/01_proofs/continuation_20261215_t4_algorithms/ALGORITHMS_fa.md",
+      "bytes": 10645,
+      "sha256": "f3b14d54c8a9bd9d4fed4234b8a4bed17e7923ad268c7d8b69f12d971a851f35"
+    },
+    {
+      "path": "research/01_proofs/continuation_20261215_t4_algorithms/chapter_10_fa.md",
+      "bytes": 3769,
+      "sha256": "41b6fbfdc992a107e64e81220f5fb5ccda8f980481412438a78bc1a38b3a6706"
+    },
+    {
+      "path": "research/01_proofs/continuation_20261215_t4_algorithms/chapter_11_fa.md",
+      "bytes": 3821,
+      "sha256": "d2d66b8d3180fa641cc33e1de6aaf1a1f324d32705e5c4e600939baa55c0972b"
+    },
+    {
+      "path": "research/01_proofs/continuation_20261215_t4_algorithms/PROOF_t4_profiles_fa.md",
+      "bytes": 8520,
+      "sha256": "d9b577b6aee2e25f521548e2ea18cf834e3f25153d8642383fff58b6430c0b15"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/algorithm_registry.json",
+      "bytes": 1990,
+      "sha256": "9928286bc82da12e426f5d838bde41b0ac05f648c1129344fa7c054479c94d6b"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/construct_ala.py",
+      "bytes": 3882,
+      "sha256": "be172a88ef1578d27fdffe8d9f2dcb286c912ef987ebb10aff870db1efbac212"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/core_completion.py",
+      "bytes": 1596,
+      "sha256": "40f4800d736a419f8300d666b9244f859feda72bddd1e2f47abe8ff5a9af86c5"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/exact_ala.py",
+      "bytes": 4340,
+      "sha256": "ab91b075e23858c06a2b64db72ae5dfa3cacd1ac777827cad1a9cc37a89cb674"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/family_bridge.cpp",
+      "bytes": 770,
+      "sha256": "0a1c07e021f1c9da5b6a129ea0b1ed7a31174b6ec946c83126387a9e20092c98"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/family_bridge.exe",
+      "bytes": 215048,
+      "sha256": "599da5bffc380dc297acd74432b99794c30878e15afa3f0b08bc0b8e24dd9df0"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/profile4.py",
+      "bytes": 3649,
+      "sha256": "ca38a23f71dab43bfae2deb27a009c5443638767734213dd983307a6287a2609"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/projective13.py",
+      "bytes": 940,
+      "sha256": "1c0a44b9dbed74383d65b0355dcf20111dfce4a943e00eed33501aeb46047b29"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/README.md",
+      "bytes": 1708,
+      "sha256": "0e7c57938b05e24cb2b57abfe2f41b1f6a1c1497fc4ef9ed86185d0c92aad427"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/test_dispatch.py",
+      "bytes": 1823,
+      "sha256": "b3290cc72852a28402c595e92f7b44e6eaa31167137c6c18558d3f60a9706184"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/validate_release.py",
+      "bytes": 3589,
+      "sha256": "5f8393b5eac898e9606e329489bb87d0a37994d41de056309200d5aab0a35962"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/ala_constructor.py",
+      "bytes": 1372,
+      "sha256": "52038037eb08488faebd25f4c1199c0eac6924b88f4bacf6a690625014823b16"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/complement_cubic.py",
+      "bytes": 1929,
+      "sha256": "b166610203e132d5ac1830040b0b8c2c879f15da4bc8c014e47f26004e4a4804"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/complement_tails.json",
+      "bytes": 1929,
+      "sha256": "07645d7b82030827e5280e8970370cc7ac3bf21644cd0d6b3b92dd98b588763e"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/cubic_constructor.py",
+      "bytes": 8358,
+      "sha256": "1cba9a48a70d45afe9c8f5147363b0b612673de05320472c861473d5f5e09d7f"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/ORIGINS.json",
+      "bytes": 1846,
+      "sha256": "210657531c1b5d7209f69b2f07fe2211e969f2fda500f15c8cbec8330c0d1b28"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/outer_tails.json",
+      "bytes": 1929,
+      "sha256": "723c01083b72f8118d49fa17a7728d853d7d49a2d071ba3e518e98dcf137a6f6"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/sum_family.hpp",
+      "bytes": 8715,
+      "sha256": "6ed97e47a85a47ef476e7ac94085fb8bdd3deebb78a2d5841e28b4ff9ae045aa"
+    },
+    {
+      "path": "research/02_code/continuation_20261215_t4_algorithms/dependencies/tails.json",
+      "bytes": 3972,
+      "sha256": "709e1007d424e397018810b313866ad67c3c96d2b894c58cfafed9179c94eb22"
+    },
+    {
+      "path": "research/03_certificates/continuation_20261215_t4_algorithms/profile_witnesses.json",
+      "bytes": 9261,
+      "sha256": "fc3f324b53cb2641a341cb7e6cc72b1bd7f4e34e2871c3230933a5e337c422c6"
+    },
+    {
+      "path": "research/03_certificates/continuation_20261215_t4_algorithms/projective13_positive.tsv",
+      "bytes": 273,
+      "sha256": "07910cdd38bf632e1166bba2fb1bb279b35778661009f7f274661d8dd520b05d"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261215_t4_algorithms/projective13.json",
+      "bytes": 1358,
+      "sha256": "0f5d56f48dcde09bf19074496ff0e7d39fabc3e29dbf19117a450e6badaa0ac8"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261215_t4_algorithms/projective13_matrix.txt",
+      "bytes": 183,
+      "sha256": "b39ed393149498ed53f3d64c6347d9584bae3ba444736064280c26f234a6c885"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/build_result.json",
+      "bytes": 178,
+      "sha256": "af9288288a4589141be3d261d7c6a7d80211ce1536f73433802a6df8da0f0d9d"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/dispatch_validation.json",
+      "bytes": 224,
+      "sha256": "4468d05ec913b679264ce5fa37ebd7c1fd2973767c3678bed4de98f998f7a3cc"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/final_release_checks.json",
+      "bytes": 474,
+      "sha256": "0815a6eb4ede64efa7aa82ac8a2834031b1144c2a9a5ae10cc51374c08fc70bb"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/pdf_validation.json",
+      "bytes": 1525,
+      "sha256": "d0882599d48c92d0137ffae2632b2ee2c1926241b769716506063cf9411ab1bb"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/projective13_search.json",
+      "bytes": 136,
+      "sha256": "accf3d09887c8d818e7965677600b2301ccde79a3ae512d5708a941a5b3064cf"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/projective13_validation.json",
+      "bytes": 106,
+      "sha256": "825fb33ede266620c87ccdbf3b02cb5db0183f02081ee0f112431ff198057dfa"
+    },
+    {
+      "path": "research/05_validation/continuation_20261215_t4_algorithms/validation.json",
+      "bytes": 587,
+      "sha256": "5e79065c3e3599dcb50047db5321ef625df7c1abb35b0de9cdf65b01c68f17e4"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/appendix_20261215.pdf",
+      "bytes": 1692767,
+      "sha256": "53c2260bbdbe4858baa469776f1d16b62475ca3d7db808284aa348b0135f6154"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/project_20261215.pdf",
+      "bytes": 475659,
+      "sha256": "1a6f18027275eb562745485280b9286ccad3c5dbf77bb8a1d6ccf2a6ea0ee928"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/appendix_20261215.html",
+      "bytes": 2478693,
+      "sha256": "d4982ada6cf6c2e683ba599561cf09650838d9fcf187a8e1b803cd244beae65f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/build_project.mjs",
+      "bytes": 13999,
+      "sha256": "83e39423cb152a963dcadc6dda5949fa791534c0850378e98a7e5f7624bf8357"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/logo.png",
+      "bytes": 5475,
+      "sha256": "5977583aad6d1b5f0fa7fe4b4faf8f09eae5518811e52454592736e1b3739004"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/project_20261215.html",
+      "bytes": 2000783,
+      "sha256": "8b8cac0b8982f972602bef0ee8c03290b89cb883669bbc2f473f75b887d7a7e8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/project_complete.md",
+      "bytes": 56820,
+      "sha256": "233dc08e82f8b26093df1027d07a998546f0e4dac2bc6e179414feaf3437caa2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261215_t4_algorithms/source/README.md",
+      "bytes": 561,
+      "sha256": "9a3042ea44633fa080b80a0a7db4d3a13400abaaa0c8446672b0ea20457920c1"
+    },
+    {
+      "path": "research/07_notes/continuation_20261215_t4_algorithms/context_brief_fa.md",
+      "bytes": 2197,
+      "sha256": "e1ae2d53c7f383f9a80eb398e9b30e9cb7642c5994e2f153b8b39f5718cf36ac"
+    },
+    {
+      "path": "research/07_notes/continuation_20261215_t4_algorithms/authoring_history/prepare_report.py",
+      "bytes": 4548,
+      "sha256": "a39b4a4a3936b0732544457c86555786d6938544d5b718795aa011024ab7cc4d"
+    },
+    {
+      "path": "research/07_notes/continuation_20261215_t4_algorithms/authoring_history/publish_release.py",
+      "bytes": 9618,
+      "sha256": "963ff41b3e1ed03ea324f3a25cef0490b0a0dcf9f162193feded99885d1e0a44"
+    },
+    {
+      "path": "research/07_notes/continuation_20261215_t4_algorithms/authoring_history/qa_release.py",
+      "bytes": 1395,
+      "sha256": "33c3778e367f62a2501f157fb73a273949a87e43303919bc29416c2b8d147a62"
+    },
+    {
+      "path": "research/07_notes/continuation_20261215_t4_algorithms/authoring_history/README.md",
+      "bytes": 557,
+      "sha256": "7d694373cbf8a4b72e1686535eb944e917d127d04eea3932d84dc49c9f95d18f"
+    }
+  ]
+}

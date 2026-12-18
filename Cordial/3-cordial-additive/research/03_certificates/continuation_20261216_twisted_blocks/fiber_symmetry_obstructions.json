@@ -1,0 +1,94 @@
+[
+  {
+    "n": 11,
+    "t": 4,
+    "inconsistent_sign_rectangle": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "meaning": "No order-three action rotating each prescribed triple while preserving each group setwise. This does not rule out every other automorphism."
+  },
+  {
+    "n": 11,
+    "t": 5,
+    "inconsistent_sign_rectangle": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "meaning": "No order-three action rotating each prescribed triple while preserving each group setwise. This does not rule out every other automorphism."
+  },
+  {
+    "n": 11,
+    "t": 6,
+    "inconsistent_sign_rectangle": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "meaning": "No order-three action rotating each prescribed triple while preserving each group setwise. This does not rule out every other automorphism."
+  },
+  {
+    "n": 11,
+    "t": 7,
+    "inconsistent_sign_rectangle": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "meaning": "No order-three action rotating each prescribed triple while preserving each group setwise. This does not rule out every other automorphism."
+  }
+]

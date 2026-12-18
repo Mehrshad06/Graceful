@@ -1,0 +1,1 @@
+All inputs are positive Ala examples. The fixed_B_diagnostic files carry an intentionally uncompletable prescribed B coloring; positive all-outer certificates are in 03_certificates. Cyclic offsets and the periodic-family metadata describe the exact supplied indexing.

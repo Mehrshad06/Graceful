@@ -1,0 +1,33 @@
+{
+  "created_pdf_count": 3,
+  "total_created_pages": 33,
+  "source_pages_visually_reviewed": 2,
+  "math_errors": 0,
+  "overflows": 0,
+  "documents": [
+    {
+      "pdf": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.pdf",
+      "pages": 6,
+      "blank_pages": 0
+    },
+    {
+      "pdf": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.pdf",
+      "pages": 3,
+      "blank_pages": 0
+    },
+    {
+      "pdf": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.pdf",
+      "pages": 24,
+      "blank_pages": 0
+    }
+  ],
+  "contact_sheets": [
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-0-0.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-1-0.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-2-0.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-2-1.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-2-2.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\amir_review_20261214\\previews\\contact-2-3.jpg"
+  ],
+  "visual_review": "Both source pages and all 33 pages of the three produced reports reviewed; no clipping or layout defects observed."
+}

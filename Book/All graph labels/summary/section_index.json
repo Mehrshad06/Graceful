@@ -1,0 +1,85 @@
+{
+  "page_numbering": "actual PDF, one based",
+  "sections": [
+    {
+      "section": "Introduction",
+      "start": 5,
+      "end": 8
+    },
+    {
+      "section": "Graceful and harmonious",
+      "start": 9,
+      "end": 49
+    },
+    {
+      "section": "Variations of graceful",
+      "start": 50,
+      "end": 117
+    },
+    {
+      "section": "Cordial",
+      "start": 89,
+      "end": 106
+    },
+    {
+      "section": "A-cordial / Hovey",
+      "start": 100,
+      "end": 101
+    },
+    {
+      "section": "Friendly index",
+      "start": 107,
+      "end": 112
+    },
+    {
+      "section": "k-equitable (absolute difference)",
+      "start": 113,
+      "end": 116
+    },
+    {
+      "section": "Harmonious variants",
+      "start": 118,
+      "end": 140
+    },
+    {
+      "section": "Magic",
+      "start": 141,
+      "end": 218
+    },
+    {
+      "section": "Antimagic",
+      "start": 219,
+      "end": 265
+    },
+    {
+      "section": "Miscellaneous",
+      "start": 266,
+      "end": 422
+    },
+    {
+      "section": "Other cordial",
+      "start": 324,
+      "end": 326
+    },
+    {
+      "section": "Difference cordial",
+      "start": 329,
+      "end": 332
+    },
+    {
+      "section": "References",
+      "start": 423,
+      "end": 690
+    },
+    {
+      "section": "Hovey reference [1306]",
+      "start": 514,
+      "end": 514
+    },
+    {
+      "section": "Index",
+      "start": 691,
+      "end": 712
+    }
+  ]
+}

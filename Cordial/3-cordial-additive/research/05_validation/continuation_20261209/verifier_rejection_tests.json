@@ -1,0 +1,22 @@
+{
+  "corrupt_label": {
+    "rejected": true,
+    "diagnostic": "core count/criterion mismatch"
+  },
+  "false_declared_counts": {
+    "rejected": true,
+    "diagnostic": "core count/criterion mismatch"
+  },
+  "nonregular_matrix": {
+    "rejected": true,
+    "diagnostic": "row degree"
+  },
+  "uncovered_input_graph": {
+    "rejected": true,
+    "diagnostic": "extra uncovered input graph"
+  },
+  "missing_all_witnesses": {
+    "rejected": true,
+    "diagnostic": "extra uncovered input graph"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "instances": 210,
+  "seed": 20261211,
+  "n_max": 120,
+  "invalid_actions_rejected": 3,
+  "cyclic_instances": 120,
+  "three_copies_instances": 28,
+  "three_copies_outer_formula_direct_checks": 2268,
+  "fixed_vertex_expansion_instances": 62,
+  "not_isomorphism_class_count": true
+}

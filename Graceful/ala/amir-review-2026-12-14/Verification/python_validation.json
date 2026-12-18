@@ -1,0 +1,10 @@
+{
+  "formula_graphs_checked": 5120,
+  "handwritten_example_verified": true,
+  "handwritten_A_permutation_verified": true,
+  "example_edge_differences_checked": 66,
+  "edge_interval_identities_checked_per_graph": 3,
+  "message_counterexample_rejected": true,
+  "failures": 0,
+  "scope": "Finite exact verification complements the proof for all positive parameters in the theorem."
+}

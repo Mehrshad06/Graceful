@@ -1,0 +1,187 @@
+{
+  "general_arbitrary_t_proof": false,
+  "cycle_component_partitions_tested": 384,
+  "cycle_bound": "2 <= n <= 18; all integer partitions of n into parts >= 2",
+  "other_explicit_construction_cases": 400,
+  "other_bound": "1 <= n <= 100",
+  "passed": true,
+  "cycle_examples": {
+    "(3,)": {
+      "vertex_zero": 5,
+      "vertex_one": 5,
+      "edge_zero": 9,
+      "edge_one": 9,
+      "delta_K": 2,
+      "delta_G": -2,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          1,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    },
+    "(2, 3)": {
+      "vertex_zero": 7,
+      "vertex_one": 7,
+      "edge_zero": 15,
+      "edge_one": 15,
+      "delta_K": 2,
+      "delta_G": -2,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    },
+    "(3, 3)": {
+      "vertex_zero": 8,
+      "vertex_one": 8,
+      "edge_zero": 18,
+      "edge_one": 18,
+      "delta_K": 0,
+      "delta_G": 0,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    },
+    "(3, 5)": {
+      "vertex_zero": 10,
+      "vertex_one": 10,
+      "edge_zero": 24,
+      "edge_one": 24,
+      "delta_K": 0,
+      "delta_G": 0,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    },
+    "(3, 3, 3)": {
+      "vertex_zero": 11,
+      "vertex_one": 11,
+      "edge_zero": 27,
+      "edge_one": 27,
+      "delta_K": 2,
+      "delta_G": -2,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          1
+        ],
+        "B": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    }
+  }
+}

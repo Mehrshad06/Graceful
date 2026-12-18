@@ -1,0 +1,464 @@
+{
+  "date": "2026-12-14",
+  "copies_verified": 90,
+  "canonical_pdf_status": {
+    "پروژه.pdf": "UPDATED",
+    "پیوست_اثبات‌ها_و_گواه‌ها.pdf": "UPDATED"
+  },
+  "main_pages": 27,
+  "appendix_pages": 45,
+  "files": [
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\proofs\\main_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261212_t3_general\\main_fa.md",
+      "sha256": "da3e2a44440994660eb190d3a3f66b1aa5b01db63d7beaad056404acbaa9de20"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\proofs\\PROOF_t3_all_n_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261212_t3_general\\PROOF_t3_all_n_fa.md",
+      "sha256": "ff7392cf3a62b32e122567c7808b877d3388f6a5ebdaf9502975af230c3da29a"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\ala_constructor.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\ala_constructor.py",
+      "sha256": "52038037eb08488faebd25f4c1199c0eac6924b88f4bacf6a690625014823b16"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\audit_graph6.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\audit_graph6.py",
+      "sha256": "f6eb4e1ec1fad3fb19f48073c565da7917a70c1fe6d54583fa2c7c5a9c497448"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\check_proof_identities.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\check_proof_identities.py",
+      "sha256": "cd2236795b707320e4681471f8cd516bb39b182d07c6861c5ef48ddd2c263792"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\check_vector_lemma.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\check_vector_lemma.py",
+      "sha256": "9dc300d4534b68a7dc3221ad5a9a1d09b245fe857c2245789670f226d73b5152"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\cubic_constructor.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\cubic_constructor.py",
+      "sha256": "1cba9a48a70d45afe9c8f5147363b0b612673de05320472c861473d5f5e09d7f"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\outer_tails.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\outer_tails.json",
+      "sha256": "723c01083b72f8118d49fa17a7728d853d7d49a2d071ba3e518e98dcf137a6f6"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\reproduce_checks.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\reproduce_checks.py",
+      "sha256": "5ad1769f45a9224c41aa857df90050943822ec5c8b1fc70ce6dd65ed9997c8bc"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\test_constructor.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\test_constructor.py",
+      "sha256": "3be67d372cd56b1024d69adb116d96281b47687ad27396cdb58c54fdfd11665f"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\verify_ala.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\verify_ala.py",
+      "sha256": "70d6f675f8d2b96356fa80a6ed560a31e8e1e529d0347c9e3a6cd82380eedaf9"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\code\\verify_cubic.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\verify_cubic.py",
+      "sha256": "a1cd394a4684110c9de0e80d6cbffa0e76a8797996483fe912fe6296af236df3"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\example_n14_input.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\example_n14_input.json",
+      "sha256": "816ca0fec4c7e8f9f86270a070ed1a6ea93ab0bf21f1891cc7aa109d6c7dee82"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\example_one_zero_pair_triangle.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\example_one_zero_pair_triangle.json",
+      "sha256": "4e974160521b0fa714f7a37d1043cb2a6e60a6a76d21d9c5fd37acd6ad618378"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\example_one_zero_two_directions.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\example_one_zero_two_directions.json",
+      "sha256": "482634719ae0c61e7054d5b617a30775cf7ea7cebbbddf2d44425b2b8784f773"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\example_ordinary.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\example_ordinary.json",
+      "sha256": "5ef704784881b021c130ae5cc23dbd88dfbc7468f13526a692a265485b7da669"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\g_n9_t3.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\g_n9_t3.g6.gz",
+      "sha256": "1d75ee082b495edbec1525123e4e639661c66d136066e4f9b3436674d0e1d313"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\graphs\\independent_cpp_matrices.txt",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261212_t3_general\\independent_cpp_matrices.txt",
+      "sha256": "5a353ea0b99f0cab24d01c6b272938c72e04a87c6363d524280a1a20aa197704"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\certificates\\example_n14_labels.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261212_t3_general\\example_n14_labels.json",
+      "sha256": "1687526dc8490ee5a971ce187063009fbf89e92cdb2dafe735ff8dafae302795"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\certificates\\example_one_zero_pair_triangle_core.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261212_t3_general\\example_one_zero_pair_triangle_core.json",
+      "sha256": "6c00606eae5639beaca129d638747b2996ef87943532134b3a8454c60574c7eb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\certificates\\example_one_zero_two_directions_core.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261212_t3_general\\example_one_zero_two_directions_core.json",
+      "sha256": "c24cf9bcaa6b1f0d8ff2e9ce972d2e1b2f413979926756e8920d6684b5d65836"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\certificates\\example_ordinary_core.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261212_t3_general\\example_ordinary_core.json",
+      "sha256": "780447201199dfdf6579a1c48f2fc7224438599973abf80050027eca542be24b"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\certificates\\independent_cpp_samples.tsv",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261212_t3_general\\independent_cpp_samples.tsv",
+      "sha256": "c694549a5031af37ecd1d431916916da174f66983f538e4b3be732a0489699e1"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\constructor_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\constructor_validation.json",
+      "sha256": "c59cdfa4604973217c372add54913897153286fe680fa2d40a3ee91390276ed1"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\example_n14_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\example_n14_validation.json",
+      "sha256": "14674dbd13c669457af62da275bd2e875b59a5cde7b4c6e2343620f255fbbc96"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\independent_cpp_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\independent_cpp_validation.json",
+      "sha256": "1abec551be2660294524e8520291e9e5742fc1bf87667e7f85297e68d2b7b91f"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\n12_constructor_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\n12_constructor_validation.json",
+      "sha256": "5ec16c22a55362affaff9335bffa4a8bcb0c52365caf4c1582c9eb9ee1a23229"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\n13_constructor_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\n13_constructor_validation.json",
+      "sha256": "30c91eac74c362dfeb2be9280b56e23cb3496659b25d821b7fa41ccad9da0345"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\n9_constructor_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\n9_constructor_validation.json",
+      "sha256": "cd1b1eb9deebd3780dd29288236b8e06a1c48f1d083292f90ae7934e5649c8c7"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\proof_identities_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\proof_identities_validation.json",
+      "sha256": "e4343bea80c73d55b294fc86ca2a5003368c2c2bc5b82c7de4008311ead8965b"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\release_manifest.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\release_manifest.json",
+      "sha256": "6a927eb1c1788f290df971e7413cc52de78c2a9bc27f887d3b4dcdcff87f7204"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\validation\\vector_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261212_t3_general\\vector_validation.json",
+      "sha256": "d94cd39bdd8b7d7689ba31035558f12f48e22fbf5a85787d74a7ba55fca5231d"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_20261212.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261212_t3_general\\t3_all_n_20261212.html",
+      "sha256": "d314d084b0ad98effed64ca2bf3175fd487dc3ad92561bfd58ccb2826a27a543"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_20261212.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261212_t3_general\\t3_all_n_20261212.pdf",
+      "sha256": "57dd88afd54793817b31e51e1f167480a6b24845717460ac2a24ba020a35470e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_proof_20261212.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261212_t3_general\\t3_all_n_proof_20261212.html",
+      "sha256": "a0be281af68f4e4971efdc8e2802cf68acf206ba6a1d3e8d95b2be64c62285e8"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_proof_20261212.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261212_t3_general\\t3_all_n_proof_20261212.pdf",
+      "sha256": "8b735f4d75618a3361341ae4cc3ed342c857b121cdd8639875bc70ea5460f831"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\notes\\context_brief_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\continuation_20261212_t3_general\\context_brief_fa.md",
+      "sha256": "20734823aee6d6ba1cc2a0efaaaa85e6cc7bbaa848141ac7d7a657bd58e938ff"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\notes\\sources_checked.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\continuation_20261212_t3_general\\sources_checked.md",
+      "sha256": "6cb20906b6e898c6067fb7ae51a7e61dd77ebca42ca6897ec02e605de0d4107b"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_20261212.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\t3\\general\\reports\\t3_all_n_20261212.html",
+      "sha256": "d314d084b0ad98effed64ca2bf3175fd487dc3ad92561bfd58ccb2826a27a543"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_20261212.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\t3\\general\\reports\\t3_all_n_20261212.pdf",
+      "sha256": "57dd88afd54793817b31e51e1f167480a6b24845717460ac2a24ba020a35470e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_proof_20261212.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\t3\\general\\reports\\t3_all_n_proof_20261212.html",
+      "sha256": "a0be281af68f4e4971efdc8e2802cf68acf206ba6a1d3e8d95b2be64c62285e8"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\reports\\t3_all_n_proof_20261212.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\t3\\general\\reports\\t3_all_n_proof_20261212.pdf",
+      "sha256": "8b735f4d75618a3361341ae4cc3ed342c857b121cdd8639875bc70ea5460f831"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261212_t3_general\\notes\\context_brief_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\t3\\general\\context_brief_fa.md",
+      "sha256": "20734823aee6d6ba1cc2a0efaaaa85e6cc7bbaa848141ac7d7a657bd58e938ff"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\complement_cubic.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\complement_cubic.py",
+      "sha256": "b166610203e132d5ac1830040b0b8c2c879f15da4bc8c014e47f26004e4a4804"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\complement_tails.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\complement_tails.json",
+      "sha256": "07645d7b82030827e5280e8970370cc7ac3bf21644cd0d6b3b92dd98b588763e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\verify_regular_ala.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\verify_regular_ala.py",
+      "sha256": "f75d5fcc4bef0f2012dffdb50087a2e4113abed6dc093d5165aa7de04b0dd0c3"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\test_complement_cubic.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\test_complement_cubic.py",
+      "sha256": "334a6cc2dce9a719093a6b72d9461982d4f10eca75c0c665e3b0db92d447d4db"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\degree_status.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\degree_status.py",
+      "sha256": "579586c897f37efa5def75fe54c2e021e3edd9d32d69e5acd0e24c6642495f70"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\probe_generalization.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\probe_generalization.py",
+      "sha256": "4ff26a2a9ebe8b65d503923953d2fee51707f3bb1abd575c624ec8bd6ce7e10c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\chapter_08_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261214_project\\chapter_08_fa.md",
+      "sha256": "dece05d759ef45a81aac309be75fca95e7305232db3c15d53a04bf9d72ee3120"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\chapter_09_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261214_project\\chapter_09_fa.md",
+      "sha256": "6e9d81f90b22872d8b5b684030347a053e6e2b2832f68872cda0bebb3ecc58bf"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\PROOF_n_minus_3_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261214_project\\PROOF_n_minus_3_fa.md",
+      "sha256": "6aa83a869fa4e70dd29f47183c297ad3dfb398f65e48de956c05619f17d2887c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\certificate_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\certificate_validation.json",
+      "sha256": "7821a7f41bbc4fdda0e86e014b2cd1d8c2441755351d7eb60ce659d79eba91c5"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\complement_cubic_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\complement_cubic_validation.json",
+      "sha256": "17d6210740676868ea9f352ccdcbbac9bdd64decb395b2c38f7f941962b92c21"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\family_behavior_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\family_behavior_validation.json",
+      "sha256": "92eced61f0cf71bfaa6b87109810a613e067675fbe1e68921dc8f7eac29de8a6"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\new_python_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\new_python_validation.json",
+      "sha256": "8c24089232a29e37301c4ab734dd6ab0cebacba570db94ab92fae1e1eef24e52"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\powershell_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\powershell_validation.json",
+      "sha256": "bcca3568795a1aeb2e2371f0c243b27aeff87773bf2146cd035852b124c91feb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\source_syntax_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\source_syntax_validation.json",
+      "sha256": "64507216aad68e62c6afa64fadb7576fed0b104e42bfae14abd7116498c1c4f8"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\t4_positive_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\t4_positive_validation.json",
+      "sha256": "825fb33ede266620c87ccdbf3b02cb5db0183f02081ee0f112431ff198057dfa"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\inventory.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\inventory.json",
+      "sha256": "b54c0ed233613f7ad776c53bbb74a00d9fe478453acbd2bffb1b341688ceb4ef"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\t4_probe.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\t4_probe.json",
+      "sha256": "b0db1488d820ead38b38de739a876a16115612090194942ad999ed27961a6e6d"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\t4_positive_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\t4_positive_search.json",
+      "sha256": "70bbfc1771228dea050758ddcc2060d72f78894bb83dcc14fe7d461263d1c404"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\family_behavior_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\family_behavior_validation.json",
+      "sha256": "92eced61f0cf71bfaa6b87109810a613e067675fbe1e68921dc8f7eac29de8a6"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\build_result.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\build_result.json",
+      "sha256": "16c653d5aa36d2dde12242abe3cdc6701d995db27cfa42ea79bce18b4449555c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\t4_probe_example.g6",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261214_project\\t4_method_obstruction.g6",
+      "sha256": "a4188651d001438d6f053114412293f5fd37c9689ebae23e26bbb389bccd075c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\t4_positive_witness.tsv",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261214_project\\t4_obstruction_positive_witness.tsv",
+      "sha256": "93e04a5a91bf71127bda7af76e1466b8833842d09336a02bff1df44acdc9ba87"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\audit_appendix_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\continuation_20261214_project\\audit_appendix_fa.md",
+      "sha256": "6eb34196e106b3d7fc0563fdc856575d7f48f4d2b06304a491be2c95beac54c6"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\qa\\pdf_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261214_project\\pdf_validation.json",
+      "sha256": "96ac93f2ea180df8ee26cdaf94f95f15115e8b5a9d2e324dc59e570608c5b146"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\qa\\pdf_validation.json",
+      "destination": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\pdf_validation_20261214.json",
+      "sha256": "96ac93f2ea180df8ee26cdaf94f95f15115e8b5a9d2e324dc59e570608c5b146"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\project_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\project_20261214.pdf",
+      "sha256": "c3fa40700dcfeb18135592fcfaa0d8cbced9f7ee624079bda6c025f309d7f7dc"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\source\\project_20261214.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\source\\project_20261214.html",
+      "sha256": "bd57832b45a72b334072c83b4a8c63d973e9c2322b81b19e3059d1d879f7e11e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\source\\project_20261214.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\source\\project_20261214.html",
+      "sha256": "bd57832b45a72b334072c83b4a8c63d973e9c2322b81b19e3059d1d879f7e11e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\appendix_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\appendix_20261214.pdf",
+      "sha256": "93db78b2e29975819c118ca57b1354f819acce194c9cb6860a8aa7c8f892f4f5"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\source\\appendix_20261214.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\source\\appendix_20261214.html",
+      "sha256": "d5d4da15c6c514110597642ef1d5c5218bc7d62269a6a234d71d2170a5218d29"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\source\\appendix_20261214.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\source\\appendix_20261214.html",
+      "sha256": "d5d4da15c6c514110597642ef1d5c5218bc7d62269a6a234d71d2170a5218d29"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\project_complete.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\source\\project_complete.md",
+      "sha256": "0f9b471832824c4da90695ce3e2d3bc7bfafc4c4058ee4316e2c3fac5831e913"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261214_project\\project_complete.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\source\\project_complete_20261214.md",
+      "sha256": "0f9b471832824c4da90695ce3e2d3bc7bfafc4c4058ee4316e2c3fac5831e913"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\tails.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261214_project\\t1_tails.json",
+      "sha256": "709e1007d424e397018810b313866ad67c3c96d2b894c58cfafed9179c94eb22"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\logo.png",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261214_project\\source\\logo.png",
+      "sha256": "5977583aad6d1b5f0fa7fe4b4faf8f09eae5518811e52454592736e1b3739004"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\پروژه.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\archive\\20261214_before_update\\پروژه.pdf",
+      "sha256": "be9de9fe296543c0d8b9463e377781c27e5fc36e5b55c96f05209322bbf1db56"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\project_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\project_20261214.pdf",
+      "sha256": "c3fa40700dcfeb18135592fcfaa0d8cbced9f7ee624079bda6c025f309d7f7dc"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\project_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\پروژه.pdf",
+      "sha256": "c3fa40700dcfeb18135592fcfaa0d8cbced9f7ee624079bda6c025f309d7f7dc"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\پیوست_اثبات‌ها_و_گواه‌ها.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\archive\\20261214_before_update\\پیوست_اثبات‌ها_و_گواه‌ها.pdf",
+      "sha256": "7ae39615df87409460d74446dba38c0b34a83db8d17435854764d92084b17d95"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\appendix_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\appendix_20261214.pdf",
+      "sha256": "93db78b2e29975819c118ca57b1354f819acce194c9cb6860a8aa7c8f892f4f5"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\appendix_20261214.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\پیوست_اثبات‌ها_و_گواه‌ها.pdf",
+      "sha256": "93db78b2e29975819c118ca57b1354f819acce194c9cb6860a8aa7c8f892f4f5"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\status_archive\\20261214_before_update\\README.md",
+      "sha256": "a852cbf96218b0bf67ef92dd8b29f6759f0ed8b52858cb35e05e18acbdec048b"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\LATEST_STATUS.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\status_archive\\20261214_before_update\\LATEST_STATUS.md",
+      "sha256": "aea2fe71a991abb81d36e58d04ce63d0c0bfc6073ae9d003b5c6db0b5c5af573"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\WORKING_CONVENTIONS_fa.md",
+      "destination": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\PROJECT_CONTEXT.md",
+      "sha256": "a8dde91193652271b7940507859c9fc925dbcbb6ae31ee824cfaecd573481f47"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\context_brief_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\status_archive\\20261214_before_update\\survey_context_brief_fa.md",
+      "sha256": "f1d557b77064499d5543f76beaf61ca43727073d31fdb0df02b6d13a5b7db6d3"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\context_brief_fa.md",
+      "destination": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\context_brief_fa.md",
+      "sha256": "6451d7acebbf14a263cefb71e3fa84178ebcead4e93cd2ea1a9760e9b5bb1a11"
+    }
+  ],
+  "all_t_unrestricted_proved": false,
+  "proved_general_degrees": "1,2,3,n-3,n-2,n-1,n in their admissible domains"
+}

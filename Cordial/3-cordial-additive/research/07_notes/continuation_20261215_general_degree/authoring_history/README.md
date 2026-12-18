@@ -1,0 +1,1 @@
+Historical workspace authoring helpers, requiring the original layout at C:/Users/User/Documents/Codex/2026-12-08/c-me-graceful-3cordial-mehrshad-3. Supported independent report rebuild: research/06_reports/continuation_20261215_general_degree/source/build_project.mjs. Supported computational CLI: research/02_code/continuation_20261215_general_degree/construct_general.py.

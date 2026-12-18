@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-14",
+  "results": [
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\all_n9_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=67725 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\composition_example_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=19 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\cubic_complement_n4_to10_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=13194 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\cubic_n3_to10_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=13203 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\families_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=459 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\fixed_B_counterexample_positive_witness.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=1 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\general_base_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=3519 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\large_witness_lift_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=2 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\middle_n9_t3_t4_n10_t3.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=44262 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\neighbor_balanced_n51_t6.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=1 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\package_n2_to8_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=3519 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261115\\cover_n153.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=20 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261115\\fibers_n153_t15.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=20 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261115\\n9_t4_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=31761 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261115\\samples_certificates.tsv",
+      "status": "PASS",
+      "columns": 12,
+      "output": "SUM_MOD_3 independently checked certificates=1458 PASS",
+      "error": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261209\\n10_t4_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=121790 independent_outer_base_walks=1096110 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 121790,
+        "independent_outer_base_walks": 1096110,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261209\\n10_t5_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=601055 independent_outer_base_walks=5409495 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 601055,
+        "independent_outer_base_walks": 5409495,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261209\\n10_t6_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=121790 independent_outer_base_walks=1096110 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 121790,
+        "independent_outer_base_walks": 1096110,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261209\\samples_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=1320 independent_outer_base_walks=11880 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 1320,
+        "independent_outer_base_walks": 11880,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211\\n11_t3_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=7454 independent_outer_base_walks=67086 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 7454,
+        "independent_outer_base_walks": 67086,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211\\n11_t8_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=7454 independent_outer_base_walks=67086 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 7454,
+        "independent_outer_base_walks": 67086,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\asymmetric_positive_witness.tsv",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=1 independent_outer_base_walks=9 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 1,
+        "independent_outer_base_walks": 9,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\n12_t3_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=56349 independent_outer_base_walks=507141 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 56349,
+        "independent_outer_base_walks": 507141,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\n12_t9_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=56349 independent_outer_base_walks=507141 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 56349,
+        "independent_outer_base_walks": 507141,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\n13_t10_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=481309 independent_outer_base_walks=4331781 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 481309,
+        "independent_outer_base_walks": 4331781,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\n13_t3_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=481309 independent_outer_base_walks=4331781 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 481309,
+        "independent_outer_base_walks": 4331781,
+        "ordered_g6_coverage_checked": false
+      }
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211_t3\\symmetry_witnesses.tsv.gz",
+      "status": "PASS",
+      "columns": 8,
+      "output": "PASS core_witnesses=210 independent_outer_base_walks=1890 ordered_g6_coverage=0",
+      "error": "",
+      "counts": {
+        "status": "PASS",
+        "core_witnesses": 210,
+        "independent_outer_base_walks": 1890,
+        "ordered_g6_coverage_checked": false
+      }
+    }
+  ],
+  "seconds": 8.42523489999985,
+  "note": "Counts across files can overlap. No archived legacy results are treated as certificates."
+}

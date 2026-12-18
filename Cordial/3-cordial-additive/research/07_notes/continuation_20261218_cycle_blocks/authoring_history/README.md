@@ -1,0 +1,1 @@
+Historical helpers require the original workspace C:/Users/User/Documents/Codex/2026-12-08/c-me-graceful-3cordial-mehrshad-3. Use research/06_reports/continuation_20261218_cycle_blocks/source/build_project.mjs for the published renderer and research/02_code/continuation_20261218_cycle_blocks/construct_with_cycles.py for construction.

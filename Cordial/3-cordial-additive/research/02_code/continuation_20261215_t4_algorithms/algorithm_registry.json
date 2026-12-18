@@ -1,0 +1,65 @@
+[
+  {
+    "id": "T1",
+    "degree": "1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "construct_ala.py:matching",
+    "proof": "PROOF_t1_fa.md"
+  },
+  {
+    "id": "T2",
+    "degree": "2",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "family_bridge.cpp / dependencies/sum_family.hpp",
+    "proof": "PROOF_t2_dense_fa.md"
+  },
+  {
+    "id": "T3",
+    "degree": "3",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "dependencies/ala_constructor.py",
+    "proof": "continuation_20261212_t3_general/PROOF_t3_all_n_fa.md"
+  },
+  {
+    "id": "NM3",
+    "degree": "n-3 >= 1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "dependencies/complement_cubic.py",
+    "proof": "continuation_20261214_project/PROOF_n_minus_3_fa.md"
+  },
+  {
+    "id": "DENSE",
+    "degree": "n-2,n-1,n >= 1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "family_bridge.cpp / dependencies/sum_family.hpp",
+    "proof": "PROOF_t2_dense_fa.md"
+  },
+  {
+    "id": "OUTER",
+    "degree": "1..n with explicit outer hypotheses",
+    "scope": "CONDITIONAL_ALL_N",
+    "implementation": "construct_ala.py:universal",
+    "proof": "continuation_20261209/PROOF_universal_outer_fa.md"
+  },
+  {
+    "id": "T4_PROFILE",
+    "degree": "4 with B/profile/buffer hypotheses",
+    "scope": "CONDITIONAL_ALL_N",
+    "implementation": "profile4.py",
+    "proof": "continuation_20261215_t4_algorithms/PROOF_t4_profiles_fa.md"
+  },
+  {
+    "id": "SMALL",
+    "degree": "1..n, n<=10",
+    "scope": "FINITE_CERTIFICATION",
+    "implementation": "earlier complete witness collections; exact_ala.py can decide an instance",
+    "proof": "continuation_20261209/PROOF_n10_complete_fa.md"
+  },
+  {
+    "id": "EXACT",
+    "degree": "1..n, every finite input",
+    "scope": "COMPLETE_DECISION_NOT_EXISTENCE_THEOREM",
+    "implementation": "exact_ala.py",
+    "proof": "continuation_20261215_t4_algorithms/ALGORITHMS_fa.md"
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "note": "Shared published siblings; their earlier transitive dependencies remain documented in prior releases",
+  "files": [
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/algorithm_registry.json",
+      "sha256": "5b372bd37994c4a311fda582803c70cbde2e3c603885a6ed8835e4c90b3bfe0d"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/certify_all_outer.py",
+      "sha256": "d18f6942b6dede2d9be21b0a05a6e0d61b57d411c99498875e039a1f94c61ed7"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/construct_any.py",
+      "sha256": "7bf7f02aa466a3394a1333f1f11c63d54b1718b9f56deda3f797f89e81d1da96"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/core_bridge.exe",
+      "sha256": "f54405ec802167fb5e74c1646530e5914398501ceb7c512e22699d23d49c2613"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/core_completion.py",
+      "sha256": "40f4800d736a419f8300d666b9244f859feda72bddd1e2f47abe8ff5a9af86c5"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/exact_ala.py",
+      "sha256": "ab91b075e23858c06a2b64db72ae5dfa3cacd1ac777827cad1a9cc37a89cb674"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/finish_core.py",
+      "sha256": "107e0f5e8f416be62d07d62859930fd45526bd0afae95cc1616997a2660e29d1"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/ORIGINS.json",
+      "sha256": "062dfe960c37e18e70e6ac493b27c128e5e121596b37fe77ab879f83d3973b44"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/parameter_status.py",
+      "sha256": "ada2a2f942aca08cc1bc7ddbe667ddabc64e0d37688c81b7591993c74b610cc7"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/universal_outer.py",
+      "sha256": "201dd8c9b0c70e788e5b67404ca5da58953467254fd540811881b8a22287d907"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/validate_all_outer.py",
+      "sha256": "f7e8f02cfb0992601753de7c206afe40e58cd79c3db87644c01cec1c0b57c566"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/validate_universal.py",
+      "sha256": "241e63f18a89b03d3f46f1ca6235a8083a8991bb88230d6f8f688c8d38808003"
+    },
+    {
+      "path": "02_code/continuation_20261216_unrestricted_outer/verify_all_outer.py",
+      "sha256": "3c05a61b6cbbcc7499179bf17a374547ccb99bc6a97cd413bb20c46ec7468310"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/algorithm_registry.json",
+      "sha256": "a3ce2b853b9803e46570b8b5d90e6c5351b615f93c668c6b63eb2b9bfd15e534"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/construct_with_cycles.py",
+      "sha256": "74ae9353b6e1e04aa89ec2de489a9de1183da70a3d4319c88607903defc0dea7"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/cycle_blocks.py",
+      "sha256": "254ae488c6ab1dfd5b46748fd2bff04577657a43bd5430308a35d0260332cefc"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/DEPENDENCY_ORIGINS.json",
+      "sha256": "347aeed0a13df8fbbc2ac1746faea76bb559b3c33f4e0b60adee09b91237bfcc"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/make_cycle_examples.py",
+      "sha256": "0f13876e5d734c2a897f790ea797ee23636aef71d2ffd22efce7274941c3e8b5"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/phase_obstruction.py",
+      "sha256": "bd427d669e4aa0cf380ea054a5e64558609e152229f5de1bb9348758e7e9f8a2"
+    },
+    {
+      "path": "02_code/continuation_20261218_cycle_blocks/validate_cycles.py",
+      "sha256": "a360684ea0a919ca92ff46ed218eed0cfda495dcd84cfa70f25bd54c05528d53"
+    },
+    {
+      "path": "03_certificates/continuation_20261218_cycle_blocks/phase_obstruction_and_repair.json",
+      "sha256": "eef06bb1e0225f2901bc956b0d0d1bb440c11b9d92b439ff649a0e9833be708a",
+      "purpose": "independent validation fixture"
+    }
+  ]
+}

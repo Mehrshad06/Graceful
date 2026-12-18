@@ -1,0 +1,237 @@
+{
+  "bounds": "1<=n<=4: 1<=m,k<=7; n=5: 1<=m,k<=4; 0<=t<=n",
+  "enumeration": "All labeled bipartite regular adjacency matrices; no isomorphism reduction.",
+  "counts": {
+    "instances": 76992,
+    "noncordial": 548,
+    "cordial": 76444
+  },
+  "core_counts": {
+    "n=1,t=0": 1,
+    "n=1,t=1": 1,
+    "n=2,t=0": 1,
+    "n=2,t=1": 2,
+    "n=2,t=2": 1,
+    "n=3,t=0": 1,
+    "n=3,t=1": 6,
+    "n=3,t=2": 6,
+    "n=3,t=3": 1,
+    "n=4,t=0": 1,
+    "n=4,t=1": 24,
+    "n=4,t=2": 90,
+    "n=4,t=3": 24,
+    "n=4,t=4": 1,
+    "n=5,t=0": 1,
+    "n=5,t=1": 120,
+    "n=5,t=2": 2040,
+    "n=5,t=3": 2040,
+    "n=5,t=4": 120,
+    "n=5,t=5": 1
+  },
+  "classification_mismatches": [],
+  "legacy_output_comparison": {
+    "instances": 2016,
+    "prediction_disagreements": 0,
+    "status": "Read existing output only; legacy code was not rerun."
+  },
+  "examples": {
+    "delta_K_counterexample": {
+      "vertex_zero": 6,
+      "vertex_one": 6,
+      "edge_zero": 10,
+      "edge_one": 20,
+      "delta_K": 6,
+      "delta_G": 4,
+      "cordial": false,
+      "labels": {
+        "A": [
+          1
+        ],
+        "B": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "C": [
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "D": [
+          0
+        ]
+      }
+    },
+    "II_B_2_2_actual_labeling": {
+      "vertex_zero": 6,
+      "vertex_one": 7,
+      "edge_zero": 18,
+      "edge_one": 17,
+      "delta_K": -1,
+      "delta_G": 0,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "C": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1
+        ]
+      }
+    },
+    "C6_balanced_profile_C_masks": [],
+    "other_examples": {
+      "C6_core": {
+        "vertex_zero": 4,
+        "vertex_one": 4,
+        "edge_zero": 6,
+        "edge_one": 6,
+        "delta_K": -6,
+        "delta_G": 6,
+        "cordial": true,
+        "labels": {
+          "A": [
+            1
+          ],
+          "B": [
+            1,
+            1,
+            1
+          ],
+          "C": [
+            0,
+            0,
+            0
+          ],
+          "D": [
+            0
+          ]
+        }
+      },
+      "K55_core": {
+        "vertex_zero": 7,
+        "vertex_one": 7,
+        "edge_zero": 22,
+        "edge_one": 23,
+        "delta_K": -2,
+        "delta_G": 3,
+        "cordial": true,
+        "labels": {
+          "A": [
+            1,
+            1
+          ],
+          "B": [
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "C": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "D": [
+            1,
+            0
+          ]
+        }
+      },
+      "crown_noncordial": null
+    },
+    "thesis_p71": {
+      "vertex_zero": 6,
+      "vertex_one": 6,
+      "edge_zero": 12,
+      "edge_one": 12,
+      "delta_K": 2,
+      "delta_G": -2,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          1,
+          1
+        ],
+        "B": [
+          1,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "referee_n5_t5_graph_is_cordial": {
+      "vertex_zero": 7,
+      "vertex_one": 7,
+      "edge_zero": 22,
+      "edge_one": 23,
+      "delta_K": 0,
+      "delta_G": 1,
+      "cordial": true,
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "C": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "independent_bruteforce_crosscheck": {
+    "instances": 80,
+    "method": "Explicit enumeration of all vertex masks on n<=3, m,k in {1,2}.",
+    "passed": true
+  },
+  "elapsed_seconds": 7.05,
+  "limitation": "Finite exhaustive verification is not a general proof."
+}

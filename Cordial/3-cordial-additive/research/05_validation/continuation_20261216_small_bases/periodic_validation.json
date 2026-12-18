@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "edge_formula_and_increment_checks": 5103,
+  "bad_B_profile_inputs": 39,
+  "symbolic_parity_rows": 9,
+  "complete_outer_walks": 720,
+  "closed_formula_q_max": 1000000002,
+  "note": "large q uses exact formulas; infinite proof is the symbolic increment, not finite extrapolation"
+}

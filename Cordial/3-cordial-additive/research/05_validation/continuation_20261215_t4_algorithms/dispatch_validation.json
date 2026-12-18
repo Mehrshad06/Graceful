@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "constructor_walks": {
+    "T1_ALL_N": 640,
+    "T2_OR_DENSE_ALL_N": 2336,
+    "T3_ALL_N": 608,
+    "N_MINUS_3_ALL_N": 560
+  },
+  "any_degree_outer_walks": 4114,
+  "conditional_samples": 9
+}

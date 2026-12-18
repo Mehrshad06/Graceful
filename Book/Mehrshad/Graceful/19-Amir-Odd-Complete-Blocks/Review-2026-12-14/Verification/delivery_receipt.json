@@ -1,0 +1,393 @@
+{
+  "date": "2026-12-14",
+  "canonical_report": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Project.pdf",
+  "source_directory": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14",
+  "source_pdf_sha256": "12f8688a3c668e4b8c2f9924b50e247a3b0151c560159e783c46206e5f6427e9",
+  "cpp_graph_checks": 5120,
+  "independent_python_graph_checks": 5120,
+  "handwritten_example_edges": 66,
+  "formula_attribution": "Amir Rahmani; handwritten PDF page 1",
+  "backups": [
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.md",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.html",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.pdf",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.md",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.html",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.pdf",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.md",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.html",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.pdf",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.md",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.html",
+    "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.pdf"
+  ],
+  "copies_verified": 73,
+  "copy_manifest": [
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.md",
+      "sha256": "04f30bfb8996a8fe5d79e839e257b99ef61688ec3cae43e760ad866fa76b09b5"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.html",
+      "sha256": "05db887cb9b7f0d19474cfbf9e57d5cfa59c0a05c2cdf423292dcf8a636022aa"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Archive\\Before-2026-12-14\\report.pdf",
+      "sha256": "1c02cb89e8c45867d157d8ed83a93092e9f211b3c0ee36230091fc185ecb5c5a"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\independent_verify.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Code\\independent_verify.py",
+      "sha256": "de7c4f3a864fa332073b7a5b3c516e8a2007f1a93a43a7f0ec7032488e3ee2cb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Code\\README.md",
+      "sha256": "b916fd25988a2e5d0a3637ae57a7b310e3eaa2500e5b862fed0ad0b22c380403"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\verify_amir.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Code\\verify_amir.cpp",
+      "sha256": "46fd800da95be21356d2cedee32d499e4cb0eea8fc79ddb4eb0f2b01eb64ce43"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\verify_amir.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Code\\verify_amir.exe",
+      "sha256": "f84ddaa7a9834361db45915706f421f3f8ee4ce137441da6a4f5f68f258dfb23"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\handwritten_example.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Examples\\handwritten_example.json",
+      "sha256": "b66aa5cb6b6adba4da06577a1701d5deb20eaa8e8046494d95f520ad97bd855c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\handwritten_example_edges.csv",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Examples\\handwritten_example_edges.csv",
+      "sha256": "296d9dfa3c393db9185c544d7d544f64e3eaeca5bdf884f3fda00fe96f548c1c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\message_counterexample.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Examples\\message_counterexample.json",
+      "sha256": "32734cf57f683d1a6c4b018875686923314ed344b17c34db4dc4b49024c45bb2"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Project.html",
+      "sha256": "7b92692beb292f7c1d21ce9e824eb7668813c526550bc941df9652bdf8d96c50"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Project.md",
+      "sha256": "87c4896c8581f53b142718aec5603bb347e54579e18f8fb510ab4425c3f4b204"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Project.pdf",
+      "sha256": "2b8042a83088211dc8ce43dee93eff6abcdbcef2a969325e368dacbb96a30d7e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\README.md",
+      "sha256": "d54e3e8b71fac6f2ab2c5e510a65542ad38ea1c9934cebc02d9ebcf300f66350"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Amir_Handwritten_Notes.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Amir_Handwritten_Notes.pdf",
+      "sha256": "12f8688a3c668e4b8c2f9924b50e247a3b0151c560159e783c46206e5f6427e9"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Handwritten_Transcription.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Handwritten_Transcription.md",
+      "sha256": "582c8a8bb1846526947f1f5ff9e92be40b18e87fc2847be3dec4293baaae5aaa"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Message_Transcript.txt",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Message_Transcript.txt",
+      "sha256": "1d4d8311cf3a568fd35ff69345713e62157b926d203e8e22fc7daed4980d88b1"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Page_1.jpg",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Page_1.jpg",
+      "sha256": "9bebe248e3e2e170d5bc043761e9ad6d6d3385ca46c7c83f646f8201cd391432"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Page_2.jpg",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Page_2.jpg",
+      "sha256": "aa85ce123f2377e4f0c3096cbfe72becf3e5be12d9bda67e0d7cf3f2aa9b4495"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Source_Manifest.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Sources\\Source_Manifest.json",
+      "sha256": "f96fa73c150046bc1563ff7f532c1d7ec416dc4b3d96fdbf45c2aa9b3d3804fe"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.html",
+      "sha256": "7106bd17a67516e3e4cf32c11a29707e373d64cd860f46fe3cf6193bad3c9999"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.md",
+      "sha256": "f1630d799e178b91bd4a834f0100c9aa5baf22788995966359524c153d1ffb6b"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.pdf",
+      "sha256": "666b32244d9cdb610f295d1ae19272ba0b57429841c3e99c17b6e647bf7c2311"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Main\\Project.html",
+      "sha256": "3476c8e5b30c45639ad421891cdc35c2f5a589835820b286a20bb22698e9506f"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Main\\Project.md",
+      "sha256": "a074f5aae0fa23d0c61291d1f478775d59a8ba4a6d1453e429a5cbacf50f69ea"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Updated_Previous_Reports\\Main\\Project.pdf",
+      "sha256": "747928a5ba4e86b04fd48d162d047f2c5bb330653d54f32fb7c9638d09897e1b"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\cpp_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Verification\\cpp_validation.json",
+      "sha256": "cb39ec76a4f0c6196629ed51e583339d39e2aaf43f2369714fe8a9c7ae961f69"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\pdf_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Verification\\pdf_validation.json",
+      "sha256": "e70092235ac2a8ddec67301f3cbfa73d397f650f5a9051c76174f10ebd8114fb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\python_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Verification\\python_validation.json",
+      "sha256": "e22b02b894467caadcef1483027937a7c23e2e5ef9b261d3fb36d1b425c8e58c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\render_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Review-2026-12-14\\Verification\\render_validation.json",
+      "sha256": "72894c5afe01b2672c4e803fdf42ce0b87d81c9a04d7a07f24cf7a5817fe3bf9"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.pdf",
+      "sha256": "2b8042a83088211dc8ce43dee93eff6abcdbcef2a969325e368dacbb96a30d7e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Project.pdf",
+      "sha256": "2b8042a83088211dc8ce43dee93eff6abcdbcef2a969325e368dacbb96a30d7e"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.html",
+      "sha256": "7b92692beb292f7c1d21ce9e824eb7668813c526550bc941df9652bdf8d96c50"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Project.html",
+      "sha256": "7b92692beb292f7c1d21ce9e824eb7668813c526550bc941df9652bdf8d96c50"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\report.md",
+      "sha256": "87c4896c8581f53b142718aec5603bb347e54579e18f8fb510ab4425c3f4b204"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\19-Amir-Odd-Complete-Blocks\\Project.md",
+      "sha256": "87c4896c8581f53b142718aec5603bb347e54579e18f8fb510ab4425c3f4b204"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.md",
+      "sha256": "e1a834fcf505a032b49a506324c29e12a193b5f0310f6b2d39f4d31296ad82bd"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.md",
+      "sha256": "a074f5aae0fa23d0c61291d1f478775d59a8ba4a6d1453e429a5cbacf50f69ea"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.html",
+      "sha256": "b6143724210178ce7f9a9c5a216e87bdb956d54c7af0d2a9572ef2ecd7ae4698"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.html",
+      "sha256": "3476c8e5b30c45639ad421891cdc35c2f5a589835820b286a20bb22698e9506f"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Root_Main\\Project.pdf",
+      "sha256": "2ba923c3651673d20eb0c0a11f0af13ce4292f889b766ef6d6153b68453078ba"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Project.pdf",
+      "sha256": "747928a5ba4e86b04fd48d162d047f2c5bb330653d54f32fb7c9638d09897e1b"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.md",
+      "sha256": "e1a834fcf505a032b49a506324c29e12a193b5f0310f6b2d39f4d31296ad82bd"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.md",
+      "sha256": "a074f5aae0fa23d0c61291d1f478775d59a8ba4a6d1453e429a5cbacf50f69ea"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.html",
+      "sha256": "b6143724210178ce7f9a9c5a216e87bdb956d54c7af0d2a9572ef2ecd7ae4698"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.html",
+      "sha256": "3476c8e5b30c45639ad421891cdc35c2f5a589835820b286a20bb22698e9506f"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Explicit_Main\\Project.pdf",
+      "sha256": "2ba923c3651673d20eb0c0a11f0af13ce4292f889b766ef6d6153b68453078ba"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Main\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\Project.pdf",
+      "sha256": "747928a5ba4e86b04fd48d162d047f2c5bb330653d54f32fb7c9638d09897e1b"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.md",
+      "sha256": "114dca5beacc385c0a6f8faeb143ccd6a19098eb2d1fb154dae581affaf3c0af"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.md",
+      "sha256": "f1630d799e178b91bd4a834f0100c9aa5baf22788995966359524c153d1ffb6b"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.html",
+      "sha256": "9e45360b70ad70d3a91fc791a7e20d31b58857a5532e50500348a6d0e3a2c7da"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.html",
+      "sha256": "7106bd17a67516e3e4cf32c11a29707e373d64cd860f46fe3cf6193bad3c9999"
+    },
+    {
+      "source": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\Research-history\\Before-Amir-Source-Review-2026-12-14\\Complete_Blocks\\Project.pdf",
+      "sha256": "499809c7e5192d9c8999efa6c721479fb1843108228194f1bac89867ee4521e4"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Updated_Previous_Reports\\Complete_Blocks\\Project.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\Graceful\\25-Explicit-Labelings-and-Proofs\\03-Odd-Complete-Blocks\\Project.pdf",
+      "sha256": "666b32244d9cdb610f295d1ae19272ba0b57429841c3e99c17b6e647bf7c2311"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\independent_verify.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Code\\independent_verify.py",
+      "sha256": "de7c4f3a864fa332073b7a5b3c516e8a2007f1a93a43a7f0ec7032488e3ee2cb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Code\\README.md",
+      "sha256": "b916fd25988a2e5d0a3637ae57a7b310e3eaa2500e5b862fed0ad0b22c380403"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\verify_amir.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Code\\verify_amir.cpp",
+      "sha256": "46fd800da95be21356d2cedee32d499e4cb0eea8fc79ddb4eb0f2b01eb64ce43"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Code\\verify_amir.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Code\\verify_amir.exe",
+      "sha256": "f84ddaa7a9834361db45915706f421f3f8ee4ce137441da6a4f5f68f258dfb23"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Amir_Handwritten_Notes.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Amir_Handwritten_Notes.pdf",
+      "sha256": "12f8688a3c668e4b8c2f9924b50e247a3b0151c560159e783c46206e5f6427e9"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Handwritten_Transcription.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Handwritten_Transcription.md",
+      "sha256": "582c8a8bb1846526947f1f5ff9e92be40b18e87fc2847be3dec4293baaae5aaa"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Message_Transcript.txt",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Message_Transcript.txt",
+      "sha256": "1d4d8311cf3a568fd35ff69345713e62157b926d203e8e22fc7daed4980d88b1"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Page_1.jpg",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Page_1.jpg",
+      "sha256": "9bebe248e3e2e170d5bc043761e9ad6d6d3385ca46c7c83f646f8201cd391432"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Page_2.jpg",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Page_2.jpg",
+      "sha256": "aa85ce123f2377e4f0c3096cbfe72becf3e5be12d9bda67e0d7cf3f2aa9b4495"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Sources\\Source_Manifest.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Sources\\Source_Manifest.json",
+      "sha256": "f96fa73c150046bc1563ff7f532c1d7ec416dc4b3d96fdbf45c2aa9b3d3804fe"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\handwritten_example.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Examples\\handwritten_example.json",
+      "sha256": "b66aa5cb6b6adba4da06577a1701d5deb20eaa8e8046494d95f520ad97bd855c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\handwritten_example_edges.csv",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Examples\\handwritten_example_edges.csv",
+      "sha256": "296d9dfa3c393db9185c544d7d544f64e3eaeca5bdf884f3fda00fe96f548c1c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Examples\\message_counterexample.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Examples\\message_counterexample.json",
+      "sha256": "32734cf57f683d1a6c4b018875686923314ed344b17c34db4dc4b49024c45bb2"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\cpp_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Verification\\cpp_validation.json",
+      "sha256": "cb39ec76a4f0c6196629ed51e583339d39e2aaf43f2369714fe8a9c7ae961f69"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\pdf_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Verification\\pdf_validation.json",
+      "sha256": "e70092235ac2a8ddec67301f3cbfa73d397f650f5a9051c76174f10ebd8114fb"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\python_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Verification\\python_validation.json",
+      "sha256": "e22b02b894467caadcef1483027937a7c23e2e5ef9b261d3fb36d1b425c8e58c"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Verification\\render_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\Verification\\render_validation.json",
+      "sha256": "72894c5afe01b2672c4e803fdf42ce0b87d81c9a04d7a07f24cf7a5817fe3bf9"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\Project.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\documents\\Project.md",
+      "sha256": "87c4896c8581f53b142718aec5603bb347e54579e18f8fb510ab4425c3f4b204"
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\outputs\\Amir_Complete_Blocks_Review_2026-12-14\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Graceful\\ala\\amir-review-2026-12-14\\README.md",
+      "sha256": "d54e3e8b71fac6f2ab2c5e510a65542ad38ea1c9934cebc02d9ebcf300f66350"
+    }
+  ],
+  "failures": 0
+}

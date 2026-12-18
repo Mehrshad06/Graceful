@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "n_max": 60,
+  "full_graph_walks": 1635,
+  "seed": 20261214,
+  "theorem_all_n_is_proved_separately": true
+}

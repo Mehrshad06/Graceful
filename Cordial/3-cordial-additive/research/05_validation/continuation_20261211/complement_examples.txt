@@ -1,0 +1,5 @@
+original_labels A=2 B=20011 C=21010 D=2
+V=4,4,4 E=5,5,5
+same_labels_on_complement cordial=0 E=11,8,11
+valid_complement_labels A=0 B=01122 C=01122 D=0
+V=4,4,4 E=10,10,10

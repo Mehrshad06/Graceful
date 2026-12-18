@@ -1,0 +1,188 @@
+{
+  "status": "all checks passed",
+  "general_t3_proof": "see proof_fa.md and proof_en.md",
+  "integer_profiles_n4_to100": 42298,
+  "all_labeled_cubic_cores": {
+    "3": 1,
+    "4": 24,
+    "5": 2040
+  },
+  "distinct_legacy_input_cores": 26,
+  "random_core_checks": 300,
+  "random_sampling": "deterministic 2-switch samples, not uniform and not exhaustive",
+  "examples": {
+    "K33": {
+      "core_rows": [
+        7,
+        7,
+        7
+      ],
+      "n": 3,
+      "vertex_zero": 5,
+      "vertex_one": 5,
+      "edge_zero": 10,
+      "edge_one": 11,
+      "blocks": {
+        "AB": {
+          "zero": 3,
+          "one": 3
+        },
+        "BC": {
+          "zero": 4,
+          "one": 5
+        },
+        "CD": {
+          "zero": 3,
+          "one": 3
+        }
+      },
+      "B_profiles": {
+        "1_same_2_opposite": 2,
+        "2_same_1_opposite": 1
+      },
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          1,
+          1,
+          0
+        ],
+        "C": [
+          1,
+          0,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    },
+    "two_K33": {
+      "core_rows": [
+        7,
+        7,
+        7,
+        56,
+        56,
+        56
+      ],
+      "n": 6,
+      "vertex_zero": 8,
+      "vertex_one": 8,
+      "edge_zero": 21,
+      "edge_one": 21,
+      "blocks": {
+        "AB": {
+          "zero": 6,
+          "one": 6
+        },
+        "BC": {
+          "zero": 9,
+          "one": 9
+        },
+        "CD": {
+          "zero": 6,
+          "one": 6
+        }
+      },
+      "B_profiles": {
+        "2_same_1_opposite": 3,
+        "1_same_2_opposite": 3
+      },
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "C": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "D": [
+          1,
+          1
+        ]
+      }
+    },
+    "Heawood_Fano": {
+      "core_rows": [
+        7,
+        25,
+        97,
+        42,
+        82,
+        76,
+        52
+      ],
+      "n": 7,
+      "vertex_zero": 9,
+      "vertex_one": 9,
+      "edge_zero": 24,
+      "edge_one": 25,
+      "blocks": {
+        "AB": {
+          "zero": 7,
+          "one": 7
+        },
+        "BC": {
+          "zero": 10,
+          "one": 11
+        },
+        "CD": {
+          "zero": 7,
+          "one": 7
+        }
+      },
+      "B_profiles": {
+        "2_same_1_opposite": 4,
+        "1_same_2_opposite": 2,
+        "0_same_3_opposite": 1
+      },
+      "labels": {
+        "A": [
+          1,
+          0
+        ],
+        "B": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1
+        ],
+        "C": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "D": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "role_of_checks": "Checks validate the implementation; the general result is proved in the accompanying documents."
+}

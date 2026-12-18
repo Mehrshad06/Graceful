@@ -1,0 +1,80 @@
+[
+  {
+    "signs": [
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  },
+  {
+    "signs": [
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  },
+  {
+    "signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  },
+  {
+    "signs": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  },
+  {
+    "signs": [
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  },
+  {
+    "signs": [
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1,
+      1,
+      -1
+    ],
+    "attainable_alternating_sum": [
+      0
+    ]
+  }
+]

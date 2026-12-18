@@ -1,0 +1,496 @@
+{
+  "date": "2026-12-14",
+  "results": [
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\construct.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\construct_general.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\core_lemma.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\core_lemma_experiments.py",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\crosscheck.py",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\eq3_analyze.py",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\eq3_classify.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\eq3_match.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\eq3_probe.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\random_evidence.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\stress.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\legacy\\02_code\\stress_fast.cpp",
+      "kind": "archive",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\build.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\certify_balanced_core.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\certify_core_packages.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\discover_cycle4.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\discover_families.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\enumerate_cores.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\enumerate_refined.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\generate_neighbor_balanced.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\probe_balanced_core.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\probe_fixed_B.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\probe_two_extra_signature.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_families.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_general.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_t1.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\validate_core_composition.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\validate_families.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\verify_core_packages.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\verify_strong_cores.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\verify_sum_certificates.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\build.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\cover_core.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\enumerate_strong.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\generate_samples.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\search_core.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261115\\test_search.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\build.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\build_nauty.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\canonicalize.c",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\certify_g6.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\exact_ala.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\generate_samples.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\test_verifier_rejections.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\universal_outer.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\verify_all.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261209\\verify_witnesses.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\certify_g6.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\complement_examples.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\test_complement.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\verify_witnesses.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\build.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\certify_g6.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\completion_table.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\find_asymmetric.c",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\symmetry_core.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\test_symmetry.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\verify_release.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\verify_witnesses.cpp",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211_t3\\tools\\build_nauty.ps1",
+      "kind": "active",
+      "status": "DEFERRED",
+      "check": "PowerShell parser in separate report"
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\build_report.mjs",
+      "kind": "active",
+      "status": "PASS",
+      "check": "syntax only",
+      "detail": ""
+    },
+    {
+      "file": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\pdf_source\\qa_report.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\ala_constructor.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\audit_graph6.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\check_proof_identities.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\check_vector_lemma.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\cubic_constructor.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\package_release.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\prepare_documents.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\qa_release.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\reproduce_checks.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\test_constructor.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\verify_ala.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    },
+    {
+      "file": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\continuation_20261212_t3_general\\verify_cubic.py",
+      "kind": "active",
+      "status": "PASS",
+      "check": "Python AST"
+    }
+  ],
+  "seconds": 23.470328499999596,
+  "scope": "syntax is not a mathematical correctness proof; executables were inventoried, not run"
+}

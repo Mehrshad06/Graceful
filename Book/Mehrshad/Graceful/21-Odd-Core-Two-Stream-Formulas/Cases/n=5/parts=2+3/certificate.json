@@ -1,0 +1,82 @@
+{
+  "parts": [
+    2,
+    3
+  ],
+  "n": 5,
+  "prior_base_formula": false,
+  "certificates": [
+    {
+      "catalog_index": 3,
+      "n": 5,
+      "mode": 0,
+      "parts": [
+        2,
+        3
+      ],
+      "B": [
+        1,
+        4,
+        0,
+        2,
+        3
+      ],
+      "C": [
+        8,
+        12,
+        9,
+        5,
+        4
+      ],
+      "core_difference_offsets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11
+      ],
+      "source_nodes": 11
+    },
+    {
+      "catalog_index": 4,
+      "n": 5,
+      "mode": 1,
+      "parts": [
+        2,
+        3
+      ],
+      "B": [
+        0,
+        4,
+        1,
+        3,
+        2
+      ],
+      "C": [
+        10,
+        7,
+        6,
+        3,
+        11
+      ],
+      "core_difference_offsets": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "source_nodes": 14
+    }
+  ]
+}

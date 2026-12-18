@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "balanced_cycle_identities": 4500,
+  "all_even_lengths_4_to_1002": true,
+  "regular_cores": 136,
+  "full_independent_witness_walks": 1056,
+  "max_n": 59,
+  "new_C4_inputs_outside_previous_length_condition": 108,
+  "shared_vertex_C4_C8_mixed_component_signs": "PASS",
+  "orientation_repair_and_budget": "PASS",
+  "internal_orientation_exhaustion_comparisons": 24,
+  "additional_repaired_base_checks": 9,
+  "seed": 2026121806
+}

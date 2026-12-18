@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "published_category_layout_verification": "PASS",
+  "english_folder_names": "PASS",
+  "book_code_link": "PASS",
+  "main_pdf_pages": 5,
+  "appendix_pdf_pages": 6,
+  "full_list_core_classes_new": 537658,
+  "full_list_witness_rows_including_complements": 1075316,
+  "independent_outer_base_walks": 9677844,
+  "symmetry_instances": 210,
+  "symmetry_outer_base_walks": 1890,
+  "closed_formula_direct_checks": 2268,
+  "unrestricted_t3_proved": false
+}

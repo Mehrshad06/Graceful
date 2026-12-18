@@ -1,0 +1,340 @@
+{
+  "input": {
+    "adjacency": [
+      [
+        1,
+        4,
+        5,
+        8
+      ],
+      [
+        0,
+        3,
+        4,
+        6
+      ],
+      [
+        2,
+        3,
+        5,
+        7
+      ],
+      [
+        1,
+        2,
+        3,
+        10
+      ],
+      [
+        0,
+        1,
+        5,
+        11
+      ],
+      [
+        0,
+        2,
+        4,
+        9
+      ],
+      [
+        2,
+        8,
+        10,
+        11
+      ],
+      [
+        0,
+        6,
+        9,
+        11
+      ],
+      [
+        1,
+        7,
+        9,
+        10
+      ],
+      [
+        4,
+        7,
+        8,
+        10
+      ],
+      [
+        5,
+        6,
+        8,
+        11
+      ],
+      [
+        3,
+        6,
+        7,
+        9
+      ]
+    ],
+    "B_triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "C_triples": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        3,
+        4,
+        5
+      ],
+      [
+        6,
+        7,
+        8
+      ],
+      [
+        9,
+        10,
+        11
+      ]
+    ],
+    "B_fixed": [],
+    "C_fixed": []
+  },
+  "output": {
+    "status": "YES",
+    "method": "INTERNAL_ORIENTATION_CACTUS",
+    "witness": {
+      "m": 1,
+      "n": 12,
+      "k": 1,
+      "t": 4,
+      "A": [
+        0
+      ],
+      "B": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "C": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "D": [
+        1
+      ]
+    },
+    "verification": {
+      "status": "PASS",
+      "vertices": [
+        9,
+        9,
+        8
+      ],
+      "edges": [
+        24,
+        24,
+        24
+      ]
+    },
+    "metadata": {
+      "cycle_lengths": [],
+      "cycles": [],
+      "defects": [
+        {
+          "i": 0,
+          "j": 1,
+          "a": 0,
+          "weight": -1,
+          "target": 0
+        },
+        {
+          "i": 1,
+          "j": 0,
+          "a": 0,
+          "weight": -1,
+          "target": 0
+        },
+        {
+          "i": 1,
+          "j": 3,
+          "a": 1,
+          "weight": 1,
+          "target": 0
+        },
+        {
+          "i": 2,
+          "j": 0,
+          "a": 1,
+          "weight": 1,
+          "target": 0
+        }
+      ],
+      "residual_items": [
+        {
+          "kind": "bridge",
+          "index": 0,
+          "weight": -1,
+          "color": 0
+        },
+        {
+          "kind": "bridge",
+          "index": 1,
+          "weight": -1,
+          "color": 0
+        },
+        {
+          "kind": "bridge",
+          "index": 2,
+          "weight": 1,
+          "color": 0
+        },
+        {
+          "kind": "bridge",
+          "index": 3,
+          "weight": 1,
+          "color": 0
+        }
+      ],
+      "B_phases": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "C_phases": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "raw_B": [
+        0,
+        1,
+        2,
+        0,
+        2,
+        1,
+        2,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "raw_C": [
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        1,
+        2,
+        2,
+        0,
+        1
+      ],
+      "raw_core_edges": [
+        16,
+        16,
+        16
+      ],
+      "signed_total": 0
+    },
+    "orientation": {
+      "tested": 10,
+      "reversed_triples_mask": 18,
+      "partition": {
+        "B_triples": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3,
+            5,
+            4
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "B_fixed": [],
+        "C_triples": [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11
+          ]
+        ],
+        "C_fixed": []
+      },
+      "scope": "all internal orders modulo global reversal; fixed triple sets"
+    }
+  }
+}

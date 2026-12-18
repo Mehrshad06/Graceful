@@ -1,0 +1,852 @@
+{
+  "date": "2026-12-11",
+  "copies_verified": 105,
+  "files": [
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\README.md",
+      "sha256": "b90d1761c86d3d30007a90ebf7276ffc6a8d75c2c7d8d1724399e76fb8a50b6c",
+      "bytes": 2593,
+      "source_sha256": "b90d1761c86d3d30007a90ebf7276ffc6a8d75c2c7d8d1724399e76fb8a50b6c",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\connected_check.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\connected_check.cpp",
+      "sha256": "34d14b05683d56ab433f80c186df0473c1e4221d095a09b9a4d46a9f9b4575de",
+      "bytes": 4173,
+      "source_sha256": "34d14b05683d56ab433f80c186df0473c1e4221d095a09b9a4d46a9f9b4575de",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\connected_check.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\connected_check.exe",
+      "sha256": "d63b32fffc9f51cdae04c6c9a693aa56683a7ae21a494380932d917fcbecb86b",
+      "bytes": 169939,
+      "source_sha256": "d63b32fffc9f51cdae04c6c9a693aa56683a7ae21a494380932d917fcbecb86b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\connected_verify.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\connected_verify.cpp",
+      "sha256": "c34354bd30b259be8a01fd2f20016d9cbdbfc36e6c2d73e34adf6206439af5c8",
+      "bytes": 1883,
+      "source_sha256": "c34354bd30b259be8a01fd2f20016d9cbdbfc36e6c2d73e34adf6206439af5c8",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\connected_verify.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\connected_verify.exe",
+      "sha256": "7255fd9b55fdeee8c18b642c73ae1294ea6541e9084d4408e6568f6b04d11ceb",
+      "bytes": 147106,
+      "source_sha256": "7255fd9b55fdeee8c18b642c73ae1294ea6541e9084d4408e6568f6b04d11ceb",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\reproduce.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\reproduce.py",
+      "sha256": "09c66284486f08d5f6249f92901cc3f090792b0c842fa2675bd60e065ea46880",
+      "bytes": 2220,
+      "source_sha256": "09c66284486f08d5f6249f92901cc3f090792b0c842fa2675bd60e065ea46880",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\code\\test_rejections.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\code\\test_rejections.py",
+      "sha256": "35c1b53f09ce41f90f3014545ade4ff5b3ec5b2e987657fbaa8dd6a5e6571a96",
+      "bytes": 1107,
+      "source_sha256": "35c1b53f09ce41f90f3014545ade4ff5b3ec5b2e987657fbaa8dd6a5e6571a96",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n1.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n1.g6.gz",
+      "sha256": "741822bff55bf04f0ca327354e382f53e181c8acee93425d4354d4211947572e",
+      "bytes": 23,
+      "source_sha256": "741822bff55bf04f0ca327354e382f53e181c8acee93425d4354d4211947572e",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n1.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n1.labels16le.bin.gz",
+      "sha256": "6f1e6334c4235ee5792979b08238892fea25ff33fa7951550dc89a562181fc18",
+      "bytes": 22,
+      "source_sha256": "6f1e6334c4235ee5792979b08238892fea25ff33fa7951550dc89a562181fc18",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n10.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n10.g6.gz",
+      "sha256": "ff4ef8978d9323ab0744859dd60d5c2f78b4fe4f8da9a02fb09a88fcdac8fd0b",
+      "bytes": 29147321,
+      "source_sha256": "ff4ef8978d9323ab0744859dd60d5c2f78b4fe4f8da9a02fb09a88fcdac8fd0b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n10.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n10.labels16le.bin.gz",
+      "sha256": "4c28bfaaff4cf1f12df76e81f0ce7b194479c2ab95bd4c667966a60be595755a",
+      "bytes": 11905023,
+      "source_sha256": "4c28bfaaff4cf1f12df76e81f0ce7b194479c2ab95bd4c667966a60be595755a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n2.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n2.g6.gz",
+      "sha256": "faf2e4db311d6114fead9fe18460a559fc60c1a23864066ef276d06dad6f8351",
+      "bytes": 24,
+      "source_sha256": "faf2e4db311d6114fead9fe18460a559fc60c1a23864066ef276d06dad6f8351",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n2.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n2.labels16le.bin.gz",
+      "sha256": "37183228ea925f3e4d2483634f8d44cc1b155c55975e3432fdcbea439c0e0b37",
+      "bytes": 22,
+      "source_sha256": "37183228ea925f3e4d2483634f8d44cc1b155c55975e3432fdcbea439c0e0b37",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n3.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n3.g6.gz",
+      "sha256": "c3368cc27930db8e70d4dd9c8be4857bf661dcf20c64f30b806ce3c3cfcf733a",
+      "bytes": 28,
+      "source_sha256": "c3368cc27930db8e70d4dd9c8be4857bf661dcf20c64f30b806ce3c3cfcf733a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n3.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n3.labels16le.bin.gz",
+      "sha256": "40913e7dfc6f2e75344b78f380ac943332f49b5755f365a974f278966ef6c849",
+      "bytes": 24,
+      "source_sha256": "40913e7dfc6f2e75344b78f380ac943332f49b5755f365a974f278966ef6c849",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n4.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n4.g6.gz",
+      "sha256": "b9242c873808046dfa2b763d4eb1b27f235e09026bcb1f54ace7150a6793bcb2",
+      "bytes": 38,
+      "source_sha256": "b9242c873808046dfa2b763d4eb1b27f235e09026bcb1f54ace7150a6793bcb2",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n4.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n4.labels16le.bin.gz",
+      "sha256": "4a5782eb58fdafc7a7f71da17273848bf23f39d7e4290b06c45b8147bf5f790b",
+      "bytes": 32,
+      "source_sha256": "4a5782eb58fdafc7a7f71da17273848bf23f39d7e4290b06c45b8147bf5f790b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n5.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n5.g6.gz",
+      "sha256": "fd40901e5a6a940a072f694f586591e056223bccaff06dc7576ca1a5d3285e88",
+      "bytes": 76,
+      "source_sha256": "fd40901e5a6a940a072f694f586591e056223bccaff06dc7576ca1a5d3285e88",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n5.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n5.labels16le.bin.gz",
+      "sha256": "e4f7366dba4cccbcbe807a0cab1f1019cc81be0147a436be07fc2d97f0e2097b",
+      "bytes": 54,
+      "source_sha256": "e4f7366dba4cccbcbe807a0cab1f1019cc81be0147a436be07fc2d97f0e2097b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n6.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n6.g6.gz",
+      "sha256": "483fd38e804ab1237ac3e265d303507f34d14e073d5a5da84332a0924df6a43b",
+      "bytes": 256,
+      "source_sha256": "483fd38e804ab1237ac3e265d303507f34d14e073d5a5da84332a0924df6a43b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n6.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n6.labels16le.bin.gz",
+      "sha256": "61d60fe1d9cc763009401c5b329601cf1c57b37c21cee044fa6fced3bf1225ae",
+      "bytes": 175,
+      "source_sha256": "61d60fe1d9cc763009401c5b329601cf1c57b37c21cee044fa6fced3bf1225ae",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n7.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n7.g6.gz",
+      "sha256": "b63a0d331a95544e26b0577c65168bad1f00c05e82be8b4abdae0b245c944cef",
+      "bytes": 1842,
+      "source_sha256": "b63a0d331a95544e26b0577c65168bad1f00c05e82be8b4abdae0b245c944cef",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n7.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n7.labels16le.bin.gz",
+      "sha256": "ab9975ab8b6abbe0cafb651ff7da967b12f510218f3fcbc9cfab6190be40bdaa",
+      "bytes": 1029,
+      "source_sha256": "ab9975ab8b6abbe0cafb651ff7da967b12f510218f3fcbc9cfab6190be40bdaa",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n8.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n8.g6.gz",
+      "sha256": "c568abb8db40489794d8d70c1c3aee7e7d2290716ae32f7b6521ed64157d5951",
+      "bytes": 26579,
+      "source_sha256": "c568abb8db40489794d8d70c1c3aee7e7d2290716ae32f7b6521ed64157d5951",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n8.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n8.labels16le.bin.gz",
+      "sha256": "48baf0127333f014b221e3b9c8ad4fb39e2a0dddfce03b1b7db8143ee020bbbd",
+      "bytes": 13094,
+      "source_sha256": "48baf0127333f014b221e3b9c8ad4fb39e2a0dddfce03b1b7db8143ee020bbbd",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n9.g6.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n9.g6.gz",
+      "sha256": "cfed14154d5e75e322b43efbca1de2250eb840c0e4ba20396685b1fa8fc26292",
+      "bytes": 623955,
+      "source_sha256": "cfed14154d5e75e322b43efbca1de2250eb840c0e4ba20396685b1fa8fc26292",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\data\\connected_n9.labels16le.bin.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\data\\connected_n9.labels16le.bin.gz",
+      "sha256": "ed82583dc99a70a5c1cfc5ed104aced2549afe2967b4e4a2340aa201e8b190d7",
+      "bytes": 275129,
+      "source_sha256": "ed82583dc99a70a5c1cfc5ed104aced2549afe2967b4e4a2340aa201e8b190d7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\reports\\connected_conjecture_20261211.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\reports\\connected_conjecture_20261211.html",
+      "sha256": "8ae958a40b6012ebebf515276915f8e5485f1b98ce171ec29373637044ef3136",
+      "bytes": 1488971,
+      "source_sha256": "8ae958a40b6012ebebf515276915f8e5485f1b98ce171ec29373637044ef3136",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\reports\\connected_conjecture_20261211.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\reports\\connected_conjecture_20261211.pdf",
+      "sha256": "e8f12bca29908ae71a708f6b83548db24be871b8b86e9b3e41f3bfabdb89b5b3",
+      "bytes": 148465,
+      "source_sha256": "e8f12bca29908ae71a708f6b83548db24be871b8b86e9b3e41f3bfabdb89b5b3",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\reports\\connected_report_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\reports\\connected_report_fa.md",
+      "sha256": "eba090478d0c40a4d79ac85b1c830e574281d9eb4d4eb4ea43e1c6308035e528",
+      "bytes": 6467,
+      "source_sha256": "eba090478d0c40a4d79ac85b1c830e574281d9eb4d4eb4ea43e1c6308035e528",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\tools\\build_nauty.ps1",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\tools\\build_nauty.ps1",
+      "sha256": "f0a7c9e3bf6512bbd5c87911f9b9c6d7f536a6d9f5b3b3e53f211d44efa7d870",
+      "bytes": 1306,
+      "source_sha256": "f0a7c9e3bf6512bbd5c87911f9b9c6d7f536a6d9f5b3b3e53f211d44efa7d870",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\tools\\COPYRIGHT",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\tools\\COPYRIGHT",
+      "sha256": "e7e1cb03b4962e46e38084f24ef134dd7582a7f9e19e9cd81145ed6c71bea51c",
+      "bytes": 2234,
+      "source_sha256": "e7e1cb03b4962e46e38084f24ef134dd7582a7f9e19e9cd81145ed6c71bea51c",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\tools\\genbg.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\tools\\genbg.exe",
+      "sha256": "067b4fb34a151f4ce04d11cebd69cc6fc4e5ac39ac300d9bfb4d3f748a9e03f7",
+      "bytes": 280069,
+      "source_sha256": "067b4fb34a151f4ce04d11cebd69cc6fc4e5ac39ac300d9bfb4d3f748a9e03f7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\tools\\geng.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\tools\\geng.exe",
+      "sha256": "f692a15cc956e602fd509625138a872b33b2d7acfea9e977737bee17253f8601",
+      "bytes": 301331,
+      "source_sha256": "f692a15cc956e602fd509625138a872b33b2d7acfea9e977737bee17253f8601",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\tools\\nauty2_9_3.tar.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\tools\\nauty2_9_3.tar.gz",
+      "sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+      "bytes": 5496724,
+      "source_sha256": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n10_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n10_search.json",
+      "sha256": "9ff29df032ab0882034ac1059c7ba4b0842d893178895ed9f236d8271728e444",
+      "bytes": 98,
+      "source_sha256": "9ff29df032ab0882034ac1059c7ba4b0842d893178895ed9f236d8271728e444",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n10_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n10_validation.json",
+      "sha256": "224ef9c24dcc9f52bdc3585311c2c4f24bc306db5208aa384c21d32a5cb46f78",
+      "bytes": 92,
+      "source_sha256": "224ef9c24dcc9f52bdc3585311c2c4f24bc306db5208aa384c21d32a5cb46f78",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_enumeration.log",
+      "sha256": "89587588e9abafa4b264d1f65104729f006532dbede7284ae0649eea9cac02ed",
+      "bytes": 166,
+      "source_sha256": "89587588e9abafa4b264d1f65104729f006532dbede7284ae0649eea9cac02ed",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_search.json",
+      "sha256": "33c3d9121c570318ec54a8ac70d33c13b405d8f05bb682b457f65dea1cf88e0d",
+      "bytes": 80,
+      "source_sha256": "33c3d9121c570318ec54a8ac70d33c13b405d8f05bb682b457f65dea1cf88e0d",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n1_validation.json",
+      "sha256": "e1117c44aa92da9ba0507dad0ec8a52b4caefbef0c538d78e915a3203d4e19f4",
+      "bytes": 85,
+      "source_sha256": "e1117c44aa92da9ba0507dad0ec8a52b4caefbef0c538d78e915a3203d4e19f4",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_enumeration.log",
+      "sha256": "c8e34a9bf2455cb2b6e71d0c51128e162d9cba907104231b382596d3f86c8b36",
+      "bytes": 166,
+      "source_sha256": "c8e34a9bf2455cb2b6e71d0c51128e162d9cba907104231b382596d3f86c8b36",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_search.json",
+      "sha256": "d7e9d4d4053ef50eeee854eb8b2ac6b6e0e40633a914aa011c28b89956044d24",
+      "bytes": 80,
+      "source_sha256": "d7e9d4d4053ef50eeee854eb8b2ac6b6e0e40633a914aa011c28b89956044d24",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n2_validation.json",
+      "sha256": "e1117c44aa92da9ba0507dad0ec8a52b4caefbef0c538d78e915a3203d4e19f4",
+      "bytes": 85,
+      "source_sha256": "e1117c44aa92da9ba0507dad0ec8a52b4caefbef0c538d78e915a3203d4e19f4",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_enumeration.log",
+      "sha256": "b9a96102cdbe77f4750212d14ded943b363bd7097dd53ab0c3b6f39f7c9768cf",
+      "bytes": 168,
+      "source_sha256": "b9a96102cdbe77f4750212d14ded943b363bd7097dd53ab0c3b6f39f7c9768cf",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_search.json",
+      "sha256": "35442e302bd2a30b0b01a9b9e370f56ed0876c30cfa8a58c146fbc1182b3f3ee",
+      "bytes": 80,
+      "source_sha256": "35442e302bd2a30b0b01a9b9e370f56ed0876c30cfa8a58c146fbc1182b3f3ee",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n3_validation.json",
+      "sha256": "dcf7b126fdfba8200276ca384dfa750043f4f4e35f65386ce028923ad9b6a297",
+      "bytes": 85,
+      "source_sha256": "dcf7b126fdfba8200276ca384dfa750043f4f4e35f65386ce028923ad9b6a297",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_enumeration.log",
+      "sha256": "4cee4cbaab577fc0c1c381d44b9f334fad28d1ec9881c10e6049de2cfd5d95ca",
+      "bytes": 168,
+      "source_sha256": "4cee4cbaab577fc0c1c381d44b9f334fad28d1ec9881c10e6049de2cfd5d95ca",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_search.json",
+      "sha256": "fb84e9c0f7e0308556dff21b0c1abb3bdf3cb0fcd667955fa84bb86262cd46d8",
+      "bytes": 82,
+      "source_sha256": "fb84e9c0f7e0308556dff21b0c1abb3bdf3cb0fcd667955fa84bb86262cd46d8",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n4_validation.json",
+      "sha256": "0c9a124c1f7d4f34a39d91b06b32bc97d2db354bc0e2cc89e5060e692a64384b",
+      "bytes": 85,
+      "source_sha256": "0c9a124c1f7d4f34a39d91b06b32bc97d2db354bc0e2cc89e5060e692a64384b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_enumeration.log",
+      "sha256": "419ffbeabdbe8fc5ae41597dbe9c6c33a78ea2257c0bcb9c553c86ac9f5d3295",
+      "bytes": 170,
+      "source_sha256": "419ffbeabdbe8fc5ae41597dbe9c6c33a78ea2257c0bcb9c553c86ac9f5d3295",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_search.json",
+      "sha256": "ebce80e3bf819c9d3cdacf6e4f8fd4abaaed79c127139acc9b8598491b645263",
+      "bytes": 84,
+      "source_sha256": "ebce80e3bf819c9d3cdacf6e4f8fd4abaaed79c127139acc9b8598491b645263",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n5_validation.json",
+      "sha256": "7fd0d4a72593333b9c97e1edf7df91b79d03572b75a20bd7989e65b3c66a28f8",
+      "bytes": 86,
+      "source_sha256": "7fd0d4a72593333b9c97e1edf7df91b79d03572b75a20bd7989e65b3c66a28f8",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_enumeration.log",
+      "sha256": "ae25bb5bb6e3b7cbc27a3d73e5420c6c0ce5fe47cfa7f7cb614d43557a351fdf",
+      "bytes": 171,
+      "source_sha256": "ae25bb5bb6e3b7cbc27a3d73e5420c6c0ce5fe47cfa7f7cb614d43557a351fdf",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_search.json",
+      "sha256": "34815035908c96923900f7a76961fa064a9c7e2d1660cb935adffbe6b9dfd5e7",
+      "bytes": 86,
+      "source_sha256": "34815035908c96923900f7a76961fa064a9c7e2d1660cb935adffbe6b9dfd5e7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n6_validation.json",
+      "sha256": "74b9d2639af595aa9e05d2873c003e84f084138ceb71326c82a47da40b6a60ea",
+      "bytes": 87,
+      "source_sha256": "74b9d2639af595aa9e05d2873c003e84f084138ceb71326c82a47da40b6a60ea",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_enumeration.log",
+      "sha256": "b81cf4e37133889a19d65c826bf3e5fb738666bb15bf2a10e11a51b22bfe89b9",
+      "bytes": 171,
+      "source_sha256": "b81cf4e37133889a19d65c826bf3e5fb738666bb15bf2a10e11a51b22bfe89b9",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_search.json",
+      "sha256": "14a899120ee947dcb0a516d9f4ccc7e72522f62d9d04956c584b19e1e6853c5f",
+      "bytes": 88,
+      "source_sha256": "14a899120ee947dcb0a516d9f4ccc7e72522f62d9d04956c584b19e1e6853c5f",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n7_validation.json",
+      "sha256": "6366cac932bf015982fb9ab178538fd0a15d07519c0f3f3d8aebe3ff77ee079b",
+      "bytes": 87,
+      "source_sha256": "6366cac932bf015982fb9ab178538fd0a15d07519c0f3f3d8aebe3ff77ee079b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_enumeration.log",
+      "sha256": "19242f04f15211eade5816d599ce7ce38d749e1e8e914c5f26f4faf5fbcaa109",
+      "bytes": 173,
+      "source_sha256": "19242f04f15211eade5816d599ce7ce38d749e1e8e914c5f26f4faf5fbcaa109",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_search.json",
+      "sha256": "f45767d9d7f0f14b7516ad66b2d445427433bfe968641bcb055d74668c287a21",
+      "bytes": 91,
+      "source_sha256": "f45767d9d7f0f14b7516ad66b2d445427433bfe968641bcb055d74668c287a21",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n8_validation.json",
+      "sha256": "35d0dcab81c4e86bb2033909058b102308b8e9274c3a55ea4e2f2a23f1a3d15a",
+      "bytes": 89,
+      "source_sha256": "35d0dcab81c4e86bb2033909058b102308b8e9274c3a55ea4e2f2a23f1a3d15a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_enumeration.log",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_enumeration.log",
+      "sha256": "91854b36b306d62324eca02b75c59f668d532cee3401a11acfff2bf4afbe1466",
+      "bytes": 174,
+      "source_sha256": "91854b36b306d62324eca02b75c59f668d532cee3401a11acfff2bf4afbe1466",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_search.json",
+      "sha256": "eb49c7e714e7a2b0c461029ba90e64347a344c074e7a25b0842480a5f130c009",
+      "bytes": 93,
+      "source_sha256": "eb49c7e714e7a2b0c461029ba90e64347a344c074e7a25b0842480a5f130c009",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\connected_n9_validation.json",
+      "sha256": "ac16329542cd6a27e6de07ab7c75818fb1df444e19da3392295f271dfa05f8aa",
+      "bytes": 90,
+      "source_sha256": "ac16329542cd6a27e6de07ab7c75818fb1df444e19da3392295f271dfa05f8aa",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\manifest.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\manifest.json",
+      "sha256": "099dc26c0b4e8584d5e4e3706aadc3f354e7f69bee20fd008074ee12e6d21629",
+      "bytes": 6200,
+      "source_sha256": "099dc26c0b4e8584d5e4e3706aadc3f354e7f69bee20fd008074ee12e6d21629",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\connected-graph-3-cordial-conjecture\\validation\\verifier_rejection_tests.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\connected-graph-3-cordial-conjecture\\validation\\verifier_rejection_tests.json",
+      "sha256": "8dbf90ec96caf8f65d64ae317c9f93d88ab6de2f6cfb787773b01cafd316c139",
+      "bytes": 626,
+      "source_sha256": "8dbf90ec96caf8f65d64ae317c9f93d88ab6de2f6cfb787773b01cafd316c139",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\context_brief_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\context_brief_fa.md",
+      "sha256": "da80c0e8762af5c4b0c7ec388464b827d3a7801e0a9efe0dac7dfa484d768886",
+      "bytes": 5169,
+      "source_sha256": "da80c0e8762af5c4b0c7ec388464b827d3a7801e0a9efe0dac7dfa484d768886",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\README.md",
+      "sha256": "bb4385b2529b0b628879c1ebf3d378438863b7f43583bb25f5686d30a1d04437",
+      "bytes": 1120,
+      "source_sha256": "bb4385b2529b0b628879c1ebf3d378438863b7f43583bb25f5686d30a1d04437",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\search_survey.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\search_survey.py",
+      "sha256": "fd0aa16a44e42af0df44c4ab77b6fa695c5d99edec89aedc7240d2d72f95e4e7",
+      "bytes": 1013,
+      "source_sha256": "fd0aa16a44e42af0df44c4ab77b6fa695c5d99edec89aedc7240d2d72f95e4e7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\section_index.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\section_index.json",
+      "sha256": "5d59973a1c6fdc19aab0a38efe998c3e1d9235a94893cb232312b64a0dffd9e7",
+      "bytes": 1520,
+      "source_sha256": "5d59973a1c6fdc19aab0a38efe998c3e1d9235a94893cb232312b64a0dffd9e7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\survey_metadata.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\survey_metadata.json",
+      "sha256": "9de7d88f208f39ef4775e50b9531ca0c359b416a063692a79a956dfcc142636e",
+      "bytes": 928,
+      "source_sha256": "9de7d88f208f39ef4775e50b9531ca0c359b416a063692a79a956dfcc142636e",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\survey_pages.jsonl.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\survey_pages.jsonl.gz",
+      "sha256": "1e8601a349699b6a41875c706272514bc421a7fff1b04406e0f41fd47ca61298",
+      "bytes": 623755,
+      "source_sha256": "1e8601a349699b6a41875c706272514bc421a7fff1b04406e0f41fd47ca61298",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\survey_summary_20261211.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\survey_summary_20261211.html",
+      "sha256": "a52f216fd2edc8cd4b7c037d06baa0f20138cb74c74e8395594e0c054729aefe",
+      "bytes": 1499486,
+      "source_sha256": "a52f216fd2edc8cd4b7c037d06baa0f20138cb74c74e8395594e0c054729aefe",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\survey_summary_20261211.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\survey_summary_20261211.pdf",
+      "sha256": "d405d136ffdce7a5706b3e6e3b481711c42c1f74db9244f7d43e13c7b1775b02",
+      "bytes": 180673,
+      "source_sha256": "d405d136ffdce7a5706b3e6e3b481711c42c1f74db9244f7d43e13c7b1775b02",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\graph-labeling-survey-summary\\survey_summary_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\All graph labels\\summary\\survey_summary_fa.md",
+      "sha256": "b1cf1fec730f7797b3eadbb244adb72b59896a9f89ece049ad117f2773463f6f",
+      "bytes": 10658,
+      "source_sha256": "b1cf1fec730f7797b3eadbb244adb72b59896a9f89ece049ad117f2773463f6f",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\proofs\\PROOF_complement_transfer_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\01_proofs\\continuation_20261211\\PROOF_complement_transfer_fa.md",
+      "sha256": "f4f0ab7f371aac57d545e6e394331263dbb9c6654c6365af08de0122af968a27",
+      "bytes": 13091,
+      "source_sha256": "f4f0ab7f371aac57d545e6e394331263dbb9c6654c6365af08de0122af968a27",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\balanced_remainder2_tables.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\balanced_remainder2_tables.json",
+      "sha256": "495e69893a7498064724c1df635cead50ef0a299f9b87282a32a1373301d1a9a",
+      "bytes": 4014,
+      "source_sha256": "495e69893a7498064724c1df635cead50ef0a299f9b87282a32a1373301d1a9a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\certify_g6.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\certify_g6.cpp",
+      "sha256": "68c88985078f5310d488b5c371172c79060670c232126768ca60c79f92386940",
+      "bytes": 3845,
+      "source_sha256": "68c88985078f5310d488b5c371172c79060670c232126768ca60c79f92386940",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\certify_g6.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\certify_g6.exe",
+      "sha256": "b7475525ba4fc51639a6a70fa681fd555ed6ed44132cb28deeb136984798d87a",
+      "bytes": 236621,
+      "source_sha256": "b7475525ba4fc51639a6a70fa681fd555ed6ed44132cb28deeb136984798d87a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\complement_examples.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\complement_examples.cpp",
+      "sha256": "496c75f46a4f5ba0976ba9b5f514369da3caa0fb6eb13ec776b27400878965d8",
+      "bytes": 1050,
+      "source_sha256": "496c75f46a4f5ba0976ba9b5f514369da3caa0fb6eb13ec776b27400878965d8",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\complement_examples.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\complement_examples.exe",
+      "sha256": "4b3521b5ca9cd576c17d07d4f1f7baed9627a9130089557742ff34edc4e09c42",
+      "bytes": 220025,
+      "source_sha256": "4b3521b5ca9cd576c17d07d4f1f7baed9627a9130089557742ff34edc4e09c42",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\genbg.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\genbg.exe",
+      "sha256": "067b4fb34a151f4ce04d11cebd69cc6fc4e5ac39ac300d9bfb4d3f748a9e03f7",
+      "bytes": 280069,
+      "source_sha256": "067b4fb34a151f4ce04d11cebd69cc6fc4e5ac39ac300d9bfb4d3f748a9e03f7",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\sum_balanced_core.hpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\sum_balanced_core.hpp",
+      "sha256": "6d7b68bf6350ae52a5a6e37b51d7c984a8d759115dadea236fd4019ef2159b5d",
+      "bytes": 3839,
+      "source_sha256": "6d7b68bf6350ae52a5a6e37b51d7c984a8d759115dadea236fd4019ef2159b5d",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\sum_core_package.hpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\sum_core_package.hpp",
+      "sha256": "7f58552dfb69800187b12d88c529c418156b84c62718f1bce82d3f6a47f95c35",
+      "bytes": 2620,
+      "source_sha256": "7f58552dfb69800187b12d88c529c418156b84c62718f1bce82d3f6a47f95c35",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\sum_family.hpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\sum_family.hpp",
+      "sha256": "6ed97e47a85a47ef476e7ac94085fb8bdd3deebb78a2d5841e28b4ff9ae045aa",
+      "bytes": 8715,
+      "source_sha256": "6ed97e47a85a47ef476e7ac94085fb8bdd3deebb78a2d5841e28b4ff9ae045aa",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\test_complement.py",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\test_complement.py",
+      "sha256": "d2f53eb9244be96b305d47eab08be28c61436b94088d61fdb4bc57d37c3893ad",
+      "bytes": 3250,
+      "source_sha256": "d2f53eb9244be96b305d47eab08be28c61436b94088d61fdb4bc57d37c3893ad",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\verify_witnesses.cpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\verify_witnesses.cpp",
+      "sha256": "713557e2e9dd07ae018775506f1b362d6a00647688628529b7133dd1331c0a98",
+      "bytes": 5446,
+      "source_sha256": "713557e2e9dd07ae018775506f1b362d6a00647688628529b7133dd1331c0a98",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\verify_witnesses.exe",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\verify_witnesses.exe",
+      "sha256": "351aa2afdceb0aec1dbbb1ea94e9909f56d8a223c4df7e17875fc77fcc099ae4",
+      "bytes": 174059,
+      "source_sha256": "351aa2afdceb0aec1dbbb1ea94e9909f56d8a223c4df7e17875fc77fcc099ae4",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\code\\continuation_20261115\\search_core.hpp",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\continuation_20261115\\search_core.hpp",
+      "sha256": "bc64b8ab4c546fd3895da341d82cc3cb8a161677dc773d3b1ccd16700b82f796",
+      "bytes": 2628,
+      "source_sha256": "bc64b8ab4c546fd3895da341d82cc3cb8a161677dc773d3b1ccd16700b82f796",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\certificates\\n11_t3_witnesses.tsv.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211\\n11_t3_witnesses.tsv.gz",
+      "sha256": "440318505f10da588004f2e7fcae6cea8b9020e6c256fe3358d88da16014a96b",
+      "bytes": 91171,
+      "source_sha256": "440318505f10da588004f2e7fcae6cea8b9020e6c256fe3358d88da16014a96b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\certificates\\n11_t8_witnesses.tsv.gz",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\03_certificates\\continuation_20261211\\n11_t8_witnesses.tsv.gz",
+      "sha256": "29a8e35121ec989bd971a8f57527e6beaa4cd20e379b690234eed083595b4e1d",
+      "bytes": 91191,
+      "source_sha256": "29a8e35121ec989bd971a8f57527e6beaa4cd20e379b690234eed083595b4e1d",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\graphs\\g_n11_t3.g6",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\04_graphs\\continuation_20261211\\g_n11_t3.g6",
+      "sha256": "f63fabf7bdac4ac523e43d57fd3afa91c18652ba2b5199464048e4681f79b88b",
+      "bytes": 313068,
+      "source_sha256": "f63fabf7bdac4ac523e43d57fd3afa91c18652ba2b5199464048e4681f79b88b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\balanced_remainder2_tables.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\balanced_remainder2_tables.json",
+      "sha256": "495e69893a7498064724c1df635cead50ef0a299f9b87282a32a1373301d1a9a",
+      "bytes": 4014,
+      "source_sha256": "495e69893a7498064724c1df635cead50ef0a299f9b87282a32a1373301d1a9a",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\complement_examples.txt",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\complement_examples.txt",
+      "sha256": "a6b6d9e17fa0fdfdb9e23e77595357c4bfb37a0848e8fa449ec818ea8a2e45c5",
+      "bytes": 174,
+      "source_sha256": "a6b6d9e17fa0fdfdb9e23e77595357c4bfb37a0848e8fa449ec818ea8a2e45c5",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\complement_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\complement_validation.json",
+      "sha256": "44106062944436d97fb668bac6cf08627247a42a97eb9304551eaafe5b1ba69b",
+      "bytes": 812,
+      "source_sha256": "44106062944436d97fb668bac6cf08627247a42a97eb9304551eaafe5b1ba69b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\n11_t3_search.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\n11_t3_search.json",
+      "sha256": "1359c5c8f8de524754275a93faecf0f391a82c2303a26371c1f464fc1d979572",
+      "bytes": 148,
+      "source_sha256": "1359c5c8f8de524754275a93faecf0f391a82c2303a26371c1f464fc1d979572",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\n11_t3_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\n11_t3_validation.json",
+      "sha256": "b81a55731cee834e9aa89ffaf856be216022a994ad23a067bb330a149c3d2f74",
+      "bytes": 113,
+      "source_sha256": "b81a55731cee834e9aa89ffaf856be216022a994ad23a067bb330a149c3d2f74",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\validation\\n11_t8_validation.json",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\05_validation\\continuation_20261211\\n11_t8_validation.json",
+      "sha256": "b81a55731cee834e9aa89ffaf856be216022a994ad23a067bb330a149c3d2f74",
+      "bytes": 113,
+      "source_sha256": "b81a55731cee834e9aa89ffaf856be216022a994ad23a067bb330a149c3d2f74",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\reports\\ala_complement_20261211.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261211\\ala_complement_20261211.html",
+      "sha256": "9e6498bfe7a5b8c1e53d858dd590bcaba3881afa9cc3bca41e3fe450be9af7f4",
+      "bytes": 1561133,
+      "source_sha256": "9e6498bfe7a5b8c1e53d858dd590bcaba3881afa9cc3bca41e3fe450be9af7f4",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\reports\\ala_complement_20261211.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\06_reports\\continuation_20261211\\ala_complement_20261211.pdf",
+      "sha256": "6e1dd39196c2563908cfa0441c9e2426f1db5d729debe32ef9dabbc0faaaf50b",
+      "bytes": 178680,
+      "source_sha256": "6e1dd39196c2563908cfa0441c9e2426f1db5d729debe32ef9dabbc0faaaf50b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\README.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261211\\README.md",
+      "sha256": "3491a4e867f77f28ac9a2371d8b165a87c93516b77f5dedebc2bfaaaa6701fb1",
+      "bytes": 2567,
+      "source_sha256": "f16e3b701c8d41263683abe2128a57ebd1cba912ce8ae73ad51bde2ed28e0dd0",
+      "adapted_for_destination": true
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\reports\\ala_complement_20261211.html",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\source\\ala_complement_20261211.html",
+      "sha256": "9e6498bfe7a5b8c1e53d858dd590bcaba3881afa9cc3bca41e3fe450be9af7f4",
+      "bytes": 1561133,
+      "source_sha256": "9e6498bfe7a5b8c1e53d858dd590bcaba3881afa9cc3bca41e3fe450be9af7f4",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\reports\\ala_complement_20261211.pdf",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\ala_complement_20261211.pdf",
+      "sha256": "6e1dd39196c2563908cfa0441c9e2426f1db5d729debe32ef9dabbc0faaaf50b",
+      "bytes": 178680,
+      "source_sha256": "6e1dd39196c2563908cfa0441c9e2426f1db5d729debe32ef9dabbc0faaaf50b",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\3-cordial-additive\\continuation_20261211\\proofs\\PROOF_complement_transfer_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\3-cordial-additive\\source\\PROOF_complement_transfer_20261211_fa.md",
+      "sha256": "f4f0ab7f371aac57d545e6e394331263dbb9c6654c6365af08de0122af968a27",
+      "bytes": 13091,
+      "source_sha256": "f4f0ab7f371aac57d545e6e394331263dbb9c6654c6365af08de0122af968a27",
+      "adapted_for_destination": false
+    },
+    {
+      "source": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\outputs\\research_update_20261211_fa.md",
+      "destination": "C:\\0Me\\IUST\\Graceful\\Book\\Mehrshad\\research_update_20261211_fa.md",
+      "sha256": "5325e17974fa9c02e686139340caeae3c1f946ff72dc1d61676e958744762b08",
+      "bytes": 1775,
+      "source_sha256": "91e9053e7b4a9d327f5a54600bf9431ac0d2fead795d8c233f7dc9cbf4e87746",
+      "adapted_for_destination": true
+    }
+  ],
+  "active_status_files": [
+    "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\README.md",
+    "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\07_notes\\LATEST_STATUS.md"
+  ],
+  "source_documents_preserved": true,
+  "note": "Hashes describe final published files; adapted Markdown links and instructions are marked explicitly."
+}

@@ -1,0 +1,6 @@
+{
+  "full_graphs_checked": 450,
+  "negative_tests_rejected": 1,
+  "failures": 0,
+  "scope": "Independent explicit core, degree, simplicity, injectivity and all edge-difference checks."
+}

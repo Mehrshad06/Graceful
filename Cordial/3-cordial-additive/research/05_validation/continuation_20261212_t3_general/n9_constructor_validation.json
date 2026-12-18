@@ -1,0 +1,320 @@
+{
+  "status": "PASS",
+  "input": "work\\continuation_20261212_t3_general\\g_n9_t3.g6",
+  "source_sha256": "f5cc24a0de45467b7a63654ffe48e2eacbee7813b5109c492a7ce40598b84cc9",
+  "cores_constructed_and_independently_checked": 224,
+  "root_cases": {
+    "ordinary": 215,
+    "one_zero_two_directions": 7,
+    "one_zero_pair_triangle": 2
+  },
+  "seconds": 0.023298300000078598,
+  "method": "matching + cycle coloring + root cancellation; no vertex-label search",
+  "examples": {
+    "ordinary": {
+      "graph6": "Q??????wF?R?@oEG?wAH?EG?b??",
+      "adjacency": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          6
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          3,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          4,
+          6,
+          7
+        ]
+      ],
+      "witness": {
+        "n": 9,
+        "t": 3,
+        "B": [
+          0,
+          2,
+          1,
+          1,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        "C": [
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matching_C_to_B": [
+          0,
+          1,
+          3,
+          7,
+          4,
+          6,
+          5,
+          8,
+          2
+        ],
+        "cycles_B": [
+          [
+            0,
+            2,
+            1,
+            8,
+            3,
+            4
+          ],
+          [
+            5,
+            6,
+            7
+          ]
+        ],
+        "root_case": "ordinary"
+      }
+    },
+    "one_zero_two_directions": {
+      "graph6": "Q??????wE_P_AoKG?[?X?H_@P??",
+      "adjacency": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          8
+        ],
+        [
+          0,
+          4,
+          7
+        ],
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          2,
+          6,
+          7
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          5,
+          8
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "witness": {
+        "n": 9,
+        "t": 3,
+        "B": [
+          0,
+          0,
+          2,
+          1,
+          2,
+          2,
+          1,
+          1,
+          0
+        ],
+        "C": [
+          0,
+          1,
+          2,
+          2,
+          0,
+          2,
+          1,
+          0,
+          1
+        ],
+        "matching_C_to_B": [
+          0,
+          1,
+          4,
+          6,
+          8,
+          7,
+          5,
+          2,
+          3
+        ],
+        "cycles_B": [
+          [
+            0,
+            3,
+            2,
+            1,
+            7,
+            4,
+            8,
+            6,
+            5
+          ]
+        ],
+        "root_case": "one_zero_two_directions"
+      }
+    },
+    "one_zero_pair_triangle": {
+      "graph6": "Q??????wCoI__oIG?s@I?Q_?P_?",
+      "adjacency": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          7
+        ],
+        [
+          0,
+          4,
+          6
+        ],
+        [
+          1,
+          2,
+          8
+        ],
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          5,
+          7
+        ],
+        [
+          3,
+          6,
+          8
+        ],
+        [
+          4,
+          5,
+          8
+        ]
+      ],
+      "witness": {
+        "n": 9,
+        "t": 3,
+        "B": [
+          0,
+          1,
+          2,
+          1,
+          1,
+          0,
+          0,
+          2,
+          2
+        ],
+        "C": [
+          1,
+          2,
+          1,
+          2,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "matching_C_to_B": [
+          0,
+          3,
+          1,
+          6,
+          2,
+          5,
+          7,
+          4,
+          8
+        ],
+        "cycles_B": [
+          [
+            0,
+            4,
+            8,
+            6,
+            1,
+            2,
+            5,
+            3,
+            7
+          ]
+        ],
+        "root_case": "one_zero_pair_triangle"
+      }
+    }
+  }
+}

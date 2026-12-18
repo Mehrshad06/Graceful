@@ -1,0 +1,15 @@
+{
+  "t1": {
+    "count_checks": 27000,
+    "direct_walks": 8000
+  },
+  "t2_and_dense": {
+    "cycle_partitions": 5603,
+    "direct_walks": 129033
+  },
+  "all_t_conditional_formula": {
+    "direct_walks": 9765,
+    "n_max": 30
+  },
+  "status": "PASS"
+}

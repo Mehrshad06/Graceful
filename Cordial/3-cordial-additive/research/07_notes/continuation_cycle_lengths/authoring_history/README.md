@@ -1,0 +1,1 @@
+Historical authoring helpers use workspace C:/Users/User/Documents/Codex/2026-12-08/c-me-graceful-3cordial-mehrshad-3. The published renderer is research/06_reports/continuation_cycle_lengths/source/build_project.mjs. Mathematical entry point: research/02_code/continuation_cycle_lengths/construct_extended.py.

@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-11",
+  "phase": "t3 continuation",
+  "counts": {
+    "n12_t3": 56349,
+    "n13_t3": 481309
+  },
+  "generator": "nauty 2.9.3 genbg -d3 -D3 N N; no connectedness restriction",
+  "unrestricted_t3_proved": false,
+  "data": {
+    "n12_t3_witnesses.tsv": {
+      "path": "certificates/n12_t3_witnesses.tsv.gz",
+      "sha256": "5cb834b2f2a828e52afdc2bcf5f6805bcda32a077c3ea92118b49fffe548cc49",
+      "bytes": 11597409,
+      "gzip_sha256": "374e05ca5af79cd29d32b106e5ca545134d6a42abab91ca09ab7935b45348f00",
+      "gzip_bytes": 680017
+    },
+    "n12_t9_witnesses.tsv": {
+      "path": "certificates/n12_t9_witnesses.tsv.gz",
+      "sha256": "52d6f69e0515f16d4c32c3f0a8bd9965e273b68836091e165bab76877c12d590",
+      "bytes": 11597409,
+      "gzip_sha256": "d669dfd5cfcb71092426c1c22f36057a8478ee6cf84655e87fe3c03c8a591099",
+      "gzip_bytes": 680214
+    },
+    "n13_t3_witnesses.tsv": {
+      "path": "certificates/n13_t3_witnesses.tsv.gz",
+      "sha256": "cf86dcd9295defa7ed3a2707897149148e34ff862f9344f4e499b7d8b69cc177",
+      "bytes": 113001832,
+      "gzip_sha256": "ff9310103648f886793c280c301a7018e7e51935af645137fb70d2c7541bc842",
+      "gzip_bytes": 5892350
+    },
+    "n13_t10_witnesses.tsv": {
+      "path": "certificates/n13_t10_witnesses.tsv.gz",
+      "sha256": "d61790cb75029270c0f3eef8b5c27a6a13296b65840d6e37970611af0a3237a8",
+      "bytes": 113483141,
+      "gzip_sha256": "a25e7423e87e891e63048f465751be5bf19cd383ce691fe909c38b795015b4a6",
+      "gzip_bytes": 5891829
+    },
+    "g_n12_t3.g6": {
+      "path": "graphs/g_n12_t3.g6.gz",
+      "sha256": "7c674a0d7d785f4b2879fcc16d41d01731de66dd05ff38d1458c50a091cb0066",
+      "bytes": 2761101,
+      "gzip_sha256": "66547fd5b9af8d6911b1161dfece27daf92fa3011b87e0dde2fb35d154c4a638",
+      "gzip_bytes": 345161
+    },
+    "g_n13_t3.g6": {
+      "path": "graphs/g_n13_t3.g6.gz",
+      "sha256": "5aa4c341f729388be6266f58d6c14fae2d4ec2b78430230208c3e7fff1fd8c77",
+      "bytes": 27915922,
+      "gzip_sha256": "98938c38d5f38b469a145575f59924696e7c0718cd8466db75df6570d2e6e35d",
+      "gzip_bytes": 2993081
+    },
+    "symmetry_examples.json": {
+      "path": "graphs/symmetry_examples.json.gz",
+      "sha256": "425cdb8ad7cdf1e5cb87cbc11cefc38002f4909cc57d92fe01f3535c91c9e92b",
+      "bytes": 1162744,
+      "gzip_sha256": "95da9826024db7714b6bd74dc35596ee2421a3251c3d6c75a09e416531e52eb5",
+      "gzip_bytes": 50297
+    },
+    "symmetry_matrices.txt": {
+      "path": "graphs/symmetry_matrices.txt.gz",
+      "sha256": "33793dac71eed59600de1419539ab7d5adbadaa153b7ea87d4fe7f6f56781cfa",
+      "bytes": 787596,
+      "gzip_sha256": "4f42d111f4d4eeceaa853985062579be97d7bf51c3b6b64e2c3e2a64cde647e2",
+      "gzip_bytes": 42835
+    },
+    "symmetry_witnesses.tsv": {
+      "path": "certificates/symmetry_witnesses.tsv.gz",
+      "sha256": "19760c8a2040ac1674ac0f14d03c26f9e159d619437929c6d9a2f4d8b0b4c897",
+      "bytes": 813981,
+      "gzip_sha256": "ad77df63e205d0af8985aed3b4ba1a6f7cffc03a9fb9a3e03df76a44f8d0f5df",
+      "gzip_bytes": 46008
+    }
+  }
+}

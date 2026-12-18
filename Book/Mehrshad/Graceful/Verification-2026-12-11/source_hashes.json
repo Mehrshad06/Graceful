@@ -1,0 +1,8 @@
+{
+  "core_catalog.hpp": "1208c4a49c5578d9113f1a44c0bde44bf25dfcf373c6f4f7f90d6b45029db1e4",
+  "core_templates.cpp": "2b03dc30ffb09b99e8f2d5296c11a161f7daea298e6dd7915390a44c83fadb40",
+  "even_degree_blowup.cpp": "74a5161e8f762b580feb2417d76046cfa4d943f831b5bc80e51f2ab1ce7fa036",
+  "graceful_catalog.cpp": "2b06b526aaede5dc474a5de44987739c5ef58cc9bf73f237fefff522a3b6d117",
+  "independent_verify.py": "89744de7136599ca5ea05aacd9b066cd3289455386550f3af99d54db99908d81",
+  "verify_blowup.py": "b3e96b71945862cd705f64d93307939b4651a5061c34404db97ddbe18c07e178"
+}

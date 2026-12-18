@@ -1,0 +1,50 @@
+{
+  "parts": [
+    2,
+    4
+  ],
+  "n": 6,
+  "prior_base_formula": false,
+  "certificates": [
+    {
+      "catalog_index": 8,
+      "n": 6,
+      "mode": 2,
+      "parts": [
+        2,
+        4
+      ],
+      "B": [
+        0,
+        4,
+        1,
+        5,
+        2,
+        3
+      ],
+      "C": [
+        10,
+        8,
+        6,
+        12,
+        14,
+        4
+      ],
+      "core_difference_offsets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "source_nodes": 17
+    }
+  ]
+}

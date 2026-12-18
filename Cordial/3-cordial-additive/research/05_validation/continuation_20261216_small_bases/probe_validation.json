@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "obstruction_inputs": 3,
+  "all_C_assignments_exhausted": 15309,
+  "independently_checked_positive_bases": 27,
+  "not_negative_Ala_graphs": true
+}

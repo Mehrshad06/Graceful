@@ -1,0 +1,7 @@
+{
+  "certificates": 1218,
+  "graph_checks": 74880,
+  "mixed_graph_checks": 240,
+  "negative_tests_rejected": 1220,
+  "failures": 0
+}

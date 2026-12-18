@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "name": "project_20261216_small_bases",
+      "canonical_matches": true,
+      "published_rebuild_html_identical": true
+    },
+    {
+      "name": "appendix_20261216_small_bases",
+      "canonical_matches": true,
+      "published_rebuild_html_identical": true
+    }
+  ],
+  "proof_registry_links": 21,
+  "published_cli": [
+    {
+      "input": "cyclic_n11_t4",
+      "method": "ALL_CIRCULANT_CORES",
+      "status": "PASS"
+    },
+    {
+      "input": "quartic_q4_original",
+      "method": "QUARTIC_PERIODIC_REPAIR",
+      "status": "PASS"
+    },
+    {
+      "input": "quartic_q4_complement",
+      "method": "QUARTIC_PERIODIC_REPAIR",
+      "status": "PASS"
+    },
+    {
+      "input": "fixed_B_diagnostic_1",
+      "method": "N_MINUS_3_ALL_N",
+      "status": "PASS"
+    }
+  ],
+  "saved_or_cli_witness_walks": 10,
+  "positive_nine_base_certificates": 3,
+  "independent_certificate_base_checks": 27,
+  "old_pages_pixel_identical": 110,
+  "changed_old_pages": [
+    "project:1",
+    "project:2",
+    "project:26"
+  ],
+  "visual_review": "All pages rendered. New pages, cover and TOC visually reviewed; old images compared to previously reviewed pages. No blank pages or equation overflow.",
+  "scope": "All cyclic cores and the explicit periodic family; every arbitrary regular core at all small outer sizes remains unproved."
+}

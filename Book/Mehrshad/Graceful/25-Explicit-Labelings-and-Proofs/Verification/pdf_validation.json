@@ -1,0 +1,371 @@
+{
+  "pdf_count": 25,
+  "total_pages": 166,
+  "blank_pages": 0,
+  "printed_tables": 751,
+  "documents": [
+    {
+      "pdf": "Project.pdf",
+      "pages": 24,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-01.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-02.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-03.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-04.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-05.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-06.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-07.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-08.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-09.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-10.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-11.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-12.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-13.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-14.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-15.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-16.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-17.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-18.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-19.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-20.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-21.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-22.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-23.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-00-24.jpg"
+      ]
+    },
+    {
+      "pdf": "01-Cycle-n4w\\Project.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-01-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-01-2.jpg"
+      ]
+    },
+    {
+      "pdf": "02-Disjoint-C4\\Project.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-02-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-02-2.jpg"
+      ]
+    },
+    {
+      "pdf": "03-Odd-Complete-Blocks\\Project.pdf",
+      "pages": 3,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-03-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-03-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-03-3.jpg"
+      ]
+    },
+    {
+      "pdf": "04-Even-Core-Formulas\\Project.pdf",
+      "pages": 3,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-04-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-04-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-04-3.jpg"
+      ]
+    },
+    {
+      "pdf": "05-Odd-Core-Formulas\\Project.pdf",
+      "pages": 5,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-05-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-05-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-05-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-05-4.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-05-5.jpg"
+      ]
+    },
+    {
+      "pdf": "06-Mixed-Cores\\Project.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-06-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-06-2.jpg"
+      ]
+    },
+    {
+      "pdf": "07-Even-Degree-Expansion\\Project.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-07-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-07-2.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=10\\Coefficients.pdf",
+      "pages": 3,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-08-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-08-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-08-3.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=11\\Coefficients.pdf",
+      "pages": 5,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-09-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-09-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-09-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-09-4.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-09-5.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=12\\Coefficients.pdf",
+      "pages": 4,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-10-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-10-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-10-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-10-4.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=13\\Coefficients.pdf",
+      "pages": 8,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-4.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-5.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-6.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-7.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-11-8.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=14\\Coefficients.pdf",
+      "pages": 6,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-4.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-5.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-12-6.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=15\\Coefficients.pdf",
+      "pages": 13,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-01.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-02.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-03.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-04.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-05.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-06.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-07.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-08.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-09.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-10.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-11.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-12.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-13-13.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=16\\Coefficients.pdf",
+      "pages": 9,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-3.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-4.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-5.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-6.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-7.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-8.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-14-9.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=17\\Coefficients.pdf",
+      "pages": 20,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-01.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-02.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-03.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-04.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-05.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-06.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-07.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-08.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-09.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-10.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-11.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-12.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-13.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-14.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-15.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-16.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-17.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-18.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-19.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-15-20.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=18\\Coefficients.pdf",
+      "pages": 13,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-01.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-02.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-03.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-04.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-05.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-06.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-07.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-08.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-09.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-10.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-11.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-12.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-16-13.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=19\\Coefficients.pdf",
+      "pages": 31,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-01.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-02.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-03.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-04.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-05.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-06.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-07.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-08.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-09.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-10.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-11.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-12.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-13.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-14.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-15.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-16.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-17.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-18.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-19.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-20.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-21.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-22.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-23.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-24.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-25.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-26.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-27.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-28.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-29.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-30.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-17-31.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=2\\Coefficients.pdf",
+      "pages": 1,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-18-1.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=4\\Coefficients.pdf",
+      "pages": 1,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-19-1.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=5\\Coefficients.pdf",
+      "pages": 1,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-20-1.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=6\\Coefficients.pdf",
+      "pages": 1,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-21-1.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=7\\Coefficients.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-22-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-22-2.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=8\\Coefficients.pdf",
+      "pages": 2,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-23-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-23-2.jpg"
+      ]
+    },
+    {
+      "pdf": "Appendices\\n=9\\Coefficients.pdf",
+      "pages": 3,
+      "blank_pages": [],
+      "images": [
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-24-1.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-24-2.jpg",
+        "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\pdf-final-24-3.jpg"
+      ]
+    }
+  ],
+  "contact_sheets": [
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-main-00.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-main-01.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-main-02.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-main-03.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-families-00.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-families-01.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-families-02.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-families-03.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-00.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-01.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-02.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-03.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-04.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-05.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-06.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-07.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-08.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-09.jpg",
+    "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-0me-iust-graceful-graceful-2\\work\\explicit_labelings\\previews\\contact-appendices-10.jpg"
+  ],
+  "visual_review": "All 166 pages reviewed through contact sheets; indexed formulas and the previously problematic page boundary also inspected at larger scale."
+}

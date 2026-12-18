@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "residue_patches": 81,
+  "profile_instances": 3990,
+  "outer_walks": 63840,
+  "nonrealizable_histograms_skipped": 0,
+  "residue_buffer_pairs": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "exact_oracle_comparisons": 34,
+  "projective13": "generated and structural assertions passed"
+}

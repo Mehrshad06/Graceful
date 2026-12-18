@@ -1,0 +1,37 @@
+[
+  {
+    "file": "sum_family.hpp",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\sum_family.hpp",
+    "sha256": "6ed97e47a85a47ef476e7ac94085fb8bdd3deebb78a2d5841e28b4ff9ae045aa"
+  },
+  {
+    "file": "tails.json",
+    "original": "C:\\Users\\User\\Documents\\Codex\\2026-12-08\\c-me-graceful-3cordial-mehrshad-3\\work\\tails.json",
+    "sha256": "709e1007d424e397018810b313866ad67c3c96d2b894c58cfafed9179c94eb22"
+  },
+  {
+    "file": "cubic_constructor.py",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\cubic_constructor.py",
+    "sha256": "1cba9a48a70d45afe9c8f5147363b0b612673de05320472c861473d5f5e09d7f"
+  },
+  {
+    "file": "ala_constructor.py",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\ala_constructor.py",
+    "sha256": "52038037eb08488faebd25f4c1199c0eac6924b88f4bacf6a690625014823b16"
+  },
+  {
+    "file": "outer_tails.json",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261212_t3_general\\outer_tails.json",
+    "sha256": "723c01083b72f8118d49fa17a7728d853d7d49a2d071ba3e518e98dcf137a6f6"
+  },
+  {
+    "file": "complement_cubic.py",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\complement_cubic.py",
+    "sha256": "b166610203e132d5ac1830040b0b8c2c879f15da4bc8c014e47f26004e4a4804"
+  },
+  {
+    "file": "complement_tails.json",
+    "original": "C:\\0Me\\IUST\\Graceful\\Cordial\\3-cordial-additive\\research\\02_code\\continuation_20261214_project\\complement_tails.json",
+    "sha256": "07645d7b82030827e5280e8970370cc7ac3bf21644cd0d6b3b92dd98b588763e"
+  }
+]

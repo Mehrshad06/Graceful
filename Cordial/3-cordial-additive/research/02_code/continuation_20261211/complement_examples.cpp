@@ -1,0 +1,5 @@
+#include "sum_family.hpp"
+#include <fstream>
+#include <iostream>
+using namespace std;
+int main(){int n=5;sf::Graph G{n,1,vector<string>(n,string(n,'0'))};for(int i=0;i<n;i++)G.rows[i][i]='1';auto dual=sf::complete(n,true);sf::Labels f;for(char c:string("2"))f.A.push_back(c-'0');for(char c:string("20011"))f.B.push_back(c-'0');for(char c:string("21010"))f.C.push_back(c-'0');f.D={2};if(!sf::verify(G,1,1,f))return 2;cout<<"original_labels A=2 B=20011 C=21010 D=2\nV=";sf::printV(cout,f.v);cout<<" E=";sf::printV(cout,f.e);cout<<'\n';auto same=f;bool works=sf::verify(dual,1,1,same);cout<<"same_labels_on_complement cordial="<<works<<" E=";sf::printV(cout,same.e);cout<<'\n';if(works||same.e!=sf::V{11,8,11})return 2;auto changed=sf::construct(dual,1,1);if(!sf::verify(dual,1,1,changed))return 2;cout<<"valid_complement_labels A="<<sf::labelString(changed.A)<<" B="<<sf::labelString(changed.B)<<" C="<<sf::labelString(changed.C)<<" D="<<sf::labelString(changed.D)<<"\nV=";sf::printV(cout,changed.v);cout<<" E=";sf::printV(cout,changed.e);cout<<'\n';}

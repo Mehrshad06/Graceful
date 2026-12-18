@@ -1,0 +1,2055 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "research/01_proofs/continuation_20261216_twisted_blocks/chapter_18_fa.md",
+      "bytes": 5391,
+      "sha256": "70a50528c39fdcaa6685eaf3683d65023069b5d31258afa5562ab7f42d850390"
+    },
+    {
+      "path": "research/01_proofs/continuation_20261216_twisted_blocks/PROOF_twisted_blocks_fa.md",
+      "bytes": 12809,
+      "sha256": "b3ba41ea742ee37a33b9555474ede9152bdafc721ba3bd42409d3dfa7caea0f5"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/algorithm_registry.json",
+      "bytes": 7122,
+      "sha256": "87e707e221cfb5ee614ac012cbba356e26f4af9dbaa9fc17eb0e768b05637a0b"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/construct_with_blocks.py",
+      "bytes": 1282,
+      "sha256": "6f0f845482f96ed96efa70fb1bdb1eb6d02719edf643bc19a7a7e8f308d43dbe"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/DEPENDENCY_ORIGINS.json",
+      "bytes": 4691,
+      "sha256": "053964039f9676eb42723e852eae1e3b4d99617134464109cee7f209171c764f"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/make_examples.py",
+      "bytes": 4175,
+      "sha256": "adabdf9a8e9b32f827ea368bdd1ed5fd0b653f3b1f48807da58aba06c54d2ce6"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/README.md",
+      "bytes": 3339,
+      "sha256": "e1e0f08d8209e65d0ce1d666bc8b751cf8e4ca50b4516be136ef8baef1aad783"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/twisted_blocks.py",
+      "bytes": 6048,
+      "sha256": "4ca2966bc0c7df2f3f8132c4c8ec99efc2d39f14d4082b5716cb652b8bc06b86"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/validate_blocks.py",
+      "bytes": 4969,
+      "sha256": "e3b01ad7468cfd15a9f1e02c7abd8cb7666bdb7e9a572b67f7fed0b7bbcfc50d"
+    },
+    {
+      "path": "research/02_code/continuation_20261216_twisted_blocks/validate_extensions.py",
+      "bytes": 833,
+      "sha256": "6033a84946e6f402ca27a2e52088059a688be84ab0d05e9dd8d6c6cfd38b8f3e"
+    },
+    {
+      "path": "research/03_certificates/continuation_20261216_twisted_blocks/all_outer_n11_certificates.json",
+      "bytes": 42921,
+      "sha256": "11fb24772271c8d640f279336d58049e2d4be54f81109f2478b3f2d25b632217"
+    },
+    {
+      "path": "research/03_certificates/continuation_20261216_twisted_blocks/fiber_symmetry_obstructions.json",
+      "bytes": 1639,
+      "sha256": "323b28e5097de03f70d3c2ae5a8921b3019c8d41c3ee133c54119df6b439c70e"
+    },
+    {
+      "path": "research/03_certificates/continuation_20261216_twisted_blocks/n11_examples.json",
+      "bytes": 15097,
+      "sha256": "4fe995d00c426c7dd8fe99ae5d4f1fcba6eceb3ff0e3b3199e8482d043823f1f"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n11_t4.json",
+      "bytes": 1010,
+      "sha256": "677eb30347d24e4cf6f8898b287148a0855c47d0465f008838a1572270137c3a"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n11_t5.json",
+      "bytes": 1121,
+      "sha256": "2c3279ba696bfeb512e1f15c94c48c6ff2fa1491b1c214c461ac732142d6603c"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n11_t6.json",
+      "bytes": 1232,
+      "sha256": "886025fe9503ee8ed443af2ff08973f6addc2c98f14c5cea37cc1d904ab55348"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n11_t7.json",
+      "bytes": 1343,
+      "sha256": "f4f7e9211f3d7a17b075168690677165ffeb9c9b745a846a38571a4efe3e1b8e"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n23_t18.json",
+      "bytes": 5484,
+      "sha256": "22dd220ba9d154d07764c45d9aab06dcddf10556cb5f662b5ae07170a7fe5ff0"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n23_t19.json",
+      "bytes": 5727,
+      "sha256": "27d2af8caa23283e11764a751b5700194979a9812918a0229ef4650396fa52f3"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n23_t4.json",
+      "bytes": 2082,
+      "sha256": "fb6ac40b80ffb8071f1cdac65a3adbcb7ddc7b2581e642b065cdc843a19c41cb"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/n23_t5.json",
+      "bytes": 2325,
+      "sha256": "d9169be46231849f097a72710f8611412f2d1f78cc27f3c89693de644ac56c8b"
+    },
+    {
+      "path": "research/04_graphs/continuation_20261216_twisted_blocks/README.md",
+      "bytes": 283,
+      "sha256": "3b12f225162edfef6aa229773082129f8c146bb19cc180595d06764a8ade323e"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/block_validation.json",
+      "bytes": 393,
+      "sha256": "e2f3afeccd915cfe80e79a3aa2c07c9a23dd34e1723fb19205775c0c8a221935"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/build_result.json",
+      "bytes": 208,
+      "sha256": "22033cd9851b11dffd4ee23eaa2d0e23df5a6170d6fc35aaf3425f885cb07cc2"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/extension_validation.json",
+      "bytes": 253,
+      "sha256": "0beee81d062f42134fa831b0320d1408e6406bd84698497ce2b10cf750332dbe"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/final_release_checks.json",
+      "bytes": 1225,
+      "sha256": "c1aca17fa6bbd56ae5566cfbfe7ae673374b5417bd982815b2d4ca63e121bb85"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/page_comparison.json",
+      "bytes": 95,
+      "sha256": "e78dc4a853dc4c1afc5116f0402e5517b526c92e3aa28c93d611b172b1c1ce4c"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/pdf_validation.json",
+      "bytes": 2237,
+      "sha256": "c83576865f9edbc1d5cf7846a2a296992b157805a92963acd7fd5c5a9dc19c1c"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/publication.json",
+      "bytes": 305,
+      "sha256": "376d334d298860e99df89240f69d6c47152a26234140bb8d17341dc2c44cc650"
+    },
+    {
+      "path": "research/05_validation/continuation_20261216_twisted_blocks/syntax_validation.json",
+      "bytes": 185,
+      "sha256": "901ab0b2eb261a6f1df6aa42ed3cb22c97d52a33a1ea653fcb930ae05b343d53"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/appendix_20261218_twisted_blocks.pdf",
+      "bytes": 2325918,
+      "sha256": "5e0030fa0df34a3b4c3de7762d4f1e0f3833571705898ce807a2e963384f18b3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/project_20261218_twisted_blocks.pdf",
+      "bytes": 669055,
+      "sha256": "d2368d2cf43f42f79346816359fa6f3084dbdb921656041b3c5331ec6173e9a0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/appendix_20261218_twisted_blocks.html",
+      "bytes": 3437172,
+      "sha256": "844810828c6fb7c46ef453f807bf52cc3fa31d806cbc097b77e09616ec793719"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/build_project.mjs",
+      "bytes": 17754,
+      "sha256": "20ac4d989e4b171ef9a29d703ba371f20505114104d62c1b0aaa0f5d609cdd3b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/logo.png",
+      "bytes": 5475,
+      "sha256": "5977583aad6d1b5f0fa7fe4b4faf8f09eae5518811e52454592736e1b3739004"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/project_20261218_twisted_blocks.html",
+      "bytes": 2271756,
+      "sha256": "90c52403781edbb5834895d04e3e3ad96adcdf38beb8da3afc5e4141bd19dc9a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/project_complete.md",
+      "bytes": 93102,
+      "sha256": "36d5b0aea748efbc7436c61a473f4321463504a18ef2c9f64e1e1f5920495702"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/README.md",
+      "bytes": 544,
+      "sha256": "d56fd996afb2f1f053814d64ca27a5cffaffbed29c6b7629cc03d11730bd05bb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/package-lock.json",
+      "bytes": 1019,
+      "sha256": "32cf3c11bc9c50717b6c46a5d91857fd473f66cb122a0bd0afbd5a7232537d92"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/package.json",
+      "bytes": 87,
+      "sha256": "71ae4efff375667492b1f8f7edec4acbbfd0c4a3210224ad391ea5945cbcf40b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.package-lock.json",
+      "bytes": 903,
+      "sha256": "dae5504df0638ee79ce022bd88eabb42c5142d9a59c46ea06aaadd05bc6c2a99"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/marked",
+      "bytes": 389,
+      "sha256": "5f6a71e7042590beeb58bbb66356f177e8a84a4b9c07adeff55bb501c3153053"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/marked.cmd",
+      "bytes": 325,
+      "sha256": "edb0253556fe34ed754cccbcf70027d14d2c849899be704412711e8878e5e19b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/marked.ps1",
+      "bytes": 805,
+      "sha256": "9bb9168c2a6a9db06bd716aa4a17e7437d0b43ae4f8b1496bcbebedb79b01174"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/playwright-core",
+      "bytes": 393,
+      "sha256": "584cae79499218fcc26f02060943b348ae924a9faf170c81b2039e0859f007aa"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/playwright-core.cmd",
+      "bytes": 327,
+      "sha256": "0ab76dd14f55b61e4afc3948c3d750d5753b81d0939e6df254cbbf5923ef1477"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/.bin/playwright-core.ps1",
+      "bytes": 813,
+      "sha256": "3bf0f558069840dbf93f823da0886e3f7b01e58f00c26ca9a2a5551bafd6052b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/LICENSE.md",
+      "bytes": 2942,
+      "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/marked.min.js",
+      "bytes": 39903,
+      "sha256": "3e7e7d7feb3e5d58cb6c804f68ab5c24cc7e5eb6270fd6e5cbb9124739217d0c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/package.json",
+      "bytes": 3763,
+      "sha256": "f568906109ceacc114fabf9dabcb3782d3bc0f2e2a6b2b8c7edc6878e3c3215b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/README.md",
+      "bytes": 2976,
+      "sha256": "e55052ba5aa47e7559f67494719cf46762c8c09205736483ff52593860d4f33c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/browsers.json",
+      "bytes": 1860,
+      "sha256": "1387ec667390e31e49040aa2c81d27720b38d32c7892d1a50c7f85b187e926c1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/cli.js",
+      "bytes": 713,
+      "sha256": "a0ef30b76aa5d64d49b74f454a15cb5fdb063149f3cc4758446941b724851f38"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/index.d.ts",
+      "bytes": 634,
+      "sha256": "7a8ec10b0834eb7183e4bfcd929838ac77583828e343211bb73676d1e47f6f01"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/index.js",
+      "bytes": 1095,
+      "sha256": "a4f83b5b2915b43bddd5384d963a66d1fd4d978a3db8059969fb78de65bc519a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/index.mjs",
+      "bytes": 1063,
+      "sha256": "3d36e2132d3c8b62397d23f0bb4177336aaee503203ae2a2c90fbeb5bf3317dd"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/LICENSE",
+      "bytes": 11601,
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/NOTICE",
+      "bytes": 254,
+      "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/package.json",
+      "bytes": 1454,
+      "sha256": "428ba2490bb4eec3a9bf62838207d35318ecfb6677801ae770445bfa52007c27"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/README.md",
+      "bytes": 120,
+      "sha256": "d16ff7f8e38fa1fc954f695ad551cdc118d9c9bdd5f3d83203901f4c317d7d7e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/ThirdPartyNotices.txt",
+      "bytes": 70260,
+      "sha256": "450299275b0e56be82eb14dbec79a2395dfe956f8e3c0a35f901163c4eef036e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/bin/main.js",
+      "bytes": 6609,
+      "sha256": "88b4b0eac09204ac6fcd343fe41d54329aff351bac71472716a0227dc7eacd46"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/bin/marked.js",
+      "bytes": 215,
+      "sha256": "e4ec45ee17631a5f3a837b98580f8ad47686181c7e4aaf24ecd9de7231357920"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.cjs",
+      "bytes": 72991,
+      "sha256": "0a8051a2b02f5ef70b6e3e1f00baded1522cbbf48b975b6ac64a8f226a8a0965"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.cjs.map",
+      "bytes": 145727,
+      "sha256": "796693c2d76e01b0f8065d5516e366de2b828812fb0f57bc2c78c9d761fba738"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.d.cts",
+      "bytes": 20942,
+      "sha256": "2f9501a28443c63187a4a868f2e33807640191569144bc65c9127ed0a6ee9f3b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.d.ts",
+      "bytes": 20942,
+      "sha256": "2f9501a28443c63187a4a868f2e33807640191569144bc65c9127ed0a6ee9f3b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.esm.js",
+      "bytes": 71905,
+      "sha256": "29e25cdf1a06075c90e9885af06ddd23fb22a5424ed23a61dda986c73a8af641"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.esm.js.map",
+      "bytes": 145597,
+      "sha256": "7c071e67c5460850d5b3065b2577c67e0090ec888e7c7a3f39887364ea9f3004"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.umd.js",
+      "bytes": 73384,
+      "sha256": "d7931d1cd7bf727dd756c871637edcc9e0f8538003b927368400ec1ee47a9dd9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/lib/marked.umd.js.map",
+      "bytes": 145727,
+      "sha256": "796693c2d76e01b0f8065d5516e366de2b828812fb0f57bc2c78c9d761fba738"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/man/marked.1",
+      "bytes": 2375,
+      "sha256": "a5a759fd23da964e6f7cafbf42d954c84987e2fb3b0f21650310efce945e2532"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/marked/man/marked.1.md",
+      "bytes": 1925,
+      "sha256": "356fded5d8067b9e2e4e0aa4deb6b612393b1cdb6dba53167fedd13c53bd4f1e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/install_media_pack.ps1",
+      "bytes": 174,
+      "sha256": "bc20f049badf021e3a53bdb4156603caa5ef482c9a9a251f927605e676a44171"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/install_webkit_wsl.ps1",
+      "bytes": 1546,
+      "sha256": "966a159ed2a2e7c7905499e19e22add90682e1297eb0c4f1638e07688b7e1a7c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_beta_linux.sh",
+      "bytes": 1214,
+      "sha256": "1516fd36def44bfcf87855850322a54e3b26e863a82fbdf2a44a5f5134f7eedf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_beta_mac.sh",
+      "bytes": 560,
+      "sha256": "42d0572860dcecb094d409b879e469292c58a7645085357156453a6299315770"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_beta_win.ps1",
+      "bytes": 957,
+      "sha256": "b6d9e44742feafb98d5edc56fa20042949973cf30d141a1c5b4fb384096967c5"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_stable_linux.sh",
+      "bytes": 1209,
+      "sha256": "8b578baa16f286f17d6a29cc8998a7a16f2635b7fb018f9473d5c498e0be450f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_stable_mac.sh",
+      "bytes": 516,
+      "sha256": "8532b8ff7600f208aada15584978fa91baffb0d4bb77bd30332ec827de501d72"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_chrome_stable_win.ps1",
+      "bytes": 923,
+      "sha256": "3d96c4e2f4ebbb3fad44cf3ba58d9cf90af1c9fb3073e3b27d45a74cf005515b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_beta_linux.sh",
+      "bytes": 1491,
+      "sha256": "50a5fb48211ce0dc524e17e18547f40e863c1732555ca288cbc69cd6cb55ae2a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_beta_mac.sh",
+      "bytes": 374,
+      "sha256": "a280a4d02c2c908a6a523b781dd953bcf438689ceb4723133255b0d11955b124"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_beta_win.ps1",
+      "bytes": 874,
+      "sha256": "b173c378a59f0cc38033cee702de1f44f09276c9b2270d1a650ebe66ee312433"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_dev_linux.sh",
+      "bytes": 1486,
+      "sha256": "38e74c2ac8a403c512590d11d20742773d338d8b68b02022b209a9d8a6e03d7c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_dev_mac.sh",
+      "bytes": 369,
+      "sha256": "48d96b6d58b4a1a42e116545b523f4efd25edac1f3fa323a97eb596fa3bb654a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_dev_win.ps1",
+      "bytes": 869,
+      "sha256": "46f7f98c81cb0abe687d7f4a5afea9b897a38d2a6dd6f6662fbd847f7a22bd51"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_stable_linux.sh",
+      "bytes": 1504,
+      "sha256": "db2fb3492a689ee5472ec159fef6a5efb7a62f1f513339350813c9d1334ba8d2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_stable_mac.sh",
+      "bytes": 368,
+      "sha256": "e176bc37da1a3e5b5cde36b941ed6134f7d5ee784587d034140cf40c53456b27"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/bin/reinstall_msedge_stable_win.ps1",
+      "bytes": 856,
+      "sha256": "40bb5fcbfcebbbe2ce43c6e736e7c5deefc5be03b6e9c6914423c06ec1f591be"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/androidServerImpl.js",
+      "bytes": 3036,
+      "sha256": "d00fd955f77ce3aa3deea6f12083773443fd24089e1426b51d01926c2f951441"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/browserServerImpl.js",
+      "bytes": 6063,
+      "sha256": "fe91e82ae655a4b9f2e9f411a201684e2029684d5b13616c28e655f63bf111f6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/inprocess.js",
+      "bytes": 150,
+      "sha256": "edd68f73a21a646edaf8af34714cfab01598763c446590e0070fb2efbfc3a8d9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/inProcessFactory.js",
+      "bytes": 3386,
+      "sha256": "8b57f4ea5b2ad1de9f335871df7d0b797b29893974069ff1442f121df694f05b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/outofprocess.js",
+      "bytes": 3350,
+      "sha256": "72af122d479e3d7f6eb6b8950825a3b2be5c7f9451c7f08754912da9723fd3e2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils.js",
+      "bytes": 6148,
+      "sha256": "63d05be19fef5ac335d51147771bd5cb80d4a45c8ab911da05956b34a75099e8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utilsBundle.js",
+      "bytes": 3461,
+      "sha256": "a0f08138e7b23a04491b0cc2cedbe77f0a853b2b6232292a92996137fe85ad7c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/zipBundle.js",
+      "bytes": 1242,
+      "sha256": "90e428a7004452929e811020e788c749aa08132d618ec77759af79c1e4b53536"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/zipBundleImpl.js",
+      "bytes": 54340,
+      "sha256": "9552c87b175ac3ce5a1eade1e3ebde4e7c2a37031253e4ecabecc51b4a24ddf6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/types/protocol.d.ts",
+      "bytes": 750927,
+      "sha256": "3f6ef9c13ca4e92bc06426a01f2c3198448e949f64f62eb02e2db23146a8d06c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/types/structs.d.ts",
+      "bytes": 2103,
+      "sha256": "32727845ab5bd8a9ef3e4844c567c09f6d418fcf0f90d381c00652a6f23e7f6e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/types/types.d.ts",
+      "bytes": 944111,
+      "sha256": "254bdfc7c096df05586db7e69fd2c6d78c766d13713fb5a44b74d49fd45e8881"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/cli/driver.js",
+      "bytes": 4221,
+      "sha256": "f86aca7cc5acc30c07e9b46fee077fc53e0f97d238124d8695c7ee82e49362ae"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/cli/program.js",
+      "bytes": 29129,
+      "sha256": "fde515cd25deece60ad39d2924773528b5b15c3a9804d0264f36ceeddc8dfcaf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/cli/programWithTestStub.js",
+      "bytes": 3192,
+      "sha256": "65b7251f44d41bcb1f742716d70a7ee1edb7fc3a2b8c9b7244f68e804184fd88"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/accessibility.js",
+      "bytes": 1982,
+      "sha256": "f9a8cc72758845c8c8c40499c36194f56f2540a0037b9e34b62d2c5a9f2cccb8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/android.js",
+      "bytes": 13665,
+      "sha256": "dee4274366dad011c01a89e8463ab6215c24efcfc7d880a4803b35ef5e4d2e92"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/api.js",
+      "bytes": 4786,
+      "sha256": "d62170b229ca8bd7fdb0a28e7a4498cfa80f839f3f19cb6e6a90b81f0c7bee01"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/artifact.js",
+      "bytes": 2756,
+      "sha256": "b8e65f541e490d65b0f888ea96ea97c5f5091342e5ac4a39fa88cafd72e3e04f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/browser.js",
+      "bytes": 6105,
+      "sha256": "17be22b81b9aaed6dd9cb9d7d774007ef1d911db986ce9ee597677f5b3ce3d29"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/browserContext.js",
+      "bytes": 23615,
+      "sha256": "9041ef84e5ce345841b28767ff93208d16d18c70b87d578a65913144544c7369"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/browserType.js",
+      "bytes": 8961,
+      "sha256": "a5c3aa4c7580393175b900c6931ba1c7fc28d65757d46d9bf8b22080475961c2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/cdpSession.js",
+      "bytes": 1790,
+      "sha256": "b69012f85807ae8ad8a5363f82868f86b9d8a51ce35c9cf6c863e1badec0ba2c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/channelOwner.js",
+      "bytes": 7703,
+      "sha256": "7052cae26b3fc156572494b9cf8a6cdddc8d3845aea7dec9ef7642f44f866c7e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/clientHelper.js",
+      "bytes": 2318,
+      "sha256": "350fde8c4b69208fccbc286e628eeb8d9048b4d7c6ac48ca7e9bb6f54addc2ce"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/clientInstrumentation.js",
+      "bytes": 1986,
+      "sha256": "badcec6bef9fb68dcf04758fd36df6a64c551aff1d8bca5fc98f2e4d756e8d3c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/clientStackTrace.js",
+      "bytes": 2525,
+      "sha256": "8390cf4c31d627df070e174f7c6db879576deec9df07a1bf1779b6bcf65a7907"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/clock.js",
+      "bytes": 2316,
+      "sha256": "b2b57e1023b837e75d73476efd4d29145950b39f3583b7967d55d19165a2e3e4"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/connection.js",
+      "bytes": 12281,
+      "sha256": "c3c11953b34ca18ef2d28515fab5d2806944474694d55805f73f8d2abafa94a2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/consoleMessage.js",
+      "bytes": 1626,
+      "sha256": "c289d96963b2b9376d33cfc54bad4f6d82c90e38708268b765fb68e34efe4be7"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/coverage.js",
+      "bytes": 1486,
+      "sha256": "72eb9fa60baaa1336e800cc2aa24a907b415d58d9f5186edbd471434879f32ad"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/dialog.js",
+      "bytes": 1741,
+      "sha256": "6fd36243bec2aaa83f0ccc6ffb922f161c2f0facbee21b713ad3f8b8fb9a540e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/download.js",
+      "bytes": 1807,
+      "sha256": "4da5bba721c27be59a3c8a66b6965568bb8739104f59595348a66d4db2ebb239"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/electron.js",
+      "bytes": 6148,
+      "sha256": "5fafbe5430e2a585e92dadf3da84267d91fa80bb270b93eb6177379fd428cf0f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/elementHandle.js",
+      "bytes": 11643,
+      "sha256": "697f4a54adf8d3b5456e57b2396f0adcd91f6814c9c147db3292524019f49105"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/errors.js",
+      "bytes": 2683,
+      "sha256": "13ec20bbf18461690043785515025bd3d3bfff8b51afcbf8c4e06dffbc014347"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/eventEmitter.js",
+      "bytes": 9931,
+      "sha256": "6d2f3acbfc9cfee5002086dbe676580353b97ce40b3eabf9382d832b04ae3e0b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/events.js",
+      "bytes": 2801,
+      "sha256": "b36a0452b871022dd0f17763845a8136237fb23d7e3e7157ee4ace7f4fdadace"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/fetch.js",
+      "bytes": 13492,
+      "sha256": "42c479aea9d3db78b094b41410eaf0a96b25e3498ac7e68371821f5c0bedcc52"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/fileChooser.js",
+      "bytes": 1474,
+      "sha256": "e4d9ee9810fbfc558327eb154b1a9489324d7389c6cb9d813fa8b1617ca21f0c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/fileUtils.js",
+      "bytes": 1340,
+      "sha256": "1650724633ab1e7c34ef4e27bcb83df383ad488172292de0621963ded2cd22e9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/frame.js",
+      "bytes": 19445,
+      "sha256": "5f24820b8baed92e1381508c92dd461a0e53817a6c51afe10326f34fc1261ff6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/harRouter.js",
+      "bytes": 3035,
+      "sha256": "576628bfac6c968c08f081f224a56c9cb852faf6c2de6eddbc299a3eaa9d0689"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/input.js",
+      "bytes": 2503,
+      "sha256": "d590372703575ba281e1e4f0652d857aec5f7b95ce2376ae98130789ff5e0353"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/jsHandle.js",
+      "bytes": 3947,
+      "sha256": "473be495eee4daf8942798fe1007f40992411965363db9109eff7fbc7e950416"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/jsonPipe.js",
+      "bytes": 1350,
+      "sha256": "4cddb6608f39eb8f3e33b3db894015b1be4aed20d9cd908c6042efbd0afe9e40"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/localUtils.js",
+      "bytes": 2079,
+      "sha256": "cd64b11c889400f8446ead1cff8d91c1ddae2c2224436aa6df56d4bc849de00c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/locator.js",
+      "bytes": 15158,
+      "sha256": "948be16db0e8a932b3022b353cadd5ad07f87465dc000fec2acb2dcf7dba3006"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/network.js",
+      "bytes": 25064,
+      "sha256": "385cd7a58fea3cf46d82533b7c041eee41c903cf9179a810da11f4953df4d9e3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/page.js",
+      "bytes": 29980,
+      "sha256": "70e96f97b1ab2b488bd106e6370992920e0fceb3ba9fb9b6bd61c1b8c2fcc41b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/platform.js",
+      "bytes": 2224,
+      "sha256": "f382489c5604ff1374cd01b5b6c73756d773e14607dee58686b8368b96f868db"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/playwright.js",
+      "bytes": 3223,
+      "sha256": "621d85c686fafba780600820057e3de19bf8c8611953b1260c7d46f971b1d32a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/selectors.js",
+      "bytes": 2337,
+      "sha256": "ebdb098e84de852a5b64553182ce41d4de9d19f3421f554107028764d9638850"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/stream.js",
+      "bytes": 1364,
+      "sha256": "04b3d600ed3ad591e46ec6b4ec71dfde90cf64d07767dd0cf9e6cf8308271ee1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/timeoutSettings.js",
+      "bytes": 2654,
+      "sha256": "3049c9c53cb5c4f84d0fd00d237c2f78ddb70b8ac60908790b8ef28eb0b14ef0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/tracing.js",
+      "bytes": 4289,
+      "sha256": "c775e403171b12946125748f8e6adb9bbfe81cee7f25eebe65b79647180897cb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/types.js",
+      "bytes": 1157,
+      "sha256": "8daa2915fbdf51c6e3a08e0e4d808d672bdb5166f719a9157c343e64d87550cc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/video.js",
+      "bytes": 2124,
+      "sha256": "5370019ba5b7d9d0e2ec22e24c1275f44e02f063e2f7a9604a067712413287a6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/waiter.js",
+      "bytes": 4841,
+      "sha256": "3b060a8254cdb6fa35b09379ad0a8de906ffa682670be339207d57736bc9f562"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/webError.js",
+      "bytes": 1215,
+      "sha256": "7ed3830da0b42ef8c3cf22fa1872d43449c6cb51e166feebdd0cfc323dcc04eb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/webSocket.js",
+      "bytes": 3118,
+      "sha256": "e7fb652df9909cf11304b056c151450d1630635b834d47f90682eac4a4a75cba"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/worker.js",
+      "bytes": 2776,
+      "sha256": "c761b39183f38169df5a443b33d10af5fb3d814c526ee16ac77c8dda576450c9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/client/writableStream.js",
+      "bytes": 1418,
+      "sha256": "62d9d8e4be5975d3a1f948a80a99a149351382abc019fc8d5696b1311a107977"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/bindingsControllerSource.js",
+      "bytes": 9144,
+      "sha256": "e42c78e7d5ba661ff2b10d85fe08cc6a02a550e5209df6c218c212c9c5322c78"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/clockSource.js",
+      "bytes": 20466,
+      "sha256": "e6dc352ceb479c45c1872b36796d55b6544fd545034129c9fec00e5fff1c05b3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/injectedScriptSource.js",
+      "bytes": 305811,
+      "sha256": "182c693b9391268858635866f97e3cc2f68939c42460e1407c3cd865837e282f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/pollingRecorderSource.js",
+      "bytes": 74123,
+      "sha256": "12eb8cc9f911ef59844042d5fedca93d916d13988f3f8e39cbb13db7e38cdab1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/storageScriptSource.js",
+      "bytes": 15484,
+      "sha256": "e8a1133e3d51c03fd29d773693db051ce94dfd7ef83e53530bfb936bc871ef20"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/utilityScriptSource.js",
+      "bytes": 11527,
+      "sha256": "6706bdf9fc43d4573e14f456fbc541858a4acf89e3e43c7dea9ff455bd276af6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/generated/webSocketMockSource.js",
+      "bytes": 12109,
+      "sha256": "9f3f74d671223b5b312083670f686c7b23948a8cc47de14fc4f303a75d019375"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/protocol/serializers.js",
+      "bytes": 6741,
+      "sha256": "ba7df6ec4f703f205c75b18a07920def33f2a69ef42091a9b8ce23e2297a3de7"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/protocol/validator.js",
+      "bytes": 220735,
+      "sha256": "a1d3105148c4604bce775025837a4222115b497ec2e455e02045ca22bcb309da"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/protocol/validatorPrimitives.js",
+      "bytes": 6051,
+      "sha256": "a3abe78847253497de04ea6f329a925df66c9a2dd62a5830aacaf1461d4128b3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/remote/playwrightConnection.js",
+      "bytes": 5916,
+      "sha256": "a5f44b644efc49cfc9c8d308dd6be0fa039cd3c2f4cc9bb326e95482802a0987"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/remote/playwrightServer.js",
+      "bytes": 13250,
+      "sha256": "d564bae126a7467c9fc5f49e616bcad8ee6423222a96832ed43d58f9c6a58fae"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/accessibility.js",
+      "bytes": 2446,
+      "sha256": "45776c59fded261fc1fc2986ae17afb1e16c3a39ed1c1a031ae49374ea3c410b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/artifact.js",
+      "bytes": 4467,
+      "sha256": "009967e1064ea0b24f3a7e7a107381a4b838421c5505b2e39443c3e47dbfd104"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/browser.js",
+      "bytes": 5788,
+      "sha256": "4f461d840a29f0eac9fe2a0f10f7cf97c06b2d5ee37f17988540abbb85fae19d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/browserContext.js",
+      "bytes": 26753,
+      "sha256": "923145a9873b29fac9b4c8d8adee95a5bcb7b80e1e446c227ccdafb1583f6054"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/browserType.js",
+      "bytes": 15152,
+      "sha256": "79a831a557bf2a96d2d5315e8a0acb1ae206dc3b59d7ff45157514adfc00329d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/callLog.js",
+      "bytes": 2861,
+      "sha256": "72b8c4d2b140ff16ac4eae3fecf34d76cae14348e42696715d58d780aa89b298"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/clock.js",
+      "bytes": 6495,
+      "sha256": "cab36df101d3f651ee917842fccba9c62568a09587e18f0b0d932fb99bf6edf4"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/console.js",
+      "bytes": 1599,
+      "sha256": "5aaa298f873393d4070e06446b75a89de5ba9a0a55291cc7b98f20054e21c5d3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/cookieStore.js",
+      "bytes": 5881,
+      "sha256": "eca3a2db95aa593443bc2bdfca182e003aff837feb554dc485fc16780a1777f1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/debugController.js",
+      "bytes": 7975,
+      "sha256": "4cc042576e97a16ed1f4df1dd063cb6c01710eda3e6ed1658daf7022fb6c9b52"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/debugger.js",
+      "bytes": 4112,
+      "sha256": "fa3d2b8d268850e9e9a39b44e86de11e5cafd054240ec788bc1b2938d4f73487"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/deviceDescriptors.js",
+      "bytes": 1843,
+      "sha256": "a3b02cfbcaf3704055e9ddec3f31780b7a624116fd2b04ff296a98c437b1ab98"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/deviceDescriptorsSource.json",
+      "bytes": 54181,
+      "sha256": "e0e37a7ea11303c655e9e92b101e6996d37d3aa23831f595a8b2d6ef1216f315"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dialog.js",
+      "bytes": 3677,
+      "sha256": "ab5418c584a1ab1931b553b0bf340c48be5b3cff3fdf5e226cbddac88ce35bfa"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dom.js",
+      "bytes": 34586,
+      "sha256": "995837465d10603c5d394965cdf7e9e249ca3f1905b2f20cd1e5a7fe85ec1edf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/download.js",
+      "bytes": 2931,
+      "sha256": "8c09c06cd71ff9c45572ca5eec076c180ae43ec0359c7005b7f9678d31cb9687"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/errors.js",
+      "bytes": 2459,
+      "sha256": "883a5e30085bb7a39f003bca462da5191ee3e9e002298d3ad5250296896afa5b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/fetch.js",
+      "bytes": 25100,
+      "sha256": "4763a8d6e07088d702b667f6ed9c54eb0a92328032df6ff4d8fc806e1db53f04"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/fileChooser.js",
+      "bytes": 1367,
+      "sha256": "64aaf685f90359c3bc123cf4a4f0bba6a0b4e6e6b42788bc3227076c4b12af70"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/fileUploadUtils.js",
+      "bytes": 3938,
+      "sha256": "5b39d9bdc8e65564b1d830e02f7ce71302656df765f35c90bbc1cbf38794bf32"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/formData.js",
+      "bytes": 3220,
+      "sha256": "3a88e088f8e649d03f3eeb66695fecf73767fe5dc378454b19eb07ec1465277d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/frames.js",
+      "bytes": 61103,
+      "sha256": "d87bb39dc8ff2c7efd7b925bab405e70f925fdc6e666880ef8dee41a31502e47"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/frameSelectors.js",
+      "bytes": 7272,
+      "sha256": "411d108d8add6d0d374ee44a945d1951f941a2415e71f9fe1033bc74ef38b1a6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/harBackend.js",
+      "bytes": 5977,
+      "sha256": "f98df2109b57c23f324f3864077c1806dd8e62e778e538acfaa51eb7f3a17643"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/helper.js",
+      "bytes": 3886,
+      "sha256": "2d65592d34fb1e1a43adc6d2cd9d60ce0ff6b3c3b9b9676a61e4d2647dceaa94"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/index.js",
+      "bytes": 2501,
+      "sha256": "0fca958ba03b99078f318c7b6e9c7940427f369137ae96baf204679fcff0ec80"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/input.js",
+      "bytes": 10072,
+      "sha256": "715c3c8cec7f9a6a9d72a63f3dfcceea25dccdfeb99be2adf823da62f3224006"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/instrumentation.js",
+      "bytes": 2536,
+      "sha256": "22fa865e1142f16e638600d3d3eda4677d340fed04e090e1ecfcea8c655d9b8a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/javascript.js",
+      "bytes": 10769,
+      "sha256": "134f2aae953ca802c3d8c4da2ddb0857129ae3044f8958cdb857993341aec257"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/launchApp.js",
+      "bytes": 5636,
+      "sha256": "523ebb02ea8c2368c3120b82124a4db28dd9fe79a6a19da175bb5d703e13b29b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/localUtils.js",
+      "bytes": 9143,
+      "sha256": "732ac28987340f9a9e3c10e61b3fb33392a324410cb0fa0c7880e7609dbb82ad"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/macEditingCommands.js",
+      "bytes": 6337,
+      "sha256": "ed19a42c03283c800f5d80bf7afd72c927a726cd25b639e6092e08ba7e2da7b1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/network.js",
+      "bytes": 20824,
+      "sha256": "6405362d8778d46d0aa64332139927cfbad311fdf915cf2284bf05ea8cd05e48"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/page.js",
+      "bytes": 33844,
+      "sha256": "f954b7dff26e27dac1b0ddbe55e29e8e051b7635661af15f3a03dfef7e338f8d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/pipeTransport.js",
+      "bytes": 2989,
+      "sha256": "9ab01b72ead31eb7a07a439bc983d6e1738dd876dac7ec7a4e205d23563293c4"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/playwright.js",
+      "bytes": 2999,
+      "sha256": "e810dc60e01095c0d60f8af3c8ab86a6d70828c6cf93666d71b963c347740ec1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/progress.js",
+      "bytes": 3863,
+      "sha256": "49004f90a702b25828fc6baaabf9357b60836df4cfb5b6a52ed6271f81e56517"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/protocolError.js",
+      "bytes": 1842,
+      "sha256": "2b6d9bd97aaa6ab39b66968aaa734bc5c1520f38b3820e0d481f2a18063dea3d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder.js",
+      "bytes": 18663,
+      "sha256": "e4a84b5d8d40d5e22bdd48525aa077854f0f7f7205646be09ca738d5d8d91690"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/screenshotter.js",
+      "bytes": 14430,
+      "sha256": "9aaff6c173c6a9a1c80e831dd92ccc24097243d49ad600dc87c4bc1fad9c625b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/selectors.js",
+      "bytes": 3851,
+      "sha256": "b2edcf2a1cf2a04e82de47df2e1e5807c7342f38516a4c963afff0194a54b897"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/socksClientCertificatesInterceptor.js",
+      "bytes": 15410,
+      "sha256": "f02ffac65a8fec320364e6a075753da73d211326a95b6bbb43143c3454e7f76d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/socksInterceptor.js",
+      "bytes": 4641,
+      "sha256": "3ade31d7175b24336af1be1065d2e7b8f1a44c78b9b98ee55f2fd3391c1afffc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/transport.js",
+      "bytes": 6697,
+      "sha256": "2b06df2a0ef2340852b693ef5bba3b98f8a988cbde5dfd0d6e6ad62e08e25276"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/types.js",
+      "bytes": 1157,
+      "sha256": "8daa2915fbdf51c6e3a08e0e4d808d672bdb5166f719a9157c343e64d87550cc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/usKeyboardLayout.js",
+      "bytes": 7907,
+      "sha256": "d0c424c2856f64c1abfafb1b01985e32c027c364d41af29519a891a1b5ec4ed0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/third_party/pixelmatch.js",
+      "bytes": 9501,
+      "sha256": "7383ae817a69534f6e6729e654f7013c54cb863b0e2c65465213f3de83c327f6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utilsBundleImpl/index.js",
+      "bytes": 468549,
+      "sha256": "0a147277ba816969c534ef561c60757e582790c564552068e86b3776bcc6bb89"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utilsBundleImpl/xdg-open",
+      "bytes": 25778,
+      "sha256": "2e79a4d5171dd384d20a75b023dfe0e9f4330cdb5d441f6c3859a11fce3db51a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/android/android.js",
+      "bytes": 18839,
+      "sha256": "2036e64331db2fe120b22855c18cfd4129740a82c0d98ac0f83e859ec7c422ef"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/android/backendAdb.js",
+      "bytes": 6531,
+      "sha256": "b08cfc57edc963933597f26c7c8559a251d7094128887358d198278db0c3899a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiBrowser.js",
+      "bytes": 17835,
+      "sha256": "461346e2846aa6e87cc8fca193c10c3b7e9cd1b5bf8ca4b31e46c2767cf4ee72"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiChromium.js",
+      "bytes": 6891,
+      "sha256": "3c857c74d1e3037cf1ae3a2f130fc274fe76799eeb785c7ceadc0dfecf736f87"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiConnection.js",
+      "bytes": 8185,
+      "sha256": "265872b4d04f8f49c922ca672ddd3816816865d4750697ab534ada5bee941617"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiExecutionContext.js",
+      "bytes": 9150,
+      "sha256": "a2e6a09eec2077a380f57159b972b64b0e1e8a9967f8965481ca67007fd63374"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiFirefox.js",
+      "bytes": 5625,
+      "sha256": "c7e5bd667d0d496bc0483d35406efc81258402c2d3bc6ef0f432a15c03d98439"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiInput.js",
+      "bytes": 4987,
+      "sha256": "e79b48cc5c6a9d9794398ff1ba507f454878cf9d33264c01c88fe54843edc150"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiNetworkManager.js",
+      "bytes": 15010,
+      "sha256": "a85cf87e05129542f6f74d4b73bc3ccc8a8b09e5b75911b5bf29436c42cfe977"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiOverCdp.js",
+      "bytes": 3555,
+      "sha256": "c53568fe671ac09c49bb513d1d029775c05bed301bce9706a6e1792b8d37e89a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiPage.js",
+      "bytes": 21616,
+      "sha256": "1ece4126904b727e8f28fe4634f1f17bc10855a0de966cb25709dd5db08466f6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/bidiPdf.js",
+      "bytes": 3537,
+      "sha256": "7e71375faf7415debddb5a0dbdb381cc1836718c2c00c2b533f4455d96175b11"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/appIcon.png",
+      "bytes": 16565,
+      "sha256": "6ba994f05c5cf18e22d9b6bef9898fbdec6ad4d4d77f5187d0609cb42d72d01e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/chromium.js",
+      "bytes": 17714,
+      "sha256": "2b4bcee4cf38013a4d44c6ea16adaf219716096d4b7e45944abb09f3e3c1117f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/chromiumSwitches.js",
+      "bytes": 4052,
+      "sha256": "665ed0a2c12e6f130226637b4c978db725da2fdf5dd2391a2cabf3e59052cf26"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crAccessibility.js",
+      "bytes": 8269,
+      "sha256": "ea0114405c1ea7ffd48fe9a440ae274d831bcf6642b728f49b8ca00ac2d1e94d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crBrowser.js",
+      "bytes": 19825,
+      "sha256": "d048a5d592e4991547bbc276726bcc735f7c1dfbec5f7287f568d9e5893746fc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crConnection.js",
+      "bytes": 7691,
+      "sha256": "b5ce109765dbabe8c96b9f97662d47da79b47a06f038b34f50fa651fa6e2a0ea"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crCoverage.js",
+      "bytes": 8886,
+      "sha256": "8bd8e0330abbaf605603315e414132d346a1bbfe33fe55f8fb69389457a0e620"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crDevTools.js",
+      "bytes": 4504,
+      "sha256": "bbc56f5bbd7fa04c3ceea9da93c6ebcca43b2394ef4b9ea0386e5ff4a46f9d09"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crDragDrop.js",
+      "bytes": 4972,
+      "sha256": "4920b5cc049666f56dc0a9d75ad59b1e9000b62af97dec92cd3908d7a93570cc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crExecutionContext.js",
+      "bytes": 6627,
+      "sha256": "4b4da27c16c2ec7094dcc3cc78313eb9ac8f15a9ed3b7589118a883d6d339b7f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crInput.js",
+      "bytes": 6600,
+      "sha256": "3dcad19b8f52f3f1f9787c5fff350607e242cd0d0c6911223c9d44bed9a75432"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crNetworkManager.js",
+      "bytes": 30512,
+      "sha256": "55562bd3e4c190d3306c0ff1504655e7521889f25994bd6ac88d3f405693fadb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crPage.js",
+      "bytes": 46626,
+      "sha256": "79a25e4eac0d0fa97dcc6eae4edce83436bcdb4bb1322731f65610adaa8e150f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crPdf.js",
+      "bytes": 3954,
+      "sha256": "821fc8d7d58a91fbf6b1298617c3f37b4f4557a64b8ba2c07ae75f9090e9d606"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crProtocolHelper.js",
+      "bytes": 5456,
+      "sha256": "1c35341f0f086fd4a5b9b3f80508039814d59d563e1775506228d74341e111c7"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/crServiceWorker.js",
+      "bytes": 5006,
+      "sha256": "6a5a86cc0b65e8fd120df0c44da76d766a303021e8646acc2458a9d118ef2926"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/defaultFontFamilies.js",
+      "bytes": 4406,
+      "sha256": "61838aa599e7da94c003162976003e8cdefc029bf5896b82bce3683489f52f44"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/protocol.d.js",
+      "bytes": 751,
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/chromium/videoRecorder.js",
+      "bytes": 4593,
+      "sha256": "24f42a9aae3b033c3a48d079ca8e1d23b2789a9664a25fe6d816be5bd69c3576"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/csharp.js",
+      "bytes": 12857,
+      "sha256": "dd546e17850fc2a398ac5345545769722d955d9cbb38739bab32d45a7c79dc3b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/java.js",
+      "bytes": 12089,
+      "sha256": "f5602fcfcf73f66c54ab32cbb1a593b670f47da11abf6d4a26e00d3ac8a5943c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/javascript.js",
+      "bytes": 11751,
+      "sha256": "28ab28ffbbcc2cf55206e7d6a9b7ff4f7f9ace13610dfcccb55b8929c1794304"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/jsonl.js",
+      "bytes": 1751,
+      "sha256": "823edb38c5b9804e51c4e8df1d42cea79332b4664d5c1b7704d6f0317775d47b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/language.js",
+      "bytes": 4183,
+      "sha256": "2b474f802c0c65ff2b30403962e3ffea6d7eac4ec46d2a899bf5bd13a20a1ca9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/languages.js",
+      "bytes": 2210,
+      "sha256": "983e97d682bbfa9f60e23a9f4865112a91cbd21d8823cf079a1290cc55e58165"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/python.js",
+      "bytes": 11133,
+      "sha256": "b94d0de4b61422f86d688b65645b9593109cdeeed1d39bd1218117f75ba18393"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/codegen/types.js",
+      "bytes": 741,
+      "sha256": "4e4d8fa8a86983748bad7e158d3e58b2ba98806699a7fb66d04a644b7ae01e45"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/androidDispatcher.js",
+      "bytes": 9938,
+      "sha256": "2c112dcbdafaff6c01e6873cca79806b2a804833996f81d50974bd405f8a2cf9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/artifactDispatcher.js",
+      "bytes": 4542,
+      "sha256": "2d433905daece8a356e9706ed02a7f31e3b0f51b091bc177917858f4ac057ab3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/browserContextDispatcher.js",
+      "bytes": 18648,
+      "sha256": "dc9e9ed71fd33f441888903de7583fd1b7cef52cd7b68bd0789a8f4cfa7823ba"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/browserDispatcher.js",
+      "bytes": 5727,
+      "sha256": "cdb74c1daea7c06a6c1e89ebadf26055b2a9912e5efd0a69216d78781603010c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/browserTypeDispatcher.js",
+      "bytes": 3023,
+      "sha256": "e6765d006d98b873ea33ca91dac5f19db81ceb81a306d159d04c0be4cc2265cb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/cdpSessionDispatcher.js",
+      "bytes": 1904,
+      "sha256": "a8e89e19d8a40e2f838f3e794d2d548488498491a85281c07b73f30a5630abd1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/debugControllerDispatcher.js",
+      "bytes": 3449,
+      "sha256": "ce29b9ac6545d6174befd6f8f39eacecf2a5edb7b6331b48eca003dae259f82b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/dialogDispatcher.js",
+      "bytes": 1795,
+      "sha256": "8d2f52c5e795f988d663803132876271c973ddd4b4bacb199ab60ace6807bea3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/dispatcher.js",
+      "bytes": 15165,
+      "sha256": "24b65f4badcae0bcae6affd6813a8e84d7f2d807fc118f2d525c54b28fd2cff8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/electronDispatcher.js",
+      "bytes": 4180,
+      "sha256": "5ef8a222206fef9a4f2b445c3c6fcb46739809f54528c4c99c4992e4a5634ded"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/elementHandlerDispatcher.js",
+      "bytes": 7941,
+      "sha256": "bc342fc6972c1dad024f71936112b1d8e3e60ea7f6545946caaca464c6f76dc7"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/frameDispatcher.js",
+      "bytes": 11390,
+      "sha256": "3ccc0d1bf44038a3499279d4927f09e93658c089c9d175ba3f3078ff50a1da30"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/jsHandleDispatcher.js",
+      "bytes": 3784,
+      "sha256": "750f3fff764f517913a90e61e04b000a7d777e4ef947fca5bc03b43b8ff70c74"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/jsonPipeDispatcher.js",
+      "bytes": 1940,
+      "sha256": "da633da72760ed6af4bb16543fc7be5367e2fbc3a4bec403ed435011bb0df7e2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/localUtilsDispatcher.js",
+      "bytes": 6427,
+      "sha256": "7b036251d665842fb1f6af7cd975512c6d17482bf4e4bf6c28f88fd8cb5ea248"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/networkDispatchers.js",
+      "bytes": 8420,
+      "sha256": "2cfe9170ee8a1519166bc3da8138b7b711518253a0fae2ca750a8228aac643cf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/pageDispatcher.js",
+      "bytes": 17847,
+      "sha256": "bef01952abe0d940769eba21fe3ffbe14c37bc8cacafa76291fc36ebcbb2eaa8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/playwrightDispatcher.js",
+      "bytes": 5661,
+      "sha256": "f8a2f7f46e8c5caa5e0e82c6d09107142235c70fbfd2c3e29917929e1fb0a52f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/streamDispatcher.js",
+      "bytes": 2553,
+      "sha256": "28cc8af93733615527b421bf7aed0ead37fe6803f20866b1e087040fb8c6b764"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/tracingDispatcher.js",
+      "bytes": 2553,
+      "sha256": "d33e000446bef59df7e5f580bac29247309974dac3543da0fc562f5de85a85b5"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/webSocketRouteDispatcher.js",
+      "bytes": 8325,
+      "sha256": "a12eae11b70dc583d915d498771a65d617e13a10ea90caca2f7f1b364e13d5ea"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/dispatchers/writableStreamDispatcher.js",
+      "bytes": 3463,
+      "sha256": "40db3a11b797690f9b5f583056ad37f2fec9e70dd1d24584cd28744ad3da20f9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/electron/electron.js",
+      "bytes": 11842,
+      "sha256": "4b51d9fa9e32f9b89cf7b18e57b899b6b67237fc7f40e353f5deea632e05b185"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/electron/loader.js",
+      "bytes": 975,
+      "sha256": "f92981c101d9d2b137f545e8aff1fbfedad7f65bbf69747ed6087c691b18898d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffAccessibility.js",
+      "bytes": 7045,
+      "sha256": "c0b8a751fa84de876dfddba01eb9ebcbfe71fdaedfbd460e086258dc56da022e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffBrowser.js",
+      "bytes": 18694,
+      "sha256": "a75581feabf6e938f5c7ed4a83b4e6f07cafbd30051ee91142c19dad966cc70d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffConnection.js",
+      "bytes": 5366,
+      "sha256": "4e02e903fe7c555c6eab26ecf9e367350117b8ce311df29acdc4e515cd46d7d3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffExecutionContext.js",
+      "bytes": 6489,
+      "sha256": "0f60d7ec29590aac2a7480545da2fa0397ecd0a0a14928f97d13671740dbbcfa"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffInput.js",
+      "bytes": 4582,
+      "sha256": "039993e94c894af993c015ab2297c5c452b2770523e896cb69f0e98df6316e43"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffNetworkManager.js",
+      "bytes": 9965,
+      "sha256": "1b0b204c48a7e11405e62a822baa82acf233d5655c3f4b2f5cc2cae56c2d3344"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/ffPage.js",
+      "bytes": 22842,
+      "sha256": "d4358faedd00b6ee6f67157138da697bdb34d15ffc0f56570eff03ee60168b11"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/firefox.js",
+      "bytes": 4732,
+      "sha256": "6a9d8f06759677a7a87decde4afc91e4df16c058d6db490f393dd93517022726"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/firefox/protocol.d.js",
+      "bytes": 751,
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/har/harRecorder.js",
+      "bytes": 5692,
+      "sha256": "eec7d85e5566cad437488c8cf98efea014997bedd8f815abb84a7ea1f04152a1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/har/harTracer.js",
+      "bytes": 24339,
+      "sha256": "8c78682cd64c794187ab90e174b8c3b03422b01573236eb09edd20f8387c408f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/chat.js",
+      "bytes": 4751,
+      "sha256": "1966533863de1077a2c31f0750c08bd60fe123ab6a953247e777dcf101ae9243"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/recorderApp.js",
+      "bytes": 16449,
+      "sha256": "06ef3b5b7b4128523f65981222a73e227e79b6b47bb59fe8017f2fb452b6ff90"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/recorderRunner.js",
+      "bytes": 4911,
+      "sha256": "d23a6c081a874fa83f199cbc1c201fe97f6d998982e76ee68e48cd4732baacca"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/recorderSignalProcessor.js",
+      "bytes": 2873,
+      "sha256": "7911eec57ca89d252f8177cfd916a79e52bb17ccd58eb71f02a6502525ef1a2a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/recorderUtils.js",
+      "bytes": 6104,
+      "sha256": "c7e93d651108cc86f0836e6dc7acd7f560505f15f9ccb8fec8c53772e3ac0715"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/recorder/throttledFile.js",
+      "bytes": 2118,
+      "sha256": "75f1dc25dc7c07ffbacbe85b5bcccc56fd81d10140b2bc6efd42710b205e3e89"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/registry/browserFetcher.js",
+      "bytes": 7456,
+      "sha256": "88d991cb47929caf9505061fffed862f1fb20284cc619d83e45dbd6f41e0b89c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/registry/dependencies.js",
+      "bytes": 15869,
+      "sha256": "e1da2edeb0ce13b3828501ee92b980cacbe7956521544b3bc68a350ad40df2dd"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/registry/index.js",
+      "bytes": 67604,
+      "sha256": "e97061f231b28f6cedcb795e0e24dd40d2f7e55453e19d61cff59e53532204cd"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/registry/nativeDeps.js",
+      "bytes": 36477,
+      "sha256": "9d3adab0fedfc5f6c48217582fe34624875dad22b3537925bc6f81140c94ed6a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/registry/oopDownloadBrowserMain.js",
+      "bytes": 4936,
+      "sha256": "3bc2bfd62b274f304448e31df50871719df3eb468333028f66999fa5354ea5cb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/ascii.js",
+      "bytes": 1751,
+      "sha256": "0b7ad5b4adef3d0f64a5372ed2ad9cd778743474e4cef7fd9e68e825c07e1bad"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/comparators.js",
+      "bytes": 7792,
+      "sha256": "564c1ac27f87207938d2f0795fb40270cdda3cf10f91b1927c34504dbe8a98ee"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/crypto.js",
+      "bytes": 7581,
+      "sha256": "0c145da88e7300555b77c10b6b1fa1090529019e11268d298a00514894c5f44d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/debug.js",
+      "bytes": 1494,
+      "sha256": "7df4ded3602390556958cf4a9795b06217cc5ebcd17af7a3a7dfdcb2a56f4b3f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/debugLogger.js",
+      "bytes": 3838,
+      "sha256": "0fb0eadc66df2ef6537bb873b7e2f278c2b2389a2bbb2cdc908c02dadd0cce79"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/env.js",
+      "bytes": 2500,
+      "sha256": "7606cb0eae1b89ce5e8b45399efbaf16723779a2714e74858eca9bb56f93e5ea"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/eventsHelper.js",
+      "bytes": 1465,
+      "sha256": "adbf2d345865f2c4156086345bc780f695659359ad110f32c58506f7a95eacc8"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/expectUtils.js",
+      "bytes": 1579,
+      "sha256": "a4c5bd4f1f07b00df3744a0d03f3c7b1df9e90987f9aad745cff84989bba56a0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/fileUtils.js",
+      "bytes": 6681,
+      "sha256": "33dcc28aa06a85e9eed175f1210a8142ea9bb495520e993403e390aba117c572"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/happyEyeballs.js",
+      "bytes": 7423,
+      "sha256": "09b06ef645ea809df49f26aa5c10d703b38abac286536c27672cfb709efacc42"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/hostPlatform.js",
+      "bytes": 5656,
+      "sha256": "e27fb61af426b70736a1a7c942a8aa895bd5250fd20bfa4a38a70d0a09255bd1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/httpServer.js",
+      "bytes": 8135,
+      "sha256": "c654eae1416db82e337035ffcf4e86b580bbf0542bc761946445e4699049fa39"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/linuxUtils.js",
+      "bytes": 2740,
+      "sha256": "4f507e66ec0bc8bf63d494d5d2bf1633691c7434483912507e7a5eb9337a50bd"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/network.js",
+      "bytes": 8385,
+      "sha256": "c604ac52d46ff7400d3392f98003066a52660e251db690d41f57bf27f36a9cba"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/nodePlatform.js",
+      "bytes": 5165,
+      "sha256": "2d070b77ee2b66a5e7901d800561ebc067e407f53012b60c63ce01e36e792d8c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/pipeTransport.js",
+      "bytes": 2848,
+      "sha256": "0f3d17e585ab0551a0b3f34c5cc54415b9cf52d7c81b43a3ee68039b3fe95dab"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/processLauncher.js",
+      "bytes": 9325,
+      "sha256": "da9cb41cc1605fca1e26c6a6212f01ef0af0125a9e97eecb70671bb3a8f1fd07"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/profiler.js",
+      "bytes": 2516,
+      "sha256": "449487e915ff08ff60642e3e8a01067960985adc201573d8608e44ec7fc0d4e7"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/socksProxy.js",
+      "bytes": 17519,
+      "sha256": "504def4ec741feedeccac03f08dfee735686c7f4846f110fb7563aa83d63bd99"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/spawnAsync.js",
+      "bytes": 1683,
+      "sha256": "217bb7d22c0b8a73ba06d8cd42bc55a443c2089db353d9fa80e284f6fd03944c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/task.js",
+      "bytes": 1607,
+      "sha256": "957a25d42b68fe708b30f27f57cd0333a978591f0a1aae13378a921d929ea92a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/userAgent.js",
+      "bytes": 4151,
+      "sha256": "99dc708b2ea62c14e7e18415a8223262becd1e77b9abcbc9a14f740f51ce9635"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/wsServer.js",
+      "bytes": 4569,
+      "sha256": "1d109f356be4cda23f284ba053f16fb91087335171e0038ed45849a4aec056c1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/zipFile.js",
+      "bytes": 2399,
+      "sha256": "2d7e3104842f03c3569798d34f52ad1a653debdc670302da2d38c68b11659a3e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/zones.js",
+      "bytes": 1916,
+      "sha256": "493b0939e412239080b134e68c4845d625f66ed77b373cc2eb8059b7335c0669"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/protocol.d.js",
+      "bytes": 751,
+      "sha256": "6b7467f93c2627e3833867266eca9c25639231878e0544a2dd08c23e2ad07ff6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/webkit.js",
+      "bytes": 5504,
+      "sha256": "aae1ecc54d9d45011d8af2b756e819d147b6c4be7803c9a67525246be82bbcec"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkAccessibility.js",
+      "bytes": 7220,
+      "sha256": "9aed29527b4c97080ce8427fe66f9c53bb2587c02c4c7dd86690471d0b197275"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkBrowser.js",
+      "bytes": 14239,
+      "sha256": "db5d06820f78df6011f2ad4b3a4f074ebdb11720fa3f483f984b33764c2ab5d2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkConnection.js",
+      "bytes": 5361,
+      "sha256": "4a8fea1d92004216a99fbd8321cb245348a88d5e231f6ac9e6d80b90164a36c1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkExecutionContext.js",
+      "bytes": 6316,
+      "sha256": "04d8f0c073d10678357c1bd50885b13a5ac0434249e8283911e4b8cfddfe53ed"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkInput.js",
+      "bytes": 5876,
+      "sha256": "7fc2709e6a26e60d005d1458f0df3160f69a7bf7a2db55b739e69222e8ce800e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkInterceptableRequest.js",
+      "bytes": 7080,
+      "sha256": "def517d6a9769e0e9e5d015127d50b83eb150a7d70b3a19893ec08c18dbae044"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkPage.js",
+      "bytes": 51451,
+      "sha256": "2c6d28527231682a3c59b6f36205eb953b2f3089f8c5d1395139484e32d76cb3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkProvisionalPage.js",
+      "bytes": 3648,
+      "sha256": "3c1f7b53ac2391c291e0b2783f19f62f1b9a25d1389a6b587c70884e00df84d6"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wkWorkers.js",
+      "bytes": 4308,
+      "sha256": "b8e2b4d3143716a9d2d02ee2f47b64c14a1267f7a8fe5c18d97848519e44dcb5"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiCommands.d.js",
+      "bytes": 902,
+      "sha256": "2c19fb6cbf950b617fa03de12bc1afca627d2edd39a20381710a05f9ae2d74ef"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiDeserializer.js",
+      "bytes": 3267,
+      "sha256": "da5249908dea0b9515fe624ffc5c531e917024c431b498c03e91b95b9d48418d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiKeyboard.js",
+      "bytes": 5606,
+      "sha256": "a74c4ebcdebf0345217ef8d3e7439633be22ff446c074d75872b61ae74ee9d92"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocol.js",
+      "bytes": 1239,
+      "sha256": "c61ae2a96f5b2eab30d20996f6bf568ec23d0e2c581f3a397fd67229b7d00ec2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocolCore.js",
+      "bytes": 7068,
+      "sha256": "11268f09035eee9d01d9a3604cf4ffeaf27c7502a715e68f9f7c064cf9168856"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiProtocolPermissions.js",
+      "bytes": 1585,
+      "sha256": "fac350bc073d54e293f11e8fe2f31afbf8d67bd5f831f4e0f53c0ed86874bc65"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/bidiSerializer.js",
+      "bytes": 4093,
+      "sha256": "47e69152456f92ff99400f1487030c812c7e85f3c231e523a28eb35c4519b830"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/bidi/third_party/firefoxPrefs.js",
+      "bytes": 12079,
+      "sha256": "93af4d43b84b7eb42345d0216b72ef7d0c085e6e649d40517bde54471404c84e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/trace/recorder/snapshotter.js",
+      "bytes": 5843,
+      "sha256": "3dc3f996abc0201edf6b254b0943efefcdc516ec9c6661d45cf587285e72702f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/trace/recorder/snapshotterInjected.js",
+      "bytes": 21383,
+      "sha256": "2b4f6d41bdbb2496aad31bff0d830dfb1b045d60e3a5fa442d71ebfc2ab2288e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/trace/recorder/tracing.js",
+      "bytes": 22055,
+      "sha256": "cde05001964375e981c8231baf59ba218cf6fd431eb2b0b2504c899d0260823a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/trace/test/inMemorySnapshotter.js",
+      "bytes": 3283,
+      "sha256": "cb92bb9d0bf668acde1b4f967b50e0b6eda548eb90bc91ef3345b6563f127555"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/trace/viewer/traceViewer.js",
+      "bytes": 9848,
+      "sha256": "0093ed44f5da030bfd05027d3544fa7935984d8cbb9ab54fe1fbcaee5ffde031"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/image_tools/colorUtils.js",
+      "bytes": 3015,
+      "sha256": "dfdddc79f4559a097b5f1bb46dcafb3c823c63c78574ebd0941b3d61668b1f9e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/image_tools/compare.js",
+      "bytes": 4607,
+      "sha256": "038688ba4f1a888e33f7538d325a39d8207a7ddf1e725f4b3060b7284ac537fe"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/image_tools/imageChannel.js",
+      "bytes": 2903,
+      "sha256": "dd5f5ca4e228aece109162686d103f53bb2e0fa2c0fb0208bddf450677809c7d"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/utils/image_tools/stats.js",
+      "bytes": 4019,
+      "sha256": "5f4acfe8490fd1c7a8569274e2812f4bbc1adfa800647517e5c01c11c3ac95a0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wsl/webkit-wsl-transport-client.js",
+      "bytes": 3456,
+      "sha256": "3d0b4ca6feb9a59814e52c90ae023ddf807485efc4268921a74ca89a5dce21e2"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/server/webkit/wsl/webkit-wsl-transport-server.js",
+      "bytes": 4088,
+      "sha256": "05a18da648b8ace2a5c6cb9d7816fc8ac164de0e3a3a7aeff0a2ad3aa419f6e3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/ariaSnapshot.js",
+      "bytes": 12831,
+      "sha256": "cac75e9eea6e660ab2330c4e444098dfd6e661b922bd6473231d367062c02929"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/assert.js",
+      "bytes": 1126,
+      "sha256": "918208119d469550f0384c8858d3b5cb4cb0d7c81b4890f50e234ed74787db0e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/colors.js",
+      "bytes": 2395,
+      "sha256": "455701e3f7323b4742fecca2ea67eef41b819bc05ea0dc3ee6af4a076ce58564"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/cssParser.js",
+      "bytes": 9239,
+      "sha256": "a1a47a8c04ac4456f29a9bb8516eb3bb4b131828a70f41b7f8d01565229aedd1"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/cssTokenizer.js",
+      "bytes": 26850,
+      "sha256": "12e589bbfc994957d0f8b18efb451ad173af6a36b54772cfb6f87ae31c3aeca3"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/headers.js",
+      "bytes": 1895,
+      "sha256": "41304e0bb0a0e9b0ee0b4a167bbfacd1592f1bc4d99b3c9c18dc93b7b5f93af9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/locatorGenerators.js",
+      "bytes": 25915,
+      "sha256": "9d9a3aafba0fba6b00a929939505a55b780472696c5c8383c3b353b737827ecf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/locatorParser.js",
+      "bytes": 9681,
+      "sha256": "19039d596a64ce77e62f0cace1ca3411946c68834a165914a610e589dad1e007"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/locatorUtils.js",
+      "bytes": 3503,
+      "sha256": "a82004d8937628c05bec84c61f245d7d027624b58c08abf91ed2319e63742670"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/manualPromise.js",
+      "bytes": 3402,
+      "sha256": "941649e4378c7acf507ba9fb87002715cd43bda58359edc827434c09cb48060f"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/mimeType.js",
+      "bytes": 15289,
+      "sha256": "848de2c30e3eaaa5aee135f1d0cf19f1d6a835f6430f41db13f37b6988f9fcca"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/multimap.js",
+      "bytes": 2095,
+      "sha256": "eb2840c1182931cfb3bfb62ce4817003c52d3642e05d17fe02fc54f462cd25c0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/protocolFormatter.js",
+      "bytes": 2810,
+      "sha256": "858f594caf6032dcd2ef6fffb8ed88a68514e7cf83118aeeadfbddaf03463223"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/protocolMetainfo.js",
+      "bytes": 23933,
+      "sha256": "de689adeba728b2af418743f73ba14ce4aaae1264ee31e7e879aac9bfbd99dbf"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/rtti.js",
+      "bytes": 1521,
+      "sha256": "e376d934dfff437be1ffc3e8f23eed0e4ea4a27f2e2e3a0b0df288ec54bdd765"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/selectorParser.js",
+      "bytes": 14046,
+      "sha256": "6205503cbc67a66e548b996859758ded44f63a0ece91b2c9dff5807f66a9b4cb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/semaphore.js",
+      "bytes": 1598,
+      "sha256": "39623fdc9444c0a8c9efe5d86e6c5d4d854e13b2579e884e63f390cce596e790"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/stackTrace.js",
+      "bytes": 5326,
+      "sha256": "ed6e3bd91d339584f7b3dc207c66de9e4fcf5cd3a76b7691828e489ac59397ea"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/stringUtils.js",
+      "bytes": 5492,
+      "sha256": "49408bb3f029dd904f9cc0ed74753e9a89ef18797b7899e9356cebf44d978bcb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/time.js",
+      "bytes": 1759,
+      "sha256": "0eebe61ffd113084f595545209536b7b354bff04faa0f8a7e0ab29ebc5fcc179"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/timeoutRunner.js",
+      "bytes": 2516,
+      "sha256": "614259ae1c7e2e0edb1e8c22176f2872de9aac4682b22be1d611dbe3bd3b9720"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/traceUtils.js",
+      "bytes": 2175,
+      "sha256": "c291f5bd2d74a85ffe088abae4eb582a460508ed5d2ddacc1a48fb6f64f9f07b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/types.js",
+      "bytes": 741,
+      "sha256": "4e4d8fa8a86983748bad7e158d3e58b2ba98806699a7fb66d04a644b7ae01e45"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/urlMatch.js",
+      "bytes": 5789,
+      "sha256": "aa021d687c8c4e99eed35cf3aa3e4c817ec77996281719d71a1400e08b35e70e"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/utils/isomorphic/utilityScriptSerializers.js",
+      "bytes": 7923,
+      "sha256": "5dcac17c30fe7d83c7b279b4293dc624d42fb9cc269bd5e4187183e32f41508b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/htmlReport/index.html",
+      "bytes": 514400,
+      "sha256": "e1481ac15cfca41ef4e06a88b2a244aca1f13fc88436e6dde6bad9255d29ba24"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/index.html",
+      "bytes": 1078,
+      "sha256": "c60aa65e2a00981265561c9569379ea0702263ea5d4c27f2bc095b889817554a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg",
+      "bytes": 5033,
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/codeMirrorModule.C3UTv-Ge.css",
+      "bytes": 6012,
+      "sha256": "eb0b48397129ddd6af23cae979051d4ef010a0dcfb8d46c2dbf289c90b76c6da"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/codicon.DCmgc-ay.ttf",
+      "bytes": 80340,
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/defaultSettingsView.TQ8_7ybu.css",
+      "bytes": 109907,
+      "sha256": "d0360c7123ead056b08ca34ed222875d9e036b9049896887fcad29fa03bbc388"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/index.Bx16ehp1.js",
+      "bytes": 6360,
+      "sha256": "5d81ffd49014042ff27c2275769ee05081537fd9874e914bf41c938fe8a2cddb"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/index.html",
+      "bytes": 2261,
+      "sha256": "092be6353317c0aeb575b1ea4378409cb4a60d96a0aafe0ffc257be7bf4377ea"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/index.I8N9v4jT.css",
+      "bytes": 1743,
+      "sha256": "73ed27f2d4ae1acb1c978ed1fbf26e2938f45b82f7f83a6cb83ea6aed23a6ba9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg",
+      "bytes": 5033,
+      "sha256": "6b0a4367bdeab10995bc239278f04c68c10e48adbec15e799e01909a0d66dcb9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/snapshot.html",
+      "bytes": 799,
+      "sha256": "edcc255822aae97c6d5887a0c37906e65612d1e507c4e5d8371e8b7b94997d90"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/sw.bundle.js",
+      "bytes": 95549,
+      "sha256": "b61ce7ceb0616d21e406c29bfc2668b138ee0506b74d1e41bd79179659047f3c"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/uiMode.Btcz36p_.css",
+      "bytes": 60239,
+      "sha256": "bfe8330cc78eeb1b1c4d8983aab7068d725526e407903ee19e515996250cb221"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/uiMode.DRQ310U5.js",
+      "bytes": 36184,
+      "sha256": "35b4bd58e1ce98a490c073d2e60e8777f41203d2a4d3fa88c871a36d8fd136fe"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/uiMode.html",
+      "bytes": 647,
+      "sha256": "b844bc9167bd77ba53699c1630a407c3665e5c07138dfaf443d1cc9b6fc5abdc"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/xtermModule.DYP7pi_n.css",
+      "bytes": 4150,
+      "sha256": "7c5a01f382f76539fc9b4db6b18e18a7035741845fd14968c5cdc0a7e373d817"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/assets/codeMirrorModule-C3UTv-Ge.css",
+      "bytes": 6012,
+      "sha256": "eb0b48397129ddd6af23cae979051d4ef010a0dcfb8d46c2dbf289c90b76c6da"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/assets/codeMirrorModule-RJCXzfmE.js",
+      "bytes": 293178,
+      "sha256": "8e9203f7753fccacaca39a253509b80e4a32550eb54feee6d764f185bb5d160a"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/assets/codicon-DCmgc-ay.ttf",
+      "bytes": 80340,
+      "sha256": "0f1d5219934e96e83b8db162d60b4d8c09b5de1e7d38031cbafe4a3c0f2889c9"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/assets/index-Ri0uHF7I.css",
+      "bytes": 91961,
+      "sha256": "48b440a69abadd8af9dd83da6e17f625bc208ad39b542c3c9ee21e95c695ca86"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/recorder/assets/index-Y-X2TGJv.js",
+      "bytes": 355894,
+      "sha256": "2acb52c42e66660bbcb7ffbaefcacde7ccaa5163a63a3f927b71628ba9e50cf0"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/assets/codeMirrorModule-eyVcHN77.js",
+      "bytes": 293192,
+      "sha256": "83d4fb1fb22e756c59cbceb4456318126f6d51ec7295e9b3d382ba17d7738b30"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/assets/defaultSettingsView-w0zYjHsW.js",
+      "bytes": 626451,
+      "sha256": "35dd9093e6a27ff831b3d82358263587393cd7fc22d1c3d15fab2b5bae73e83b"
+    },
+    {
+      "path": "research/06_reports/continuation_20261216_twisted_blocks/source/tooling/node_modules/playwright-core/lib/vite/traceViewer/assets/xtermModule-CsJ4vdCR.js",
+      "bytes": 292244,
+      "sha256": "4aa82b0448cef1cf951bbe0ac80bf2d2b7c5d279dd74bcc798a9e563e98e5295"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/context_brief_fa.md",
+      "bytes": 3582,
+      "sha256": "0e84998c1f48f2ba3f673aa09ed677f12490fd9189ac077cf5503f3d42324767"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/validation_notes_fa.md",
+      "bytes": 3088,
+      "sha256": "180dbc49f69fc186ff0f926999abc25ac55017de2db0b5864e81318d8d4497d2"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/authoring_history/final_checks.py",
+      "bytes": 4360,
+      "sha256": "d4630c084714d9c3094ab752d89bb88c7693e15d6ba8dbeacab0a6d2b0db65fd"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/authoring_history/prepare_report.py",
+      "bytes": 4449,
+      "sha256": "b8c11dce7e5623fb8d0275e296611887980c3759a5194f88b447b80fc88a5b2c"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/authoring_history/publish_release.py",
+      "bytes": 11016,
+      "sha256": "a9d9a61728d90a1353d544125f6a178a4782bc25135d2a6ee602d6e0f87f73a8"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/authoring_history/qa_release.py",
+      "bytes": 1483,
+      "sha256": "91e721fc024f3e4258f5d15d9389dc53fa7e21327fe1e45f0e7ee7a6127e8c3b"
+    },
+    {
+      "path": "research/07_notes/continuation_20261216_twisted_blocks/authoring_history/README.md",
+      "bytes": 355,
+      "sha256": "a983842061b41e37504cebfdfec8e771cff6a06737a2fe16667ec485ae93a3ea"
+    }
+  ]
+}

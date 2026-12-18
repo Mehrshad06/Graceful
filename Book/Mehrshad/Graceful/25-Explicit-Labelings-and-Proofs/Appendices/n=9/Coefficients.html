@@ -1,0 +1,71 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><title>پیوست ضرایب و اختلاف‌ها؛ n=9</title><style>
+@page{size:A4;margin:22mm 20mm 22mm}*{box-sizing:border-box}body{font-family:Tahoma,Arial,sans-serif;font-size:11pt;line-height:1.95;color:#111;margin:0;direction:rtl;text-align:justify}p{margin:0 0 3.5mm;orphans:3;widows:3}h1,h2,h3,h4{font-weight:700;line-height:1.7;break-after:avoid;text-align:right}h2{font-size:16pt;margin:10mm 0 5mm}h3{font-size:13pt;margin:7mm 0 3mm}h4{font-size:11.5pt;margin:5mm 0 2mm}code,pre{font-family:Consolas,'Courier New',monospace;font-size:9pt}code{unicode-bidi:isolate;overflow-wrap:anywhere}pre{direction:ltr;text-align:left;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;margin:4mm 0;padding:4mm;background:#f7f7f7;border:1px solid #ddd;break-inside:avoid}table{border-collapse:collapse;width:100%;font-size:9pt;line-height:1.8;margin:5mm 0;table-layout:fixed}td,th{padding:2.5mm;border:1px solid #bbb;overflow-wrap:anywhere}tr{break-inside:avoid}th{background:#f1f1f1}ul{padding-right:7mm}li{margin:2mm 0;overflow-wrap:anywhere}hr{border:0;border-top:1px solid #ccc;margin:8mm 0}math{font-family:'Cambria Math',serif;font-size:1.12em}math[display=block]{margin:4mm 0}.inline-math{display:inline;unicode-bidi:isolate}.display{display:inline-block;width:100%;vertical-align:top;text-align:center;margin:2.5mm 0;break-inside:avoid;direction:ltr}.display math{max-width:100%;margin:0 auto}figure{text-align:center;margin:5mm 0;break-inside:avoid}figure svg{width:100%;max-height:115mm}.cover{height:248mm;break-after:page;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:flex-start;padding-top:3mm}.cover img{width:39mm;height:auto;margin:0 0 4mm}.cover h1{font-size:19pt;line-height:2;text-align:center;margin:18mm 0 10mm}.cover p{font-size:13pt;margin:3mm 0;text-align:center}.cover .faculty{font-size:15pt;font-weight:bold}.cover .season{margin-top:auto;margin-bottom:8mm}.cover .subtitle{font-size:12pt;margin-bottom:4mm}.source-note{font-size:9pt;color:#444} .toc{break-after:page}a{color:inherit;text-decoration:none}@media screen{body{max-width:175mm;margin:15mm auto}}
+body{line-height:1.85}p{margin-bottom:3mm}h2{margin-top:8mm}h3{margin-top:6mm}html{direction:ltr}body{direction:rtl}@media print{html,body{width:auto;max-width:none;margin:0!important;padding:0!important}}main{width:100%;min-width:0}.pagebreak{break-before:page}.coefficient-card{break-inside:avoid;margin:4mm 0;border-bottom:1px solid #ddd;padding-bottom:2mm}.coefficient-card h4{font-size:10pt;margin:2mm 0;direction:ltr;text-align:left}.coefficient-card pre{font-size:8.5pt;line-height:1.6;background:white;border:0;padding:0;margin:0;white-space:pre-wrap}h1{font-size:18pt}p,h1,h2,h3,h4,li{overflow-wrap:anywhere}</style></head><body><h1>پیوست ضرایب و اختلاف‌ها؛ n=9</h1><main><h3 dir="auto">روش خواندن جدول</h3>
+<p dir="auto">در هر سطر، parts نیم‌طول مؤلفه‌های دوری را مشخص می‌کند. دو آرایهٔ beta و eta، به‌ترتیب همان <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>β</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\beta_i</annotation></semantics></math></span></span> و <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>η</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\eta_i</annotation></semantics></math></span></span> در فرمول اصلی‌اند. آرایه‌ها مؤلفه‌به‌مؤلفه نوشته شده‌اند. دو فهرست U0 و U1 از فرمول زیر به دست آمده‌اند:</p>
+<span class="display" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>U</mi><mn>0</mn></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>η</mi><mi>i</mi></msub><mo>−</mo><msub><mi>β</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"></mspace><msub><mi>U</mi><mn>1</mn></msub><mo>=</mo><mo stretchy="false">(</mo><msub><mi>η</mi><mrow><mo stretchy="false">(</mo><mi>i</mi><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mi>r</mi></mrow></msub><mo>−</mo><msub><mi>β</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi></mrow><annotation encoding="application/x-tex">U_0=(\eta_i-\beta_i),\qquad U_1=(\eta_{(i+1)\bmod r}-\beta_i).</annotation></semantics></math></span></span>
+<p dir="auto">اندیس در هر مؤلفه جداگانه گرفته می‌شود. پس این دو فهرست، اختلاف‌های تک‌تک <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mi>n</mi></mrow><annotation encoding="application/x-tex">2n</annotation></semantics></math></span></span> یال هسته‌اند. برچسب نهایی رأس C پس از انتقالِ نوشته‌شده در فرمول اصلی تعیین می‌شود؛ به همین دلیل وجود صفر در U، فقط در شاخهٔ <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">k=4s</annotation></semantics></math></span></span>، اشکالی ندارد. برای سطر زوج، اجتماع Uها برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">[1,2n]</annotation></semantics></math></span></span> است؛ برای شاخهٔ فرد <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">k=4s+2</annotation></semantics></math></span></span> برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">[</mo><mn>1</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo>−</mo><mn>1</mn><mo stretchy="false">]</mo><mo>⊔</mo><mo stretchy="false">{</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo stretchy="false">}</mo></mrow><annotation encoding="application/x-tex">[1,2n-1]\sqcup\{2n+1\}</annotation></semantics></math></span></span>؛ و برای شاخهٔ فرد <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi><mo>=</mo><mn>4</mn><mi>s</mi></mrow><annotation encoding="application/x-tex">k=4s</annotation></semantics></math></span></span> برابر <span class="inline-math" dir="ltr"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">{</mo><mn>0</mn><mo stretchy="false">}</mo><mo>⊔</mo><mo stretchy="false">[</mo><mn>2</mn><mo separator="true">,</mo><mn>2</mn><mi>n</mi><mo stretchy="false">]</mo></mrow><annotation encoding="application/x-tex">\{0\}\sqcup[2,2n]</annotation></semantics></math></span></span> است. هر عدد دقیقاً یک بار ظاهر می‌شود. چاپ Uها این شرط را با خود اعداد در دسترس خواننده قرار می‌دهد.</p>
+<h3 dir="auto">جدول‌های n=9</h3>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+2+2+3 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [0, 6, 1, 2, 7, 8, 3, 4, 5]
+eta  = [11, 19, 10, 18, 14, 22, 15, 7, 6]
+U0   = [11, 13, 9, 16, 7, 14, 12, 3, 1]
+U1   = [19, 5, 17, 8, 15, 6, 4, 2, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+2+2+3 — فرد؛ k=4s</h4><pre dir="ltr">beta = [0, 1, 3, 5, 4, 7, 2, 8, 6]
+eta  = [16, 9, 8, 5, 21, 17, 13, 20, 12]
+U0   = [16, 8, 5, 0, 17, 10, 11, 12, 6]
+U1   = [9, 15, 2, 3, 13, 14, 18, 4, 7]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+2+5 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [1, 8, 6, 7, 0, 2, 3, 4, 5]
+eta  = [14, 15, 22, 18, 10, 19, 11, 7, 6]
+U0   = [13, 7, 16, 11, 10, 17, 8, 3, 1]
+U1   = [14, 6, 12, 15, 19, 9, 4, 2, 5]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+2+5 — فرد؛ k=4s</h4><pre dir="ltr">beta = [1, 7, 6, 8, 0, 2, 4, 5, 3]
+eta  = [13, 12, 16, 21, 17, 9, 20, 8, 5]
+U0   = [12, 5, 10, 13, 17, 7, 16, 3, 2]
+U1   = [11, 6, 15, 8, 9, 18, 4, 0, 14]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+3+4 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [6, 8, 3, 4, 5, 0, 7, 1, 2]
+eta  = [22, 14, 10, 7, 6, 15, 19, 18, 11]
+U0   = [16, 6, 7, 3, 1, 15, 12, 17, 9]
+U1   = [8, 14, 4, 2, 5, 19, 11, 10, 13]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+3+4 — فرد؛ k=4s</h4><pre dir="ltr">beta = [0, 8, 3, 5, 4, 1, 6, 7, 2]
+eta  = [17, 16, 9, 5, 8, 12, 13, 21, 20]
+U0   = [17, 8, 6, 0, 4, 11, 7, 14, 18]
+U1   = [16, 9, 2, 3, 5, 12, 15, 13, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+7 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [7, 8, 0, 3, 4, 5, 2, 6, 1]
+eta  = [22, 14, 11, 19, 7, 6, 10, 15, 18]
+U0   = [15, 6, 11, 16, 3, 1, 8, 9, 17]
+U1   = [7, 14, 19, 4, 2, 5, 13, 12, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=2+7 — فرد؛ k=4s</h4><pre dir="ltr">beta = [0, 8, 1, 6, 7, 2, 4, 5, 3]
+eta  = [16, 17, 13, 12, 21, 20, 9, 8, 5]
+U0   = [16, 9, 12, 6, 14, 18, 5, 3, 2]
+U1   = [17, 8, 11, 15, 13, 7, 4, 0, 10]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=3+3+3 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [0, 8, 6, 1, 3, 7, 2, 4, 5]
+eta  = [10, 19, 22, 14, 18, 15, 11, 7, 6]
+U0   = [10, 11, 16, 13, 15, 8, 9, 3, 1]
+U1   = [19, 14, 4, 17, 12, 7, 5, 2, 6]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=3+3+3 — فرد؛ k=4s</h4><pre dir="ltr">beta = [0, 5, 3, 1, 8, 7, 2, 6, 4]
+eta  = [16, 8, 5, 13, 12, 17, 9, 20, 21]
+U0   = [16, 3, 2, 12, 4, 10, 7, 14, 17]
+U1   = [8, 0, 13, 11, 9, 6, 18, 15, 5]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=3+6 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [3, 4, 5, 0, 7, 6, 8, 1, 2]
+eta  = [10, 7, 6, 11, 19, 22, 14, 18, 15]
+U0   = [7, 3, 1, 11, 12, 16, 6, 17, 13]
+U1   = [4, 2, 5, 19, 15, 8, 10, 14, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=3+6 — فرد؛ k=4s</h4><pre dir="ltr">beta = [1, 6, 7, 0, 2, 3, 5, 4, 8]
+eta  = [17, 12, 21, 13, 9, 20, 5, 8, 16]
+U0   = [16, 6, 14, 13, 7, 17, 0, 4, 8]
+U1   = [11, 15, 10, 9, 18, 2, 3, 12, 5]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=4+5 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [3, 4, 5, 6, 0, 7, 8, 2, 1]
+eta  = [14, 7, 6, 11, 10, 19, 22, 15, 18]
+U0   = [11, 3, 1, 5, 10, 12, 14, 13, 17]
+U1   = [4, 2, 6, 8, 19, 15, 7, 16, 9]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=4+5 — فرد؛ k=4s</h4><pre dir="ltr">beta = [2, 3, 5, 4, 0, 1, 6, 7, 8]
+eta  = [9, 20, 5, 8, 16, 13, 12, 21, 17]
+U0   = [7, 17, 0, 4, 16, 12, 6, 14, 9]
+U1   = [18, 2, 3, 5, 13, 11, 15, 10, 8]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=9 — فرد؛ k=4s+2</h4><pre dir="ltr">beta = [0, 8, 7, 6, 1, 2, 3, 4, 5]
+eta  = [10, 19, 14, 22, 18, 15, 11, 7, 6]
+U0   = [10, 11, 7, 16, 17, 13, 8, 3, 1]
+U1   = [19, 6, 15, 12, 14, 9, 4, 2, 5]</pre></article>
+<article class="coefficient-card"><h4 dir="auto">n=9; parts=9 — فرد؛ k=4s</h4><pre dir="ltr">beta = [0, 1, 6, 7, 8, 2, 4, 5, 3]
+eta  = [13, 17, 12, 21, 16, 20, 9, 8, 5]
+U0   = [13, 16, 6, 14, 8, 18, 5, 3, 2]
+U1   = [17, 11, 15, 9, 12, 7, 4, 0, 10]</pre></article></main></body></html>

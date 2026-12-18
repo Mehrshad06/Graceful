@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "document": "project_20261215",
+      "canonical_matches": true,
+      "rebuilt_html_identical": true
+    },
+    {
+      "document": "appendix_20261215",
+      "canonical_matches": true,
+      "rebuilt_html_identical": true
+    }
+  ],
+  "syntax_files": 10,
+  "proof_registry_targets": 9,
+  "new_pdf_visual_review": "all pages rendered; contacts reviewed; updated pages rechecked; no clipping or overflow"
+}
