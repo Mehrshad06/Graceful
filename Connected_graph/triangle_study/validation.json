@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "limit": 2,
+      "states": 7,
+      "balanced": 0
+    },
+    {
+      "limit": 3,
+      "states": 52,
+      "balanced": 1
+    }
+  ],
+  "vertices": 49,
+  "edges": 69,
+  "vertex_counts": [
+    17,
+    16,
+    16
+  ],
+  "edge_counts": [
+    23,
+    23,
+    23
+  ]
+}

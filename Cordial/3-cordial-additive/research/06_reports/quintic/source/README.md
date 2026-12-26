@@ -1,0 +1,1 @@
+Run node build_project.mjs with local Chrome. Set ALA_REPORT_OUTPUT to choose the output directory. Sources use the installed research tree and shared renderer modules.

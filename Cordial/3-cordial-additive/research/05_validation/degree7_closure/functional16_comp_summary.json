@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inputs": 38,
+  "base_walks": 342,
+  "methods": {
+    "K7_COMPONENT_16_COMPLEMENT": 72,
+    "UNIFORM_72_16_COMPLEMENT": 270
+  },
+  "errors": 0
+}

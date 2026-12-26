@@ -1,0 +1,95 @@
+{
+  "labeled_graphs_checked": 1099,
+  "accepted": 324,
+  "random_cacti": 30,
+  "example": {
+    "labels": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2
+    ],
+    "vertex_counts": [
+      3,
+      3,
+      3
+    ],
+    "edge_counts": [
+      4,
+      4,
+      4
+    ],
+    "blocks": 4,
+    "maximum_vertex_states": 139
+  },
+  "failure_example": {
+    "labels": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1,
+      2,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      0,
+      2,
+      2,
+      1
+    ],
+    "vertex_counts": [
+      16,
+      17,
+      16
+    ],
+    "edge_counts": [
+      23,
+      23,
+      23
+    ],
+    "blocks": 27,
+    "maximum_vertex_states": 141
+  }
+}

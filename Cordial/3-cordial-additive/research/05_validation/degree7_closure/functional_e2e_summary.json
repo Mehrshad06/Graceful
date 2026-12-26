@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "inputs": 38,
+  "solver_calls": 380,
+  "n_values": [
+    16,
+    17,
+    27,
+    28,
+    29,
+    35,
+    140
+  ],
+  "methods": {
+    "GENERAL_THRESHOLD": 120,
+    "UNIFORM_72_17": 20,
+    "TERMINAL_AWARE_17": 200,
+    "ZERO_PAIR_27": 20,
+    "K7_COMPONENT_16_COMPLEMENT": 20
+  },
+  "errors": 0
+}

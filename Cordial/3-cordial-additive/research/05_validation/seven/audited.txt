@@ -1,0 +1,13 @@
+Possible extra columns 71
+Possible extra columns 9
+Triple bound 5 50
+Tail 5 1 1 18
+Tail 5 2 2 32
+Tail 5 2 -1 38
+Triple bound 7 98
+Tail 7 1 1 38
+Tail 7 2 2 56
+Tail 7 2 -1 56
+Distinct supports Counter({3: 75, 2: 35, 4: 18, 1: 1})
+Exceptions requiring singleton types [[(0, 0, 7), (0, 6, 1), (5, 2, 0)], [(0, 0, 7), (0, 6, 1), (6, 1, 0)], [(0, 0, 7), (1, 6, 0), (6, 0, 1)], [(0, 0, 7), (2, 5, 0), (6, 0, 1)]]
+PASS

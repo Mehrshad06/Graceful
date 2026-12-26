@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "inputs": 48,
+  "base_walks": 432,
+  "lifts": 28,
+  "walks": 460,
+  "methods": {
+    "UNIFORM_72_17": 252,
+    "TERMINAL_AWARE_17": 180
+  },
+  "errors": 0
+}

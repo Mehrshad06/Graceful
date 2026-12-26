@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "classified_patterns": {
+    "EXCLUDED_EXACT_DUAL": 24,
+    "K7_PLUS_NINE": 2,
+    "TERMINAL_AWARE": 1
+  },
+  "nine_vertex_classes": 8,
+  "terminal_outer_bases": 9,
+  "terminal_error_states": 379,
+  "errors": 0
+}

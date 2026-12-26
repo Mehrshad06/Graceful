@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inputs": 20,
+  "base_walks": 180,
+  "total_walks": 200,
+  "degrees": "7 and n-7",
+  "n_min": 27,
+  "n_max": 140,
+  "errors": 0
+}

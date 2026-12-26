@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "patterns": 10,
+  "terminal_tables": 180,
+  "terminal_error_states": 7614,
+  "direct_and_complement": true,
+  "errors": 0
+}

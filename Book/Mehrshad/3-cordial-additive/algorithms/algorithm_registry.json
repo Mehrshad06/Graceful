@@ -223,5 +223,37 @@
     "implementation": "solve.py:solve",
     "implementation_phase": "unrestricted_t4_focus",
     "proof": "unrestricted_t4_focus/PROOF_fa.md"
+  },
+  {
+    "id": "QUINTIC_ALL",
+    "degree": "5,n-5",
+    "scope": "ALL_N_ALL_OUTER_COMPUTER_ASSISTED",
+    "implementation": "solve5.py:solve",
+    "implementation_phase": "quintic",
+    "proof": "quintic/PROOF5_fa.md"
+  },
+  {
+    "id": "SEXTIC_ALL",
+    "degree": "6,n-6",
+    "scope": "ALL_N_ALL_OUTER_COMPUTER_ASSISTED",
+    "implementation": "solve6.py:solve",
+    "implementation_phase": "sextic",
+    "proof": "sextic/PROOF6_fa.md"
+  },
+  {
+    "id": "PRIVATE_WEIGHTS",
+    "degree": "d=min(t,n-t)>=7",
+    "scope": "n>=18*d*ceil(log2(d+1)), ALL_OUTER",
+    "implementation": "general.py:solve",
+    "implementation_phase": "sextic",
+    "proof": "sextic/PROOF_weights_fa.md"
+  },
+  {
+    "id": "SEVEN_SMALL_LARGE",
+    "degree": "7,n-7",
+    "scope": "n<=15 or n>=30, ALL_OUTER_COMPUTER_ASSISTED",
+    "implementation": "solve7.py:solve",
+    "implementation_phase": "seven",
+    "proof": "seven/PROOF7_fa.md"
   }
 ]

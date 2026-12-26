@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "unrestricted_fixed_label_extension": false,
+  "actual_counterexamples": 7,
+  "exhaustive_block_pairs": 9072,
+  "conditional_residue_interfaces": 3,
+  "conditional_outer_checks": 27,
+  "missing_interface": "Opposite balanced core mode for r=2 mod 3; cannot infer it from mere Ala cordiality.",
+  "errors": 0
+}

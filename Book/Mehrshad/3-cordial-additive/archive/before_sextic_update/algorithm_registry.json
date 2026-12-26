@@ -1,0 +1,235 @@
+[
+  {
+    "id": "T1",
+    "degree": "1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "construct_ala.py:matching",
+    "proof": "PROOF_t1_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "T2",
+    "degree": "2",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "family_bridge.cpp / dependencies/sum_family.hpp",
+    "proof": "PROOF_t2_dense_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "T3",
+    "degree": "3",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "dependencies/ala_constructor.py",
+    "proof": "continuation_20261212_t3_general/PROOF_t3_all_n_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "NM3",
+    "degree": "n-3 >= 1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "dependencies/complement_cubic.py",
+    "proof": "continuation_20261214_project/PROOF_n_minus_3_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "DENSE",
+    "degree": "n-2,n-1,n >= 1",
+    "scope": "UNCONDITIONAL_ALL_N",
+    "implementation": "family_bridge.cpp / dependencies/sum_family.hpp",
+    "proof": "PROOF_t2_dense_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "OUTER",
+    "degree": "1..n with explicit outer hypotheses",
+    "scope": "CONDITIONAL_ALL_N",
+    "implementation": "construct_ala.py:universal",
+    "proof": "continuation_20261209/PROOF_universal_outer_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "T4_PROFILE",
+    "degree": "4 with B/profile/buffer hypotheses",
+    "scope": "CONDITIONAL_ALL_N",
+    "implementation": "profile4.py",
+    "proof": "continuation_20261215_t4_algorithms/PROOF_t4_profiles_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "SMALL",
+    "degree": "1..n, n<=10",
+    "scope": "FINITE_CERTIFICATION",
+    "implementation": "earlier complete witness collections; exact_ala.py can decide an instance",
+    "proof": "continuation_20261209/PROOF_n10_complete_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "EXACT",
+    "degree": "1..n, every finite input",
+    "scope": "COMPLETE_DECISION_NOT_EXISTENCE_THEOREM",
+    "implementation": "exact_ala.py",
+    "proof": "continuation_20261215_t4_algorithms/ALGORITHMS_fa.md",
+    "implementation_phase": "continuation_20261215_t4_algorithms"
+  },
+  {
+    "id": "ORBIT",
+    "scope": "ANY_T_STRUCTURAL_THEOREM",
+    "implementation": "orbit_lift.py",
+    "proof": "continuation_20261215_general_degree/PROOF_orbit_blocks_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "PG3",
+    "scope": "INFINITE_FAMILY_ALL_a_AND_OUTER_SIZES",
+    "implementation": "projective_family.py",
+    "proof": "continuation_20261215_general_degree/PROOF_orbit_blocks_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "COMPONENT_GROUPS",
+    "scope": "ANY_T_STRUCTURAL_THEOREM",
+    "implementation": "block_partition.py",
+    "proof": "continuation_20261215_general_degree/PROOF_orbit_blocks_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "SYMMETRIC_4_5",
+    "scope": "INFINITE_FAMILY_ALL_q_AND_OUTER_SIZES",
+    "implementation": "symmetric_family.py",
+    "proof": "continuation_20261215_general_degree/PROOF_orbit_blocks_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "PROFILE_1",
+    "scope": "CONDITIONAL_ALL_N_DEGREES_1_MOD_3",
+    "implementation": "general_profiles.py",
+    "proof": "continuation_20261215_general_degree/PROOF_general_profiles_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "PROFILE_2",
+    "scope": "CONDITIONAL_ALL_N_DEGREES_2_MOD_3",
+    "implementation": "general_profiles.py",
+    "proof": "continuation_20261215_general_degree/PROOF_general_profiles_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "PROFILE_0",
+    "scope": "UNIFORM_NEIGHBORHOOD_CONDITIONAL",
+    "implementation": "general_profiles.py",
+    "proof": "continuation_20261215_general_degree/PROOF_general_profiles_fa.md",
+    "implementation_phase": "continuation_20261215_general_degree"
+  },
+  {
+    "id": "ALL_CORES_LARGE_OUTER",
+    "degree": "1..n",
+    "scope": "ALL_CORES_ALL_DEGREES_WITH_OUTER_SIZE_BOUND",
+    "implementation": "universal_outer.py / construct_any.py",
+    "implementation_phase": "continuation_20261216_unrestricted_outer",
+    "proof": "continuation_20261216_unrestricted_outer/PROOF_unrestricted_outer_fa.md"
+  },
+  {
+    "id": "NINE_BASE_RECOGNITION",
+    "degree": "1..n",
+    "scope": "COMPLETE_DECISION_FOR_ONE_CORE_ALL_OUTER_SIZES_WITH_UNLIMITED_ENUMERATION",
+    "implementation": "certify_all_outer.py / verify_all_outer.py",
+    "implementation_phase": "continuation_20261216_unrestricted_outer",
+    "proof": "continuation_20261216_unrestricted_outer/PROOF_nine_bases_fa.md"
+  },
+  {
+    "id": "CIRCULANT_ALL_N",
+    "degree": "1..n",
+    "scope": "ALL_CYCLIC_OFFSET_CORES_ALL_N_T_POSITIVE_M_K",
+    "implementation": "circulant_all_degrees.py / solve_core.py",
+    "implementation_phase": "continuation_20261216_small_bases",
+    "proof": "continuation_20261216_small_bases/PROOF_circulant_all_n_fa.md"
+  },
+  {
+    "id": "QUARTIC_PERIODIC",
+    "degree": "4 or n-4",
+    "scope": "EXPLICIT_QUARTIC_FAMILY_AND_COMPLEMENTS_ALL_Q_GE_2_POSITIVE_M_K",
+    "implementation": "quartic_family.py / solve_core.py",
+    "implementation_phase": "continuation_20261216_small_bases",
+    "proof": "continuation_20261216_small_bases/PROOF_periodic_repair_fa.md"
+  },
+  {
+    "id": "QUARTIC_COMPOSE",
+    "degree": "4",
+    "scope": "DISJOINT_UNIONS_OF_THE_EXPLICIT_QUARTIC_FAMILY_ALL_POSITIVE_M_K",
+    "implementation": "quartic_family.py:compose",
+    "implementation_phase": "continuation_20261216_small_bases",
+    "proof": "continuation_20261216_small_bases/PROOF_periodic_repair_fa.md"
+  },
+  {
+    "id": "SIGNED_FOREST_TRIPLET_BLOCKS",
+    "degree": "1..n",
+    "scope": "ALL_POSITIVE_OUTER_SIZES_UNDER_BIREGULAR_TRIPLET_BLOCK_FOREST_AND_SIGNED_TOTAL_HYPOTHESES",
+    "implementation": "twisted_blocks.py / construct_with_blocks.py",
+    "implementation_phase": "continuation_20261216_twisted_blocks",
+    "proof": "continuation_20261216_twisted_blocks/PROOF_twisted_blocks_fa.md"
+  },
+  {
+    "id": "TWISTED_FAMILY_EXTENSION",
+    "degree": "4,5,n-5,n-4",
+    "scope": "EXPLICIT_TWISTED_FAMILY_N_EQUALS_11_PLUS_6H_ALL_H_NONNEGATIVE_ALL_POSITIVE_OUTER_SIZES",
+    "implementation": "make_examples.py:examples(extensions=h)",
+    "implementation_phase": "continuation_20261216_twisted_blocks",
+    "proof": "continuation_20261216_twisted_blocks/PROOF_twisted_blocks_fa.md"
+  },
+  {
+    "id": "CACTUS_CYCLE_TRIPLET_BLOCKS",
+    "degree": "1..n",
+    "scope": "ALL_POSITIVE_OUTER_SIZES_UNDER_TRIPLET_BLOCK_AND_CACTUS_UNIFORM_SIGN_CYCLES_LENGTH_0_MOD_6_TOTAL_WEIGHT_0_MOD_3",
+    "implementation": "cycle_blocks.py / construct_with_cycles.py",
+    "implementation_phase": "continuation_20261218_cycle_blocks",
+    "proof": "continuation_20261218_cycle_blocks/PROOF_cycle_blocks_fa.md"
+  },
+  {
+    "id": "CYCLE_BLOCK_FAMILIES",
+    "degree": "4,5,n-5,n-4; t at n=3t",
+    "scope": "EXPLICIT_CYCLE_BLOCK_FAMILIES_ALL_PARAMETERS_ALL_POSITIVE_OUTER_SIZES",
+    "implementation": "make_cycle_examples.py:examples / degree_family",
+    "implementation_phase": "continuation_20261218_cycle_blocks",
+    "proof": "continuation_20261218_cycle_blocks/PROOF_cycle_blocks_fa.md"
+  },
+  {
+    "id": "ARBITRARY_LENGTH_UNIFORM_SIGN_CACTUS",
+    "degree": "1..n",
+    "scope": "ALL_POSITIVE_OUTER_SIZES_UNDER_TRIPLET_BLOCK_CACTUS_UNIFORM_SIGN_CYCLES_AND_TOTAL_WEIGHT_0_MOD_3_NO_CYCLE_LENGTH_RESTRICTION",
+    "implementation": "arbitrary_cycles.py / construct_extended.py",
+    "implementation_phase": "continuation_cycle_lengths",
+    "proof": "continuation_cycle_lengths/PROOF_arbitrary_lengths_fa.md"
+  },
+  {
+    "id": "COMPLETE_INTERNAL_ORIENTATION_RECOGNITION",
+    "degree": "1..n",
+    "scope": "COMPLETE_RECOGNITION_OF_THE_SUFFICIENT_CRITERION_FOR_FIXED_TRIPLE_SETS_ALL_INTERNAL_ORDERS_WITH_UNLIMITED_ORIENTATIONS_NOT_A_GENERAL_EXISTENCE_THEOREM",
+    "implementation": "orientations.py",
+    "implementation_phase": "continuation_cycle_lengths",
+    "proof": "continuation_cycle_lengths/PROOF_arbitrary_lengths_fa.md"
+  },
+  {
+    "id": "QUARTIC_ALL",
+    "degree": "4,n-4",
+    "scope": "ALL_N_ALL_OUTER_COMPUTER_ASSISTED",
+    "implementation": "solve.py:solve",
+    "implementation_phase": "unrestricted_t4_focus",
+    "proof": "unrestricted_t4_focus/PROOF_fa.md"
+  },
+  {
+    "id": "SPARSE_GENERAL",
+    "degree": "d=min(t,n-t)>=5",
+    "scope": "n>(6d-1)(d^2-d+1), ALL_OUTER",
+    "implementation": "solve.py:solve",
+    "implementation_phase": "unrestricted_t4_focus",
+    "proof": "unrestricted_t4_focus/PROOF_fa.md"
+  },
+  {
+    "id": "QUINTIC_ALL",
+    "degree": "5,n-5",
+    "scope": "ALL_N_ALL_OUTER_COMPUTER_ASSISTED",
+    "implementation": "solve5.py:solve",
+    "implementation_phase": "quintic",
+    "proof": "quintic/PROOF5_fa.md"
+  }
+]

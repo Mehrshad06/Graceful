@@ -1,0 +1,8 @@
+Bound 4 32
+Bound 5 50
+Bound 6 72
+Tail 1 24
+Tail 2 42
+Maximal supports Counter({4: 15, 2: 10, 3: 3})
+Residual local tests by n Counter({12: 11, 13: 9, 14: 2})
+PASS

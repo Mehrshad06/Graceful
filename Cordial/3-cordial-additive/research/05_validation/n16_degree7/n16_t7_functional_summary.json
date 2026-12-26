@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inputs": 39,
+  "outer_base_walks": 351,
+  "lifts": 76,
+  "selected_methods": {
+    "UNIFORM_72": 270,
+    "K7_COMPONENT": 72
+  }
+}

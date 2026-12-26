@@ -1,0 +1,6 @@
+d 7 m 0 total 1498848 full 123 maximum 61 required 61
+d 7 m 1 total 1498770 full 12 maximum 63 required 63
+d 7 m 2 total 1498770 full 12 maximum 63 required 63
+d 8 m 0 total 5296980 full 0 maximum 79 required 85
+d 8 m 1 total 5296860 full 0 maximum 72 required 78
+d 8 m 2 total 5296860 full 0 maximum 72 required 78

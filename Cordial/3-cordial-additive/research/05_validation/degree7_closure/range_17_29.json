@@ -1,0 +1,151 @@
+[
+  {
+    "n": 17,
+    "status": "CLOSED",
+    "total": 25958644,
+    "UNIFORM_72": 25958634,
+    "EXCLUDED_EXACT_DUAL": 0,
+    "K7_COMPONENT": 0,
+    "TERMINAL_AWARE": 10,
+    "errors": 0,
+    "count_scope": "all local patterns at n=17"
+  },
+  {
+    "n": 18,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 19,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 20,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 21,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 22,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 23,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 24,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 25,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 26,
+    "status": "OPEN",
+    "total": null,
+    "UNIFORM_72": null,
+    "EXCLUDED_EXACT_DUAL": null,
+    "K7_COMPONENT": null,
+    "TERMINAL_AWARE": null,
+    "errors": null,
+    "count_scope": "not started"
+  },
+  {
+    "n": 27,
+    "status": "COVERED_BY_N0",
+    "total": 12201605,
+    "UNIFORM_72": 12201604,
+    "EXCLUDED_EXACT_DUAL": 0,
+    "K7_COMPONENT": 0,
+    "TERMINAL_AWARE": 0,
+    "errors": 0,
+    "count_scope": "Shared n>=27 family, not a separate enumeration at this n; special row uses recoloring at 27 and uniform tail from 28.",
+    "compressed_complete_components": 2,
+    "SPECIAL_ZERO_PAIR_27": 1
+  },
+  {
+    "n": 28,
+    "status": "COVERED_BY_N0",
+    "total": 12201605,
+    "UNIFORM_72": 12201604,
+    "EXCLUDED_EXACT_DUAL": 0,
+    "K7_COMPONENT": 0,
+    "TERMINAL_AWARE": 0,
+    "errors": 0,
+    "count_scope": "Shared n>=27 family, not a separate enumeration at this n; special row uses recoloring at 27 and uniform tail from 28.",
+    "compressed_complete_components": 2,
+    "SPECIAL_ZERO_PAIR_27": 1
+  },
+  {
+    "n": 29,
+    "status": "COVERED_BY_N0",
+    "total": 12201605,
+    "UNIFORM_72": 12201604,
+    "EXCLUDED_EXACT_DUAL": 0,
+    "K7_COMPONENT": 0,
+    "TERMINAL_AWARE": 0,
+    "errors": 0,
+    "count_scope": "Shared n>=27 family, not a separate enumeration at this n; special row uses recoloring at 27 and uniform tail from 28.",
+    "compressed_complete_components": 2,
+    "SPECIAL_ZERO_PAIR_27": 1
+  }
+]

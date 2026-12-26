@@ -1,0 +1,2 @@
+Compressed witnesses and permutations 802 28872
+PASS total full walks 29631

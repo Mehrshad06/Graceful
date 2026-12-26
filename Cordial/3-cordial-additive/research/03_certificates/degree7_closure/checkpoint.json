@@ -1,0 +1,23 @@
+{
+  "status": "CHECKPOINT_VERIFIED",
+  "certified_N0": 27,
+  "minimality_certified": false,
+  "lower_threshold_26_status": "not exhaustively tested",
+  "finite_closed": [
+    17
+  ],
+  "finite_open": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "threshold_patterns": 12201605,
+  "n17_patterns": 25958644,
+  "PDF_rebuilt": false
+}

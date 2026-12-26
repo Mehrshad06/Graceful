@@ -1,0 +1,1 @@
+Verified records including exceptions: 12201605 repairs=292365 pairs=61522 special_n27=1

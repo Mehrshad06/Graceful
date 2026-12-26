@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "inputs": 2,
+  "outer_walks": 18,
+  "degrees": [
+    7,
+    20
+  ],
+  "errors": 0
+}

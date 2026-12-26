@@ -1,0 +1,2 @@
+PASS 18 seeds, 3 patterns, 600 insertions
+PASS 1452 whole graphs
