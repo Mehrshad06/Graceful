@@ -1,0 +1,11 @@
+# Locally rendered source material and temporary exploration
+pages/
+render/
+exploration/
+__pycache__/
+article_pages.json
+article_pages.txt
+pages.json
+project_pages.txt
+*.log
+*.png

@@ -1,0 +1,18 @@
+{
+  "project_pdf": {
+    "path": "C:\\0Me\\IUST\\Graceful\\Book\\Kiana_Kermanshahian\\پروژه.pdf",
+    "sha256": "0f33bfeceb602bdc6328309a299336df93915371c04ca84bb0021ba5353ff884"
+  },
+  "original_article_pdf": {
+    "path": "C:\\0Me\\IUST\\Graceful\\Book\\Kiana_Kermanshahian\\Ala_Graph_elsarticle_clean.pdf",
+    "sha256": "29ab0dda445266d8bfb5a7dc94e7ac71398e1bb10c7ed5b003a069794790859c"
+  },
+  "current_manuscript_en": {
+    "path": "C:\\0Me\\IUST\\Graceful\\Cordial\\2-cordial\\revised_paper_final\\Ala_Graph_revised_en.tex",
+    "sha256": "5654d5b4b4d47b77275b7be5342c974751b2f371f20771c8b42a5076b7fddf5b"
+  },
+  "current_manuscript_fa": {
+    "path": "C:\\0Me\\IUST\\Graceful\\Cordial\\2-cordial\\revised_paper_final\\Ala_Graph_revised_fa.tex",
+    "sha256": "a56cdb7581dbfe0a8debee8f43bd470f1bcafb3257eca979383ce177e2a0d409"
+  }
+}
