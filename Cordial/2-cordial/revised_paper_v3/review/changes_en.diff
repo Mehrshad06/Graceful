@@ -1,0 +1,197 @@
+--- revised_paper_final
++++ revised_paper_v3
+@@ -39,7 +39,7 @@
+ 
+ 
+ \begin{abstract}
+-In this paper, we investigate the structural properties and cordial labelings of a composite four-partite graph, denoted by the Ala graph $\Ala(m,G,k)$. The four parts $A,B,C,D$ have sizes $m,n,n,k$, respectively. Complete bipartite graphs join the outer pairs, and a fixed simple $t$-regular bipartite graph $G$ connects $B$ and $C$. We characterize cordiality by cardinality-constrained subset sums of actual neighborhood counts. Two classical parity criteria exclude the families with $m,k,t$ odd and $n\equiv2\pmod4$, and with $m,n,k$ odd and $4\mid t$. We prove that these are the only exceptions for $t\in\mathcal D_n=\{0,1,2,3,n-3,n-2,n-1,n\}\cap[0,n]$. This classifies all Ala graphs with $n\le7$. In particular, a selection argument for cubic connectors works for all outer sizes, even when the connector is disconnected. We report an exhaustive check of 76,992 bounded instances, verify the complement constructions, and give 156 sampled instances at the first open degree $n=8,t=4$. The remaining sufficiency question is a conjecture.
++In this paper, we investigate the structural properties and cordial labelings of a composite four-partite graph, denoted by the Ala graph $\Ala(m,G,k)$. The four parts $A,B,C,D$ have sizes $m,n,n,k$, respectively. Complete bipartite graphs join the outer pairs, and a fixed simple $t$-regular bipartite graph $G$ connects $B$ and $C$. We characterize cordiality by cardinality-constrained subset sums of actual neighborhood counts. Two classical parity criteria exclude the families with $m,k,t$ odd and $n\equiv2\pmod4$, and with $m,n,k$ odd and $4\mid t$. We prove that these are the only exceptions for $t\in\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$. This classifies all Ala graphs with $n\le8$. Cubic weight selection and a neighborhood-subset construction for degree four cover all outer sizes, including disconnected connectors. We report an exhaustive check of 76,992 bounded instances, verify the complement constructions, and give 156 sampled instances at the first remaining degree $n=9,t=5$. The remaining sufficiency question is a conjecture.
+ \end{abstract}
+ \begin{keyword}Ala graph \sep cordial labeling \sep graph theory \sep Eulerian graphs \sep four-partite graphs \sep complete bipartite graphs\end{keyword}
+ \end{frontmatter}
+@@ -58,14 +58,14 @@
+ 
+ For $\Ala(m,G,k)$, the outer complete bipartite blocks depend only on the four label counts, whereas the fixed connector $G$ depends on which vertices are selected. Thus the problem is a constrained subset-sum problem on the actual neighborhoods of $G$. Regularity alone does not justify choosing the same number of equal and opposite neighbors independently at every row.
+ 
+-Our results connect this fixed-connector question with the classical parity theory of cordial graphs. We use Cahit’s Eulerian obstruction and the Seoud--Abdel Maqsoud odd-degree obstruction recorded in Gallian’s survey, then give an exact signed-imbalance criterion. Complete classifications are proved for $t\in\mathcal D_n=\{0,1,2,3,n-3,n-2,n-1,n\}\cap[0,n]$, including all graphs with $n\le7$. The remaining degrees are stated as Conjecture~4.1.
++Our results connect this fixed-connector question with the classical parity theory of cordial graphs. We use Cahit’s Eulerian obstruction and the Seoud--Abdel Maqsoud odd-degree obstruction recorded in Gallian’s survey, then give an exact signed-imbalance criterion. For degree four, small subsets with a prescribed number of actual edges replace the unsupported row choices. Complete classifications are proved for $t\in\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$, including all graphs with $n\le8$. The remaining degrees are stated as Conjecture~4.1.
+ \subsection{The fixed connector problem and contributions}
+ Gallian's survey \cite{r3} places cordiality among graph labeling problems. Cahit \cite{r2} and Seoud and Abdel Maqsoud \cite{r11,r3} give parity tests for two extreme degree patterns. Their application here is elementary. The converse problem asks whether a cut of a prescribed cardinality can be realized on each fixed adjacency matrix. Even the average number of edges between random subsets of given sizes need not be attainable.
+ 
+ \begin{enumerate}
+ \item We reduce the outer sizes to parity representatives and give an exact subset-sum criterion that also extends to irregular bipartite connectors.
+ \item We identify exactly when the two classical tests apply. For $t\in\mathcal D_n$ we prove the converse outside the resulting obstructions.
+-\item Cycle words and a selection lemma for cubic neighborhoods give explicit witnesses. An exhaustive bounded enumeration checks the constructions in small orders.
++\item Cycle words, cubic weight selection and actual-subset constructions for degree four give explicit witnesses. An exhaustive bounded enumeration checks the constructions in small orders.
+ \end{enumerate}
+ 
+ \section{Definition and structural properties of the Ala graph}\label{definition-and-structural-properties-of-the-ala-graph}
+@@ -130,7 +130,7 @@
+  |x+u+v+y|\le1,\qquad |W-2z-xu-vy|\le1.
+ \end{equation}
+ \pf Inductively $D_i$ records exactly the cardinality and weight of each subset of the first $i$ indices. Omitting or including the last index gives the two terms in the union. A zero at $b_i$ contributes $r_i-(t-r_i)=w_i$, a one contributes $-w_i$. Thus $z=\sum_{b_i\in S}w_i=2h-tp$ gives $\Delta_G=W-2z$. Every cordial labeling therefore supplies a feasible state.
+- 
++
+ Conversely trace a feasible state back to $D_0$, recording the chosen indices. Label these vertices and $T$ by one. Choose $(m+x)/2$ ones in $A$ and $(k+y)/2$ in $D$, and put zero elsewhere. Membership in $U_m,U_k$ makes these integers feasible. Lemma 3.1 turns (5) into the required balances. \done
+ 
+ \textit{Range and generality.} Each stage has at most $(n+1)(2nt+1)$ states since $|z|\le nt$. The outer search can use $y=\epsilon-x-u-v$ for $\epsilon\in\{-1,0,1\}$. Enumeration of $T$ remains exponential. The same recurrence works for an irregular bipartite graph on these parts by using $w_i=2r_i-\deg_G(b_i)$ and summing the actual weights for $W$. This follows from the same row count without regularity.
+@@ -238,7 +238,7 @@
+ \]
+ Thus $(u,v,\Delta_H)=(-1,1,2)$ and $\Delta_G=-1$. Complementing every middle label gives $(1,-1,-1)$, row $Q$ with $\eta=-1$. These rows complete $22,12,11$. Reflection and Lemma~3.4 cover all outer sizes. Neither Family I nor Family II occurs at $t=n-2$. \done
+ 
+-\subsection{Case of odd degree three}
++\subsection{Degrees three and four}
+ \textbf{Lemma 3.10 (choosing the middle labels).} If $t=3$ and $n\ge4$, some $T\subset C$ of size $l=\lfloor n/2\rfloor$ meets two neighborhoods on the $B$ side in exactly one and two vertices, respectively.
+ \pf Some two neighborhoods $U,V$ differ, since otherwise $n-3$ vertices would have degree zero. Put $j=|U\cap V|$. For $j=0$ take one member of $U$ and two of $V$. For $j=1$ take the common member and one from $V\setminus U$. For $j=2$ take one common member and the unique member of $V\setminus U$. Exclude the rest of the union. The required number of extra vertices outside it satisfies
+ \[
+@@ -318,9 +318,100 @@
+ \end{itemize}
+ The states $P,S$ complete all three bases. The other bases excluded above are exactly the classical obstructions. Reflection and Lemma~3.4 complete the argument for positive $m,k$. \done
+ 
++
++\subsubsection{Quartic connectors}
++
++\textbf{Theorem 3.14b (degree four).} For every fixed simple $4$-regular bipartite connector, $\Ala(m,G,k)$ is non-cordial exactly when $m,n,k$ are all odd.
++\pf Here $n\ge4$. Lemma~3.4 reduces the positive cases to $22,12,11$, with $21$ obtained by reflection. We construct actual subsets of the prescribed graph.
++
++\emph{An actual-subset claim.} Suppose $d\in\{0,1\}$ and
++\[
++ 0\le e\le\min(4,h),\qquad h-e\le n-4,\qquad
++ n-4h\ge h+d-\mathbf1_{\{e>0\}}.
++\]
++There exist $S\subseteq B,T\subseteq C$ with $|S|=h$, $|T|=h+d$ and $e_G(S,T)=e$. For $e=0$, choose any $h$ vertices $S$. At most $4h$ columns lie in $N_G(S)$, so $T$ can be chosen outside it. For $e>0$, fix $c\in C$ and choose $e$ of its four neighbors and $h-e$ of its $n-4$ nonneighbors as $S$. Add $h+d-1$ columns outside $N_G(S)$ to $c$ to form $T$. Only $c$ receives edges from $S$, and it receives exactly $e$. All choices use the actual neighborhoods, without modifying an edge.
++
++Label $B\setminus S$ and $T$ by one, and their complements by zero. Flipping these vertices from the initial labeling $B=1,C=0$ gives
++\[
++ E_1(G)=4n-4(|S|+|T|)+2e=4n-8h-4d+2e.
++\]
++The term $2e$ corrects for edges with both endpoints flipped. Thus
++\[
++ u=n-2h,\quad v=-n+2h+2d,\quad
++ g=4n-16h-8d+4e.
++\]
++
++\emph{Base $22$.} Take $A=B=1,C=D=0$. There are $n+2$ vertices of each label, $4n$ one-edges in the connector and $4n$ zero-edges in the outer blocks.
++
++\emph{Base $12$, with $n\ne8$.} Take $A=1,D=00$ and the middle subsets in the claim. Direct counts give
++\[
++ V_1-V_0=2d-1,\qquad
++ E_1(\Gamma)=4n-5h-2d+2e,\qquad
++ \Delta=n-10h-4d+4e.
++\]
++Write $n=10q+j$ and choose the following integers.
++\[
++\begin{array}{c|rrr|r}
++j&h&d&e&\Delta\\\hline
++0&q&0&0&0\\
++1&q&0&0&1\\
++2&q+1&0&2&0\\
++3&q&1&0&-1\\
++4&q&1&0&0\\
++5&q&1&0&1\\
++6&q+1&0&1&0\\
++7&q+1&0&1&1\\
++8&q+2&0&3&0\\
++9&q+1&0&0&-1
++\end{array}
++\]
++We verify every capacity in the claim. For $e=0$, the slacks $n-5h-d$ in residues $0,1,3,4,5,9$ are
++\[
++ 5q,\ 5q+1,\ 5q+2,\ 5q+3,\ 5q+4,\ 5q+4.
++\]
++For $e>0$, the slacks $n-5h-d+1$ in residues $2,6,7,8$ are
++\[
++ 5q-2,\ 5q+2,\ 5q+3,\ 5q-1.
++\]
++Residue $2$ has $q\ge1$. Residue $8$ also has $q\ge1$ after excluding $n=8$. Hence these slacks and $h-e$ are nonnegative. The condition $h-e\le n-4$, in residue order, is equivalent to
++\[
++ 9q\ge4,3,1,1,0,-1,-2,-3,-5,-4,
++\]
++respectively. Each inequality holds at the smallest allowed order in its residue class and remains true as $q$ grows. The claim therefore applies, and the displayed signed differences have absolute value at most one.
++
++\emph{Base $12$ at $n=8$.} If a component is not complete bipartite, choose two nonadjacent opposite-part vertices in it and take a shortest path between them. The first four vertices form an induced path, since the missing fourth edge would shorten that path. The corresponding two rows and two columns have exactly three edges. Use them as $S,T$, with $h=2,d=0,e=3$. The same direct counts give vertex difference $-1$ and edge difference $8-20+12=0$.
++
++If every component is complete bipartite, regularity forces each one to be $K_{4,4}$. There are exactly two such components. In each, put two ones in each part. Then $u=v=g=0$. Taking $A=1,D=01$ gives vertex difference one and edge difference zero. This also covers disconnected connectors.
++
++\emph{Base $11$ for even $n\ne8$.} Put $A=1,D=0$ and $d=0$. The vertices are exactly balanced, and
++\[
++ E_1(\Gamma)=4n-6h+2e,\qquad \Delta=2n-12h+4e.
++\]
++Choose $h=\lceil n/6\rceil$ and $e=3h-n/2$. For $n=6q$, these are $(h,e)=(q,0)$ and $n\ge5h$. For $n=6q+2$, they are $(q+1,2)$. Excluding $n=8$ gives $q\ge2$, so $h\ge e$ and $n-4h=2q-2\ge h-1$. For $n=6q+4$, they are $(q+1,1)$ and $n-4h=2q\ge h-1$, including $n=4$. The remaining inequality $h-e\le n-4$ holds in all three cases. The claim applies and gives $\Delta=0$.
++
++\emph{Base $11$ at $n=8$.} Choose any two rows with neighborhoods $U,V$. If $U\cap V\ne\varnothing$, then
++\[
++ |C\setminus(U\cup V)|=|U\cap V|>0.
++\]
++One column from each of these sets gives a two-by-two submatrix with two edges. If $U\cap V=\varnothing$, choose two columns of $U$, which again gives two edges. Use these rows as $S$ and these columns as $T$. With $h=2,d=0,e=2$, the edge difference is $16-24+8=0$ and the vertices are balanced.
++
++For odd $n$, base $11$ is excluded by Proposition~3.7. Indeed $t=4$ and $m,k,n$ are odd. No Family~I case can occur because $t$ is even. Reflection and Lemma~3.4 now cover every positive outer size. \done
++
++\textbf{Remark 3.14c (the complementary degree).} Let $H$ be $4$-regular and $G=K_{n,n}-H$. The identities in Lemma~3.1 give
++\[
++ \Delta_H=8(p+r)-4e_H(B_1,C_1)-4n\equiv0\pmod4.
++\]
++Thus a target with $\Delta_H=2$ is impossible, even after complementing the labels of one part. A sufficient target is $\Delta_H=0$ with $p=r=n/2$ for even $n$, or $p=(n+1)/2,r=(n-1)/2$ for odd $n$. In either case it is equivalent to
++\[
++ e_H(B_1,C_1)=n.
++\]
++Such targets give row $P$ or row $Q$ with $\eta=1$ on $G$ by \eqref{eq:complement}, and hence complete all three bases. The construction in Theorem~3.14b usually has $|u|,|v|$ much larger than one. Complementing a whole part preserves these magnitudes, so that construction does not establish the required targets. We leave the general degree $n-4$ outside the classification theorem. Neither classical obstruction occurs there. The bounded target search in Section~3.9 is recorded as computational evidence only.
++
++
++
+ \subsection{Classification summary}
+-\textbf{Theorem 3.15.} Put $\mathcal D_n=\{0,1,2,3,n-3,n-2,n-1,n\}\cap[0,n]$. For every fixed connector of degree in $\mathcal D_n$, non-cordiality is equivalent to membership in Family I or II.
+-\pf Apply Propositions 3.6 and 3.7 for exclusion and Theorems 3.8, 3.9, 3.14, Corollary 3.9a and Theorem 3.14a for the constructions. For $t=2$ neither exclusion can occur. Since $\mathcal D_n=[0,n]\cap\mathbb Z$ for $n\le7$, this classifies all Ala graphs of these inner orders. \done
++\textbf{Theorem 3.15.} Put $\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$. For every fixed connector of degree in $\mathcal D_n$, non-cordiality is equivalent to membership in Family I or II.
++\pf Apply Propositions 3.6 and 3.7 for exclusion and Theorems 3.8, 3.9, 3.14, Corollary 3.9a and Theorems 3.14a and 3.14b for the constructions. For $t=2$ neither exclusion can occur. Since $\mathcal D_n=[0,n]\cap\mathbb Z$ for $n\le8$, this classifies all Ala graphs of these inner orders. \done
+ 
+ In the table $O$ denotes odd integers, $E$ even integers, $*$ any allowed choice and $M$ pairs outside $O^2$. Entries in the $n$ column written as residues are modulo four. Columns four and five distinguish $t\in\mathcal D_n$ and $t\notin\mathcal D_n$.
+ \begin{table}[htbp]\centering
+@@ -396,15 +487,34 @@
+ \]
+ These 288 larger tests have no discrepancy. The random generator preserves every row and column degree by bipartite two-edge switches, with seed 20261214.
+ 
+-\paragraph{Sample evidence for the first open degree.}
+-The first degree outside $\mathcal D_n$ is $n=8,t=4$. We test $Q_4$ (two copies of $Q_3$ joined by a perfect matching), $K_{4,4}\cup K_{4,4}$, and 50 randomly switched connectors. The graph $Q_3$ alone has four vertices per part and therefore is not itself an $n=8$ connector. The 52 test graphs are pairwise non-isomorphic, as checked by exact graph isomorphism without requiring that a particular bipartition be preserved. Sampling and rejection do not produce a uniform distribution on isomorphism classes.
+-
+-The dynamic program in Theorem~3.3 finds a witness for each base $22,12,11$ on every sample. Recovered labels are recounted directly on the full Ala edge list. Thus all 156 sampled instances are cordial, with zero discrepancy and respective edge counts $(E_0,E_1)=(32,32),(28,28),(24,24)$ for the three bases. This is sample evidence for Conjecture~4.1 at its first open degree, and does not prove its universal assertion.
++\paragraph{Consistency check at degree four.}
++Theorem~3.14b now covers $n=8,t=4$. As a consistency check, we retain tests of $Q_4$ (two copies of $Q_3$ joined by a perfect matching), $K_{4,4}\cup K_{4,4}$, and 50 randomly switched connectors. The graph $Q_3$ alone has four vertices per part and therefore is not itself an $n=8$ connector. The 52 test graphs are pairwise non-isomorphic, as checked by exact graph isomorphism without requiring that a particular bipartition be preserved. Sampling and rejection do not produce a uniform distribution on isomorphism classes.
++
++The dynamic program in Theorem~3.3 finds a witness for each base $22,12,11$ on every sample. Recovered labels are recounted directly on the full Ala edge list. Thus all 156 sampled instances are cordial, with zero discrepancy and respective edge counts $(E_0,E_1)=(32,32),(28,28),(24,24)$ for the three bases. These samples check the degree-four theorem and are not used in its proof.
+ \[
+ \begin{array}{l|rrr}
+ \text{Sample}&\text{connectors}&\text{base instances}&\text{cordial}\\\hline
+ Q_4&1&3&3\\
+ K_{4,4}\cup K_{4,4}&1&3&3\\
++\text{Random, pairwise non-isomorphic}&50&150&150\\\hline
++\text{Total}&52&156&156
++\end{array}
++\]
++
++
++\paragraph{Independent degree-four review and complementary targets.}
++A second implementation chooses different actual subsets and checks all 22 quartic representatives through $n=7$ up to independent permutations of the parts. It also checks switched and deliberately disconnected connectors through $n=64$, giving 179 test graphs and 806 direct degree-four witnesses. All 179 test graphs admit the zero-imbalance target in Remark~3.14c, yielding 537 directly recounted base witnesses on their bipartite complements. For $n\le9$ the target search enumerates the middle set on one side and uses the subset-sum recurrence on the other. At larger orders it tries at most 128 balanced choices on the first side. All targets were found. This bounded success does not prove the missing universal target statement.
++
++A separate rerun of the original degree-four implementation checks 724 graphs, 4,232 constructed witnesses and the parameter bounds for every $4\le n\le100000$. It includes all 121 labeled quartic matrices for $n=4,5$. Both implementations have zero discrepancy. The inequalities in Theorem~3.14b, rather than a finite bound on tests, justify all orders.
++
++\paragraph{Sample evidence for the new first open degree.}
++The first remaining degree is $n=9,t=5$. We test the complements of a circulant quartic connector with differences $0,1,2,3$ modulo nine and of $K_{4,4}\cup(K_{5,5}-M)$, where $M$ is a perfect matching. We add 50 randomly switched $5$-regular connectors with seed 2026121409, rejecting any graph isomorphic to an earlier one. Exact graph isomorphism verifies that the 52 samples are pairwise non-isomorphic. The distribution is not uniform on isomorphism classes.
++
++The recurrence of Theorem~3.3 recovers a labeling for each of $22,12,11$ on every sample. Recounting the actual full edge lists confirms 156 cordial instances and zero discrepancy. The counts $(E_0,E_1)$ are a permutation of $(40,41)$ for $22$, equal $(36,36)$ for $12$, and a permutation of $(31,32)$ for $11$. These results are bounded evidence for Conjecture~4.1, and give no general proof for degree five.
++\[
++\begin{array}{l|rrr}
++\text{Sample}&\text{connectors}&\text{base instances}&\text{cordial}\\\hline
++\text{Two specified complements}&2&6&6\\
+ \text{Random, pairwise non-isomorphic}&50&150&150\\\hline
+ \text{Total}&52&156&156
+ \end{array}
+@@ -418,7 +528,7 @@
+ \end{itemize}
+ The constructive converse holds throughout $\mathcal D_n$. For larger intermediate degrees, a decomposition into regular factors alone does not furnish a common vertex labeling. Different factors share the same vertices, so their cuts must be realized simultaneously.
+ 
+-\textbf{Conjecture 4.1.} For every $n\ge8$, $4\le t\le n-4$, every fixed simple $t$-regular bipartite connector with sides of size $n$, and all positive $m,k$ outside Families I and II, $\Ala(m,G,k)$ is cordial.
++\textbf{Conjecture 4.1.} For every $n\ge9$, $5\le t\le n-4$, every fixed simple $t$-regular bipartite connector with sides of size $n$, and all positive $m,k$ outside Families I and II, $\Ala(m,G,k)$ is cordial.
+ 
+ By Lemma 3.4 it suffices to find feasible states in (5) for the admissible bases. Lemma 3.5 gives sufficient targets, while Theorem 3.3 allows other attainable triples as well.
+ 

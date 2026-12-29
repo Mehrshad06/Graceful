@@ -1,0 +1,863 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage[a4paper,margin=2cm]{geometry}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\usepackage{mathtools}
+\usepackage{breqn}
+\usepackage{titlesec}
+% custom environment for long / multi-line formulas:
+% auto-wraps (breqn dmath*) and uses a slightly smaller size so
+% they stay readable without overflowing the page width.
+\newenvironment{longeq}{\small\begin{dmath*}}{\end{dmath*}}
+% force every heading level to be left-aligned (چپ‌نویس)
+\titleformat{\section}{\normalfont\Large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsection}{\normalfont\large\bfseries\raggedright}{}{0pt}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\raggedright}{}{0pt}{}
+\titleformat{\paragraph}{\normalfont\normalsize\bfseries\raggedright}{}{0pt}{}
+\raggedbottom
+\allowdisplaybreaks
+\providecommand{\ul}[1]{\underline{#1}}
+\DeclareUnicodeCharacter{2009}{\,}
+
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\ifLuaTeX
+  \usepackage{luacolor}
+  \usepackage[soul]{lua-ul}
+\else
+  \IfFileExists{soul.sty}{\usepackage{soul}}{}
+\fi
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\ifLuaTeX
+  \usepackage{selnolig}  % disable illegal ligatures
+\fi
+\ifPDFTeX
+  \TeXXeTstate=1
+  \newcommand{\RL}[1]{\beginR #1\endR}
+  \newcommand{\LR}[1]{\beginL #1\endL}
+  \newenvironment{RTL}{\beginR}{\endR}
+  \newenvironment{LTR}{\beginL}{\endL}
+\fi
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+
+\author{}
+\date{}
+
+\begin{document}
+
+\hypertarget{cordial-labeling-of-the-ala-graph}{%
+\section{CORDIAL LABELING OF THE ALA GRAPH}\label{cordial-labeling-of-the-ala-graph}}
+
+\textbf{Mehdi Alaeiyan, Kiana Kermanshahian}
+
+School of Mathematics and Computer Science, Iran University of Science and Technology, Narmak, Tehran 16846-13114, Iran
+
+\textbf{E-mail: \href{mailto:alaeiyan@iust.ac.ir}{\nolinkurl{alaeiyan@iust.ac.ir}}, \href{mailto:K_kermanshahian@mathdep.iust.ac.ir}{\nolinkurl{K\_kermanshahian@mathdep.iust.ac.ir}}}
+
+\hypertarget{abstract-1}{%
+\subsection{ABSTRACT}\label{abstract-1}}
+
+In this paper, we investigate the structural properties and cordial labelings of a composite four-partite graph, denoted as the Ala Graph \(Ala(m,\ G,\ k)\). The Ala graph consists of four disjoint vertex sets \(A,\ B,\ C,\ D\) with sizes \(m,\ n,\ n,\ k\) respectively, where complete bipartite graphs \(K_{m,n}\) and \(K_{n,k}\) are established between (A, B) and (C, D), and a \(t\)-regular graph \(G\) connects \(B\) and \(C\). We provide a complete, case-by-case classification of the cordiality of \(Ala(m,\ G,\ k)\) across all parameter configurations. We prove that \(Ala(m,\ G,\ k)\) admits a cordial labeling in almost all parameter configurations, except for two explicit non-cordial families: (1) when t is odd, \(n\  \equiv \ 2\ (mod\ 4)\), and both \(m\) and \(k\) are odd; and (2) when \(t\  \equiv \ 0\ (mod\ 4)\) and all three parameters \(m,\ n,\ k\) are odd.
+
+\textbf{Keywords:} Ala Graph, Cordial Labeling, Graph Theory, Eulerian Graphs, Four-partite Graphs, Complete Bipartite Graphs.
+
+\textbf{Mathematics Subject Classification:} 05C78.
+
+\hypertarget{introduction}{%
+\subsection{1. INTRODUCTION}\label{introduction}}
+
+Graph theory serves as a fundamental mathematical framework for modeling structural relationships between discrete objects {[}5, 6{]}. A graph \(G\  = \ (V,\ E)\) consists of a set of vertices \(V\) and a set of edges \(E\). Graph labeling, an active area of research at the intersection of combinatorics and computer science, assigns integers or symbols to vertices, edges, or both, subject to specific mathematical conditions {[}3, 4{]}.
+
+The concept of cordial labeling was introduced by Cahit in 1987 as a relaxed variation of graceful and harmonious labelings {[}2{]}. Let \(G\  = \ (V,\ E)\) be a simple graph. A binary vertex labeling \(f:\ V\  \rightarrow \ \{ 0,\ 1\}\) induces an edge labeling \(f:\ E\  \rightarrow \ \{ 0,\ 1\}\) \emph{defined by} \(f(uv)\  = \ |f(u)\  - \ f(v)|\ \)for every edge \(uv\  \in \ E\). Let \(v_{f(0)}\) and \(v_{f(1)}\) denote the number of vertices labeled with 0 and 1, respectively, and let \(e_{f(0)}\) and \(e_{f(1)}\) denote the number of edges labeled 0 and 1, respectively. A mapping f is called a \textbf{cordial labeling} of \(G\) if the following two balance conditions hold simultaneously:
+
+\(|v_{f(0)} - \ v_{f(1)}|\  \leq \ 1\) and \(|e_{f(0)}\  - \ e_{f(1)}|\  \leq \ 1\).
+
+A graph that admits a cordial labeling is termed a \emph{cordial graph} {[}2, 3{]}.
+
+\hypertarget{motivation-why-balanced-labelings-matter}{%
+\subsubsection{1.1 Motivation: Why Balanced Labelings Matter}\label{motivation-why-balanced-labelings-matter}}
+
+Graph labelings that satisfy a global balance condition --- as cordial labelings do, on both vertices and edges --- are primarily of combinatorial and structural interest: they measure how ``symmetrically divisible'' a graph is into two classes, and the existence or non-existence of such a labeling is itself a nontrivial structural invariant of the graph, in the same spirit as chromatic number or graph genus {[}3, 4{]}. This is the sense in which we study cordiality of \(Ala(m,\ G,\ k)\) in this paper: as a structural classification problem, not as an applied one.
+
+Beyond this combinatorial motivation, the graph-labeling literature has repeatedly pointed to balanced/cordial-type labelings as a natural model for several problems in computer science where a resource, a signal, or a load must be split as evenly as possible across a network's nodes and connections. Four such application areas are worth noting, each of which maps naturally onto the layered structure of \(Ala(m,\ G,\ k)\), whose two ``access'' layers \(A\) and \(D\) are joined to two ``core'' layers \(B\) and \(C\) by complete bipartite links, with \(B\) and \(C\) themselves interconnected by an arbitrary \(t\)-regular graph \(G\).
+
+\textbf{I. Network topology design and traffic balancing.} This layered access--aggregation--core pattern mirrors the topologies used in communication and data-center networks, so a cordial labeling of \(Ala(m,\ G,\ k)\) corresponds to a partition of both nodes and links into two balanced traffic classes across every layer of such a topology {[}2, 3, 8{]}; indeed, Yeh's survey of distance-constrained graph labelings traces this line of work directly back to the frequency/code assignment problem in computer networks {[}8{]}.
+
+\emph{\textbf{Role of the Ala graph}:} \(A\) and \(D\) play the part of the edge/access layers (e.g., end-user devices or edge routers), each connected only to its adjacent aggregation layer; \(B\) and \(C\) play the part of the aggregation layer, the point where traffic from many access nodes converges; and \(G\), the \(t\)-regular connector between \(B\) and \(C\), plays the part of the core/backbone links that carry aggregated traffic across the network. A cordial labeling then assigns each access node, aggregation node, and link --- in \emph{every one of these three layers simultaneously} --- to one of two traffic classes (e.g., two ISPs, two VLANs, or two priority queues) so that neither class dominates by more than one node or one link at any layer.
+
+\textbf{II. Load balancing in parallel and distributed computing.} Reading \(A\) and \(D\) as source and sink processes and \(B,\ C\) as two banks of intermediary processors linked by the interconnection pattern \(G\), a cordial labeling models an assignment of two task types to nodes and communication edges that stays balanced to within one across the whole system --- a property directly relevant to scheduling and load distribution across processor arrays {[}2, 3{]}. This kind of balance requirement generalizes naturally from graphs to hypergraphs, where recent work on cordial labeling of hypertrees models multi-way (rather than pairwise) load-sharing among several processors or resources at once {[}7{]}.
+
+\emph{\textbf{Role of the Ala graph}:} \(A\) represents the source stage (e.g., \(m\) job-submission processes), \(D\) the sink stage (e.g., \(k\) result-collection processes), and \(B,C\) together represent \textbf{two banks of \(n\) worker processors each}, with \(G\) modeling whatever fixed interconnection pattern (ring, hypercube, Clos-like network, etc.) links the two banks. A cordial labeling then assigns two task types (e.g., "compute-heavy" vs. "I/O-heavy") to every processor \emph{and} every communication channel between source, workers, and sink, so that the system-wide split between the two task types never differs by more than one node or one channel --- precisely the balance a scheduler wants to avoid bottlenecking one class of resource.
+
+\textbf{III. VLSI and circuit partitioning.} Two-way partitioning of components and nets between two chips or layers requires an even split of both elements and their connections; the complete bipartite blocks \(K_{m,n}\)and \(K_{n,k}\) of the Ala graph reproduce the fully connected component--net incidence structure that arises in such partitioning subproblems {[}3, 9{]}.
+
+\emph{\textbf{Role of the Ala graph}:} \(A\) (respectively \(D\)) represents a set of circuit components that must each be wired to every net or pin in \(B\) (respectively \(C\)) --- this is exactly what the complete bipartite block \(K_{m,n}\)\hspace{0pt} (respectively \(K_{n,k}\)\hspace{0pt}) encodes. \(B\) and \(C\) themselves represent the shared routing layer where nets from the two component groups can also interconnect through \(G\). A cordial labeling then corresponds to a two-way partition (e.g., "chip 1" vs. "chip 2", or "metal layer 1" vs. "metal layer 2") of both components and nets that keeps the two partitions as evenly sized as possible --- reducing cross-partition wiring congestion.
+
+\textbf{IV. Binary coding schemes.} The requirement that vertex and edge counts differ by at most one under a \{0,1\} labeling is combinatorially close to the balance condition used in \(DC\)-balanced line codes, where transmitted bit sequences are kept close to an equal number of 0s and 1s to control signal bias {[}3, 9{]}.
+
+\emph{\textbf{Role of the Ala graph}:} here the graph itself is best read as an abstract encoding of a transmission structure rather than a physical network: each vertex of \(Ala\left( m,G,k \right)\) stands for one bit-position in a structured stream (e.g., \(A\) and \(D\) for header/trailer bit-fields, \(B\) and \(C\) for payload bit-fields), and each edge stands for a \emph{constraint} linking two bit-positions that must be jointly accounted for in the running disparity of the code. A cordial \(\left\{ 0,1 \right\}\)-labeling of the vertices is then a bit-assignment across all these fields that keeps the overall 0/1 count --- and the induced edge-label count, which tracks \emph{transitions} between fields --- balanced to within one, the same balance \(DC\)-balanced line codes enforce to prevent baseline wander in the transmitted signal.
+
+We note these as motivating context rather than as established engineering techniques: to our knowledge, cordial labeling is not itself a deployed method in commercial network, VLSI, or cryptographic design; its value lies in the mathematical insight it gives into how balance and symmetry constraints interact with a graph's structure, which is a prerequisite for any such application to be developed rigorously. We note, however, that cordial-type labelings have very recently begun to be used as an analytic (rather than design) tool outside pure combinatorics --- for instance, to quantify structural balance in brain connectivity networks {[}10{]} --- which suggests the framework may find further such analytic uses in computer science before it finds design uses.
+
+\hypertarget{definition-and-structural-properties-of-the-ala-graph}{%
+\subsection{2. DEFINITION AND STRUCTURAL PROPERTIES OF THE ALA GRAPH}\label{definition-and-structural-properties-of-the-ala-graph}}
+
+The Ala Graph, denoted \(Ala(m,\ G,\ k)\), was recently introduced by Alaeiyan {[}1{]}. It is a composite four-partite graph defined over four mutually disjoint vertex sets: \(A\) with \(m\) vertices, \(B\) with \(n\) vertices, \(C\) with \(n\) vertices, and \(D\) with \(k\) vertices. The edge set \(E(\Gamma)\) has three components: a complete bipartite graph \(K_{m,n}\) between \(A\) and \(B\); a complete bipartite graph \(K_{n,k}\) between \(C\) and \(D\); and a \(t\)-regular bipartite graph \(G\) between \(B\) and \(C\), i.e.~every vertex of \(B\) has exactly \(t\) neighbors in \(C\) and vice versa.
+
+\hypertarget{order-size-and-degree-distribution}{%
+\subsubsection{2.1 Order, Size, and Degree Distribution}\label{order-size-and-degree-distribution}}
+
+Order: \(|V|\  = \ m\  + \ 2n\  + \ k.\)
+
+Size: \(|E|\  = \ |E_{AB}|\  + \ |E_{BC}|\  + \ |E_{CD}|\  = \ mn\  + \ nt\  + \ nk\  = \ n(m\  + \ k\  + \ t).\)
+
+Degree distribution: \(deg(v)\  = \ n\) for \(v\  \in \ A\); \(deg(v)\  = \ m\  + \ t\) for \(v\  \in \ B\); \(deg(v)\  = \ k\  + \ t\) for \(v\  \in \ C\); \(deg(v)\  = \ n\) for \(v\  \in \ D\).
+
+\hypertarget{eulerian-property-and-cahit-theorem}{%
+\subsubsection{\texorpdfstring{2.2 Eulerian Property and Cahit Theorem}{2.2 Eulerian Property and Cahit Theorem}}\label{eulerian-property-and-cahit-theorem}}
+
+\textbf{Proposition 2.1.} A connected graph is Eulerian iff every vertex has even degree {[}5{]}. Hence \(Ala(m,\ G,\ k)\) is Eulerian iff \(n\) is even and \(m,\ k,\ t\) share the same parity (all even or all odd).{[}1{]}
+
+\textbf{Proposition 2.2.} \textbf{(Cahit, 1987 {[}2{]}).} If \(\Gamma\) is an Eulerian graph with \(q\) edges such that \(q\  \equiv \ 2\ (mod\ 4)\), then \(\Gamma\) is not cordial.
+
+\hypertarget{cordiality-analysis-of-the-ala-graph}{%
+\subsection{3. CORDIALITY ANALYSIS OF THE ALA GRAPH}\label{cordiality-analysis-of-the-ala-graph}}
+
+For a complete bipartite graph between sets \(X,\ Y\) with (\(x_{0}\), \(x_{1}\)) and (\(y_{0}\), \(y_{1}\)) vertices labeled 0, 1 respectively:
+
+\(E_{0}\  = \ x_{0}y_{0}\  + \ x_{1}y_{1}\), \(E_{1}\  = {\ x}_{0}y_{1}\  + \ x_{1}y_{0}\). (1)
+
+\textbf{Lemma 3.1 (Same/Opposite-Neighbor Construction for} \(\mathbf{G}\)\textbf{).} Let \(\beta_{1}\), \(\beta_{0}\) (\(\beta_{1}\  + {\ \beta}_{0}\  = \ n\)) be the numbers of vertices of \(B\) labeled 1 and 0, and \(\gamma_{1}\), \(\gamma_{0}\) (\(\gamma_{1}\  + \ \gamma_{0}\  = \ n\)) the analogous counts for \(C\). Since \(G\) is \(t\)-regular between \(B\) and \(C\), each vertex \(v\  \in \ B\) has exactly \(t\) neighbors in \(C\). Call a neighbor \(u\) of \(v\) a \textbf{same-neighbor} if \(f(u)\  = \ f(v)\) (the edge \(uv\) then receives label 0) and an \textbf{opposite-neighbor} if \(f(u)\  \neq \ f(v)\) (the edge receives label 1). Write
+
+\(a\  = \ \lceil\frac{t}{2}\rceil,\ b\  = \ \lfloor\frac{t}{2}\rfloor,\ a\  + \ b\  = \ t,\ a\  - \ b\  = \ 1\) if \(t\) is odd, \(a\  - \ b\  = \ 0\) if \(t\) is even.
+
+We build \(G\) explicitly by assigning to every vertex of \(B\) one of the two admissible \textbf{neighbor profiles}
+
+(a same, b opposite) or (b same, a opposite),
+
+and choosing how many vertices of \(B\) (respectively \(C\)) receive each profile so that the resulting bipartite adjacency between the label classes is realizable --- i.e.~so that the total number of same-labeled pairs counted from the \(B\)-side equals the total counted from the \(C\)-side. Because each profile changes \(E_{1}(G)\  - \ E_{0}(G)\) by \(\pm (a\  - \ b)\) per vertex reassigned, this device lets us tune \(E_{1}(G)\  - \ E_{0}(G)\) to any value of the correct parity, in particular to exactly cancel, or reduce to \ensuremath{\pm}1, the imbalance \(\lbrack{(E_{AB}\  + \ E_{CD})}_{1}\  - \ {(E_{AB}\  + \ E_{CD})}_{0}\rbrack\) inherited from the two complete bipartite parts. When t is even (\(a\  = \ b\  = \ \frac{t}{2}\)), a symmetric three-profile refinement is used instead (Remark 3.2), since a \(\frac{t}{2} - \frac{t}{2}\) split alone cannot move the balance by an odd amount.
+
+\textbf{Remark 3.2 (Three-profile construction, even t).} When\(\ t\) is even, in addition to the balanced profile (\(\frac{t}{2}\ \)same, \(\frac{t}{2}\ \)opposite), we also use the two unbalanced profiles (\(\frac{t}{2} + 1\) opposite, \(\frac{t}{2} - 1\) same) and (\(\frac{t}{2} + 1\) same, \(\frac{t}{2} - 1\) opposite). Assigning \(n_{1}\) vertices of \(B\) the first unbalanced profile and \(n_{0}\) vertices the second (with the remaining vertices balanced) changes \(E_{1}(G)\  - \ E_{0}(G)\) by \(2(n_{1}\  - \ n_{0})\); choosing \(n_{1}\  = \ n_{0}\) keeps \(G\)'s own edges perfectly balanced, while choosing \(n_{1}\  - \ n_{0}\  = \  \pm 1\) shifts the balance by \(\pm 2\), exactly matching the imbalance produced by odd \(m,\ k\) in the complete bipartite parts.
+
+Throughout, write \(\Delta_{K}\  = \ \lbrack{(E_{AB}\  + \ E_{CD})}_{1}\  - \ {(E_{AB}\  + \ E_{CD})}_{0}\rbrack\) for the bipartite-part imbalance and \(\Delta_{G}\  = \ {(E_{BC})}_{1}\  - \ {(E_{BC})}_{0}\) for the imbalance contributed by \(G\); the total edge imbalance is \(\Delta_{K}\  + \ \Delta_{G}\), and cordiality of the edge condition requires \(|\Delta_{K}\  + \ \Delta_{G}|\  \leq \ 1\).
+
+\textbf{Main Theorem (Cordiality Classification of the Ala Graph)}\\
+Let \(Ala(m,\ G,\ k)\) be the composite four-partite graph with parts \(A,\ B,\ C,\ D\) of sizes \(m,\ n,\ n,\ k\) respectively, where \(G\) is a \(t\)-regular bipartite graph between \(B\) and \(C\). Then \(Ala(m,\ G,\ k)\ \)admits a cordial labeling for \textbf{all} values of the parameters \(m,\ n,\ k,\ t\), \textbf{except} in exactly the following two cases:
+
+\textbf{I. First non-cordial family:}
+
+\begin{longeq}
+t\text{~is~odd},\ n \equiv 2\ \ (mod\ 4),\ \text{and~both~}m,k\text{~are~odd}.
+\end{longeq}
+
+In this case \(Ala(m,\ G,\ k)\) is Eulerian with size \(q \equiv 2\ \ (mod\ 4)\), so by Cahit\textquotesingle s criterion (Proposition 2.2) it is not cordial.
+
+\textbf{II. Second non-cordial family:}
+
+\begin{longeq}
+t \equiv 0\ \ (mod\ 4)\ \text{and}\ m,n,k\text{~are~all~odd}.
+\end{longeq}
+
+In this case the complete bipartite parts \(K_{m,n}\) and \(K_{n,k}\)\hspace{0pt} each carry a residual edge imbalance of \(\pm 2\), while every vertex of \(B\) (and \(C\)) contributes only multiples of 4 to the imbalance across \(G\) --- so this residual can never be corrected down to \(\left\{ 0, \pm 1 \right\}\).
+
+\textbf{Equivalently:} \(Ala(m,\ G,\ k)\) is cordial \(\text{\:\,} \Longleftrightarrow \text{\:\,}\) NOT{[}(\(t\) odd, \(n \equiv 2\ \ (mod\ 4)\), \(m\) and \(k\) both odd) OR (\(t \equiv 0\ \ (mod\ 4)\) and \(m,\ n,\ k\) all odd){]}.
+
+\textbf{Proof} \textbf{of} \textbf{Main Theorem}
+
+We split \(t = \ 2s\) and \(t = 2s + 1\).
+
+\textbf{Case I.} \(\mathbf{t}\) \textbf{Odd}
+
+Here \(a\  = \ \frac{(t + 1)}{2},\ b\  = \ \frac{(t - 1)}{2}\).
+
+\textbf{I.1.} \(\mathbf{n}\) \textbf{Odd}
+
+\textbf{I.1.1.} \(\mathbf{m,\ k}\) \textbf{even.} Labels (ones, zeros): \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{(n + 1)}{2},\ \ \frac{(n - 1)}{2})\), \(C(\frac{(n - 1)}{2},\ \frac{(n + 1)}{2})\), \(D(\frac{k}{2},\ \frac{k}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k}{2} \right)_{0}| = \ 0
+\end{longeq}
+
+\(\Delta_{K} = 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+|\left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{0}| = 0\
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} in \(B\), \(\lfloor\frac{(n + 1)}{4}\rfloor + b\) of the 1-labeled vertices are given profile (b same, a opposite) and the rest profile (a same, b opposite); symmetrically \(\lfloor\frac{(n - 1)}{4}\rfloor + b\) of the 0-labeled vertices get (a same, b opposite) and the rest (b same, a opposite).
+
+\textbf{I.1.1.A.} If the number of 1-labeled vertices used in the first group is even:
+
+\begin{longeq}
+\left| {\lbrack\left\lceil \frac{t}{2} \right\rceil\  \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = 1\ \)(i.e. \(E_{1}\) exceeds \(E_{0}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = 1\). \textbf{Cordial.}
+
+\textbf{I.1.1.B.} If it is odd:
+
+\begin{longeq}
+\left| {\lbrack\left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor\  \times \left( \frac{n - 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor\  \times \left( \frac{n - 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = 1\) (i.e. \(E_{0}\) exceeds \(E_{1}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = 1\). \textbf{Cordial.}
+
+\textbf{I.1.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels: \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{(n + 1)}{2},\ \ \frac{(n - 1)}{2})\), \(C(\frac{(n - 1)}{2},\ \frac{(n + 1)}{2})\), \(D(\frac{k - 1}{2},\ \frac{k + 1}{2})\).
+
+Vertex balance = 1.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{0}| = 1
+\end{longeq}
+
+\(\Delta_{K} = - 1\) (i.e.~\(E_{0}\) exceeds \(E_{1}\) by 1 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{0}| = 1
+\end{longeq}
+
+\emph{Construction of} \(G\) \emph{:}
+
+\textbf{I.1.2.A}. If the number of 1-labeled vertices used in the first group is even:
+
+In \(B\),\(\ \frac{(n + 1)}{4} + b\) of the 1-labeled vertices are given profile (b same, a opposite) and the rest profile (a same, b opposite); symmetrically \(\left\lfloor \frac{(n - 1)}{4} \right\rfloor + b\) of the 0-labeled vertices get (a same, b opposite) and the rest (b same, a opposite).
+
+\begin{longeq}
+\left| {\lbrack\left\lceil \frac{t}{2} \right\rceil\  \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = 1\ \)(i.e. \(E_{1}\) exceeds \(E_{0}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = | - 1 + 1| = 0\). \textbf{Cordial.}
+
+\textbf{I.1.2.B}. If it is odd:
+
+Swap the roles of \(B\) and \(C\) so \(B\) again has an even count of 1's, under labels \(B(\frac{(n + 1)}{2},\ \frac{(n - 1)}{2}),\ C(\frac{(n - 1)}{2},\ \frac{(n + 1)}{2})\).
+
+\(\Delta_{K} = 1\) (i.e.~\(E_{1}\) exceeds \(E_{0}\) by 1 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{0}| = 1
+\end{longeq}
+
+\emph{Construction of} \(G\) \emph{:}
+
+In \(B\),\(\ \frac{(n - 1)}{4} + b\) of the 1-labeled vertices are given profile (a same, b opposite) and the rest profile (b same, a opposite); symmetrically \(\left\lfloor \frac{(n + 1)}{4} \right\rfloor + b\) of the 0-labeled vertices get (b same, a opposite) and the rest (a same, b opposite).
+
+\begin{longeq}
+\left| {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n - 1}{4} + \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} - \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor + \left\lfloor \frac{t}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} + \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n - 1}{4} - \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil\ \  \times (\left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor) + \left\lceil \frac{t}{2} \right\rceil \times (\left\lfloor \frac{n + 1}{4} \right\rfloor + \left\lfloor \frac{t}{2} \right\rfloor)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = - 1\ \)(i.e. \(E_{0}\) exceeds \(E_{1}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = |1 - 1| = 0\). \textbf{Cordial.}
+
+\textbf{I.1.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (2) with the roles of m, k interchanged. \textbf{Cordial.}
+
+\textbf{I.1.4.} \(\mathbf{m,\ k}\) \textbf{odd.} Labels: \(A(\frac{(m + 1)}{2},\ \frac{(m - 1)}{2}),\ B(\frac{(n + 1)}{2},\ \frac{(n - 1)}{2}),\ C(\frac{(n - 1)}{2},\ \frac{(n + 1)}{2}),\ D(\frac{(k - 1)}{2},\ \frac{(k + 1)}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m + 1}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{1} - \ \left( \frac{m - 1}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{0}| = 0
+\end{longeq}
+
+\(\Delta_{K} = - 2\). (i.e.~\(E_{0}\) exceeds \(E_{1}\) by 2 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m + 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m + 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{0}| = 2
+\end{longeq}
+
+\emph{Construction of} \(G\ \)\emph{:}
+
+\textbf{I.1.4.A}. If the number of 1-labeled vertices used in the first group is even:
+
+In \(B\),\(\ \frac{(n + 1)}{4} + b\) of the 1-labeled vertices are given profile (b same, a opposite) and the rest profile (a same, b opposite); symmetrically \(\left\lfloor \frac{(n - 1)}{4} \right\rfloor + b\) of the 0-labeled vertices get (a same, b opposite) and the rest (b same, a opposite).
+
+\begin{longeq}
+\left| {\lbrack\left\lceil \frac{t}{2} \right\rceil\  \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \frac{n + 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n + 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = 1\ \)(i.e. \(E_{1}\) exceeds \(E_{0}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = | - 2 + 1| = 1\). \textbf{Cordial.}
+
+\textbf{I.1.4.B.} If it is odd : Swap the roles of \(A\) and \(D\), under labels \(A(\frac{(m - 1)}{2},\ \frac{(m + 1)}{2}),\ D(\frac{(k + 1)}{2},\ \frac{(k - 1)}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m - 1}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m + 1}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{0}| = 0
+\end{longeq}
+
+\(\Delta_{K} = 2\) (i.e.~\(E_{1}\) exceeds \(E_{0}\) by 2 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m + 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m + 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{0}| = 2
+\end{longeq}
+
+\emph{Construction of} \(G\) \emph{:}
+
+In \(B\), \(\lfloor\frac{(n + 1)}{4}\rfloor + b\) of the 1-labeled vertices are given profile (b same, a opposite) and the rest profile (a same, b opposite); symmetrically \(\frac{(n - 1)}{4} + b\) of the 0-labeled vertices get (a same, b opposite) and the rest (b same, a opposite).
+
+\begin{longeq}
+\left| {\lbrack\left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor\  \times \left( \frac{n - 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right)\rbrack}_{1} - {\lbrack\left\lfloor \frac{t}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor - \left\lfloor \frac{t - 2}{2} \right\rfloor \right) + \left\lceil \frac{t}{2} \right\rceil \times \left( \frac{n - 1}{4} + \ \left\lfloor \frac{t}{2} \right\rfloor \right) + \left\lfloor \frac{t}{2} \right\rfloor\  \times \left( \frac{n - 1}{4} - \ \left\lfloor \frac{t}{2} \right\rfloor \right)\rbrack}_{0} \right| = 1
+\end{longeq}
+
+\(\Delta_{G} = - 1\ \)(i.e. \(E_{0}\) exceeds \(E_{1}\) by 1), so \(|\Delta_{K} + \Delta_{G}| = |2 - 1| = 1\). \textbf{Cordial.}
+
+\textbf{I.2.} \(\mathbf{n}\) \textbf{Even}
+
+We split \(n\  = \ 4s\) and \(n\  = \ 4s\  + \ 2\).
+
+\textbf{I.2.A.} \(\mathbf{n\  = \ 4}\mathbf{s}\)
+
+\textbf{I.2.A.1.} \(\mathbf{m,\ k}\) \textbf{even.} Labels split evenly: \(A(\frac{m}{2},\ \frac{m}{2}),\ B(\frac{n}{2},\ \frac{n}{2}),\ C(\frac{n}{2},\ \frac{n}{2}),\ D(\frac{k}{2},\ \frac{k}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k}{2} \right)_{0}| = \ 0
+\end{longeq}
+
+\(\Delta_{K} = 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} half of \(B\)'s 0-labeled vertices (\(\frac{n}{4}\)) and half of its 1-labeled vertices (\(\frac{n}{4}\)) are given profile (a opposite, b same), and the remaining \(\frac{n}{4}\ \)vertices of \(B\) are given profile (a same, b opposite). This yields
+
+\begin{longeq}
+\left( \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} \right) - \left( \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} \right) = 0
+\end{longeq}
+
+\(\Delta_{G} = 0\) . \textbf{Cordial.}
+
+\textbf{I.2.A.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels: \(A(\frac{m}{2},\ \frac{m}{2}),\ B(\frac{n}{2},\ \frac{n}{2}),\ C(\frac{n}{2},\ \frac{n}{2}),\ D(\frac{(k - 1)}{2},\ \frac{(k + 1)}{2})\).
+
+Vertex balance = 1.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k - 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k + 1}{2} \right)_{0}| = \ 1
+\end{longeq}
+
+\(\Delta_{K} = 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here.)
+
+\begin{longeq}
+|\left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} half of \(B\)'s 0-labeled vertices (\(\frac{n}{4}\)) and half of its 1-labeled vertices (\(\frac{n}{4}\)) are given profile (a opposite, b same), and the remaining \(\frac{n}{4}\ \)vertices of \(B\) are given profile (a same, b opposite). This yields
+
+\begin{longeq}
+\left( \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} \right) - \left( \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} \right) = 0
+\end{longeq}
+
+\(\Delta_{G} = 0\) . \textbf{Cordial.}
+
+\textbf{I.2.A.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (A.2) with the roles of m, k interchanged. \textbf{Cordial.}
+
+\textbf{I.2.A.4.} \(\mathbf{m,\ k}\) \textbf{odd.} Labels: \(A(\frac{(m + 1)}{2},\ \frac{(m - 1)}{2}),\ B(\frac{n}{2},\ \frac{n}{2}),\ C(\frac{n}{2},\ \frac{n}{2}),\ D(\frac{(k - 1)}{2},\ \frac{(k + 1)}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m + 1}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k - 1}{2} \right)_{1} - \ \left( \frac{m - 1}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k + 1}{2} \right)_{0}| = \ 0
+\end{longeq}
+
+\(\Delta_{K}\  = \ 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+|\left\lbrack \left( \frac{m + 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m + 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m - 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} half of \(B\)'s 0-labeled vertices (\(\frac{n}{4}\)) and half of its 1-labeled vertices (\(\frac{n}{4}\)) are given profile (a opposite, b same), and the remaining \(\frac{n}{4}\ \)vertices of \(B\) are given profile (a same, b opposite). This yields
+
+\begin{longeq}
+\left( \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} \right) - \left( \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n}{4} \right) = 0
+\end{longeq}
+
+\(\Delta_{G} = 0\) . \textbf{Cordial.}
+
+\textbf{I.2.B.} \(\mathbf{n\  = \ 4}\mathbf{s\  + \ 2}\)\textbf{.}
+
+\textbf{I.2.B.1. m, k even.} Labels: \(A(\frac{m}{2},\frac{m}{2}),\ B(\frac{n}{2}\  - \ 1,\ \frac{n}{2}\  + \ 1),\ C(\frac{n}{2},\ \frac{n}{2}),\ D(\frac{k}{2}\  + \ 1,\ \frac{k}{2}\  - \ 1)\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n - 2}{2} + \frac{n}{2} + \frac{k + 2}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n + 2}{2} + \frac{n}{2} + \frac{k - 2}{2} \right)_{0}| = 0
+\end{longeq}
+
+\(\Delta_{K} = 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 2}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 2}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 2}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 2}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} half of \(B\)'s 0-labeled vertices (\(\frac{n}{4}\)) and half of its 1-labeled vertices (\(\frac{n}{4}\)) are given profile (a same, b opposite), and the remaining \(\frac{n}{4}\ \)vertices of \(B\) are given profile (a opposite, b same). This yields
+
+\begin{longeq}
+\left| (\left\lfloor \frac{t}{2} \right\rfloor \times \frac{n - 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n - 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n + 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n + 2}{4}) - (\left\lceil \frac{t}{2} \right\rceil \times \frac{n - 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n - 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n + 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n + 2}{4} \right)| = 0
+\end{longeq}
+
+\(\Delta_{G} = 0\) . \textbf{Cordial.}
+
+\textbf{I.2.B.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels:\(\ A(\frac{m}{2},\frac{m}{2}),\ B(\frac{n}{2}\  - \ 1,\ \frac{n}{2}\  + \ 1),\ C(\frac{n}{2},\ \frac{n}{2}),\ D(\frac{(k + 1)}{2},\ \frac{(k - 1)}{2})\).
+
+Vertex balance = 1.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n - 2}{2} + \frac{n}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n + 2}{2} + \frac{n}{2} + \frac{k - 1}{2} \right)_{0}| = 1
+\end{longeq}
+
+\(\Delta_{K} = 0\).( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 2}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 2}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 2}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 2}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 2}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} half of \(B\)'s 0-labeled vertices (\(\frac{n}{4}\)) and half of its 1-labeled vertices (\(\frac{n}{4}\)) are given profile (a same, b opposite), and the remaining \(\frac{n}{4}\ \)vertices of \(B\) are given profile (a opposite, b same). This yields
+
+\begin{longeq}
+\left| (\left\lfloor \frac{t}{2} \right\rfloor \times \frac{n - 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n - 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n + 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n + 2}{4}) - (\left\lceil \frac{t}{2} \right\rceil \times \frac{n - 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n - 2}{4} + \left\lceil \frac{t}{2} \right\rceil \times \frac{n + 2}{4} + \left\lfloor \frac{t}{2} \right\rfloor \times \frac{n + 2}{4} \right)| = 0
+\end{longeq}
+
+\(\Delta_{G} = 0\) . \textbf{Cordial.}
+
+\textbf{I.2.B.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (B.2) with the roles of m, k interchanged. \textbf{Cordial.}
+
+\textbf{I.2.B.4.} \(\mathbf{m,\ k}\) \textbf{odd --- NON-CORDIAL FAMILY I.}
+
+Here \(deg(v)\  = \ n\) (even) for \(v\  \in \ A,\ D\), and \(deg(v)\  = \ m\  + \ t,\ k\  + \ t\) (odd + odd = even) for \(v\  \in \ B,\ C\): every vertex has even degree, so \(Ala(m,\ G,\ k)\) is \textbf{Eulerian}. The edge count is
+
+\begin{longeq}
+|E| = \ n(m\  + \ k\  + \ t) = \ (4s + 2)\left( 2z + 2z^{'} + 1 \right) \equiv 2\ (mod\ 4)
+\end{longeq}
+
+By \textbf{Cahit's Proposition} (\textbf{Proposition 2.2}), an Eulerian graph with \(q\  \equiv \ 2\ (mod\ 4)\) edges is not cordial. Since no relabeling changes the parity of \(|E|\) or the Eulerian property, \textbf{no construction of} \(\mathbf{G}\) \textbf{--- regardless of same/opposite-neighbor profile --- can rebalance the edges here:} \(\mathbf{Ala(m,\ G,\ k)}\) \textbf{is NOT cordial.}
+
+\textbf{Case II.} \(\mathbf{t}\) \textbf{Even}
+
+Here \(a\  = \ b\  = \ \frac{t}{2}\), so the balanced neighbor profile alone (Remark 3.2's first profile) can never shift \(\Delta_{G}\) by an odd amount; the two unbalanced profiles of Remark 3.2 are used whenever an odd shift is required.
+
+\textbf{II.A.} \(\mathbf{t \equiv 2\ (mod\ 4)}\)\textbf{, i.e.} \(\mathbf{t = 4}\mathbf{r + 2}\)
+
+\textbf{II.A.1.} \(\mathbf{n}\) \textbf{Odd}
+
+\textbf{II.A.1.1.} \(\mathbf{m,\ k}\) \textbf{even.} Labels (ones, zeros): \(A(\frac{m}{2} + 1,\ \ \frac{m}{2} - 1)\), \(B(\frac{(n - 1)}{2},\ \ \frac{(n + 1)}{2})\), \(C(\frac{(n - 1)}{2},\ \frac{(n + 1)}{2})\), \(D(\frac{k}{2},\ \frac{k}{2})\).
+
+Vertex balance = 0.
+
+\begin{quote}
+\begin{longeq}
+|\left( \frac{m + 2}{2} + \frac{n - 1}{2} + \frac{n - 1}{2} + \frac{k}{2} \right)_{1} - \ \left( \frac{m - 2}{2} + \frac{n + 1}{2} + \frac{n + 1}{2} + \frac{k}{2} \right)_{0}| = 0
+\end{longeq}
+\end{quote}
+
+\(\Delta_{K} = 2\). (i.e.~\(E_{1}\) exceeds \(E_{0}\) by 2 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m + 2}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m - 2}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m + 2}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m - 2}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{0}| = 2
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:}
+
+\textbf{II.A.1.1.A.} If the number of 1-labeled vertices used in the first group is even:
+
+In \(B\), \(\frac{(n - 1)}{4} - 1\) of the 1-labeled vertices are given profile (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest profile (a same, a opposite); symmetrically \(\lfloor\frac{(n + 1)}{4}\rfloor\) of the 0-labeled vertices get (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2} \times \left( \frac{n - 1}{4} + 1 \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2} \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack - \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2} \times \left( \frac{n - 1}{4} + 1 \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2} \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\ \)(i.e. \(E_{0}\) exceeds \(E_{1}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = 2 - 2 = 0\). \textbf{Cordial.}
+
+\textbf{II.A.1.1.B.} If it is odd:
+
+In \(B\), \(\left\lfloor \frac{(n - 1)}{4} \right\rfloor\) of the 1-labeled vertices are given profile (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest profile (a same, a opposite); symmetrically \(\frac{(n + 1)}{4}\) of the 0-labeled vertices get (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2} \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \frac{t}{2} \times \left( \frac{n + 1}{4} \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n + 1}{4} \right) \right\rbrack - \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2} \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \frac{t}{2} \times \left( \frac{n + 1}{4} \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n + 1}{4} \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\) (i.e. \(E_{0}\) exceeds \(E_{1}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = 2 - 2 = 0\). \textbf{Cordial.}
+
+\textbf{II.A.1.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels (ones, zeros): \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{(n - 1)}{2},\ \ \frac{(n + 1)}{2})\), \(C(\frac{(n + 1)}{2},\ \frac{(n - 1)}{2})\), \(D(\frac{k + 1}{2},\ \frac{k - 1}{2})\).
+
+Vertex balance = 1.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{0}| = 1
+\end{longeq}
+
+\(\Delta_{K} = 1\). (i.e.~\(E_{0}\) exceeds \(E_{1}\) by 1 in the bipartite parts).
+
+\begin{quote}
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 1
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:}
+\end{quote}
+
+\textbf{II.A.1.2.A.} If the number of 1-labeled vertices used in the first group is even:
+
+In \(B\), \(\frac{(n - 1)}{4} - 1\) of the 1-labeled vertices are given profile (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest profile (a same, a opposite); symmetrically \(\lfloor\frac{(n + 1)}{4}\rfloor\) of the 0-labeled vertices get (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2}\  \times \left( \frac{n - 1}{4} + 1 \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack - \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2}\  \times \left( \frac{n - 1}{4} + 1 \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\ \)(i.e. \(E_{1}\) exceeds \(E_{0}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = - 1 + 2 = 1\). \textbf{Cordial.}
+
+\textbf{II.A.1.2.B.} If it is odd:
+
+In \(B\), \(\left\lfloor \frac{(n - 1)}{4} \right\rfloor\) of the 1-labeled vertices are given profile (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest profile (a same, a opposite); symmetrically \(\frac{(n + 1)}{4}\) of the 0-labeled vertices get (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n + 1}{4} \right) + \frac{t}{2}\  \times \left( \frac{n + 1}{4} \right) \right\rbrack - \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n + 1}{4} \right) + \frac{t}{2}\  \times \left( \frac{n + 1}{4} \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\) (i.e. \(E_{1}\) exceeds \(E_{0}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = - 1 + 2 = 1\). \textbf{Cordial.}
+
+\textbf{II.A.1.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (I.2) with the roles of m, k interchanged. \textbf{Cordial.}
+
+\textbf{II.A.1.4.} \(\mathbf{m,\ k}\) \textbf{odd.} Labels (ones, zeros): \(A(\frac{m - 1}{2},\ \ \frac{m + 1}{2})\), \(B(\frac{(n - 1)}{2},\ \ \frac{(n + 1)}{2})\), \(C(\frac{(n + 1)}{2},\ \frac{(n - 1)}{2})\), \(D(\frac{k + 1}{2},\ \frac{k - 1}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m - 1}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m + 1}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{0}| = 0
+\end{longeq}
+
+\(\Delta_{K} = 2\). (i.e.~\(E_{0}\) exceeds \(E_{1}\) by 2 in the bipartite parts).
+
+\begin{longeq}
+{|\lbrack\left( \frac{m - 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m + 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m - 1}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m + 1}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 2
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:}
+
+\textbf{II.A.1.4.A.} If the number of 1-labeled vertices used in the first group is even:
+
+In \(B\), \(\frac{(n - 1)}{4} - 1\) of the 1-labeled vertices are given profile (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest profile (a same, a opposite); symmetrically \(\lfloor\frac{(n + 1)}{4}\rfloor\) of the 0-labeled vertices get (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2}\  \times \left( \frac{n - 1}{4} + 1 \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack - \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n - 1}{4} - 1 \right) + \frac{t}{2}\  \times \left( \frac{n - 1}{4} + 1 \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n + 1}{4} \right\rfloor \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n + 1}{4} \right\rceil \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\ \)(i.e. \(E_{1}\) exceeds \(E_{0}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = - 2 + 2 = 0\). \textbf{Cordial.}
+
+\textbf{II.A.1.4.B.} If it is odd:
+
+In \(B\), \(\left\lfloor \frac{(n - 1)}{4} \right\rfloor\) of the 1-labeled vertices are given profile (\(\left\lceil \frac{t + 1}{2} \right\rceil\) same, \(\left\lfloor \frac{t - 1}{2} \right\rfloor\) opposite) and the rest profile (a same, a opposite); symmetrically \(\frac{(n + 1)}{4}\) of the 0-labeled vertices get (\(\left\lfloor \frac{t - 1}{2} \right\rfloor\) same, \(\left\lceil \frac{t + 1}{2} \right\rceil\) opposite) and the rest (a same, a opposite).
+
+\begin{longeq}
+\left| \left\lbrack \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \frac{n + 1}{4} \right) + \frac{t}{2}\  \times \left( \frac{n + 1}{4} \right) \right\rbrack - \left\lbrack \left\lceil \frac{t + 1}{2} \right\rceil \times \left( \left\lfloor \frac{n - 1}{4} \right\rfloor\  \right) + \frac{t}{2}\  \times \left( \left\lceil \frac{n - 1}{4} \right\rceil \right) + \left\lfloor \frac{t - 1}{2} \right\rfloor \times \left( \frac{n + 1}{4} \right) + \frac{t}{2}\  \times \left( \frac{n + 1}{4} \right) \right\rbrack \right| = 2
+\end{longeq}
+
+\(\Delta_{G} = 2\) (i.e. \(E_{1}\) exceeds \(E_{0}\) by 2), so \(\left| \Delta_{K} + \Delta_{G} \right| = - 2 + 2 = 0\). \textbf{Cordial.}
+
+\textbf{II.A.2.} \(\mathbf{n}\) \textbf{Even}
+
+\textbf{II.A.2.1.} \(\mathbf{m,\ k}\) \textbf{even.} Labels: \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{n}{2},\ \ \frac{n}{2})\), \(C(\frac{n}{2},\ \frac{n}{2})\), \(D(\frac{k}{2},\ \frac{k}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k}{2} \right)_{0}| = \ 0
+\end{longeq}
+
+\(\Delta_{K} = 0.\ \)( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+\left| \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{0} \right| = 0
+\end{longeq}
+
+\emph{Construction of} \(G\)\emph{:} Using the three-profile construction of Remark 3.2 with \(n_{1}\  = \ n_{0}\) (balanced) on all of \(B\), \(\Delta_{G} = 0\). \textbf{Cordial.}
+
+\textbf{II.A.2.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels: \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{n}{2},\ \ \frac{n}{2})\), \(C\left( \frac{n}{2},\ \frac{n}{2} \right),\ D(\frac{(k + 1)}{2},\ \frac{(k - 1)}{2})\).
+
+Vertex balance = 1.
+
+\begin{quote}
+\begin{longeq}
+\left| \left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k - 1}{2} \right)_{0} \right| = 1
+\end{longeq}
+\end{quote}
+
+\(\Delta_{K} = 0.\) ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{quote}
+\begin{longeq}
+|\left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+\end{quote}
+
+With \(n_{1}\  = \ n_{0}\), \(\Delta_{G} = 0.\) \textbf{Cordial.}
+
+\textbf{II.A.2.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (II.2) with the roles of m, k interchanged. \textbf{Cordial.}
+
+\textbf{II.A.2.4.} \(\mathbf{m,\ k}\) \textbf{odd.}
+
+Labels: \(A(\frac{m - 1}{2},\ \ \frac{m + 1}{2})\), \(B(\frac{n}{2},\ \ \frac{n}{2})\), \(C\left( \frac{n}{2},\ \frac{n}{2} \right),\ D(\frac{k + 1}{2},\ \frac{k - 1}{2})\).
+
+Vertex balance = 0.
+
+\begin{longeq}
+|\left( \frac{m - 1}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m + 1}{2} + \frac{n}{2} + \frac{n}{2} + \frac{k - 1}{2} \right)_{0}| = 0
+\end{longeq}
+
+\(\Delta_{K} = 0.\) ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+|\left\lbrack \left( \frac{m - 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m + 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) \right\rbrack_{1} - \ \left\lbrack \left( \frac{m - 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{m + 1}{2} \right)\left( \frac{n}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+\(\Delta_{G} = 0.\) with the balanced split. \textbf{Cordial.}
+
+In every even-\(n\) case, each vertex of \(B\) falls into one of the three profiles of Remark 3.2, and cordiality only requires the number of vertices using the ``+1 opposite'' profile to equal the number using the ``+1 same'' profile, i.e.~\(n_{1}\  - \ n_{0}\  = \ 0\), which is always achievable since \(|B|\  = \ n\) is even.
+
+\textbf{II.B.} \(\mathbf{t \equiv 0\ (mod\ 4)}\)\textbf{, i.e.} \(\mathbf{t = 4}\mathbf{r}\)
+
+\textbf{II.B.1.} \(\mathbf{n}\) \textbf{even.} By the same three-profile construction as in Section 3.3.1 with \(n\) even, every combination of \(m,\ k\) parity gives \(\Delta_{K} = 0\) or an imbalance absorbed by choosing \(n_{1}\  - \ n_{0}\  \in \ \{ 0,\  \pm 1\}\) appropriately, so all four subcases (\(m,\ k\)) even/even, even/odd, odd/even, odd/odd are \textbf{Cordial}.
+
+\textbf{II.B.2.} \(\mathbf{n}\) \textbf{odd.}
+
+\textbf{II.B.2.1.} \(\mathbf{m,\ k}\) \textbf{even.} Labels: \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{n - 1}{2},\ \ \frac{n + 1}{2})\), \(C(\frac{n + 1}{2},\ \frac{n - 1}{2})\), \(D(\frac{k}{2},\ \frac{k}{2})\).
+
+Vertex balance = 0.
+
+\begin{quote}
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k}{2} \right)_{0}| = 0
+\end{longeq}
+\end{quote}
+
+\(\Delta_{K} = 0.\) ( the position of 0/1 vertices inside the complete bipartite parts does not matter here)
+
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k}{2} \right) \right\rbrack_{0}| = 0
+\end{longeq}
+
+With the balanced \(\frac{t}{2} - \frac{t}{2}\) profile on all of B and \(n_{1}\  - \ n_{0}\  = \ 0\), \(\Delta_{G} = 0\). \textbf{Cordial.}
+
+\textbf{II.B.2.2.} \(\mathbf{m}\) \textbf{even,} \(\mathbf{k}\) \textbf{odd.} Labels: \(A(\frac{m}{2},\ \ \frac{m}{2})\), \(B(\frac{n - 1}{2},\ \ \frac{n + 1}{2})\), \(C(\frac{n + 1}{2},\ \frac{n - 1}{2})\), \(D(\frac{k + 1}{2},\ \frac{k - 1}{2})\).
+
+Vertex balance = 1.
+
+\begin{longeq}
+|\left( \frac{m}{2} + \frac{n - 1}{2} + \frac{n + 1}{2} + \frac{k + 1}{2} \right)_{1} - \ \left( \frac{m}{2} + \frac{n + 1}{2} + \frac{n - 1}{2} + \frac{k - 1}{2} \right)_{0}| = 1
+\end{longeq}
+
+\(\Delta_{K} = 1.\) (i.e.~\(E_{0}\) exceeds \(E_{1}\) by 1 in the bipartite parts).
+
+\begin{quote}
+\begin{longeq}
+{|\lbrack\left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k - 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k + 1}{2} \right)\rbrack}_{1} - \ \left\lbrack \left( \frac{m}{2} \right)\left( \frac{n - 1}{2} \right) + \left( \frac{m}{2} \right)\left( \frac{n + 1}{2} \right) + \left( \frac{n + 1}{2} \right)\left( \frac{k + 1}{2} \right) + \left( \frac{n - 1}{2} \right)\left( \frac{k - 1}{2} \right) \right\rbrack_{0}| = 1
+\end{longeq}
+\end{quote}
+
+Here not every vertex of \(B\) can use the balanced profile, because \(C\) does not have enough 0-labeled vertices to match; one vertex is placed in the ``+1 opposite'' profile and one in the ``+1 same'' profile to correct the count, giving \(\Delta_{G} = - 1\), so \(\Delta_{K} + \Delta_{G} = 1 - 1 = 0\) . \textbf{Cordial.}
+
+\textbf{II.B.2.3.} \(\mathbf{m}\) \textbf{odd,} \(\mathbf{k}\) \textbf{even.} Symmetric to Case (II.2) with the roles of \(m,\ k\) interchanged. \textbf{Cordial.}
+
+\textbf{II.B.2.4.} \(\mathbf{m,\ k}\) \textbf{odd --- NON-CORDIAL FAMILY II.} Because \(|A|\  = \ m\) and \(|D|\  = \ k\) are both odd, no split of \(A\) (or \(D\)) into 0/1-labeled vertices can be perfectly even, so the complete bipartite parts always carry a residual imbalance
+
+\begin{longeq}
+\Delta_{K}\  = \ \lbrack{(E_{AB}\  + \ E_{CD})}_{1}\  - \ {(E_{AB}\  + \ E_{CD})}_{0}\rbrack\  = \  \pm 2.
+\end{longeq}
+
+To cancel this, edges of \(G\) must compensate. But every vertex of \(B\) has exactly \(t\  = \ 4r\) neighbors in \(C\); \textbf{flipping the label of a single vertex of} \(\mathbf{C}\) \textbf{changes the same/opposite status of exactly} \(\mathbf{4}\mathbf{r}\) \textbf{of the} \(\mathbf{G}\)\textbf{-edges incident to it}, i.e.~it changes \(\Delta_{G}\) by a multiple of 4. More generally, whatever same/opposite-neighbor profile is assigned to the vertices of \(B\) using Lemma 3.1 / Remark 3.2, the achievable values of \(\Delta_{G}\) are always multiples of 4 when \(t\  \equiv \ 0\ (mod\ 4)\) and n is odd, since the \(\frac{t}{2} - \frac{t}{2}\) split is unavailable as an odd corrector (\(\frac{t}{2}\) is itself even) and the only adjustable unit is a whole vertex's \(4r\) edges. Hence
+
+\begin{longeq}
+\Delta_{K}\  + \ \Delta_{G}\  = \  \pm 2\  \pm \ 4r\  \equiv \ 2\ (mod\ 4)\  \neq \ 0,\ and\ in\ fact\ |\Delta_{K}\  + \ \Delta_{G}|\  \geq \ 2.
+\end{longeq}
+
+No same/opposite-neighbor assignment in \(G\) can bring the total edge imbalance down to \{0, 1\}. \(\mathbf{Ala(m,\ G,\ k)}\) \textbf{is NOT cordial} in this case.
+
+\textbf{Classification Summary}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1661}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1339}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1404}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1523}}
+  >{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.4074}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+\(t\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(n\) parity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+\(m,\ k\) parity
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Cordiality
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Reason
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Odd & Odd & any & Cordial & Balanced labeling + Lemma 3.1 construction \\
+Odd & \(n\  = \ 4s\) & any & Cordial & Balanced labeling + Lemma 3.1 construction \\
+Odd & \(n\  = \ 4s + 2\) & not both odd & Cordial & Balanced labeling + Lemma 3.1 construction \\
+Odd & \(n\  = \ 4s + 2\) & both odd & \textbf{NOT cordial} & Eulerian, \(|E|\  \equiv \ 2\ (mod\ 4)\) (Cahit) \\
+\(t\  \equiv \ 2\ (mod\ 4)\) & any & any & Cordial & Remark 3.2 three-profile construction \\
+\(t\  \equiv \ 0\ (mod\ 4)\) & even & any & Cordial & Remark 3.2 three-profile construction \\
+\(t\  \equiv \ 0\ (mod\ 4)\) & odd & not both odd & Cordial & Remark 3.2 three-profile construction \\
+\(t\  \equiv \ 0\ (mod\ 4)\) & odd & both odd & \textbf{NOT cordial} & Modular obstruction, \(\Delta_{K}\  + \ \Delta_{G} \equiv \ 2\ (mod\ 4)\) \\
+\end{longtable}
+
+This completes the proof of the Main Theorem.\(\blacksquare\)
+
+\textbf{Worked Examples}
+
+\emph{\textbf{Example (}}\(\mathbf{m\  = \ k\  = \ 1,\ t\  = \ n\  - \ 1}\)\emph{\textbf{).}}
+
+Take \(A\  = \ \{ a\},\ D\  = \ \{ d\}\) (so \(m\  = \ k\  = \ 1\)), and let \(G\) be the \((n - 1)\)-regular bipartite graph between \(B\) and \(C\) obtained as the complement, inside \(K_{n,n}\), of a perfect matching (i.e. every vertex of \(B\) is joined to all but one vertex of \(C\)). By the degree formulas of Section 2.1, \(deg(v)\  = \ n\) for \(v\  \in \ A\), \(deg(v)\  = \ m\  + \ t\  = \ 1\  + \ (n - 1)\  = \ n\) for \(v\  \in \ B\), \(deg(v)\  = \ k\  + \ t\  = \ 1\  + \ (n - 1)\  = \ n\) for \(v\  \in \ C\), and \(deg(v)\  = \ n\) for \(v\  \in \ D\); hence every vertex of \(Ala(1,\ G,\ 1)\) has degree exactly n, so this Ala graph is \(n\)-regular in this case. Since \(m\  = \ k\  = \ 1\) are both odd, this configuration always falls into the ``both \(m\), \(k\) odd'' row of the classification, so its cordiality is governed entirely by the parity of \(t\  = \ n\  - \ 1\) and, through it, by \(n\ (mod\ 4)\).
+
+\emph{Case} \(n\) \emph{even (}\(t\  = \ n\  - \ 1\) \emph{odd).} By Section 3.2 (odd \(t\)), \(Ala(1,\ G,\ 1)\) is cordial for all even \(n\) \textbf{except} when \(n\  \equiv \ 2\ (mod\ 4)\), which is precisely Non-Cordial Family I (\(t\) odd, \(n\  \equiv \ 2\ (mod\ 4)\), \(m,\ k\) both odd): here \(Ala(1,G,1)\) is Eulerian with \(|E|\  = \ n(1 + 1 + (n - 1))\  = \ n(n + 1)\  \equiv \ 2\ (mod\ 4)\), so it fails Cahit\textquotesingle s criterion (Proposition 2.2).
+
+\emph{Case} \(n\) \emph{odd (}\(t\  = \ n\  - \ 1\) \emph{even).} By Section 3.3 (even \(t\)), the relevant sub-case depends on \(t\ (mod\ 4)\):
+
+\begin{itemize}
+\item If \(n\  \equiv \ 3\ (mod\ 4)\), then \(t\  = \ n\  - \ 1\  \equiv \ 2\ (mod\ 4)\), which is always cordial (Remark 3.2\textquotesingle s three-profile construction handles any parity of \(m,\ k\)).
+\item If \(n\  \equiv \ 1\ (mod\ 4)\), then \(t\  = \ n\  - \ 1\  \equiv \ 0\ (mod\ 4)\), and since \(m\  = \ k\  = \ 1\) are both odd, this is precisely Non-Cordial Family II: the residual imbalance \(\Delta_{K} = \  \pm 2\) from the odd complete-bipartite parts can only be corrected by \(G\)-edges in multiples of 4 (flipping one vertex of \(C\) changes \(\Delta_{G}\) by \(\pm t\  = \  \pm 4r\)), so \(\Delta_{K} + {\ \Delta}_{G}\  \equiv \ 2\ (mod\ 4)\  \neq \ 0\), and no labeling can bring the edge imbalance below 2.
+\end{itemize}
+
+\textbf{Conclusion.} Combining the four residues of n modulo 4:
+
+\(Ala(1,\ G,\ 1)\) \emph{with} \(t\  = \ n\  - \ 1\) \emph{is cordial \ensuremath{\Leftrightarrow}} \(n\  \equiv \ 0\ or\ 3\ (mod\ 4)\)\emph{,}
+
+\(Ala(1,\ G,\ 1)\) \emph{with} \(t\  = \ n\  - \ 1\) \emph{is NOT cordial \ensuremath{\Leftrightarrow}} \(\ n\  \equiv \ 1\ or\ 2\ (mod\ 4)\)\emph{.}
+
+As a check on the smallest case, \(n\  = \ 1\) gives \(t\  = \ 0\), so \(Ala(1,\ G,\ 1)\) degenerates to two disjoint copies of \(K_{2}\) (4 vertices, 2 edges): a direct case-by-case check of all \(2^{4}\) labelings confirms no labeling simultaneously satisfies \(|v_{f(0)}\  - \ v_{f(1)}|\  \leq \ 1\) and \(|e_{f(0)} - \ e_{f(1)}|\  \leq \ 1\), consistent with \(n\  = \ 1\  \equiv \ 1\ (mod\ 4)\ \)falling in the non-cordial range. Likewise \(n\  = \ 2\ (t\  = \ 1)\) is non-cordial (Family I), while \(n\  = \ 3\ (t\  = \ 2)\ \)and \(n\  = \ 4\ (t\  = \ 3)\ \)are both cordial, matching the pattern above.
+
+\emph{\textbf{Example (}}\(\mathbf{m\  = \ k\  = \ 1},\mathbf{\ t\  = \ n}\)\emph{\textbf{).}}
+
+A structural remark first: since \(G\) is a \(t\)-regular bipartite graph between \(B\) and \(C\) with \(\mid B \mid = \mid C \mid = n\), every vertex of \(B\) can have at most \(n\) neighbors in \(C\); hence \(t \leq n\) always holds, and \(t = n\) is the \textbf{maximum possible value} of \(t\). When \(t = n\), every vertex of \(B\) must be adjacent to \textbf{all} \(n\) vertices of \(C\) (and vice versa), so in this case
+
+\begin{longeq}
+G\text{\:\,} = \text{\:\,}K_{n,n},
+\end{longeq}
+
+that is, \textbf{the graph} \(\mathbf{G}\) \textbf{in this case is exactly the complete bipartite graph between} \(\mathbf{B}\) \textbf{and} \(\mathbf{C}\) --- not an arbitrary \(t\)-regular subgraph, but the densest one possible. Consequently, the whole \(Ala\left( m,G,k \right)\) here is just \(K_{m,n}\)\hspace{0pt} followed by \(K_{n,n}\)\hspace{0pt} followed by \(K_{n,k}\)\hspace{0pt}, all chained together.
+
+By the degree formulas of Section 2.1:
+
+\begin{longeq}
+{\deg(v) = n\text{~for~}v \in A,\ \deg(v) = m + t = m + n\text{~for~}v \in B,
+}
+{\deg(v) = k + t = k + n\text{~for~}v \in C,\ \deg(v) = n\text{~for~}v \in D.}
+\end{longeq}
+
+Since \(t = n\), the parity of \(t\) always equals the parity of \(n\) (both are even together or both odd together); unlike Example 3.5 (where \(t = n - 1\), so \(t\) and \(n\) always had opposite parity), here only two main cases remain:
+
+Case \(n\) odd (so \(t = n\) odd). By the first row of Table 3.4 ("\(t\) odd, \(n\) odd, any parity of \(m,k\)\ensuremath{\rightarrow} Cordial"), \(Ala\left( m,G,k \right)\) is cordial for \textbf{every} parity of \(m,k\).
+
+Case \(n\) even (so \(t = n\) even). Here we must look at \(t\ \ (mod\ 4)\), i.e. \(n\ \ (mod\ 4)\), via Section 3.3:
+
+\begin{itemize}
+\item
+  If \(n \equiv 2\ \ (mod\ 4)\): then \(t \equiv 2\ \ (mod\ 4)\), and by Table 3.4 ("\(t \equiv 2\ \ (mod\ 4)\), any \(n\), any \(m,k\) \ensuremath{\rightarrow} Cordial"), \(Ala\left( m,G,k \right)\) is cordial for every parity of \(m,k\).
+\item
+  If \(n \equiv 0\ \ (mod\ 4)\): then \(t \equiv 0\ \ (mod\ 4)\), and --- crucially --- \(n \equiv 0\ \ (mod\ 4)\) means \(n\) is \textbf{even}, so by Table 3.4 ("\(t \equiv 0\ \ (mod\ 4)\), even \(n\), any \(m,k\) \ensuremath{\rightarrow} Cordial"), \(Ala\left( m,G,k \right)\) is cordial for every parity of \(m,k\).
+\end{itemize}
+
+\textbf{Conclusion.} Both non-cordial families identified in this paper require a parity mismatch that \(t = n\) can never produce: the First Non-Cordial Family needs \(t\) odd together with \(n \equiv 2\ \ (mod\ 4)\ \)(i.e. \(n\) even) --- impossible when \(t = n\), since that would force \(t\) to be even too. The Second Non-Cordial Family needs \(t \equiv 0\ \ (mod\ 4)\) together with \(n\) odd --- also impossible when \(t = n\), since \(t \equiv 0\ \ (mod\ 4)\) forces \(n \equiv 0\ \ (mod\ 4)\), i.e. \(n\) even. Hence
+
+\begin{longeq}
+Ala\left( m,\text{ },K_{n,n}\text{, }k \right)\text{~with~}t = n\text{~is~cordial~for~every~}m,n,k \geq 1,\text{~regardless~of~parity.}
+\end{longeq}
+
+As a check on a small case: \(m = k = 1,\text{~}n = 4\) gives \(t = 4 \equiv 0\ \ (mod\ 4)\); even though \(m,k\) are both odd, \(n = 4\) is even, so \(Ala\left( 1,K_{4,4},1 \right)\) is cordial --- consistent with the argument above (and in contrast to Example 3.5\textquotesingle s \(n = 4,\text{~}t = n - 1 = 3\) case, which was also cordial but for a different reason). Likewise \(m = k = 1,\text{~}n = 6\) (so \(t = 6 \equiv 2\ \ (mod\ 4)\)) and \(n = 5\) (so \(t = 5\), odd) are both cordial, matching the pattern that \(t = n\) never falls into either non-cordial family.
+
+\hypertarget{conclusion}{%
+\subsection{4. CONCLUSION}\label{conclusion}}
+
+We derived the basic invariants of \(Ala(m,\ G,\ k)\) (\(|V|\  = \ m\  + \ 2n\  + \ k,\ |E|\  = \ n(m\  + \ k\  + \ t)\)), established necessary and sufficient conditions for Eulerianity, and exhaustively analyzed cordiality across all parameter cases.
+
+Our findings confirm that \(Ala(m,\ G,\ k)\) is cordial for almost all values of \(m,\ n,\ k,\ t\), except for precisely two non-cordial families:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{First Non-Cordial Family:} \(t\) odd, \(n\  \equiv \ 2\ (mod\ 4)\), and both \(m,\ k\) odd --- the graph is Eulerian with \(|E|\  \equiv \ 2\ (mod\ 4)\), violating Cahit's criterion.
+\item
+  \textbf{Second Non-Cordial Family:}\(\ t\  \equiv \ 0\ (mod\ 4)\) and all of \(m,\ n,\ k\) odd --- the residual imbalance \ensuremath{\pm}2 from the odd complete-bipartite parts can only be corrected by \(G\) in multiples of 4 (since every vertex of \(B\) has exactly \(t\) neighbors in \(C\), and \(t\) is itself a multiple of 4), so no vertex-level same/opposite split can create an odd correction, and the imbalance can never reach \{0, \ensuremath{\pm}1\}.
+\end{itemize}
+
+\hypertarget{references}{%
+\subsection{REFERENCES}\label{references}}
+
+\begin{quote}
+{[}1{]} M. Alaeiyan, \emph{Characteristics and Eigenvalues of the Newly Defined Ala Graph}, Physica Scripta, Vol. 100, no. 5, p. 055201, 2025. \href{https://doi.org/10.1088/1402-4896/adc3d2}{\ul{doi:10.1088/1402-4896/adc3d2}}
+
+{[}2{]} I. Cahit, Cordial Graphs: A Weaker Version of Graceful and Harmonious Graphs, \emph{Ars Combinatoria}, Vol. 23, 1987, pp.~201--207.
+
+{[}3{]} J. A. Gallian, A Dynamic Survey of Graph Labeling, \emph{The Electronic Journal of Combinatorics}, Dynamic Survey DS6, 2022. \href{https://doi.org/10.37236/27}{\ul{doi:10.37236/27}}
+
+{[}4{]} J. A. Gallian, \emph{Graph Labeling}, CRC Handbook of Combinatorial Designs, 2nd ed., CRC Press, 2006, pp.~684--700.
+
+{[}5{]} D. B. West, \emph{Introduction to Graph Theory}, 2nd Edition, Prentice Hall, Upper Saddle River, NJ, 2001.
+
+{[}6{]} J. A. Bondy and U. S. R. Murty, \emph{Graph Theory}, Graduate Texts in Mathematics, Vol. 244, Springer, Berlin, 2008. \href{https://doi.org/10.1007/978-1-84628-970-5}{\ul{doi:10.1007/978-1-84628-970-5}}
+
+{[}7{]} S. Cichacz, A. Górlich, Z. Tuza, Cordial Labeling of Hypertrees, Discrete Mathematics, Vol. 313, No. 22, 2013, pp. 2518--2524. \href{https://doi.org/10.1016/j.disc.2013.07.025}{\ul{doi:10.1016/j.disc.2013.07.025}}
+
+{[}8{]} R. K. Yeh, A Survey on Labeling Graphs with a Condition at Distance Two, Discrete Mathematics, Vol. 306, No. 12, 2006, pp. 1217--1231. \href{https://doi.org/10.1016/j.disc.2005.11.029}{\ul{doi:10.1016/j.disc.2005.11.029}}
+
+{[}9{]} A. Parthiban, V. Sharma, A Comprehensive Survey on Prime Cordial and Divisor Cordial Labeling of Graphs, Journal of Physics: Conference Series, Vol. 1531, 2020, 012074. \href{https://doi.org/10.1088/1742-6596/1531/1/012074}{\ul{doi:10.1088/1742-6596/1531/1/012074}}
+
+{[}10{]} S. Soundar Rajan, J. Baskar Babujee, Exploring Cordial Labeling Techniques in Brain Connectivity Network, Techniques--Sciences--Méthodes, Vol. 9, No. 11, 2025, pp. 20--31. \href{https://doi.org/10.48550/arXiv.2511.05606}{\ul{doi:10.48550/arXiv.2511.05606}}
+\end{quote}
+
+\end{document}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "visual_review": "All 38 rendered pages inspected, including first-page emails, both TikZ figures and the complete degree-four proof.",
+  "en": {
+    "pages": 18,
+    "emails": [
+      "K_kermanshahian@mathdep.iust.ac.ir",
+      "mehrshad_hosseini@iust.ac.ir",
+      "alaeiyan@iust.ac.ir"
+    ],
+    "figures": 2,
+    "references": 7,
+    "unresolved_references": 0,
+    "overfull": 0,
+    "source_sha256": "deac6a1736600057ce56e5a4184c71276786696344716edc7e36ab506d17d971",
+    "pdf_sha256": "3f698f08563ea2db91e5f8ace544e4e529c1fc3904e9e6149676f6684ef9e912"
+  },
+  "fa": {
+    "pages": 20,
+    "emails": [
+      "K_kermanshahian@mathdep.iust.ac.ir",
+      "mehrshad_hosseini@iust.ac.ir",
+      "alaeiyan@iust.ac.ir"
+    ],
+    "figures": 2,
+    "references": 7,
+    "unresolved_references": 0,
+    "overfull": 0,
+    "source_sha256": "98c128a83f2fd98471fee77a6899ff2d9b5fd0b2adbad3911d94c5aeada29158",
+    "pdf_sha256": "daed96c55a3b399db7db6c888f282b3bfd87e353559c95e885ad081018df6cc3"
+  },
+  "independent_review.json": {
+    "direct_witnesses": 806,
+    "balanced_targets_found": 179,
+    "complement_base_witnesses": 537,
+    "K44_union_cases": 2,
+    "graphs": 179,
+    "connected_graphs": 154,
+    "disconnected_graphs": 25
+  },
+  "t4_verification.json": {
+    "witnesses": 4232,
+    "graphs": 724,
+    "mixed_K44_exception": 3,
+    "parameter_orders": 99997
+  },
+  "first_open_n9_t5.json": {
+    "instances": 156
+  },
+  "verification_results.json": [
+    4482,
+    76992,
+    76444,
+    548
+  ]
+}

@@ -1,0 +1,88 @@
+
+\subsubsection{Quartic connectors}
+
+\textbf{Theorem 3.14b (degree four).} For every fixed simple $4$-regular bipartite connector, $\Ala(m,G,k)$ is non-cordial exactly when $m,n,k$ are all odd.
+\pf Here $n\ge4$. Lemma~3.4 reduces the positive cases to $22,12,11$, with $21$ obtained by reflection. We construct actual subsets of the prescribed graph.
+
+\emph{An actual-subset claim.} Suppose $d\in\{0,1\}$ and
+\[
+ 0\le e\le\min(4,h),\qquad h-e\le n-4,\qquad
+ n-4h\ge h+d-\mathbf1_{\{e>0\}}.
+\]
+There exist $S\subseteq B,T\subseteq C$ with $|S|=h$, $|T|=h+d$ and $e_G(S,T)=e$. For $e=0$, choose any $h$ vertices $S$. At most $4h$ columns lie in $N_G(S)$, so $T$ can be chosen outside it. For $e>0$, fix $c\in C$ and choose $e$ of its four neighbors and $h-e$ of its $n-4$ nonneighbors as $S$. Add $h+d-1$ columns outside $N_G(S)$ to $c$ to form $T$. Only $c$ receives edges from $S$, and it receives exactly $e$. All choices use the actual neighborhoods, without modifying an edge.
+
+Label $B\setminus S$ and $T$ by one, and their complements by zero. Flipping these vertices from the initial labeling $B=1,C=0$ gives
+\[
+ E_1(G)=4n-4(|S|+|T|)+2e=4n-8h-4d+2e.
+\]
+The term $2e$ corrects for edges with both endpoints flipped. Thus
+\[
+ u=n-2h,\quad v=-n+2h+2d,\quad
+ g=4n-16h-8d+4e.
+\]
+
+\emph{Base $22$.} Take $A=B=1,C=D=0$. There are $n+2$ vertices of each label, $4n$ one-edges in the connector and $4n$ zero-edges in the outer blocks.
+
+\emph{Base $12$, with $n\ne8$.} Take $A=1,D=00$ and the middle subsets in the claim. Direct counts give
+\[
+ V_1-V_0=2d-1,\qquad
+ E_1(\Gamma)=4n-5h-2d+2e,\qquad
+ \Delta=n-10h-4d+4e.
+\]
+Write $n=10q+j$ and choose the following integers.
+\[
+\begin{array}{c|rrr|r}
+j&h&d&e&\Delta\\\hline
+0&q&0&0&0\\
+1&q&0&0&1\\
+2&q+1&0&2&0\\
+3&q&1&0&-1\\
+4&q&1&0&0\\
+5&q&1&0&1\\
+6&q+1&0&1&0\\
+7&q+1&0&1&1\\
+8&q+2&0&3&0\\
+9&q+1&0&0&-1
+\end{array}
+\]
+We verify every capacity in the claim. For $e=0$, the slacks $n-5h-d$ in residues $0,1,3,4,5,9$ are
+\[
+ 5q,\ 5q+1,\ 5q+2,\ 5q+3,\ 5q+4,\ 5q+4.
+\]
+For $e>0$, the slacks $n-5h-d+1$ in residues $2,6,7,8$ are
+\[
+ 5q-2,\ 5q+2,\ 5q+3,\ 5q-1.
+\]
+Residue $2$ has $q\ge1$. Residue $8$ also has $q\ge1$ after excluding $n=8$. Hence these slacks and $h-e$ are nonnegative. The condition $h-e\le n-4$, in residue order, is equivalent to
+\[
+ 9q\ge4,3,1,1,0,-1,-2,-3,-5,-4,
+\]
+respectively. Each inequality holds at the smallest allowed order in its residue class and remains true as $q$ grows. The claim therefore applies, and the displayed signed differences have absolute value at most one.
+
+\emph{Base $12$ at $n=8$.} If a component is not complete bipartite, choose two nonadjacent opposite-part vertices in it and take a shortest path between them. The first four vertices form an induced path, since the missing fourth edge would shorten that path. The corresponding two rows and two columns have exactly three edges. Use them as $S,T$, with $h=2,d=0,e=3$. The same direct counts give vertex difference $-1$ and edge difference $8-20+12=0$.
+
+If every component is complete bipartite, regularity forces each one to be $K_{4,4}$. There are exactly two such components. In each, put two ones in each part. Then $u=v=g=0$. Taking $A=1,D=01$ gives vertex difference one and edge difference zero. This also covers disconnected connectors.
+
+\emph{Base $11$ for even $n\ne8$.} Put $A=1,D=0$ and $d=0$. The vertices are exactly balanced, and
+\[
+ E_1(\Gamma)=4n-6h+2e,\qquad \Delta=2n-12h+4e.
+\]
+Choose $h=\lceil n/6\rceil$ and $e=3h-n/2$. For $n=6q$, these are $(h,e)=(q,0)$ and $n\ge5h$. For $n=6q+2$, they are $(q+1,2)$. Excluding $n=8$ gives $q\ge2$, so $h\ge e$ and $n-4h=2q-2\ge h-1$. For $n=6q+4$, they are $(q+1,1)$ and $n-4h=2q\ge h-1$, including $n=4$. The remaining inequality $h-e\le n-4$ holds in all three cases. The claim applies and gives $\Delta=0$.
+
+\emph{Base $11$ at $n=8$.} Choose any two rows with neighborhoods $U,V$. If $U\cap V\ne\varnothing$, then
+\[
+ |C\setminus(U\cup V)|=|U\cap V|>0.
+\]
+One column from each of these sets gives a two-by-two submatrix with two edges. If $U\cap V=\varnothing$, choose two columns of $U$, which again gives two edges. Use these rows as $S$ and these columns as $T$. With $h=2,d=0,e=2$, the edge difference is $16-24+8=0$ and the vertices are balanced.
+
+For odd $n$, base $11$ is excluded by Proposition~3.7. Indeed $t=4$ and $m,k,n$ are odd. No Family~I case can occur because $t$ is even. Reflection and Lemma~3.4 now cover every positive outer size. \done
+
+\textbf{Remark 3.14c (the complementary degree).} Let $H$ be $4$-regular and $G=K_{n,n}-H$. The identities in Lemma~3.1 give
+\[
+ \Delta_H=8(p+r)-4e_H(B_1,C_1)-4n\equiv0\pmod4.
+\]
+Thus a target with $\Delta_H=2$ is impossible, even after complementing the labels of one part. A sufficient target is $\Delta_H=0$ with $p=r=n/2$ for even $n$, or $p=(n+1)/2,r=(n-1)/2$ for odd $n$. In either case it is equivalent to
+\[
+ e_H(B_1,C_1)=n.
+\]
+Such targets give row $P$ or row $Q$ with $\eta=1$ on $G$ by \eqref{eq:complement}, and hence complete all three bases. The construction in Theorem~3.14b usually has $|u|,|v|$ much larger than one. Complementing a whole part preserves these magnitudes, so that construction does not establish the required targets. We leave the general degree $n-4$ outside the classification theorem. Neither classical obstruction occurs there. The bounded target search in Section~3.9 is recorded as computational evidence only.

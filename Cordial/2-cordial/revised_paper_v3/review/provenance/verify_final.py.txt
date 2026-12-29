@@ -1,0 +1,185 @@
+"""Independent final verification. Run py -X utf8 audit/verify_final.py."""
+from pathlib import Path
+from itertools import combinations, product
+from collections import Counter
+import random,json,time
+import networkx as nx
+P=Path(__file__).resolve().parents[1]
+rng=random.Random(20261214)
+stats=Counter()
+def complement(R,n):return tuple(((1<<n)-1)^x for x in R)
+def transpose(R,n):return tuple(sum(1<<i for i,x in enumerate(R) if x>>j&1) for j in range(n))
+def graph(R,n):
+ g=nx.Graph()
+ g.add_nodes_from(range(n),part=0);g.add_nodes_from(range(n,2*n),part=1)
+ g.add_edges_from((i,n+j) for i,x in enumerate(R) for j in range(n) if x>>j&1)
+ return g
+def reps(n,t):
+ """Enumerate all matrices up to row and column permutations, then exact isomorphism.
+ A lexicographically maximal matrix in each orbit has ordered rows and columns.
+ Equal column prefixes permit only an initial segment of ones in their next row."""
+ masks=sorted((sum(1<<(n-1-j) for j in J) for J in combinations(range(n),t)),reverse=True)
+ raw=[]
+ def rec(rows,cols,sigs,last):
+  if len(rows)==n:
+   if all(c==t for c in cols):yield tuple(rows)
+   return
+  remain=n-len(rows)-1
+  for x in masks:
+   if x>last:continue
+   bit=[(x>>(n-1-j))&1 for j in range(n)]
+   if any(sigs[j]==sigs[j-1] and bit[j]>bit[j-1] for j in range(1,n)):continue
+   nc=[c+b for c,b in zip(cols,bit)]
+   if any(c>t or c+remain<t for c in nc):continue
+   yield from rec(rows+[x],nc,[2*s+b for s,b in zip(sigs,bit)],x)
+ seen=[]
+ for R in rec([],[0]*n,[0]*n,(1<<n)-1):
+  G=graph(R,n)
+  if any(nx.is_isomorphic(G,H,node_match=lambda a,b:a['part']==b['part']) for _,H in seen):continue
+  seen.append((R,G));yield R
+def states(w):
+ d={(0,0):0}
+ for i,x in enumerate(w):
+  for (p,z),mask in list(d.items()):
+   d.setdefault((p+1,z+x),mask|(1<<i))
+ return d
+def cubic_labels(R,n,aux=False):
+ rows=[{j for j in range(n) if x>>j&1} for x in R]
+ U=rows[0];V=next(x for x in rows if x!=U)
+ T={min(U&V),min(V-U)} if U&V else {min(U),*sorted(V)[:2]}
+ T.update(sorted(set(range(n))-U-V)[:n//2-len(T)])
+ assert len(T)==n//2 and len(T&U)==1 and len(T&V)==2
+ c=sum(1<<j for j in T)
+ w=[2*(x&c).bit_count()-3 for x in R]
+ p=n//2+[0,1,-1,1][n%4];z=[0,-1,0,-2][n%4]
+ if aux:p=n//2;z=-2
+ b=states(w)[p,z]
+ return b,c
+def cycle_labels(R,n):
+ # H is simple 2-regular. Follow a full alternating cycle.
+ G=graph(R,n); words=[];seen=set()
+ for start in range(n):
+  if start in seen:continue
+  cyc=[];prev=None;v=start
+  while v not in seen:
+   seen.add(v);cyc.append(v)
+   nxt=[u for u in G[v] if u!=prev]
+   u=nxt[0];prev,v=v,u
+  assert v==start and len(cyc)%2==0
+  words.append(cyc)
+ odd=[c for c in words if len(c)//2%2]; even=[c for c in words if len(c)//2%2==0]
+ labeled=[]
+ for cyc in even:
+  labeled.append((cyc,'1100'*(len(cyc)//4)))
+ for i,cyc in enumerate(odd):
+  s=(len(cyc)//2)//2
+  # unpaired U when n odd, pair other odd cycles L,U
+  use_u=(i==len(odd)-1 and n%2) or i%2==1
+  w=('1100'*s+'10').translate(str.maketrans('01','10')) if use_u else '1100'*(s-1)+'111000'
+  labeled.append((cyc,w))
+ b=c=0
+ for cyc,w in labeled:
+  assert len(cyc)==len(w)
+  for v,x in zip(cyc,w):
+   if x=='1':
+    if v<n:b|=1<<v
+    else:c|=1<<(v-n)
+ if n%2: b^=(1<<n)-1;c^=(1<<n)-1
+ return b,c
+def direct(R,n,b,c,m,k,x,y):
+ A=[1]*((m+x)//2)+[0]*((m-x)//2)
+ D=[1]*((k+y)//2)+[0]*((k-y)//2)
+ B=[b>>i&1 for i in range(n)];C=[c>>j&1 for j in range(n)]
+ E1=sum(a!=v for a in A for v in B)+sum(B[i]!=C[j] for i,row in enumerate(R) for j in range(n) if row>>j&1)+sum(v!=d for v in C for d in D)
+ q=n*(m+k)+sum(x.bit_count() for x in R)
+ assert abs(2*(sum(A)+sum(B)+sum(C)+sum(D))-(m+k+2*n))<=1
+ assert abs(2*E1-q)<=1
+ stats['direct_witnesses']+=1
+ return [sum(A),b,c,sum(D),q-E1,E1]
+def row_complete(R,n,b,c):
+ u=2*b.bit_count()-n;v=2*c.bit_count()-n
+ g=2*sum(((b>>i)^(c>>j))&1 for i,row in enumerate(R) for j in range(n) if row>>j&1)-sum(x.bit_count() for x in R)
+ if (u,v,g)==(0,0,0):xy=[(0,0),(1,0),(1,-1)]
+ elif u==1 and v==-1 and abs(g)==1:xy=[(0,0),(g,0),(g,-g)]
+ elif (u,v,g)==(-1,-1,-2):xy=[(2,0),(1,0),(1,1)]
+ elif (u,v,g)==(1,-1,0):xy=[(0,0),(1,0)]
+ elif (u,v,g)==(0,-2,0):xy=[(2,0),(1,0)]
+ elif (u,v,g)==(-2,0,0):
+  direct(R,n,b,c,2,2,0,2)
+  # construct transposed graph separately for mixed base, universal method is called again
+  return
+ else:raise AssertionError((n,u,v,g))
+ for (m,k),(x,y) in zip([(2,2),(1,2),(1,1)],xy):
+  direct(R,n,b,c,m,k,x,y)
+  direct(R,n,b,c,m+2,k+2,x,y)
+def verify_complement(H,n,d):
+ R=complement(H,n)
+ if d==2:b,c=cycle_labels(H,n)
+ else:b,c=cubic_labels(H,n,aux=n%4==1)
+ row_complete(R,n,b,c)
+ if d==3 and n%4==2:
+  HT=transpose(H,n);b,c=cubic_labels(HT,n)
+  row_complete(R,n,c,b)
+ stats[f'complement_degree_{d}_graphs']+=1
+def random_regular(n,t):
+ R=[set((i+j)%n for j in range(t)) for i in range(n)]
+ for _ in range(80*n):
+  a,b=rng.sample(range(n),2)
+  u=rng.choice(tuple(R[a]));v=rng.choice(tuple(R[b]))
+  if u!=v and v not in R[a] and u not in R[b]:
+   R[a].remove(u);R[b].remove(v);R[a].add(v);R[b].add(u)
+ return tuple(sum(1<<j for j in row) for row in R)
+by_n=[]
+for n in range(3,8):
+ cnt={}
+ for d in [2,3]:
+  if n<max(d,4 if d==3 else 3):continue
+  a=list(reps(n,d));cnt[str(d)]=len(a)
+  for H in a:verify_complement(H,n,d)
+ by_n.append(dict(n=n,representatives=cnt))
+ print(by_n[-1],flush=True)
+for n in [8,9,10,11,12,15,16,19,20,24,31,32]:
+ for d in [2,3]:
+  for _ in range(12):verify_complement(random_regular(n,d),n,d)
+# Theorem 3.3 implemented independently with predecessor masks.
+def dp_witness(R,n,m,k):
+ for c in range(1<<n):
+  v=2*c.bit_count()-n
+  w=[2*(row&c).bit_count()-row.bit_count() for row in R]
+  W=sum(w)
+  for (p,z),b in states(w).items():
+   u=2*p-n;g=W-2*z
+   for x in range(-m,m+1,2):
+    for eps in [-1,0,1]:
+     y=eps-x-u-v
+     if -k<=y<=k and (k+y)%2==0 and abs(g-x*u-v*y)<=1:
+      return direct(R,n,b,c,m,k,x,y)
+ return None
+n=8
+# Q4 is two Q3 copies linked by a perfect matching.
+even=[v for v in range(16) if v.bit_count()%2==0]
+odd=[v for v in range(16) if v.bit_count()%2]
+Q=tuple(sum(1<<j for j,v in enumerate(odd) if (u^v).bit_count()==1) for u in even)
+disjoint=tuple([15]*4+[240]*4)
+sample=[('Q4_two_Q3_plus_matching',Q),('K44_union_K44',disjoint)]
+graphs=[graph(R,n) for _,R in sample]
+attempts=0
+while len(sample)<52:
+ attempts+=1
+ R=random_regular(8,4);G=graph(R,8)
+ if any(nx.is_isomorphic(G,H) for H in graphs):continue
+ sample.append((f'random_{len(sample)-1:02}',R));graphs.append(G)
+ assert attempts<50000
+results=[]
+for name,R in sample:
+ assert all(x.bit_count()==4 for x in R)
+ assert all(sum(x>>j&1 for x in R)==4 for j in range(8))
+ witnesses={}
+ for m,k in [(2,2),(1,2),(1,1)]:
+  w=dp_witness(R,8,m,k);assert w is not None
+  witnesses[f'{m}{k}']=w
+ results.append(dict(name=name,rows=R,witnesses=witnesses))
+stats['first_open_connectors']=len(sample);stats['first_open_instances']=len(sample)*3
+report=dict(status='PASS',seed=20261214,exhaustive_up_to_side_permutations=by_n,random_complement_tests=288,stats=dict(stats),first_open_random_attempts=attempts,first_open=results)
+(P/'audit/final_verification.json').write_text(json.dumps(report,indent=2),encoding='utf8')
+print(dict(stats),flush=True)

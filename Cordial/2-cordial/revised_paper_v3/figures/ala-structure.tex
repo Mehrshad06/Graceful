@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x/\name/\size in {0/A/m,2/B/n,4/C/n,6/D/k}{
+ \draw[rounded corners=3pt,fill=gray!7] (\x-.42,-.75) rectangle (\x+.42,.75);
+ \node at (\x,1.08) {$\name$};
+ \node at (\x,-1.05) {$|\name|=\size$};
+ \foreach \y in {-.47,0,.47}{\fill (\x,\y) circle (1.7pt);}
+}
+\begin{scope}[on background layer]
+\fill[blue!12] (.42,-.7) rectangle (1.58,.7);
+\fill[orange!17] (2.42,-.7) rectangle (3.58,.7);
+\fill[blue!12] (4.42,-.7) rectangle (5.58,.7);
+\end{scope}
+\node at (1,0) {$K_{m,n}$};
+\node at (3,.15) {$G$};
+\node[font=\scriptsize] at (3,-.25) {$t$-regular};
+\node at (5,0) {$K_{n,k}$};
+\end{tikzpicture}

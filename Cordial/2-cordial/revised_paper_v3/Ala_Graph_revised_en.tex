@@ -1,0 +1,547 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[preprint,12pt,letterpaper]{elsarticle}
+\usepackage{amsmath,amssymb,mathtools,amsthm}
+\usepackage{longtable,booktabs,array,calc,etoolbox,xcolor}
+\raggedbottom
+\allowdisplaybreaks
+\setlength{\emergencystretch}{3em}
+\providecommand{\ul}[1]{\underline{#1}}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newenvironment{longeq}{\begin{equation*}}{\end{equation*}}
+\newcommand{\Ala}{\operatorname{Ala}}
+\newcommand{\pf}{\par\noindent\textbf{Proof.}\enspace}
+\newcommand{\done}{\unskip\nobreak\hfill$\square$\par}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdfauthor={Kiana Kermanshahian, Mehrshad Hosseini, Mehdi Alaeiyan},pdftitle={Cordial Labeling of the Ala Graph}}
+\urlstyle{same}
+\usepackage[letterpaper,textwidth=418pt,textheight=648pt,centering]{geometry}
+\renewcommand{\today}{December 14, 2026}
+\journal{Elsevier}
+\makeatletter
+\appto\ps@pprintTitle{\def\@oddfoot{\footnotesize\itshape Preprint submitted to Elsevier\hfil\today}}
+\makeatother
+\begin{document}
+\begin{frontmatter}
+\title{Cordial Labeling of the Ala Graph}
+\author[a]{Kiana Kermanshahian}
+\ead{K_kermanshahian@mathdep.iust.ac.ir}
+\author[a]{Mehrshad Hosseini\corref{cor1}}
+\ead{mehrshad_hosseini@iust.ac.ir}
+\author[a]{Mehdi Alaeiyan}
+\ead{alaeiyan@iust.ac.ir}
+\cortext[cor1]{Corresponding author.}
+\address[a]{School of Mathematics and Computer Science, Iran University of Science and Technology, Narmak, Tehran 16846-13114, Iran}
+
+
+\begin{abstract}
+In this paper, we investigate the structural properties and cordial labelings of a composite four-partite graph, denoted by the Ala graph $\Ala(m,G,k)$. The four parts $A,B,C,D$ have sizes $m,n,n,k$, respectively. Complete bipartite graphs join the outer pairs, and a fixed simple $t$-regular bipartite graph $G$ connects $B$ and $C$. We characterize cordiality by cardinality-constrained subset sums of actual neighborhood counts. Two classical parity criteria exclude the families with $m,k,t$ odd and $n\equiv2\pmod4$, and with $m,n,k$ odd and $4\mid t$. We prove that these are the only exceptions for $t\in\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$. This classifies all Ala graphs with $n\le8$. Cubic weight selection and a neighborhood-subset construction for degree four cover all outer sizes, including disconnected connectors. We report an exhaustive check of 76,992 bounded instances, verify the complement constructions, and give 156 sampled instances at the first remaining degree $n=9,t=5$. The remaining sufficiency question is a conjecture.
+\end{abstract}
+\begin{keyword}Ala graph \sep cordial labeling \sep graph theory \sep Eulerian graphs \sep four-partite graphs \sep complete bipartite graphs\end{keyword}
+\end{frontmatter}
+\textbf{Mathematics Subject Classification:} 05C78.
+
+\section{Introduction}\label{introduction}
+Graph theory serves as a fundamental mathematical framework for modeling structural relationships between discrete objects \cite{r5,r6}. A graph \(G =  (V, E)\) consists of a set of vertices \(V\) and a set of edges \(E\). Graph labeling, an active area of research at the intersection of combinatorics and computer science, assigns integers or symbols to vertices, edges, or both, subject to specific mathematical conditions \cite{r3,r4}.
+
+The concept of cordial labeling was introduced by Cahit in 1987 as a relaxed variation of graceful and harmonious labelings \cite{r2}. Let \(G =  (V, E)\) be a simple graph. A binary vertex labeling \(f: V \rightarrow  \{ 0, 1\}\) induces an edge labeling \(f: E \rightarrow  \{ 0, 1\}\) \emph{defined by} \(f(uv) =  |f(u) -  f(v)| \) for every edge \(uv \in  E\). Let \(v_{f(0)}\) and \(v_{f(1)}\) denote the number of vertices labeled with 0 and 1, respectively, and let \(e_{f(0)}\) and \(e_{f(1)}\) denote the number of edges labeled 0 and 1, respectively. A mapping $f$ is called a \textbf{cordial labeling} of \(G\) if the following two balance conditions hold simultaneously:
+\[|v_{f(0)}-v_{f(1)}|\le1,\qquad |e_{f(0)}-e_{f(1)}|\le1.\]
+A graph that admits a cordial labeling is termed a \emph{cordial graph} \cite{r2,r3}.
+We abbreviate these counts to $V_i,E_i$ and refer to this binary version as 2-cordiality.
+
+\subsection{Motivation for balanced labelings}\label{motivation-why-balanced-labelings-matter}
+Cordiality is a structural two-way cut problem. A binary labeling must split the vertices nearly equally and must also make the cut nearly half of the edge set. The two requirements interact: a prescribed number of vertices can produce different cut sizes on different adjacency matrices, even when all row and column degrees are fixed.
+
+For $\Ala(m,G,k)$, the outer complete bipartite blocks depend only on the four label counts, whereas the fixed connector $G$ depends on which vertices are selected. Thus the problem is a constrained subset-sum problem on the actual neighborhoods of $G$. Regularity alone does not justify choosing the same number of equal and opposite neighbors independently at every row.
+
+Our results connect this fixed-connector question with the classical parity theory of cordial graphs. We use Cahit’s Eulerian obstruction and the Seoud--Abdel Maqsoud odd-degree obstruction recorded in Gallian’s survey, then give an exact signed-imbalance criterion. For degree four, small subsets with a prescribed number of actual edges replace the unsupported row choices. Complete classifications are proved for $t\in\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$, including all graphs with $n\le8$. The remaining degrees are stated as Conjecture~4.1.
+\subsection{The fixed connector problem and contributions}
+Gallian's survey \cite{r3} places cordiality among graph labeling problems. Cahit \cite{r2} and Seoud and Abdel Maqsoud \cite{r11,r3} give parity tests for two extreme degree patterns. Their application here is elementary. The converse problem asks whether a cut of a prescribed cardinality can be realized on each fixed adjacency matrix. Even the average number of edges between random subsets of given sizes need not be attainable.
+
+\begin{enumerate}
+\item We reduce the outer sizes to parity representatives and give an exact subset-sum criterion that also extends to irregular bipartite connectors.
+\item We identify exactly when the two classical tests apply. For $t\in\mathcal D_n$ we prove the converse outside the resulting obstructions.
+\item Cycle words, cubic weight selection and actual-subset constructions for degree four give explicit witnesses. An exhaustive bounded enumeration checks the constructions in small orders.
+\end{enumerate}
+
+\section{Definition and structural properties of the Ala graph}\label{definition-and-structural-properties-of-the-ala-graph}
+Write $\Gamma=\Ala(m,G,k)$. The Ala Graph, denoted \(\Ala(m,G,k)\), was recently introduced by Alaeiyan \cite{r1}. It is a composite four-partite graph defined over four mutually disjoint vertex sets: \(A\) with \(m\) vertices, \(B\) with \(n\) vertices, \(C\) with \(n\) vertices, and \(D\) with \(k\) vertices. The edge set \(E(\Gamma)\) has three components: a complete bipartite graph \(K_{m,n}\) between \(A\) and \(B\); a complete bipartite graph \(K_{n,k}\) between \(C\) and \(D\); and a \(t\)-regular bipartite graph \(G\) between \(B\) and \(C\), i.e.~every vertex of \(B\) has exactly \(t\) neighbors in \(C\) and vice versa.
+
+We take $m,n,k\ge1$ and $0\le t\le n$. All graphs are finite and simple. We include the empty connector as a boundary case. The whole graph is bipartite with sides $A\cup C$ and $B\cup D$. For $t>0$ any connector edge joins the two connected complete blocks. For $t=0$ these blocks are separate components.
+
+\begin{figure}[htbp]
+\centering
+\input{figures/ala-structure.tex}
+\caption{Four vertex parts of $\Gamma=\Ala(m,G,k)$. Each outer band represents all edges of a complete bipartite block, and the middle band represents the fixed connector.}\label{fig:structure}
+\end{figure}
+\subsection{Order, size and degree distribution}
+Order: \(|V| =  m +  2n +  k.\)
+
+Size: \(|E| =  |E_{AB}| +  |E_{BC}| +  |E_{CD}| =  mn +  nt +  nk =  n(m +  k +  t).\)
+
+Degree distribution: \(\deg(v) =  n\) for \(v \in  A\); \(\deg(v) =  m +  t\) for \(v \in  B\); \(\deg(v) =  k +  t\) for \(v \in  C\); \(\deg(v) =  n\) for \(v \in  D\).
+
+Write $N=|V|$ and $q=|E|$. The term $nt$ counts each middle edge once from $B$. Each middle vertex also sees its entire adjacent outer part.
+
+\subsection{Eulerian property and parity obstructions}
+\textbf{Proposition 2.1.} A connected graph is Eulerian iff every vertex has even degree \cite{r5}. Hence $\Ala(m,G,k)$ is Eulerian iff $t>0$, $n$ is even and $m,k,t$ share the same parity. This follows by requiring both $m+t$ and $k+t$ to be even.
+
+\textbf{Proposition 2.2} (Cahit, 1987 \cite{r2}). If $X$ is an Eulerian graph with \(q\) edges such that \(q \equiv  2\pmod4\), then $X$ is not cordial.
+\pf Every cut has even size, since summing degrees on one side counts internal edges twice. A cordial cut would have size $q/2$, which is odd. \done
+
+\textbf{Proposition 2.3} (Seoud and Abdel Maqsoud \cite{r11}, as recorded in Gallian \cite[p.~95]{r3}). If every degree of a graph $X$ is odd and $N+q\equiv2\pmod4$, where $N=|V(X)|$ and $q=|E(X)|$, then $X$ is non-cordial.
+\pf The degree sum forces $N$ even, and the residue hypothesis then makes $q$ even. For a cordial labeling, summing degrees over the $N/2$ ones gives $q/2\equiv N/2\pmod2$. This contradicts the hypothesis and works also for disconnected graphs. \done
+
+\section{Cordiality analysis of the Ala graph}\label{cordiality-analysis-of-the-ala-graph}
+For a complete bipartite graph between sets \(X, Y\) with (\(x_{0}\), \(x_{1}\)) and (\(y_{0}\), \(y_{1}\)) vertices labeled 0, 1 respectively:
+\begin{equation}
+E_0=x_0y_0+x_1y_1,\qquad E_1=x_0y_1+x_1y_0.
+\end{equation}
+
+\subsection{Same and opposite neighbors on a fixed connector}
+Throughout, $\Delta_F=E_1(F)-E_0(F)$ for any block $F$. Put $K=AB\cup CD$, so $\Delta=\Delta_K+\Delta_G$. Write $X_i$ for the vertices labeled $i$ in $X$, $s_X=|X_1|-|X_0|$. A same-neighbor contributes $-1$ and an opposite-neighbor contributes $+1$ to the sum counted from $B$.
+
+\textbf{Lemma 3.1.} For $S=B_1$, $T=C_1$, $p=|S|$, $r=|T|$ and $h=e_G(S,T)$, the signed differences are
+\begin{align}
+ V_1-V_0&=s_A+s_B+s_C+s_D,\\
+ \Delta_K&=-s_As_B-s_Cs_D,\\
+ E_1(G)&=t(p+r)-2h,\qquad \Delta_G=2t(p+r)-4h-nt.
+\end{align}
+\pf The first equality adds the four counts. Subtracting the two products in (1) gives the second. The degree sum on $S\cup T$ counts the $h$ internal edges twice and every cut edge once. Finally $\Delta_G=2E_1(G)-nt$. \done
+
+\textbf{Remark 3.2.} Set $a=\lceil t/2\rceil$, $b=\lfloor t/2\rfloor$. Profiles with $a$ same and $b$ opposite neighbors or the reverse contribute $\mp(a-b)$. For even positive $t$, deviations of one from $t/2$ opposite neighbors contribute $\pm2$. If only these deviations and balanced rows occur, the sum is $2(n_+-n_-)$ for the corresponding numbers of positive and negative deviations. In general $\Delta_G\equiv nt\pmod2$.
+
+Local counts are constrained jointly. On $C_6$, requiring each of the three $B$ vertices to have one neighbor in $T$ would give $2|T|=3$. Even the mean $tpr/n$ for uniformly and independently chosen subsets of fixed sizes can fail to be an integer. It follows by summing the inclusion probability $pr/n^2$ over all $nt$ edges.
+
+\textbf{Theorem 3.3 (fixed connector criterion).} For each $T\subseteq C$ enumerate $B=\{b_1,\ldots,b_n\}$ and set
+\[
+ r_i=|N_G(b_i)\cap T|,\quad w_i=2r_i-t,\quad W=\sum_i w_i=t(2r-n).
+\]
+Set $D_0=\{(0,0)\}$ and recursively form
+\[
+ D_i=D_{i-1}\cup\{(j+1,z+w_i):(j,z)\in D_{i-1}\}.
+\]
+Cordiality is equivalent to the existence of $T$, $(p,z)\in D_n$ and $x\in U_m$, $y\in U_k$, where $U_l=\{-l,-l+2,\ldots,l\}$, satisfying, with $u=2p-n$ and $v=2r-n$,
+\begin{equation}
+ |x+u+v+y|\le1,\qquad |W-2z-xu-vy|\le1.
+\end{equation}
+\pf Inductively $D_i$ records exactly the cardinality and weight of each subset of the first $i$ indices. Omitting or including the last index gives the two terms in the union. A zero at $b_i$ contributes $r_i-(t-r_i)=w_i$, a one contributes $-w_i$. Thus $z=\sum_{b_i\in S}w_i=2h-tp$ gives $\Delta_G=W-2z$. Every cordial labeling therefore supplies a feasible state.
+
+Conversely trace a feasible state back to $D_0$, recording the chosen indices. Label these vertices and $T$ by one. Choose $(m+x)/2$ ones in $A$ and $(k+y)/2$ in $D$, and put zero elsewhere. Membership in $U_m,U_k$ makes these integers feasible. Lemma 3.1 turns (5) into the required balances. \done
+
+\textit{Range and generality.} Each stage has at most $(n+1)(2nt+1)$ states since $|z|\le nt$. The outer search can use $y=\epsilon-x-u-v$ for $\epsilon\in\{-1,0,1\}$. Enumeration of $T$ remains exponential. The same recurrence works for an irregular bipartite graph on these parts by using $w_i=2r_i-\deg_G(b_i)$ and summing the actual weights for $W$. This follows from the same row count without regularity.
+
+\subsection{Reduction to the outer parity cases}
+\textbf{Lemma 3.4.} A cordial labeling extends from $(m,G,k)$ to $(m+2i,G,k+2j)$ for all nonnegative integers $i,j$.
+\pf Add two vertices to $A$, one of each label. Each vertex of $B$ gains one edge of each label. Thus $V_0,V_1$ increase by one and $E_0,E_1$ by $n$. Repeat at $D$ using $C$ and iterate. \done
+
+It suffices for positive results to construct the bases $22,12,11$, where $ij$ denotes $(m,k)=(i,j)$. Reversing the four parts uses the transpose connector and covers $21$. No symmetry of the matrix is assumed. The implication is one-way. If $G$ itself is cordial, $A=D=01$ immediately gives base $22$ by the same count.
+
+\textbf{Lemma 3.5 (outer completions).} The following table converts attainable triples $(u,v,g)=(s_B,s_C,\Delta_G)$ to witnesses. Each entry is $(x,y)=(s_A,s_D)$. Here $\eta=\pm1$ and a dash makes no assertion.
+\[
+\begin{array}{c|rrr|ccc}
+ &u&v&g&22&12&11\\\hline
+ P&0&0&0&(0,0)&(1,0)&(1,-1)\\
+ Q&1&-1&\eta&(0,0)&(\eta,0)&(\eta,-\eta)\\
+ R&0&-2&0&(2,0)&(1,0)&-\\
+ S&-1&-1&-2&(2,0)&(1,0)&(1,1)\\
+ T&1&-1&0&(0,0)&(1,0)&-
+\end{array}
+\]
+\pf In column order $22,12,11$, the pairs $(V_1-V_0,\Delta)$ obtained from $(x+u+v+y,g-xu-vy)$ are
+\[
+\begin{array}{c|ccc}
+P&(0,0)&(1,0)&(0,0)\\
+Q&(0,\eta)&(\eta,0)&(0,-\eta)\\
+R&(0,0)&(-1,0)&-\\
+S&(0,0)&(-1,-1)&(0,0)\\
+T&(0,0)&(1,-1)&-
+\end{array}
+\]
+All entries satisfy (5). For base $22$ the reflected row $R$ uses $(-2,0,0)$ and $(0,2)$. For base $12$ the zero middle sum in $R$ must be on the side adjacent to the singleton in this construction. To obtain that orientation we may apply a universal construction to $G^{\mathsf T}$ and return each label to its vertex. \done
+
+\subsection{The two non-cordial families}
+\textbf{Proposition 3.6 (Family I).} If $m,k,t$ are odd and $n\equiv2\pmod4$, then $\Gamma$ is non-cordial.
+\pf Every degree is even and $t>0$. Also $m+k+t$ is odd, so $q=n(m+k+t)\equiv2\pmod4$. Apply Proposition 2.2. Conversely, in the Eulerian case all three parameters have the same parity. If all are even then $4\mid q$, and if all are odd then $q\equiv2\pmod4$ requires $n\equiv2\pmod4$. \done
+
+\textbf{Proposition 3.7 (Family II).} If $m,n,k$ are odd and $4\mid t$, then $\Gamma$ is non-cordial.
+\pf All degrees are odd. In general this requires $n$ odd and $m,k$ of parity opposite to $t$. Thus $m+k$ is even and
+\[
+ N+q=(n+1)(m+k)+2n+nt\equiv2+nt\pmod4.
+\]
+As $n$ is odd, Proposition 2.3 applies exactly when $4\mid t$, which forces $m,k$ odd. This includes $t=0$. \done
+
+For instance, take $m=k=1,n=5$, delete the diagonal matching from $K_{5,5}$ and use $(A,B,C,D)=(1,10000,01111,0)$. There are six ones and six zeros. Here $\Delta_K=6$ and $\Delta_G=4$. The obstruction concerns a residue, and the magnitude of the outer contribution can exceed two.
+
+\subsection{Empty, complete and matching connectors}
+\textbf{Theorem 3.8.} For $t\in\{0,1,n-1,n\}$ the only non-cordial cases are Families I and II.
+\pf We exhibit the rows of Lemma 3.5 on the given graph. An even $n$ allows $u=v=0$, so both empty and complete connectors give $P$. For odd $n$ put $(n+1)/2$ ones in $B$ and $(n-1)/2$ in $C$. The empty connector gives $T$ with base $11$ excluded by Family II. The complete connector gives $g=-uv=1$, hence $Q$ for all bases.
+
+For $t=1$ let $M=G$. For $t=n-1$ let $M$ be the missing matching, which exists because every vertex misses exactly one neighbor. Index each pair by its two labels in $B,C$ order. A group $00,01,10,11$ contributes zero to $u,v$ and to $\delta=\Delta_M$. For $n=4s+j$ use $s$ such groups and append the following list of $j$ pairs.
+\[
+\begin{array}{c|c|rrr|r|cc}
+j&M_{\rm tail}&u&v&\delta&-uv-\delta&M&K_{n,n}-M\\\hline
+0&\varnothing&0&0&0&0&P&P\\
+1&10&1&-1&1&0&Q&T\\
+2&00,10&0&-2&0&0&R&R\\
+3&00,10,11&1&-1&-1&2&Q&*\\
+3&00,01,10&-1&-1&1&-2&*&S
+\end{array}
+\]
+An asterisk means the other row for $j=3$ is used. Each unequal pair adds one to $\delta$, each equal pair subtracts one. Subtracting $\delta$ from the complete sum gives the column for the complement. Equivalently, if $\mu$ matched pairs have both labels one then $\delta=2(p+r)-4\mu-n$. Our lists specify the actual pairs and automatically meet $\max(0,p+r-n)\le\mu\le\min(p,r)$.
+
+In row $R$, $n\equiv2\pmod4$ and both degrees $1,n-1$ are odd, so base $11$ is excluded by Family I. In row $T$ for the complement, $4\mid n-1$ and Family II excludes $11$. Every other cell has an outer completion. Lemma 3.4 and reflection give the result for all positive outer sizes. \done
+
+\subsection{Case of even degree two}
+\textbf{Theorem 3.9.} Every simple 2-regular bipartite connector gives a cordial Ala graph for all positive $m,k$.
+\pf Each component is a cycle, since following successive edges until a vertex repeats closes a cycle with no remaining incident edge. Bipartiteness makes its length even. Write the lengths as $2c_i$ with $c_i\ge2$ and $\sum_i c_i=n$. Read each cycle starting in $B$ and alternating between $B,C$. Exponents repeat a word and the bar complements every bit. The last column counts transitions including the closing edge.
+\[
+\begin{array}{c|c|c|ccc}
+ &c_i&f&|B_1|_i&|C_1|_i&E_{1,i}\\\hline
+ E&2s&(1100)^s&s&s&c_i\\
+ L&2s+1&(1100)^{s-1}111000&s+1&s&c_i-1\\
+ U&2s+1&\overline{(1100)^s10}&s&s+1&c_i+1\\
+ S&2s+1&(1100)^s00&s&s&c_i-1
+\end{array}
+\]
+Each $1100$ adds one one on each side and two transitions when followed by a one. The suffix $111000$ adds two ones on $B$, one on $C$ and two transitions including the return. The suffix $10$ adds two transitions before complementation, which preserves the count. Appending $00$ simply lengthens the final run. For $c_i=3$ the odd words are $111000,001101,110000$, with $2,4,2$ transitions.
+
+Use $E$ on every even half-length. Pair odd half-lengths as far as possible, using $L$ on one cycle and $U$ on its partner. A pair with half-lengths $r,r'$ has $(r+r')/2$ ones on each side and $r+r'$ one-edges. Thus even $n$ gives $P$. For odd $n$ use the last word $S$ on the unpaired cycle. The totals are $p=r=(n-1)/2$ and $E_1(G)=n-1$, giving row $S$ of Lemma 3.5.
+
+For clarity, with odd $n$ the base $22$ uses $A=11,D=01$. Each vertex of $A$ sees $(n+1)/2$ zeros, so the counts are
+\[
+\begin{array}{c|rr}
+ &E_0&E_1\\\hline AB&n-1&n+1\\G&n+1&n-1\\CD&n&n\\\hline\Gamma&3n&3n
+\end{array}
+\]
+The $n-1$ inner ones and three outer ones give $n+2$. For $12$ take $A=1,D=01$ and for $11$ take $A=D=1$. The outer corrections are respectively $1$ and $2$ against $g=-2$. Both vertex differences are allowed by Lemma 3.5. The extension finishes the proof. \done
+
+\begin{figure}[htbp]
+\centering
+\input{figures/c6-labeling.tex}
+\caption{A cordial labeling of $\Ala(2,C_6,2)$. Every vertex and edge label is shown. Dashed blue edges have label $1$ and solid gray edges have label $0$. There are five vertices and nine edges of each label.}\label{fig:c6}
+\end{figure}
+For $G=C_6$ the last word gives $B=C=100$ in cyclic indexing. With $A=11,D=01$ there are five vertices and nine edges of each label. The cycle itself is non-cordial by Proposition 2.2, illustrating why an outer correction matters.
+
+\textbf{Corollary 3.9a (degree $n-2$).} For $n\ge2$, if $G$ is $(n-2)$-regular, $\Ala(m,G,k)$ is cordial for all positive $m,k$.
+\pf For $n=2,3$ use Theorem~3.8. For $n\ge4$ let $H=K_{n,n}-G$, a simple 2-regular bipartite graph. For every fixed middle labeling the complete bipartite block has imbalance $-uv$, so
+\begin{equation}\label{eq:complement}
+ \Delta_G=-uv-\Delta_H.
+\end{equation}
+For even $n$, the construction of Theorem~3.9 on $H$ gives $(u,v,\Delta_H)=(0,0,0)$ and hence row $P$ on $G$. For odd $n\ge5$, use $U$ instead of $S$ on the unpaired odd half-length of $H$, keeping $E$ and the paired $L,U$ words on the other components. The total counts are
+\[
+ |B_1|=(n-1)/2,\quad |C_1|=(n+1)/2,\quad E_1(H)=n+1.
+\]
+Thus $(u,v,\Delta_H)=(-1,1,2)$ and $\Delta_G=-1$. Complementing every middle label gives $(1,-1,-1)$, row $Q$ with $\eta=-1$. These rows complete $22,12,11$. Reflection and Lemma~3.4 cover all outer sizes. Neither Family I nor Family II occurs at $t=n-2$. \done
+
+\subsection{Degrees three and four}
+\textbf{Lemma 3.10 (choosing the middle labels).} If $t=3$ and $n\ge4$, some $T\subset C$ of size $l=\lfloor n/2\rfloor$ meets two neighborhoods on the $B$ side in exactly one and two vertices, respectively.
+\pf Some two neighborhoods $U,V$ differ, since otherwise $n-3$ vertices would have degree zero. Put $j=|U\cap V|$. For $j=0$ take one member of $U$ and two of $V$. For $j=1$ take the common member and one from $V\setminus U$. For $j=2$ take one common member and the unique member of $V\setminus U$. Exclude the rest of the union. The required number of extra vertices outside it satisfies
+\[
+\begin{array}{c|c|c}
+ j&n&0\le L\le |C\setminus(U\cup V)|\\\hline
+0&n\ge6&0\le l-3\le n-6\\
+1&n\ge5&0\le l-2\le n-5\\
+2&n\ge4&0\le l-2\le n-4
+\end{array}
+\]
+The upper bounds are exactly the available capacities, so any such completion works. \done
+
+Apply Theorem 3.3 to this $T$. Counting from $C$ gives $\sum_i r_i=3l$. Hence $W=6l-3n$, zero for even $n$ and $-3$ for odd $n$. Both unit signs occur by Lemma 3.10. The row contributions for each possible label of $b_i$ are
+\[
+\begin{array}{c|rrrr}
+r_i&0&1&2&3\\\hline
+f(b_i)=0&-3&-1&1&3\\
+f(b_i)=1&3&1&-1&-3
+\end{array}
+\]
+
+\textbf{Lemma 3.11 (zero-sum blocks).} A list in $\{-3,-1,1,3\}$ of sum zero partitions into blocks
+\[
+ (-1,1),\quad(-3,3),\quad(3,-1,-1,-1),\quad(-3,1,1,1).
+\]
+For total $-3$ there is also a residue $(-3)$ or $(-1,-1,-1)$.
+\pf Remove opposite pairs until none remain. If both signs remain, the supports are $\{3,-1\}$ or $\{-3,1\}$. In the first case there are three negative units per positive three, possibly with three extra negative units. In the second there are three positive units per negative three, possibly with one extra negative three. Removing the four-blocks gives the stated residue. A single sign alone gives the same conclusion by its total. Indices always remain distinct. \done
+
+\textbf{Lemma 3.12.} With $a$ two-blocks and $b$ four-blocks of sum zero, $a\ge1$, every even size $0\le L\le 2a+4b$ is a union of whole blocks.
+\pf Put $j=L/2$, $b'=\min(b,\lfloor j/2\rfloor)$ and $a'=j-2b'$. If the floor is used, $a'$ is zero or one. Otherwise $b'=b$ and the upper bound gives $a'\le a$. Take these numbers of blocks. With $a=0$ only multiples of four are possible. \done
+
+\textbf{Lemma 3.13 (selection).} For $n\ge4$ with the weights above, a subset $B_1$ of size $p$ and sum $z$ exists in each row below. The resulting signed middle imbalance is $g=W-2z$.
+\[
+\begin{array}{c|cc|rrr}
+ n&p&|T|&W&z&g\\\hline
+4s&2s&2s&0&0&0\\
+4s+1&2s+1&2s&-3&-1&-1\\
+4s+1\ (s\ge1)&2s&2s&-3&-2&1\\
+4s+2&2s&2s+1&0&0&0\\
+4s+3&2s+2&2s+1&-3&-2&1
+\end{array}
+\]
+\pf Reserve a pair $P_0=(-1,1)$ first. For even $n$ apply Lemma 3.11 to the remainder and return the pair to the blocks. Lemma 3.12 supplies $2s$ entries of sum zero in both even rows. In particular $2s=n/2-1$ when $n=4s+2$.
+
+For odd $n$ apply Lemma 3.11 outside $P_0$. If three negative units remain, take one for $4s+1$ and two for $4s+3$. In either case add $2s$ entries from whole zero blocks including $P_0$ among the available blocks. There are $n-3\ge2s$ entries available with a two-block.
+
+If the residue is $-3$, combine it with $P_0$ into $J=(-3,-1,1)$. For $4s+1$ the blocks outside $J$ have size $4s-2$, forcing a two-block. Take the $-1$ in $J$ and $2s$ entries from those blocks by Lemma 3.12.
+
+For the auxiliary row $n=4s+1$, if the residue is $(-1,-1,-1)$, take two of its entries. If it is $(-3)$, take $(-3,1)$ from $J=(-3,-1,1)$. In both cases add $2s-2$ entries from zero blocks of total size $4s-2$. In the first case $P_0$ is among those blocks; in the second their size is $2\bmod4$, so a two-block is present. Lemma~3.12 applies and the total size is $2s$ with sum $-2$.
+
+For $4s+3$ take $-3,1$ from $J$ and seek $2s$ zero-sum entries among the remaining $4s$. A two-block suffices. If all blocks have size four and $s$ is even, take $s/2$ blocks. If $s$ is odd, replace this choice by combining one block $F$ with $J$ and selecting the right-hand list from their union.
+\[
+\begin{array}{c|c}
+ F& I\subset J\cup F\\\hline
+ (3,-1,-1,-1)&(1,-1,-1,-1)\\
+ (-3,1,1,1)&(-3,-1,1,1)
+\end{array}
+\]
+Each gives four entries of sum $-2$. Add $(s-1)/2$ remaining blocks for a total of $4+2s-2=2s+2$ entries with the same sum. \done
+
+\textbf{Theorem 3.14.} For every simple cubic bipartite connector, $\Ala(m,G,k)$ is cordial unless $m,k$ are odd and $n\equiv2\pmod4$, in which case it is non-cordial.
+\pf For $n=3$ we have $K_{3,3}$. Taking $B=110,C=100$ gives $Q$ with $g=1$. With $A=D=10$ the vertex counts are $(5,5)$ and the edge counts $(10,11)$. For $n\ge4$ use the four original rows of Lemma~3.13, omitting its auxiliary row $p=2s,z=-2$ when $n=4s+1$. Label exactly $B_1,T$ by one in the middle. Each inner edge appears once in
+\[
+ \Delta_G=\sum_{b_i\notin B_1}w_i-\sum_{b_i\in B_1}w_i=W-2z.
+\]
+For base $22$ take $(A,D)=(10,10)$ in the rows $4s,4s+1,4s+3$ and $(A,D)=(10,11)$ in the row $4s+2$. The table gives $n+2$ ones among $2n+4$ vertices. Each outer block has $n$ edges of each label, because $A$ is balanced and either $D$ or $C$ is balanced. Thus the $7n$ edges have imbalance at most one.
+
+For $4s$ use $P$. For odd $n$ use $Q$ with $\eta=g$ to complete both $12$ and $11$. For $4s+2$ the table gives $(-2,0,0)$. Apply the construction instead with $B,C$ exchanged, so $(u,v,g)=(0,-2,0)$ in the original order. Use $A=1,D=01$ for $12$. Base $11$ is excluded by Proposition 3.6. Reflection and Lemma 3.4 finish all cases. \done
+
+\textbf{Theorem 3.14a (degree $n-3$).} For $n\ge4$ and every fixed $(n-3)$-regular bipartite connector, $\Ala(m,G,k)$ is non-cordial exactly in Families I and II.
+\pf Put $H=K_{n,n}-G$. This is a fixed simple cubic connector. We apply Lemma~3.13 to its actual neighborhoods and use \eqref{eq:complement}.
+\begin{itemize}
+\item If $n=4s$, the lemma gives $(u,v,\Delta_H)=(0,0,0)$, so $G$ has row $P$.
+\item If $n=4s+2$, the state on $H$ is $(-2,0,0)$, unchanged by complementation of the edges because $uv=0$. It completes $22$. Apply the construction on $H^{\mathsf T}$ to obtain $(0,-2,0)$ on $G$, completing $12$. Base $11$ is in Family I, since $t=n-3$ is odd.
+\item If $n=4s+1$, $s\ge1$, the auxiliary row $p=2s,z=-2$ gives $(u,v,\Delta_H)=(-1,-1,1)$. Equation \eqref{eq:complement} gives $(u,v,\Delta_G)=(-1,-1,-2)$, row $S$.
+\item If $n=4s+3$, the lemma gives $(u,v,\Delta_H)=(1,-1,1)$, hence $(u,v,\Delta_G)=(1,-1,0)$, row $T$. It completes $22,12$. Base $11$ is in Family II because $4\mid t=n-3$.
+\end{itemize}
+The states $P,S$ complete all three bases. The other bases excluded above are exactly the classical obstructions. Reflection and Lemma~3.4 complete the argument for positive $m,k$. \done
+
+
+\subsubsection{Quartic connectors}
+
+\textbf{Theorem 3.14b (degree four).} For every fixed simple $4$-regular bipartite connector, $\Ala(m,G,k)$ is non-cordial exactly when $m,n,k$ are all odd.
+\pf Here $n\ge4$. Lemma~3.4 reduces the positive cases to $22,12,11$, with $21$ obtained by reflection. We construct actual subsets of the prescribed graph.
+
+\emph{An actual-subset claim.} Suppose $d\in\{0,1\}$ and
+\[
+ 0\le e\le\min(4,h),\qquad h-e\le n-4,\qquad
+ n-4h\ge h+d-\mathbf1_{\{e>0\}}.
+\]
+There exist $S\subseteq B,T\subseteq C$ with $|S|=h$, $|T|=h+d$ and $e_G(S,T)=e$. For $e=0$, choose any $h$ vertices $S$. At most $4h$ columns lie in $N_G(S)$, so $T$ can be chosen outside it. For $e>0$, fix $c\in C$ and choose $e$ of its four neighbors and $h-e$ of its $n-4$ nonneighbors as $S$. Add $h+d-1$ columns outside $N_G(S)$ to $c$ to form $T$. Only $c$ receives edges from $S$, and it receives exactly $e$. All choices use the actual neighborhoods, without modifying an edge.
+
+Label $B\setminus S$ and $T$ by one, and their complements by zero. Flipping these vertices from the initial labeling $B=1,C=0$ gives
+\[
+ E_1(G)=4n-4(|S|+|T|)+2e=4n-8h-4d+2e.
+\]
+The term $2e$ corrects for edges with both endpoints flipped. Thus
+\[
+ u=n-2h,\quad v=-n+2h+2d,\quad
+ g=4n-16h-8d+4e.
+\]
+
+\emph{Base $22$.} Take $A=B=1,C=D=0$. There are $n+2$ vertices of each label, $4n$ one-edges in the connector and $4n$ zero-edges in the outer blocks.
+
+\emph{Base $12$, with $n\ne8$.} Take $A=1,D=00$ and the middle subsets in the claim. Direct counts give
+\[
+ V_1-V_0=2d-1,\qquad
+ E_1(\Gamma)=4n-5h-2d+2e,\qquad
+ \Delta=n-10h-4d+4e.
+\]
+Write $n=10q+j$ and choose the following integers.
+\[
+\begin{array}{c|rrr|r}
+j&h&d&e&\Delta\\\hline
+0&q&0&0&0\\
+1&q&0&0&1\\
+2&q+1&0&2&0\\
+3&q&1&0&-1\\
+4&q&1&0&0\\
+5&q&1&0&1\\
+6&q+1&0&1&0\\
+7&q+1&0&1&1\\
+8&q+2&0&3&0\\
+9&q+1&0&0&-1
+\end{array}
+\]
+We verify every capacity in the claim. For $e=0$, the slacks $n-5h-d$ in residues $0,1,3,4,5,9$ are
+\[
+ 5q,\ 5q+1,\ 5q+2,\ 5q+3,\ 5q+4,\ 5q+4.
+\]
+For $e>0$, the slacks $n-5h-d+1$ in residues $2,6,7,8$ are
+\[
+ 5q-2,\ 5q+2,\ 5q+3,\ 5q-1.
+\]
+Residue $2$ has $q\ge1$. Residue $8$ also has $q\ge1$ after excluding $n=8$. Hence these slacks and $h-e$ are nonnegative. The condition $h-e\le n-4$, in residue order, is equivalent to
+\[
+ 9q\ge4,3,1,1,0,-1,-2,-3,-5,-4,
+\]
+respectively. Each inequality holds at the smallest allowed order in its residue class and remains true as $q$ grows. The claim therefore applies, and the displayed signed differences have absolute value at most one.
+
+\emph{Base $12$ at $n=8$.} If a component is not complete bipartite, choose two nonadjacent opposite-part vertices in it and take a shortest path between them. The first four vertices form an induced path, since the missing fourth edge would shorten that path. The corresponding two rows and two columns have exactly three edges. Use them as $S,T$, with $h=2,d=0,e=3$. The same direct counts give vertex difference $-1$ and edge difference $8-20+12=0$.
+
+If every component is complete bipartite, regularity forces each one to be $K_{4,4}$. There are exactly two such components. In each, put two ones in each part. Then $u=v=g=0$. Taking $A=1,D=01$ gives vertex difference one and edge difference zero. This also covers disconnected connectors.
+
+\emph{Base $11$ for even $n\ne8$.} Put $A=1,D=0$ and $d=0$. The vertices are exactly balanced, and
+\[
+ E_1(\Gamma)=4n-6h+2e,\qquad \Delta=2n-12h+4e.
+\]
+Choose $h=\lceil n/6\rceil$ and $e=3h-n/2$. For $n=6q$, these are $(h,e)=(q,0)$ and $n\ge5h$. For $n=6q+2$, they are $(q+1,2)$. Excluding $n=8$ gives $q\ge2$, so $h\ge e$ and $n-4h=2q-2\ge h-1$. For $n=6q+4$, they are $(q+1,1)$ and $n-4h=2q\ge h-1$, including $n=4$. The remaining inequality $h-e\le n-4$ holds in all three cases. The claim applies and gives $\Delta=0$.
+
+\emph{Base $11$ at $n=8$.} Choose any two rows with neighborhoods $U,V$. If $U\cap V\ne\varnothing$, then
+\[
+ |C\setminus(U\cup V)|=|U\cap V|>0.
+\]
+One column from each of these sets gives a two-by-two submatrix with two edges. If $U\cap V=\varnothing$, choose two columns of $U$, which again gives two edges. Use these rows as $S$ and these columns as $T$. With $h=2,d=0,e=2$, the edge difference is $16-24+8=0$ and the vertices are balanced.
+
+For odd $n$, base $11$ is excluded by Proposition~3.7. Indeed $t=4$ and $m,k,n$ are odd. No Family~I case can occur because $t$ is even. Reflection and Lemma~3.4 now cover every positive outer size. \done
+
+\textbf{Remark 3.14c (the complementary degree).} Let $H$ be $4$-regular and $G=K_{n,n}-H$. The identities in Lemma~3.1 give
+\[
+ \Delta_H=8(p+r)-4e_H(B_1,C_1)-4n\equiv0\pmod4.
+\]
+Thus a target with $\Delta_H=2$ is impossible, even after complementing the labels of one part. A sufficient target is $\Delta_H=0$ with $p=r=n/2$ for even $n$, or $p=(n+1)/2,r=(n-1)/2$ for odd $n$. In either case it is equivalent to
+\[
+ e_H(B_1,C_1)=n.
+\]
+Such targets give row $P$ or row $Q$ with $\eta=1$ on $G$ by \eqref{eq:complement}, and hence complete all three bases. The construction in Theorem~3.14b usually has $|u|,|v|$ much larger than one. Complementing a whole part preserves these magnitudes, so that construction does not establish the required targets. We leave the general degree $n-4$ outside the classification theorem. Neither classical obstruction occurs there. The bounded target search in Section~3.9 is recorded as computational evidence only.
+
+
+
+\subsection{Classification summary}
+\textbf{Theorem 3.15.} Put $\mathcal D_n=\{0,1,2,3,4,n-3,n-2,n-1,n\}\cap[0,n]$. For every fixed connector of degree in $\mathcal D_n$, non-cordiality is equivalent to membership in Family I or II.
+\pf Apply Propositions 3.6 and 3.7 for exclusion and Theorems 3.8, 3.9, 3.14, Corollary 3.9a and Theorems 3.14a and 3.14b for the constructions. For $t=2$ neither exclusion can occur. Since $\mathcal D_n=[0,n]\cap\mathbb Z$ for $n\le8$, this classifies all Ala graphs of these inner orders. \done
+
+In the table $O$ denotes odd integers, $E$ even integers, $*$ any allowed choice and $M$ pairs outside $O^2$. Entries in the $n$ column written as residues are modulo four. Columns four and five distinguish $t\in\mathcal D_n$ and $t\notin\mathcal D_n$.
+\begin{table}[htbp]\centering
+\caption{Cordiality status for $\mathcal D_n$ and the remaining degrees.}\label{tab:classification}
+\begin{tabular}{ccccc}
+
+\toprule
+$t$&$n$&$(m,k)$&$t\in\mathcal D_n$&$t\notin\mathcal D_n$\\\midrule
+
+$O$&$O$&$*$&$C$&$\mathsf{U}$\\
+$O$&$0$&$*$&$C$&$\mathsf{U}$\\
+$O$&$2$&$M$&$C$&$\mathsf{U}$\\
+$O$&$2$&$O^2$&$N_1$&$N_1$\\
+$4j+2$&$*$&$*$&$C$&$\mathsf{U}$\\
+$4j$&$E$&$*$&$C$&$\mathsf{U}$\\
+$4j$&$O$&$M$&$C$&$\mathsf{U}$\\
+$4j$&$O$&$O^2$&$N_2$&$N_2$\\\bottomrule
+\end{tabular}
+\end{table}
+\textbf{C} means proven cordial. \textbf{N} means proven non-cordial by the indicated family. The symbol $\mathsf U$ denotes an open conjecture in this analysis for the entire class, with individual instances decidable by Theorem 3.3.
+
+
+\subsection{Worked examples}
+\textbf{Example 3.16 (complement of a matching).}
+Take \(A =  \{ a\}, D =  \{ d\}\) (so \(m =  k =  1\)), and let \(G\) be the \((n - 1)\)-regular bipartite graph between \(B\) and \(C\) obtained as the complement, inside \(K_{n,n}\), of a perfect matching (i.e. every vertex of \(B\) is joined to all but one vertex of \(C\)). By the degree formulas of Section 2.1, \(\deg(v) =  n\) for \(v \in  A\), \(\deg(v) =  m +  t =  1 +  (n - 1) =  n\) for \(v \in  B\), \(\deg(v) =  k +  t =  1 +  (n - 1) =  n\) for \(v \in  C\), and \(\deg(v) =  n\) for \(v \in  D\); hence every vertex of \(\Ala(1,G,1)\) has degree exactly $n$, so this Ala graph is \(n\)-regular in this case. Since \(m =  k =  1\) are both odd, this configuration always falls into the ``both \(m\), \(k\) odd'' row of the classification, so its cordiality is governed entirely by the parity of \(t =  n -  1\) and, through it, by \(n\pmod4\).
+
+There is also a direct description. Between $A\cup C$ and $B\cup D$ the missing pairs are exactly $ad$ and the $n$ diagonal pairs. Thus the whole graph is $K_{n+1,n+1}$ minus a perfect matching. For even $n$ its $n(n+1)$ edges trigger Family I exactly at residue two. For odd $n$ Family II applies exactly at residue one.
+
+For $n=4s$, label diagonal pairs by $s$ copies of $00,01,10,11$ and set $A=1,D=0$. All three signed edge contributions vanish. For $n=4s+3$ append $00,01,10$ and take $A=D=1$. There are $4s+2$ middle ones and two outer ones. The full middle block has imbalance $-1$ and the missing matching has imbalance $1$, so $g=-2$. Both outer blocks contribute $1$. Thus cordiality holds exactly for residues zero and three.
+
+As a check on the smallest case, \(n =  1\) gives \(t =  0\), so \(\Ala(1,G,1)\) degenerates to two disjoint copies of \(K_{2}\) (4 vertices, 2 edges): a direct case-by-case check of all \(2^{4}\) labelings confirms no labeling simultaneously satisfies \(|v_{f(0)} -  v_{f(1)}| \leq  1\) and \(|e_{f(0)} -  e_{f(1)}| \leq  1\), consistent with \(n =  1 \equiv  1\pmod4 \) falling in the non-cordial range. Likewise \(n =  2 (t =  1)\) is non-cordial (Family I), while \(n =  3 (t =  2) \) and \(n =  4 (t =  3) \) are both cordial, matching the pattern above.
+
+\textbf{Example 3.17 (maximal connector).}
+A structural remark first: since \(G\) is a \(t\)-regular bipartite graph between \(B\) and \(C\) with \(\mid B \mid = \mid C \mid = n\), every vertex of \(B\) can have at most \(n\) neighbors in \(C\); hence \(t \leq n\) always holds, and \(t = n\) is the \textbf{maximum possible value} of \(t\). When \(t = n\), every vertex of \(B\) must be adjacent to \textbf{all} \(n\) vertices of \(C\) (and vice versa), so in this case
+\[G=K_{n,n}.\]
+that is, \textbf{the graph} \(\mathbf{G}\) \textbf{in this case is exactly the complete bipartite graph between} \(\mathbf{B}\) \textbf{and} \(\mathbf{C}\) --- not an arbitrary \(t\)-regular subgraph, but the densest one possible. Consequently, the whole \(\Ala\left( m,G,k \right)\) here is just \(K_{m,n}\)\hspace{0pt} followed by \(K_{n,n}\)\hspace{0pt} followed by \(K_{n,k}\)\hspace{0pt}, all chained together.
+By the degree formulas of Section 2.1:
+\[
+(\deg_A,\deg_B,\deg_C,\deg_D)=(n,m+n,k+n,n).
+\]
+Here $t$ and $n$ have equal parity. For $m=k=1$ the graph is $K_{n+1,n+1}$ with only $ad$ deleted. Put $A=1,D=0$. When $n$ is even (residue zero or two), split both middle parts equally. When $n$ is odd take $u=1,v=-1$. The signed edge contributions then equal $-1,1,-1$ in order. Both choices give $n+1$ ones. The counts $(E_0,E_1)$ are $(12,12),(18,17),(24,24)$ for $n=4,5,6$. Neither parity obstruction can occur when $t=n$, and Theorem 3.8 covers all outer sizes.
+
+With $n=t=5$ and base $22$, take $(10,11100,11000,10)$. The two zeros of $B$ both see the same five vertices. The middle block has $3\cdot3+2\cdot2=13$ one-edges. The outer blocks add ten edges of each label, giving $(V_0,V_1)=(7,7)$ and $(E_0,E_1)=(22,23)$.
+
+\textbf{Example 3.18 (Fano incidence).} Here $n=7,t=3,m=k=2$. In order, let the neighborhoods in $C$ be
+\[
+123,\quad145,\quad167,\quad246,\quad257,\quad347,\quad356.
+\]
+Every pair of vertices of $C$ occurs in exactly one neighborhood. If every triple used both colors, there would be fourteen unlike pairs, exceeding $3\cdot4=12$. Thus some row necessarily has zero or three opposite neighbors. Nevertheless $(10,0101101,1001010,10)$ gives nine vertices of each label and $(E_0,E_1)=(24,25)$.
+
+\subsection{Bounded exhaustive verification}
+For each $1\le n\le5$ and $0\le t\le n$, generate the rows of an $n\times n$ binary matrix in order from all words of weight $t$. Reject a prefix if any column already exceeds $t$ or cannot reach $t$ with the remaining rows. Every valid matrix survives and has a unique ordered sequence of rows. We retain all labelings of the two sides without quotienting by isomorphism.
+
+For each matrix test $1\le m,k\le L$. Enumerate subsets on both sides and all possible outer one-counts until a witness is found or the search is exhausted. Identical neighborhoods inside each outer part justify this reduction. Recount each witness directly on the edge list. In the table $M_n$ counts matrices, $I_n=L^2M_n$ counts instances, $C_n,F_n$ count successes and failures, and $d_n$ counts disagreements with the two-family prediction.
+\[
+\begin{array}{c|rrrrrr}
+n&L&M_n&I_n&C_n&F_n&d_n\\\hline
+1&7&2&98&82&16&0\\
+2&7&4&196&164&32&0\\
+3&7&14&686&670&16&0\\
+4&7&140&6860&6860&0&0\\
+5&4&4322&69152&68668&484&0\\\hline
+\Sigma&-&4482&76992&76444&548&0
+\end{array}
+\]
+For $n=5$ the counts by degree are $1,120,2040,2040,120,1$. All degrees through $n=5$ already lie in $\mathcal D_n$. This computation checks the proven range only. It tests no degree outside Theorem 3.15 and gives no general proof.
+
+
+\paragraph{Complement constructions.}
+We also enumerate the 2-regular and cubic connectors through $n=7$ up to independent permutations of the two parts. A lexicographically maximal matrix in each orbit has ordered rows and ordered columns. During row generation, columns with identical prefixes may be ordered with their next ones first. Searching the resulting ordered matrices therefore retains an orbit representative; exact graph isomorphism removes duplicates. The numbers of 2-regular representatives for $n=3,4,5,6,7$ are $1,2,2,4,4$, and the cubic counts for $n=4,5,6,7$ are $1,2,7,16$. All 39 complementary connectors pass the constructions of Corollary~3.9a and Theorem~3.14a. Each allowed outer completion is counted directly on its edge list. We additionally test 12 randomly switched regular connectors of each complementary degree at each of
+\[
+n=8,9,10,11,12,15,16,19,20,24,31,32.
+\]
+These 288 larger tests have no discrepancy. The random generator preserves every row and column degree by bipartite two-edge switches, with seed 20261214.
+
+\paragraph{Consistency check at degree four.}
+Theorem~3.14b now covers $n=8,t=4$. As a consistency check, we retain tests of $Q_4$ (two copies of $Q_3$ joined by a perfect matching), $K_{4,4}\cup K_{4,4}$, and 50 randomly switched connectors. The graph $Q_3$ alone has four vertices per part and therefore is not itself an $n=8$ connector. The 52 test graphs are pairwise non-isomorphic, as checked by exact graph isomorphism without requiring that a particular bipartition be preserved. Sampling and rejection do not produce a uniform distribution on isomorphism classes.
+
+The dynamic program in Theorem~3.3 finds a witness for each base $22,12,11$ on every sample. Recovered labels are recounted directly on the full Ala edge list. Thus all 156 sampled instances are cordial, with zero discrepancy and respective edge counts $(E_0,E_1)=(32,32),(28,28),(24,24)$ for the three bases. These samples check the degree-four theorem and are not used in its proof.
+\[
+\begin{array}{l|rrr}
+\text{Sample}&\text{connectors}&\text{base instances}&\text{cordial}\\\hline
+Q_4&1&3&3\\
+K_{4,4}\cup K_{4,4}&1&3&3\\
+\text{Random, pairwise non-isomorphic}&50&150&150\\\hline
+\text{Total}&52&156&156
+\end{array}
+\]
+
+
+\paragraph{Independent degree-four review and complementary targets.}
+A second implementation chooses different actual subsets and checks all 22 quartic representatives through $n=7$ up to independent permutations of the parts. It also checks switched and deliberately disconnected connectors through $n=64$, giving 179 test graphs and 806 direct degree-four witnesses. All 179 test graphs admit the zero-imbalance target in Remark~3.14c, yielding 537 directly recounted base witnesses on their bipartite complements. For $n\le9$ the target search enumerates the middle set on one side and uses the subset-sum recurrence on the other. At larger orders it tries at most 128 balanced choices on the first side. All targets were found. This bounded success does not prove the missing universal target statement.
+
+A separate rerun of the original degree-four implementation checks 724 graphs, 4,232 constructed witnesses and the parameter bounds for every $4\le n\le100000$. It includes all 121 labeled quartic matrices for $n=4,5$. Both implementations have zero discrepancy. The inequalities in Theorem~3.14b, rather than a finite bound on tests, justify all orders.
+
+\paragraph{Sample evidence for the new first open degree.}
+The first remaining degree is $n=9,t=5$. We test the complements of a circulant quartic connector with differences $0,1,2,3$ modulo nine and of $K_{4,4}\cup(K_{5,5}-M)$, where $M$ is a perfect matching. We add 50 randomly switched $5$-regular connectors with seed 2026121409, rejecting any graph isomorphic to an earlier one. Exact graph isomorphism verifies that the 52 samples are pairwise non-isomorphic. The distribution is not uniform on isomorphism classes.
+
+The recurrence of Theorem~3.3 recovers a labeling for each of $22,12,11$ on every sample. Recounting the actual full edge lists confirms 156 cordial instances and zero discrepancy. The counts $(E_0,E_1)$ are a permutation of $(40,41)$ for $22$, equal $(36,36)$ for $12$, and a permutation of $(31,32)$ for $11$. These results are bounded evidence for Conjecture~4.1, and give no general proof for degree five.
+\[
+\begin{array}{l|rrr}
+\text{Sample}&\text{connectors}&\text{base instances}&\text{cordial}\\\hline
+\text{Two specified complements}&2&6&6\\
+\text{Random, pairwise non-isomorphic}&50&150&150\\\hline
+\text{Total}&52&156&156
+\end{array}
+\]
+
+\section{Conclusion}\label{conclusion}
+We derived the basic invariants $N=m+2n+k$, $q=n(m+k+t)$ and the Eulerian characterization. The two parity arguments exclude exactly the following families within the scope of those tests.
+\begin{itemize}
+\item   \textbf{First non-cordial family.} \(t\) odd, \(n \equiv  2\pmod4\), and both \(m, k\) odd --- the graph is Eulerian with \(|E| \equiv  2\pmod4\), violating Cahit's criterion.
+\item \textbf{Second non-cordial family.} For $m,n,k$ odd and $4\mid t$, all degrees are odd and $N+q\equiv2\pmod4$.
+\end{itemize}
+The constructive converse holds throughout $\mathcal D_n$. For larger intermediate degrees, a decomposition into regular factors alone does not furnish a common vertex labeling. Different factors share the same vertices, so their cuts must be realized simultaneously.
+
+\textbf{Conjecture 4.1.} For every $n\ge9$, $5\le t\le n-4$, every fixed simple $t$-regular bipartite connector with sides of size $n$, and all positive $m,k$ outside Families I and II, $\Ala(m,G,k)$ is cordial.
+
+By Lemma 3.4 it suffices to find feasible states in (5) for the admissible bases. Lemma 3.5 gives sufficient targets, while Theorem 3.3 allows other attainable triples as well.
+
+
+
+\begin{thebibliography}{9}
+\bibitem{r1} M. Alaeiyan, \emph{Characteristics and Eigenvalues of the Newly Defined Ala Graph}, Physica Scripta, Vol. 100, no. 5, p. 055201, 2025. \href{https://doi.org/10.1088/1402-4896/adc3d2}{\nolinkurl{doi:10.1088/1402-4896/adc3d2}}
+\bibitem{r2} I. Cahit, Cordial Graphs: A Weaker Version of Graceful and Harmonious Graphs, \emph{Ars Combinatoria}, Vol. 23, 1987, pp.~201--207.
+\bibitem{r3} J. A. Gallian, A dynamic survey of graph labeling, \emph{Electron. J. Combin.}, DS6, edition 29 (2026), p.~95. \href{https://www.combinatorics.org/files/Surveys/ds6/ds6v29-2026.pdf}{\nolinkurl{ds6v29-2026.pdf}}
+\bibitem{r4} J. A. Gallian, \emph{Graph Labeling}, CRC Handbook of Combinatorial Designs, 2nd ed., CRC Press, 2006, pp.~684--700.
+\bibitem{r5} D. B. West, \emph{Introduction to Graph Theory}, 2nd Edition, Prentice Hall, Upper Saddle River, NJ, 2001.
+\bibitem{r6} J. A. Bondy and U. S. R. Murty, \emph{Graph Theory}, Graduate Texts in Mathematics, Vol. 244, Springer, Berlin, 2008. \href{https://doi.org/10.1007/978-1-84628-970-5}{\nolinkurl{doi:10.1007/978-1-84628-970-5}}
+\bibitem{r11} M. A. Seoud and A. E. I. Abdel Maqsoud, On cordial and balanced labelings of graphs, \emph{J. Egyptian Math. Soc.} 7 (1999), 127--135.
+\end{thebibliography}
+
+\end{document}
