@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "d1": {
+    "UNSAT": 18,
+    "SAT": 2
+  },
+  "d2": {
+    "UNSAT": 20
+  },
+  "validated_sat_cases": 2,
+  "canonical_neighbors": 2499,
+  "sha256": {
+    "cp_final_d1.json": "9f849c2b4c4b54fdf3afc9fa596f7acb0630530d7858e97a75b5f9a15360db2f",
+    "cp_final_d2.json": "448b0691da6fc2414915064a5030011f1ae045a1083d35d4eda446bdf1ee5bae",
+    "counterexample_certificates.json": "0c2a1d990fa87ba3b6a25bdcfb99b410aebfcce046d59ff59727d36f588baa0a",
+    "model_validation.json": "d203134006341e89d94b92769c69e5b0acb5df4b8accd2d20ea69f81e7fbc9a3",
+    "mean_gap_checks.json": "954b65d57916cceaa136e61279507e2ec10220065558769086082e71ea59c76c",
+    "report_fa.md": "e421030f5c6ce9d607417801d00c3ea7cff45dae32369e8e910dc92feb4c049f"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "parameter_cases_checked": 22473,
+  "mean_gap_formulas": {
+    "P": "4/n for both sides",
+    "R": "4/n on B; 4n/(n^2-4) on C",
+    "Q_eta_plus": "(5n-t)/(n^2-1) for both sides",
+    "Q_eta_minus": "(3n-t)/(n^2-1) for both sides",
+    "S": "(2n+t)/(n^2-1) for both sides",
+    "T": "(4n-t)/(n^2-1) for both sides"
+  },
+  "scope": "These formulas concern the low side h=hstar-1 only; larger d changes the numerator."
+}
