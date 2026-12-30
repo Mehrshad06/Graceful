@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "n": 6,
+  "t_H": 4,
+  "t_G": 2,
+  "counts": {
+    "direct_complement_witnesses": 271800,
+    "venn_table": 67950,
+    "graphs": 67950
+  },
+  "ordered_witness_sha256": "d9e6c4a0e02ec08716003f1dbbe44c820272f68e200bb3c11a24aa2b4eac5e66"
+}

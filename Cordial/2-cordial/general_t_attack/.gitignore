@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.exe
+*_progress.txt
+*_summary.txt

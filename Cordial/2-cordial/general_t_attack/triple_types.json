@@ -1,0 +1,2074 @@
+{
+  "types": [
+    {
+      "cells": [
+        4,
+        4,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "union": 12,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        6
+      ]
+    },
+    {
+      "cells": [
+        4,
+        3,
+        0,
+        3,
+        0,
+        1,
+        0
+      ],
+      "union": 11,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        4,
+        2,
+        0,
+        2,
+        0,
+        2,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        4,
+        1,
+        0,
+        1,
+        0,
+        3,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        4,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      "union": 8,
+      "distinct": false,
+      "max_pair_difference": 4,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        3,
+        4,
+        0,
+        3,
+        1,
+        0,
+        0
+      ],
+      "union": 11,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        3,
+        0,
+        2,
+        1,
+        1,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        2,
+        0,
+        1,
+        1,
+        2,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        1,
+        0,
+        0,
+        1,
+        3,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        4,
+        0,
+        2,
+        2,
+        0,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        3,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        4,
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        3,
+        0,
+        0,
+        3,
+        1,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        0,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      "union": 8,
+      "distinct": false,
+      "max_pair_difference": 4,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        3,
+        3,
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "union": 11,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        2,
+        1,
+        3,
+        0,
+        1,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        1,
+        1,
+        2,
+        0,
+        2,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        0,
+        1,
+        1,
+        0,
+        3,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        3,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        3,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        3,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        1,
+        2,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        1,
+        0,
+        2,
+        2,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        3,
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        0,
+        2,
+        1,
+        0,
+        3,
+        1,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        2,
+        2,
+        2,
+        4,
+        0,
+        0,
+        0
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        1,
+        2,
+        3,
+        0,
+        1,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        2,
+        2,
+        3,
+        1,
+        0,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        0,
+        2,
+        1,
+        1,
+        2,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        3,
+        4,
+        0,
+        0,
+        0
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        0,
+        3,
+        3,
+        0,
+        1,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 4,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        4,
+        4,
+        0,
+        0,
+        0
+      ],
+      "union": 8,
+      "distinct": false,
+      "max_pair_difference": 4,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      "union": 10,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        4,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        2,
+        0,
+        2,
+        0,
+        1,
+        1
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        3,
+        1,
+        0,
+        1,
+        0,
+        2,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1
+      ],
+      "union": 7,
+      "distinct": false,
+      "max_pair_difference": 3,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        2,
+        3,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        2,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        1,
+        0,
+        0,
+        1,
+        2,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        3,
+        0,
+        1,
+        2,
+        0,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        1
+      ],
+      "union": 7,
+      "distinct": false,
+      "max_pair_difference": 3,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        2,
+        2,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "union": 9,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "cells": [
+        2,
+        1,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        2,
+        0,
+        1,
+        1,
+        0,
+        2,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        2,
+        1
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        0,
+        2,
+        1,
+        1,
+        2,
+        0,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        1,
+        0,
+        2,
+        1,
+        1
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "cells": [
+        1,
+        0,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 3,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        1
+      ],
+      "union": 7,
+      "distinct": false,
+      "max_pair_difference": 3,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "union": 8,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        4
+      ]
+    },
+    {
+      "cells": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2
+      ],
+      "union": 6,
+      "distinct": false,
+      "max_pair_difference": 2,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        1,
+        2,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        2
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      "union": 6,
+      "distinct": false,
+      "max_pair_difference": 2,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "union": 7,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3,
+        4
+      ]
+    },
+    {
+      "cells": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 2,
+      "selected_sizes": [
+        3
+      ]
+    },
+    {
+      "cells": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        2
+      ],
+      "union": 5,
+      "distinct": true,
+      "max_pair_difference": 1,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2
+      ],
+      "union": 6,
+      "distinct": false,
+      "max_pair_difference": 2,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        3
+      ],
+      "union": 6,
+      "distinct": true,
+      "max_pair_difference": 1,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3
+      ],
+      "union": 5,
+      "distinct": false,
+      "max_pair_difference": 1,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        3
+      ],
+      "union": 5,
+      "distinct": false,
+      "max_pair_difference": 1,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        3
+      ],
+      "union": 5,
+      "distinct": false,
+      "max_pair_difference": 1,
+      "selected_sizes": []
+    },
+    {
+      "cells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "union": 4,
+      "distinct": false,
+      "max_pair_difference": 0,
+      "selected_sizes": []
+    }
+  ],
+  "exceptions": [],
+  "canonical_witnesses": [
+    {
+      "cells": [
+        0,
+        0,
+        2,
+        0,
+        2,
+        2,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 6,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        0,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 6,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        0,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "union": 7,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        2
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 6,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        1,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 7,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        1,
+        2,
+        2,
+        1,
+        0,
+        1
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 7,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        0,
+        1,
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "selected": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 7,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        1,
+        1,
+        1,
+        2,
+        0,
+        0,
+        2
+      ],
+      "selected": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "union": 7,
+      "selected_size": 3
+    },
+    {
+      "cells": [
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        1,
+        1,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      "selected": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        1,
+        1,
+        3,
+        4,
+        0,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        2,
+        3,
+        1
+      ],
+      "union": 9,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        1,
+        2,
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        1,
+        2,
+        2,
+        3,
+        1,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        1,
+        0,
+        0
+      ],
+      "counts": [
+        2,
+        1,
+        3
+      ],
+      "union": 9,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        2,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      "selected": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 8,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ],
+      "selected": [
+        0,
+        0,
+        1,
+        2,
+        0,
+        1,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 9,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        2,
+        2,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      "selected": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 9,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        2,
+        2,
+        2,
+        4,
+        0,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 10,
+      "selected_size": 5
+    },
+    {
+      "cells": [
+        2,
+        3,
+        1,
+        3,
+        1,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 10,
+      "selected_size": 5
+    },
+    {
+      "cells": [
+        3,
+        3,
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      "selected": [
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 10,
+      "selected_size": 4
+    },
+    {
+      "cells": [
+        3,
+        3,
+        1,
+        4,
+        0,
+        0,
+        0
+      ],
+      "selected": [
+        0,
+        1,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 11,
+      "selected_size": 5
+    },
+    {
+      "cells": [
+        4,
+        4,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "selected": [
+        1,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "counts": [
+        1,
+        2,
+        3
+      ],
+      "union": 12,
+      "selected_size": 6
+    }
+  ]
+}
