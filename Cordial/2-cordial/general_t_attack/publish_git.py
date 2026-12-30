@@ -19,7 +19,8 @@ def git(*args):
 
 def request(path,credential,body=None,method=None):
     payload=None if body is None else json.dumps(body).encode()
-    headers={'Accept':'application/vnd.github+json','User-Agent':'Graceful-research-publisher',
+    headers={'Accept':'application/vnd.github+json','Content-Type':'application/json',
+             'User-Agent':'Graceful-research-publisher',
              'Authorization':'Basic '+base64.b64encode(credential.encode()).decode()}
     req=urllib.request.Request(API+path,data=payload,headers=headers,method=method)
     with urllib.request.urlopen(req,timeout=60) as response:
@@ -58,6 +59,7 @@ def publish():
             mode,kind,blob=listing.split('\t',1)[0].split()
             assert kind=='blob'
             content=git('cat-file','blob',blob)
+            print('Upload',path,len(content),'bytes',flush=True)
             uploaded=request('/git/blobs',credential,{'content':base64.b64encode(content).decode(),'encoding':'base64'})
             assert uploaded['sha']==blob
             entries.append({'path':path,'mode':mode,'type':'blob','sha':blob})
