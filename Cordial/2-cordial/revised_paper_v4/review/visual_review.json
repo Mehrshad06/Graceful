@@ -1,0 +1,8 @@
+{
+  "assessment": "PASS: all 20 English pages, all 21 Persian pages and the one-page advisor summary visually inspected; all three first-page emails, both TikZ figures, tables, RTL formulas and references confirmed.",
+  "pdf_sha256": {
+    "en": "7c50266cccd72462a08043eb463546218650d486b1b1b299e70109c1ba1dd8d8",
+    "fa": "808f78e39d30111c97d55e0b0cc7271b76e3e51729a0be9d880d69669cda4ee2"
+  },
+  "advisor_pdf_sha256": "17f8a704282b4f5fdb34b89f4a727804858cff21e9aa5f9741a1f8d46f95dbc9"
+}

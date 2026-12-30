@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "figures": {
+    "ala-structure.tex": "b035c5fb27d06e60b30376057ae87473bddcbbacd9090be1965b2ef7d0e01f29",
+    "c6-labeling.tex": "72f2f3d0bbe743e92626d24ab0119132354c4daba6fd63def2e768e54c17e1b4"
+  },
+  "documents": {
+    "en": {
+      "pages": 20,
+      "first_page_emails": [
+        "K_kermanshahian@mathdep.iust.ac.ir",
+        "mehrshad_hosseini@iust.ac.ir",
+        "alaeiyan@iust.ac.ir"
+      ],
+      "source_sha256": "394b803dc736317686a72817e8c1165806bd130bb66677ed09f9c5732dd23bdd",
+      "pdf_sha256": "7c50266cccd72462a08043eb463546218650d486b1b1b299e70109c1ba1dd8d8",
+      "results": 32,
+      "rendered_pages": 20,
+      "references": 7
+    },
+    "fa": {
+      "pages": 21,
+      "first_page_emails": [
+        "K_kermanshahian@mathdep.iust.ac.ir",
+        "mehrshad_hosseini@iust.ac.ir",
+        "alaeiyan@iust.ac.ir"
+      ],
+      "source_sha256": "fd202b667dd97346110c7b581e859d070ab89b674b656c3acbc897da3cce4558",
+      "pdf_sha256": "808f78e39d30111c97d55e0b0cc7271b76e3e51729a0be9d880d69669cda4ee2",
+      "results": 32,
+      "rendered_pages": 21,
+      "references": 7
+    }
+  },
+  "visual_review": "PASS: all 20 English pages, all 21 Persian pages and the one-page advisor summary visually inspected; all three first-page emails, both TikZ figures, tables, RTL formulas and references confirmed."
+}

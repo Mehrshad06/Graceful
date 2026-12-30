@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "direct_counts": 96209,
+    "row_T": 75,
+    "extreme_constructions": 400,
+    "row_Q": 2142,
+    "row_P": 398,
+    "row_R": 51,
+    "row_S": 185,
+    "cycle_partitions": 384,
+    "cubic_multisets": 42298,
+    "cubic_graphs": 2067,
+    "fixed_T_sets": 140676
+  },
+  "by_n": [
+    [
+      2,
+      98,
+      82,
+      16
+    ],
+    [
+      4,
+      196,
+      164,
+      32
+    ],
+    [
+      14,
+      686,
+      670,
+      16
+    ],
+    [
+      140,
+      6860,
+      6860,
+      0
+    ],
+    [
+      4322,
+      69152,
+      68668,
+      484
+    ]
+  ],
+  "total": [
+    4482,
+    76992,
+    76444,
+    548
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,48 @@
+\subsection{A variance construction for degrees four and complementary four}\label{sec:variance}
+\resulthead{res:variance}{Lemma}{ (hypergeometric variance and exchanges)}
+Let $n\ge2$ and let $T$ minimize $\Phi(T)=\sum_b r_b^2$ among $r$-subsets, where $r_b=|N_G(b)\cap T|$ and $\mu=rt/n$. Then
+\begin{equation}\label{eq:variance}
+ \frac1n\sum_b(r_b-\mu)^2\le\frac{rt(n-r)(n-t)}{n^2(n-1)}.
+\end{equation}
+For $c\in T$, $c'\notin T$ and $R(c)=\sum_{b\in N(c)}r_b$,
+\begin{equation}\label{eq:swap}
+ \Phi(T-c+c')-\Phi(T)=2\bigl(R(c')-R(c)+|N(c)\setminus N(c')|\bigr)\ge0.
+\end{equation}
+\pf For a uniformly chosen $r$-subset, indicators give
+$\mathbb E r_b=rt/n$ and
+$\mathbb E[r_b(r_b-1)]=t(t-1)r(r-1)/[n(n-1)]$.
+Consequently $\mathbb E\Phi=rt+t(t-1)r(r-1)/(n-1)$. Subtracting $n\mu^2$ gives \eqref{eq:variance}, because a minimum does not exceed the mean and $\sum_b r_b=rt$ is fixed. In an exchange the counts on $N(c)\setminus N(c')$ decrease by one and those on $N(c')\setminus N(c)$ increase by one. Both differences have the same size, proving \eqref{eq:swap}. In particular $R(c)-R(c')\le|N(c)\setminus N(c')|$. This local inequality also holds at a swap-local minimum, whereas \eqref{eq:variance} need not. For $n=1$ all counts are deterministic and the variance is zero; the displayed fraction is not used. \done
+
+\resulthead{res:zero}{Lemma}{ (selection with central zeros)}
+A multiset in $\{-2,-1,0,1,2\}$ containing at least two zeros has the following properties. If its total is zero, every cardinality admits sum zero. If its total is $-2$ and some odd entry occurs, every cardinality $2\le p\le N-2$ admits sum $-1$.
+\pf For total zero, remove opposite pairs and then triples $(2,-1,-1)$ or $(-2,1,1)$. This partitions the nonzero entries into zero-sum blocks of length two or three. Their prefix lengths, supplemented by the zeros, cover every cardinality: successive prefix lengths differ by at most three and at least two singleton zeros fill the intervening sizes.
+For total $-2$, write $b,d$ for the numbers of $-1,+1$. Reserve $(-1,-1)$ when $b\ge2$, $(-2,-1,1)$ when $b=1$, and $(-2,-2,1,1)$ when $b=0$. The total and parity guarantee the required entries: in the last two cases $d\ge1$ and $d\ge2$, respectively, with enough negative twos. Each reservation totals $-2$ and admits sum $-1$ at sizes $1$, $1,2$, and $2$, respectively. The remainder has total zero and retains every zero. Apply the first part to obtain the complementary size. The last case covers $2\le p\le N-2$ and the other cases cover at least this range. \done
+
+\resulthead{res:half}{Theorem}{ (the quartic half-sized target)}
+For every fixed simple $4$-regular bipartite graph $H$ with parts of size $n\ge4$, some subsets satisfy
+\[
+ |T|=\lfloor n/2\rfloor,\qquad |S|=\lceil n/2\rceil,\qquad e_H(S,T)=n.
+\]
+\pf Choose $T$ minimizing $\Phi$ at size $r=\lfloor n/2\rfloor$. Write $n_i=|\{b:r_b=i\}|$ and $E=\sum_b(r_b-2)^2$. If $n$ is even, \eqref{eq:variance} gives $E\le n(n-4)/(n-1)<n-3$, hence $E\le n-4$. If $n$ is odd, shifting the center from $2-2/n$ to two gives $E\le n-3$. The identity $E=n-n_2+3(n_0+n_4)$ yields
+\[
+ n_2\ge3(n_0+n_4)+\begin{cases}4,&n\text{ even},\\3,&n\text{ odd}.\end{cases}
+\]
+For even $n$, the centered entries $r_b-2$ total zero and have at least four zeros. Lemma~\ref{res:zero} at size $n/2$ gives the target.
+
+For odd $n$, the centered total is $-2$. If an odd count occurs, Lemma~\ref{res:zero} at $p=(n+1)/2$ gives $e_H(S,T)=2p-1=n$; since $n\ge5$, $2\le p\le n-2$. Otherwise $n_0=n_4+1$ and $n_2\ge6n_4+6$. Choose $b_0$ with count zero and $c'\in N(b_0)$, necessarily outside $T$, and exchange it with $c\in T$. The new count at $b_0$ is one. If $n_2\ge9$, at most eight rows change, one of them $b_0$, so at least two original twos remain.
+If $n_2<9$, then $n_4=0,n_0=1$, and $(n,n_2)=(7,6)$ or $(9,8)$. The other three neighbors of $c'$ have count two, whence
+\[
+ \sum_{c\in T}|N(c)\cap N(c')|=\sum_{b\in N(c')}r_b=6.
+\]
+As $|T|=3$ or $4$, choose $c$ with overlap at least two. At most four rows change, one being $b_0$, leaving at least three original twos. After either exchange, the centered total is still $-2$, an odd entry occurs and at least two zeros remain. Lemma~\ref{res:zero} again gives the target. No connectedness assumption is used, and the exchange need not preserve $\Phi$. \done
+
+\resulthead{res:quartic}{Corollary}{ (degrees $4$ and $n-4$)}
+For every fixed quartic connector, non-cordiality is equivalent to $m,n,k$ all being odd. Every fixed connector of degree $n-4$, $n\ge4$, gives a cordial Ala graph for all positive $m,k$.
+\pf Theorem~\ref{res:half} gives $\Delta_H=8(|S|+|T|)-4e_H(S,T)-4n=0$. For even $n$ the triple is row $P$; for odd $n$ it is row $T=(1,-1,0)$, whose missing $11$ base is exactly Family II. For $G=K_{n,n}-H$, \eqref{eq:complement} gives row $P$ for even $n$ and row $Q=(1,-1,1)$ for odd $n$. Both complete all outer bases; neither obstruction can occur at degree $n-4$. Extend by Lemma~\ref{res:3.4}. \done
+
+The proof is constructive without a global-minimization oracle. Any $T$ with $\Phi\le\mathbb E\Phi$ suffices. If $A$ consists of accepted columns, $U$ is undecided, $M=|U|$, and $k$ choices remain, put $a_b=|N(b)\cap A|$, $d_b=|N(b)\cap U|$. The conditional expectation is
+\[
+ \sum_b\left[a_b^2+(2a_b+1)\frac{kd_b}{M}
+ +\frac{k(k-1)d_b(d_b-1)}{M(M-1)}\right],
+\]
+with the last term omitted for $M\le1$ and both fractional terms omitted for $M=0$. At each decision choose a feasible branch of smaller conditional expectation. Their weighted mean equals the current expectation, so this polynomial procedure never increases it and preserves the required cardinality. The exchange in Theorem~\ref{res:half}, followed by the subset-sum recurrence, recovers the actual labeling. The argument establishes the required target directly; it does not assert that every minimizer is no-gap.

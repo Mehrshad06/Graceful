@@ -1,0 +1,36 @@
+\begin{tikzpicture}[x=.83cm,y=.95cm,
+ v/.style={circle,draw,fill=white,inner sep=2pt,font=\small},
+ zeroedge/.style={draw=gray!75},oneedge/.style={draw=blue!75!black,dashed}]
+\node[v] (a1) at (-1,1) {$a_{1}\!:\!1$};
+\node[v] (a2) at (-1,-1) {$a_{2}\!:\!1$};
+\node[v] (b1) at (1,1.6) {$b_{1}\!:\!1$};
+\node[v] (b2) at (1,0) {$b_{2}\!:\!0$};
+\node[v] (b3) at (1,-1.6) {$b_{3}\!:\!0$};
+\node[v] (c1) at (4,1.6) {$c_{1}\!:\!1$};
+\node[v] (c2) at (4,0) {$c_{2}\!:\!0$};
+\node[v] (c3) at (4,-1.6) {$c_{3}\!:\!0$};
+\node[v] (d1) at (6,1) {$d_{1}\!:\!0$};
+\node[v] (d2) at (6,-1) {$d_{2}\!:\!1$};
+\draw[zeroedge] (a1)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (b1);
+\draw[oneedge] (a1)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (b2);
+\draw[oneedge] (a1)--node[pos=0.38,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (b3);
+\draw[zeroedge] (a2)--node[pos=0.62,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (b1);
+\draw[oneedge] (a2)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (b2);
+\draw[oneedge] (a2)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (b3);
+\draw[zeroedge] (b1)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (c1);
+\draw[oneedge] (b1)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (c3);
+\draw[oneedge] (b2)--node[pos=0.38,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (c1);
+\draw[zeroedge] (b2)--node[pos=0.62,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (c2);
+\draw[zeroedge] (b3)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (c2);
+\draw[zeroedge] (b3)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (c3);
+\draw[oneedge] (c1)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (d1);
+\draw[zeroedge] (c1)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (d2);
+\draw[zeroedge] (c2)--node[pos=0.38,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (d1);
+\draw[oneedge] (c2)--node[pos=0.62,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (d2);
+\draw[zeroedge] (c3)--node[pos=0.22,fill=white,inner sep=.8pt,font=\scriptsize]{$0$} (d1);
+\draw[oneedge] (c3)--node[pos=0.78,fill=white,inner sep=.8pt,font=\scriptsize]{$1$} (d2);
+\node at (-1,2.15) {$A$};
+\node at (1,2.15) {$B$};
+\node at (4,2.15) {$C$};
+\node at (6,2.15) {$D$};
+\end{tikzpicture}

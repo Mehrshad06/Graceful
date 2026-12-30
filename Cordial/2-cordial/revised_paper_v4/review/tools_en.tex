@@ -1,0 +1,28 @@
+\subsection{No-gap selection and circulant connectors}\label{sec:nogap}
+Call $T\subseteq C$ \emph{no-gap} if the ordered counts
+$a_1\le\cdots\le a_n$, where $a_i=|N_G(b_i)\cap T|$, satisfy $a_{i+1}-a_i\le1$.
+
+\resulthead{res:nogap}{Lemma}{ (no-gap subset sums)}
+If $|T|=r$ and $T$ is no-gap, then for every $0\le p\le n$ the attainable values of $e_G(S,T)$ with $|S|=p$ form an integer interval containing
+$\lfloor prt/n\rfloor$ and $\lceil prt/n\rceil$. The same $T$ is no-gap for $K_{n,n}-G$.
+\pf The extreme sums use the first or last $p$ ordered counts. Move the index set $\{1,\ldots,p\}$ to $\{n-p+1,\ldots,n\}$ by advancing one index to an unoccupied successor, moving rightmost indices first. Each step increases the sum by zero or one, so every intermediate integer occurs. The average over all $p$-subsets is $(p/n)\sum_i a_i=prt/n$, since $G$ is regular. Both integer roundings therefore lie between the extremes. For $p=0,n$ there is just one sum. In the complement the counts are $r-a_i$, reversing and reflecting the ordered list without changing its gaps. \done
+
+\resulthead{res:targets}{Lemma}{ (the five no-gap targets)}
+For a no-gap set of the size $r$ in the following table, the displayed target $h=e_G(S,T)$ is attainable. The resulting triple is the indicated row of Lemma~\ref{res:3.5}.
+\[
+\begin{array}{c|c|cc|c}
+\text{condition}&\text{row}&p&r&h\\\hline
+2\mid n,\ 4\mid nt&P&n/2&n/2&nt/4\\
+n\equiv2\ (4),\ 2\nmid t&R&n/2&n/2-1&t(n-2)/4\\
+2\nmid n,\ 2\nmid t&Q&(n+1)/2&(n-1)/2&(nt-\eta)/4\\
+2\nmid n,\ t\equiv2\ (4)&S&(n-1)/2&(n-1)/2&[t(n-2)+2]/4\\
+2\nmid n,\ 4\mid t&T&(n+1)/2&(n-1)/2&nt/4
+\end{array}
+\]
+Here $\eta=1$ for $nt\equiv1\pmod4$ and $\eta=-1$ for $nt\equiv3\pmod4$.
+\pf In rows $P,R$ the target equals the mean $prt/n$. In $Q,T$ the mean is $nt/4-t/(4n)$, and in $S$ it is $t(n-2)/4+t/(4n)$. As $0\le t\le n$, the target is respectively a floor or ceiling in $Q$, and the ceiling in $S,T$ (exact when $t=0$). Apply Lemma~\ref{res:nogap} and substitute in Lemma~\ref{res:3.1}.
+For base $21$, rows $P,Q,S,T$ use $(x,y)=(0,1),(0,-\eta),(0,1),(0,1)$, respectively. Row $R$ requires the reflected target on $G^{\mathsf T}$; a hypothesis on only one orientation must not silently be used for the other. The omitted $11$ entries in $R,T$ are precisely Families I and II. Thus universal no-gap existence for the relevant sizes on both orientations would imply the full classification. No such universal existence claim is assumed here. \done
+
+\resulthead{res:circulant}{Theorem}{ (all circulant connectors)}
+Let $B=C=\mathbb Z_n$, and join $b_i$ to $c_{i+d}$ for $d$ in any fixed set $D\subseteq\mathbb Z_n$. For every positive $m,k$, $\Ala(m,G,k)$ is non-cordial exactly in Families I and II.
+\pf Put $t=|D|$. For any required $r$ take $T=\{0,\ldots,r-1\}$. The row counts are $a_i=|D\cap(T-i)|$. Consecutive cyclic intervals $T-i$ lose one point and gain one, so $|a_{i+1}-a_i|\le1$, including the wraparound. Such an integer walk visits every value between its minimum and maximum, so its ordered support has no gap. The transpose is circulant with difference set $-D$ and supplies the reflected row $R$. Lemma~\ref{res:targets} and the outer extensions give all positive cases; Propositions~\ref{res:3.6} and \ref{res:3.7} give necessity. The case $n=1$ uses only $r=0$; no negative subset size is requested. \done

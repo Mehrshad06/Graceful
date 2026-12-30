@@ -1,0 +1,13 @@
+build_en/
+build_fa/
+build_advisor/
+render_en/
+render_fa/
+**/__pycache__/
+*.aux
+*.out
+*.log
+*.xdv
+*.synctex.gz
+**/*progress.txt
+review/*preview.png
