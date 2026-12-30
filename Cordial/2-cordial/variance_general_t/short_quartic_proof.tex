@@ -1,0 +1,64 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=17mm]{geometry}
+\usepackage{amsmath,amssymb}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\begin{document}
+\begin{center}\textbf{A potential proof for degrees four and complementary four}\end{center}
+Let $H$ be any simple $4$-regular bipartite graph with parts $B,C$ of size $n\ge4$.
+We prove that some $|T|=\lfloor n/2\rfloor$, $|S|=\lceil n/2\rceil$ satisfy $e_H(S,T)=n$.
+
+\textbf{Elementary selection lemma.}
+For a multiset in $\{-2,-1,0,1,2\}$ containing at least two zeros:
+(i) if its total is zero, every cardinality admits a zero-sum submultiset;
+(ii) if its total is $-2$ and some odd entry occurs, every cardinality $2\le p\le N-2$ admits sum $-1$.
+To prove (i), remove opposite pairs, then triples $(2,-1,-1)$ or $(-2,1,1)$.
+The nonzero entries partition into zero-sum blocks of length two or three.
+Prefixes of these blocks, supplemented by the zeros, realize every size, since consecutive prefix lengths differ by at most three.
+For (ii), writing $b,d$ for the numbers of $-1,+1$, reserve $(-1,-1)$ if $b\ge2$,
+$(-2,-1,1)$ if $b=1$, and $(-2,-2,1,1)$ if $b=0$.
+The total and parity guarantee each reservation; the remainder has total zero.
+The reserved entries admit sum $-1$ at sizes $1$, $1,2$, and $2$, respectively.
+Apply (i) to the remainder, which retains all zeros. This covers $2\le p\le N-2$.
+
+\textbf{Potential bound.}
+Choose a global minimizer $T$ of $\Phi=\sum r_b^2$ at size $r=\lfloor n/2\rfloor$, where $r_b=|N_H(b)\cap T|$.
+Uniform averaging gives
+\[
+ \frac1n\sum_b(r_b-4r/n)^2
+ \le\frac{4r(n-r)(n-4)}{n^2(n-1)}.
+\]
+Write $n_i=|\{b:r_b=i\}|$ and $E=\sum_b(r_b-2)^2$.
+For even $n$, $E\le n(n-4)/(n-1)<n-3$, hence $E\le n-4$;
+for odd $n$, $E\le n-3$.
+Consequently $n_2\ge3(n_0+n_4)+4$ for even $n$, and
+$n_2\ge3(n_0+n_4)+3$ for odd $n$.
+
+\textbf{Even order.}
+The centered entries $r_b-2$ have total zero and at least four zeros.
+Lemma (i), at size $n/2$, gives $e_H(S,T)=2|S|=n$.
+
+\textbf{Odd order.}
+The centered total is $-2$ and $n_2\ge3$.
+If an odd entry occurs, lemma (ii) at $p=(n+1)/2$ gives $e_H(S,T)=2p-1=n$; here $n\ge5$ ensures $2\le p\le n-2$.
+Otherwise $n_0=n_4+1$ and $n_2\ge6n_4+6$.
+Choose $b_0$ with $r_{b_0}=0$, choose $c'\in N(b_0)$, and exchange $c\in T$ with $c'$.
+The new count at $b_0$ is one.
+If $n_2\ge9$, at most eight row counts change, so at least two original twos remain (one affected row is $b_0$).
+If $n_2<9$, then $n_4=0$, $n_0=1$, and $(n,n_2)=(7,6)$ or $(9,8)$.
+Now $\sum_{c\in T}|N(c)\cap N(c')|=\sum_{b\in N(c')}r_b=6$.
+As $|T|=3$ or $4$, choose $c$ with overlap at least two.
+At most $8-2\cdot2=4$ counts change; at least three original twos remain.
+The swapped centered multiset still totals $-2$, contains an odd entry and two zeros.
+Lemma (ii) completes the construction.
+
+\textbf{Ala consequences.}
+Put $u=2|S|-n$, $v=2|T|-n$.
+The construction gives $\Delta_H=8(|S|+|T|)-4e_H(S,T)-4n=0$.
+For even $n$ this is row $P=(0,0,0)$ of Lemma 3.5; for odd $n$ it is row $T=(1,-1,0)$.
+Thus degree four has exactly the known obstruction with $m,n,k$ all odd.
+For $G=K_{n,n}-H$, $\Delta_G=-uv-\Delta_H$ yields $P$ for even $n$ and $Q=(1,-1,1)$ for odd $n$.
+Both rows complete all outer parity bases; adjoining opposite-label pairs gives every $m,k\ge1$.
+Hence every connector of degree $n-4$ yields a cordial Ala graph.\hfill$\square$
+\end{document}

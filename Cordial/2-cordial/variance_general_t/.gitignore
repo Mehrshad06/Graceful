@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.exe
+*.log
+*.aux
+*.synctex.gz
+*_progress.txt
+progress.txt
+*_preview.png

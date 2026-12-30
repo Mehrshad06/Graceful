@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "proof_pdf_pages": 1,
+  "compiler_diagnostics": "PASS",
+  "proof_pdf_sha256": "661880254f3e5faf97b37062176eb7ed45fc05cc1bf38dadf95e6e1523795e55",
+  "report_sha256": "f5dcee784b7e381a86f6a3310ec364b6e2af71c0012d6ffbe8935584a7b9ee64",
+  "certificate_sha256": {
+    "verification.json": "30cf32ffce7aed28211cf8ce33d0a46869b00d6af12a6be12c0a58580c5a5007",
+    "bad_certificates.json": "8097f4b6082019d5286d7b90b764e41c6f7a35b15734ebbf03da71581f400e67",
+    "vector_results.json": "37eefaa30feb11f25f5ad11f8394d43a684a232a6a846ba1a9d1498b6eda69ac",
+    "quartic_results.json": "b6056e15728a95a1bb64e7bd1ba43e8c5238b4bb8394e54057356dcb4dc36b3f",
+    "conditional_results.json": "5199be7f067cda1eb5bea22c055edfdb53c76128f31a823f45817b8e4e1286cc"
+  },
+  "counts": {
+    "swap_identities": 180739,
+    "graphs": 2740,
+    "all_subsets_evaluated": 304928696,
+    "global_minimizers": 663814,
+    "bad_global_minimizers": 70,
+    "unrepaired_any_swap": 0,
+    "unrepaired_equal_phi_swap": 0,
+    "random_graphs": 2328,
+    "independent_python_graphs": 239
+  }
+}
