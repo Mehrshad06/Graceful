@@ -1,0 +1,95 @@
+{
+  "status": "PASS",
+  "graphs": 11,
+  "pairs": 13475,
+  "records": [
+    {
+      "id": 0,
+      "n": 7,
+      "t": 3,
+      "pairs": 1225,
+      "target_pairs": 336,
+      "local_traps": 0
+    },
+    {
+      "id": 6,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 7,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 8,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 9,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 10,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 11,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 12,
+      "n": 7,
+      "t": 1,
+      "pairs": 1225,
+      "target_pairs": 630,
+      "local_traps": 0
+    },
+    {
+      "id": 13,
+      "n": 7,
+      "t": 2,
+      "pairs": 1225,
+      "target_pairs": 500,
+      "local_traps": 0
+    },
+    {
+      "id": 14,
+      "n": 7,
+      "t": 2,
+      "pairs": 1225,
+      "target_pairs": 456,
+      "local_traps": 0
+    },
+    {
+      "id": 585,
+      "n": 7,
+      "t": 3,
+      "pairs": 1225,
+      "target_pairs": 424,
+      "local_traps": 0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "counts": {
+    "graphs": 3204,
+    "random_graphs": 2700,
+    "exhaustive_state_graphs": 157,
+    "starts": 3343966,
+    "descent_steps": 531973,
+    "locked_states": 0,
+    "target_states": 1668808,
+    "single_locked": 1864
+  },
+  "traps": [],
+  "scope": "Mode 1 enumerates all S,T for the specified graph. Mode 0 is sampled strict descent."
+}

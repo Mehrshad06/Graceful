@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "local_search_counts": {
+    "graphs": 3204,
+    "random_graphs": 2700,
+    "exhaustive_state_graphs": 157,
+    "starts": 3343966,
+    "descent_steps": 531973,
+    "locked_states": 0,
+    "target_states": 1668808,
+    "single_locked": 1864
+  },
+  "quintic_counts": {
+    "graphs": 2080,
+    "swaps": 0,
+    "quintic_witnesses": 7280,
+    "complement_witnesses": 7280,
+    "quintic_obstructions": 1040,
+    "complement_obstructions": 1040
+  },
+  "synthesis_outcomes": {
+    "2": 12,
+    "1": 56
+  },
+  "sha256": {
+    "stress_summary.json": "2227e7de0ae068bd34158356e1f42ca4b5cf9cf013a0ef48481d64e4ba1f8f39",
+    "math_checks.json": "e36396143850def56fa87eedb0431f954e7c4cc2b6c345be9c67b3e17f4f762e",
+    "independent_states.json": "5c21da6d903c3a0c2eb39e2d1f3ea9f454c354e2de100937499a2c4f26c19a4a",
+    "single_lock_certificates.json": "d4ced72d12d7d69dc26be29d8b293731f03f7b3e11c1c270a653e15a39e55cdb",
+    "small_quintic_lemma.json": "cb5440824759a0499f73b28e17c11d532c228a2269bb22ea0fe5272e4131f712",
+    "quintic_results.json": "a5ca3baefbe5221c27c5f4a853f0818e42b6c40b186eb8e1ee5f76405f5b0f6f",
+    "synthesis_results.json": "01296802d3bff69efc890393a343068b9752d8dbaac99decb17a239cfa9ce7b6",
+    "report_fa.md": "44538f61ddaa19353d6bb1e43fce1864aedd7630153ed0d62c7ad3215405af76",
+    "proof_small_orders_fa.md": "f169f1024b72c2380695b545228ac6aba51d25316f546bcfe04886fa6999e9f8"
+  }
+}

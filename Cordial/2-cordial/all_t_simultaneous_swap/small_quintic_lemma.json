@@ -1,0 +1,345 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "n": 10,
+      "p": 5,
+      "r": 4,
+      "target": 10,
+      "phi_bound": "140/3",
+      "histograms": [
+        {
+          "histogram": [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          "phi": 40,
+          "target_present": true,
+          "p_sums": [
+            10
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            1,
+            8,
+            1,
+            0,
+            0
+          ],
+          "phi": 42,
+          "target_present": true,
+          "p_sums": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            2,
+            6,
+            2,
+            0,
+            0
+          ],
+          "phi": 44,
+          "target_present": true,
+          "p_sums": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            2,
+            7,
+            0,
+            1,
+            0
+          ],
+          "phi": 46,
+          "target_present": true,
+          "p_sums": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            3,
+            4,
+            3,
+            0,
+            0
+          ],
+          "phi": 46,
+          "target_present": true,
+          "p_sums": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "histogram": [
+            1,
+            0,
+            7,
+            2,
+            0,
+            0
+          ],
+          "phi": 46,
+          "target_present": true,
+          "p_sums": [
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "bad": []
+    },
+    {
+      "n": 11,
+      "p": 6,
+      "r": 5,
+      "target": 14,
+      "phi_bound": "65",
+      "histograms": [
+        {
+          "histogram": [
+            0,
+            0,
+            8,
+            3,
+            0,
+            0
+          ],
+          "phi": 59,
+          "target_present": true,
+          "p_sums": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            0,
+            9,
+            1,
+            1,
+            0
+          ],
+          "phi": 61,
+          "target_present": true,
+          "p_sums": [
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            0,
+            10,
+            0,
+            0,
+            1
+          ],
+          "phi": 65,
+          "target_present": false,
+          "p_sums": [
+            12,
+            15
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            1,
+            6,
+            4,
+            0,
+            0
+          ],
+          "phi": 61,
+          "target_present": true,
+          "p_sums": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            1,
+            7,
+            2,
+            1,
+            0
+          ],
+          "phi": 63,
+          "target_present": true,
+          "p_sums": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            1,
+            8,
+            0,
+            2,
+            0
+          ],
+          "phi": 65,
+          "target_present": true,
+          "p_sums": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            2,
+            4,
+            5,
+            0,
+            0
+          ],
+          "phi": 63,
+          "target_present": true,
+          "p_sums": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            2,
+            5,
+            3,
+            1,
+            0
+          ],
+          "phi": 65,
+          "target_present": true,
+          "p_sums": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "histogram": [
+            0,
+            3,
+            2,
+            6,
+            0,
+            0
+          ],
+          "phi": 65,
+          "target_present": true,
+          "p_sums": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "histogram": [
+            1,
+            0,
+            5,
+            5,
+            0,
+            0
+          ],
+          "phi": 65,
+          "target_present": true,
+          "p_sums": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ],
+      "bad": [
+        [
+          0,
+          0,
+          10,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}
