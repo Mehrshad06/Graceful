@@ -1,0 +1,24 @@
+{
+  "ortools_version": "9.15.6755",
+  "records": [
+    {
+      "n": 16,
+      "t": 6,
+      "d": 1,
+      "sign": 1,
+      "row": "P",
+      "p": 8,
+      "r": 8,
+      "hstar": 24,
+      "h": 23,
+      "lex": true,
+      "profiles": true,
+      "full_equal_distance": true,
+      "simultaneous_energy": true,
+      "status": "UNKNOWN",
+      "seconds": 130.47775149345398,
+      "meaning": "UNKNOWN",
+      "response": "CpSolverResponse summary:\nstatus: UNKNOWN\nobjective: 0\nbest_bound: 0\nintegers: 3322\nbooleans: 33541\nconflicts: 13482\nbranches: 91333\npropagations: 56148251\ninteger_propagations: 16377032\nrestarts: 53\nlp_iterations: 0\nwalltime: 130.468\nusertime: 130.468\ndeterministic_time: 204.245\ngap_integral: 0\n"
+    }
+  ]
+}

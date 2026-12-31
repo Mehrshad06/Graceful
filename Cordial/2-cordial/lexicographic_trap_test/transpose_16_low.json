@@ -1,0 +1,44 @@
+{
+  "records": [
+    {
+      "n": 16,
+      "t": 6,
+      "d": 1,
+      "sign": 1,
+      "row": "P",
+      "p": 8,
+      "r": 8,
+      "hstar": 24,
+      "h": 23,
+      "lex": true,
+      "profiles": true,
+      "full_equal_distance": true,
+      "simultaneous_energy": false,
+      "meaning": "UNKNOWN",
+      "lazy_cuts": 0,
+      "seconds": 120.04333519935608,
+      "history": [
+        {
+          "status": "UNKNOWN",
+          "seconds": 30.0502089,
+          "cuts": 0
+        },
+        {
+          "status": "UNKNOWN",
+          "seconds": 30.0701767,
+          "cuts": 0
+        },
+        {
+          "status": "UNKNOWN",
+          "seconds": 30.0635523,
+          "cuts": 0
+        },
+        {
+          "status": "UNKNOWN",
+          "seconds": 29.842293400000003,
+          "cuts": 0
+        }
+      ]
+    }
+  ]
+}

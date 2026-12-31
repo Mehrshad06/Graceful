@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "n": 15,
+      "t": 6,
+      "d": 1,
+      "sign": -1,
+      "row": "S",
+      "p": 7,
+      "r": 7,
+      "hstar": 20,
+      "h": 21,
+      "lex": true,
+      "profiles": true,
+      "full_equal_distance": true,
+      "simultaneous_energy": false,
+      "meaning": "UNSAT",
+      "lazy_cuts": 0,
+      "seconds": 25.016822338104248,
+      "history": [
+        {
+          "status": "INFEASIBLE",
+          "seconds": 25.0120635,
+          "cuts": 0
+        }
+      ]
+    }
+  ]
+}

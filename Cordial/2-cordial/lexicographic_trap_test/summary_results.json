@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "table": [
+    {
+      "n": 14,
+      "t": 6,
+      "weak_low": {
+        "status": "UNSAT",
+        "source": "weak_deep_14_6.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "weak_high": {
+        "status": "UNSAT",
+        "source": "weak_deep_14_6.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      },
+      "full_low": {
+        "status": "UNSAT",
+        "source": "deep_14_6.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "full_high": {
+        "status": "UNSAT",
+        "source": "deep_14_6.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      }
+    },
+    {
+      "n": 12,
+      "t": 6,
+      "weak_low": {
+        "status": "UNSAT",
+        "source": "weak_results.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "weak_high": {
+        "status": "UNSAT",
+        "source": "weak_results.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      },
+      "full_low": {
+        "status": "UNSAT",
+        "source": "lex_results.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "full_high": {
+        "status": "UNSAT",
+        "source": "lex_results.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      }
+    },
+    {
+      "n": 14,
+      "t": 5,
+      "weak_low": {
+        "status": "UNSAT",
+        "source": "weak_results.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "weak_high": {
+        "status": "UNSAT",
+        "source": "weak_results.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      },
+      "full_low": {
+        "status": "UNSAT",
+        "source": "lex_results.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": false
+      },
+      "full_high": {
+        "status": "UNSAT",
+        "source": "lex_results.json",
+        "opposite_side_symmetry": true,
+        "stronger_than_needed": false
+      }
+    },
+    {
+      "n": 15,
+      "t": 6,
+      "weak_low": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      },
+      "weak_high": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      },
+      "full_low": {
+        "status": "UNSAT",
+        "source": "lazy_15_low.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": true
+      },
+      "full_high": {
+        "status": "UNSAT",
+        "source": "lazy_15_high.json",
+        "opposite_side_symmetry": false,
+        "stronger_than_needed": true
+      }
+    },
+    {
+      "n": 16,
+      "t": 6,
+      "weak_low": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      },
+      "weak_high": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      },
+      "full_low": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      },
+      "full_high": {
+        "status": "UNKNOWN",
+        "reason": "No completed feasible or infeasible solve in the recorded budgets."
+      }
+    }
+  ],
+  "run_count": 31,
+  "raw_status_counts": {
+    "UNSAT": 13,
+    "UNKNOWN": 18
+  },
+  "scope": "Weak controls only delta_h=0. Full controls every move preserving absolute distance. Symmetry on even n is justified separately."
+}
