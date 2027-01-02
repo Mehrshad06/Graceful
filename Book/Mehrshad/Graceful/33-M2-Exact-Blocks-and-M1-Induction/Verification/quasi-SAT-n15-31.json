@@ -1,0 +1,240 @@
+{
+  "status": "PASS",
+  "errors": [],
+  "q": 75,
+  "sizes": {
+    "A": 1,
+    "B": 15,
+    "C": 15,
+    "D": 2
+  },
+  "cycle_lengths": [
+    4,
+    4,
+    4,
+    6,
+    6,
+    6
+  ],
+  "cycles": [
+    [
+      {
+        "vertex": "B0",
+        "label": 36
+      },
+      {
+        "vertex": "C0",
+        "label": 0
+      },
+      {
+        "vertex": "B7",
+        "label": 43
+      },
+      {
+        "vertex": "C11",
+        "label": 22
+      },
+      {
+        "vertex": "B6",
+        "label": 42
+      },
+      {
+        "vertex": "C4",
+        "label": 8
+      }
+    ],
+    [
+      {
+        "vertex": "B1",
+        "label": 37
+      },
+      {
+        "vertex": "C14",
+        "label": 28
+      },
+      {
+        "vertex": "B13",
+        "label": 50
+      },
+      {
+        "vertex": "C10",
+        "label": 20
+      },
+      {
+        "vertex": "B2",
+        "label": 38
+      },
+      {
+        "vertex": "C6",
+        "label": 12
+      }
+    ],
+    [
+      {
+        "vertex": "B3",
+        "label": 39
+      },
+      {
+        "vertex": "C5",
+        "label": 10
+      },
+      {
+        "vertex": "B10",
+        "label": 47
+      },
+      {
+        "vertex": "C8",
+        "label": 16
+      }
+    ],
+    [
+      {
+        "vertex": "B4",
+        "label": 40
+      },
+      {
+        "vertex": "C12",
+        "label": 24
+      },
+      {
+        "vertex": "B5",
+        "label": 41
+      },
+      {
+        "vertex": "C1",
+        "label": 2
+      }
+    ],
+    [
+      {
+        "vertex": "B8",
+        "label": 45
+      },
+      {
+        "vertex": "C13",
+        "label": 26
+      },
+      {
+        "vertex": "B14",
+        "label": 59
+      },
+      {
+        "vertex": "C9",
+        "label": 18
+      }
+    ],
+    [
+      {
+        "vertex": "B9",
+        "label": 46
+      },
+      {
+        "vertex": "C3",
+        "label": 6
+      },
+      {
+        "vertex": "B11",
+        "label": 48
+      },
+      {
+        "vertex": "C2",
+        "label": 4
+      },
+      {
+        "vertex": "B12",
+        "label": 49
+      },
+      {
+        "vertex": "C7",
+        "label": 14
+      }
+    ]
+  ],
+  "differences": {
+    "AB": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      24
+    ],
+    "BC": [
+      9,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "CD": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ]
+  },
+  "missing": [],
+  "repeated": {},
+  "complete_AB_edges": 15,
+  "complete_CD_edges": 30
+}

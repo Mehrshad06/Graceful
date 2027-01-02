@@ -1,0 +1,90 @@
+[
+  {
+    "id": "P30",
+    "level": "PROVED_THEOREM",
+    "claim": "For r,s>=1: k=m+1, even s and m>=1, or odd s and m>=3",
+    "source": "Section30",
+    "scope": "No conclusion for odd s and m=1,2"
+  },
+  {
+    "id": "ODD_REPLICATION",
+    "level": "PROVED_THEOREM",
+    "claim": "Ala(1,3tC4+3tC6,2) graceful for every positive odd t",
+    "source": "Section32 seed and pre-existing odd replication lemma",
+    "scope": "Fixed ratio r=s=3t, not all r for s=3"
+  },
+  {
+    "id": "A_R3",
+    "level": "VERIFIED_COMPUTATIONAL_WITNESS",
+    "claim": "Ala(2,3C4+3C6,3) graceful",
+    "source": "anneal-A-r3.json and exact-A-r3.json"
+  },
+  {
+    "id": "A_R4",
+    "level": "VERIFIED_COMPUTATIONAL_WITNESS",
+    "claim": "Ala(2,4C4+3C6,3) graceful",
+    "source": "exact-A-r4.json"
+  },
+  {
+    "id": "M1",
+    "level": "VERIFIED_COMPUTATIONAL_WITNESS",
+    "claim": "m=1,k=2,s=3,r=3,4,5 and extension r=8",
+    "source": "Sections32 and33"
+  },
+  {
+    "id": "ONE_SWAP_UNSAT",
+    "level": "PROVED_THEOREM",
+    "claim": "Requested n=15,a=36,j=11,k=16 fixed B,C cannot have any simple 2-regular core with requested differences",
+    "source": "Even-difference count: need 16, supplied 14",
+    "scope": "This fixed template only"
+  },
+  {
+    "id": "CORRECTION_S1",
+    "level": "OPEN",
+    "claim": "For s=1 and m=1,2, no proof for every r is supplied by Section27/30",
+    "source": "Corrects Section31 table"
+  },
+  {
+    "id": "CORRECTION_N13",
+    "level": "OPEN",
+    "claim": "r=2,s=3,m=2,k=3 not established by cited Section31 small-core range",
+    "source": "n=13 exceeds all-core min-outer<=2 coverage through n=12"
+  },
+  {
+    "id": "R5_M2",
+    "level": "OPEN",
+    "claim": "Ala(2,5C4+3C6,3)",
+    "source": "Template A heuristic penalty1 and exact fixed-A timeouts"
+  },
+  {
+    "id": "M1_INDUCTION",
+    "level": "OPEN",
+    "claim": "For fixed s=3, all r>=3 and m=1,k=2",
+    "source": "No invariant step found"
+  },
+  {
+    "id": "GENERAL_T2",
+    "level": "OPEN",
+    "claim": "All simple 2-regular bipartite cores for small outer orders",
+    "source": "Beyond cycles C4,C6 current theorem scope"
+  },
+  {
+    "id": "CD_EXACT",
+    "level": "PROVED_THEOREM",
+    "claim": "Templates A and B have CD=[4n+1,7n] and template C has AB=[5n+1,7n]",
+    "source": "Explicit block subtraction"
+  },
+  {
+    "id": "ADD_3C4",
+    "level": "PROVED_THEOREM",
+    "claim": "Conditional insertion of 3C4 with A=2n+1,C even and every B above A,C",
+    "source": "Explicit six new B labels and six new C labels",
+    "scope": "A stays fixed, so the hypothesis is not preserved for repetition"
+  },
+  {
+    "id": "QUASI_DOUBLE_N17",
+    "level": "VERIFIED_COMPUTATIONAL_WITNESS",
+    "claim": "m=1,k=2,n=17 with AB=[1,17] minus {6,7} plus {22,42}",
+    "source": "quasi-double-n17.json"
+  }
+]

@@ -1,0 +1,479 @@
+{
+  "witnesses": [
+    {
+      "file": "A-r3.json",
+      "r": 3,
+      "s": 3,
+      "m": 2,
+      "k": 3,
+      "q": 105
+    },
+    {
+      "file": "anneal-A-r3.json",
+      "r": 3,
+      "s": 3,
+      "m": 2,
+      "k": 3,
+      "q": 105
+    },
+    {
+      "file": "exact-A-r3.json",
+      "r": 3,
+      "s": 3,
+      "m": 2,
+      "k": 3,
+      "q": 105
+    },
+    {
+      "file": "exact-A-r4.json",
+      "r": 4,
+      "s": 3,
+      "m": 2,
+      "k": 3,
+      "q": 119
+    },
+    {
+      "file": "extension-r5-add3.json",
+      "r": 8,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 125
+    },
+    {
+      "file": "lemma-three-r2-s1.json",
+      "r": 5,
+      "s": 1,
+      "m": 1,
+      "k": 2,
+      "q": 65
+    },
+    {
+      "file": "lemma-three-r5-s1.json",
+      "r": 8,
+      "s": 1,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "lemma-three-r5-s3.json",
+      "r": 8,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 125
+    },
+    {
+      "file": "quasi-cross-SAT-n15-44.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-cross-SAT-n15-46.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-cross-SAT-n15-57.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-cross-SAT-n15-67.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-cross-SAT-n15-73.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-cross-SAT-n19-200.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-cross-SAT-n19-214.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-cross-SAT-n19-228.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-cross-SAT-n19-241.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-cross-SAT-n19-249.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-double-n17.json",
+      "r": 4,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 85
+    },
+    {
+      "file": "quasi-SAT-n15-19.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-26.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-31.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-32.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-37.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-43.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n15-49.json",
+      "r": 3,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 75
+    },
+    {
+      "file": "quasi-SAT-n19-100.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-102.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-104.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-106.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-63.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-67.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-70.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-71.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-73.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-75.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-77.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-79.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-90.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-94.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-97.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    },
+    {
+      "file": "quasi-SAT-n19-98.json",
+      "r": 5,
+      "s": 3,
+      "m": 1,
+      "k": 2,
+      "q": 95
+    }
+  ],
+  "annealing": [
+    {
+      "template": "A",
+      "r": 3,
+      "seconds": 80.7087,
+      "threads": 4,
+      "status": "SAT",
+      "best_penalty": 0
+    },
+    {
+      "template": "A",
+      "r": 4,
+      "seconds": 90.0015,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    },
+    {
+      "template": "A",
+      "r": 5,
+      "seconds": 90.001,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    },
+    {
+      "template": "A",
+      "r": 5,
+      "seconds": 90.0004,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    },
+    {
+      "template": "A",
+      "r": 5,
+      "seconds": 90.0011,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    },
+    {
+      "template": "B",
+      "r": 3,
+      "seconds": 90.0006,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    },
+    {
+      "template": "C",
+      "r": 3,
+      "seconds": 60.0014,
+      "threads": 4,
+      "status": "TIMEOUT",
+      "best_penalty": 1
+    }
+  ],
+  "quasi_counts": [
+    {
+      "n": 15,
+      "statuses": {
+        "UNSAT": 42,
+        "SAT": 7
+      }
+    },
+    {
+      "n": 17,
+      "statuses": {
+        "UNSAT": 27
+      }
+    },
+    {
+      "n": 19,
+      "statuses": {
+        "UNSAT": 22,
+        "SAT": 8
+      }
+    }
+  ],
+  "crossed_counts": [
+    {
+      "n": 15,
+      "statuses": {
+        "TIMEOUT": 55,
+        "UNSAT": 16,
+        "SAT": 5
+      }
+    },
+    {
+      "n": 17,
+      "statuses": {
+        "UNSAT": 17,
+        "TIMEOUT": 34
+      }
+    },
+    {
+      "n": 19,
+      "statuses": {
+        "TIMEOUT": 100,
+        "UNSAT": 20,
+        "SAT": 5
+      }
+    }
+  ],
+  "extension_statuses": {
+    "EXHAUSTED_TEMPLATE": 184,
+    "FOUND": 1
+  },
+  "nonuniform_summary": [
+    {
+      "tag": "nonuniform-r3-to-5",
+      "status": "EXHAUSTED_SHIFT_GRID",
+      "checks": 22750,
+      "residuals": 165,
+      "seconds": 1.3900000000003274
+    },
+    {
+      "tag": "nonuniform-r4-to-6",
+      "status": "EXHAUSTED_SHIFT_GRID",
+      "checks": 5425,
+      "residuals": 19,
+      "seconds": 0.2820000000001528
+    },
+    {
+      "tag": "nonuniform-r5-to-7",
+      "status": "EXHAUSTED_SHIFT_GRID",
+      "checks": 19215,
+      "residuals": 40,
+      "seconds": 0.43699999999989814
+    },
+    {
+      "tag": "nonuniform-r8-to-11",
+      "status": "EXHAUSTED_SHIFT_GRID",
+      "checks": 56979,
+      "residuals": 1071,
+      "seconds": 12.155999999999949
+    }
+  ]
+}
